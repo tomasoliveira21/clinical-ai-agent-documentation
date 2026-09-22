@@ -9,7 +9,7 @@ Indicative target: screen 15–20 references, read 5–7 carefully, compare 3 da
 - Completed: reviewed the repository's README and exploration plan against the supplied proposal and the student's clarification.
 - Completed: drafted the [six-sentence problem statement and three clinical questions](problem-statement.md) for an agent assisting physicians using synthetic patient records.
 - Completed: added the [initial proposal in English](../docs/proposal/README.md) with provenance and separate qualifications.
-- Completed: prepared the [P01 MedRAG first-pass reading note](papers/P01-medrag.md), including one checked result, limitations, and implications for the thesis.
+- Completed: prepared the [P01 MedRAG first-pass reading note](papers/P01-medrag.md), including results verified against the source with their experimental conditions, the authors’ limitations separated from those identified during reading, and implications for the thesis.
 - Pending: student review of these drafts, deeper appendix reading if needed, and inspection of actual synthetic record samples. No model experiment has been run.
 
 These are AI-assisted research outputs, not a record of the student's personal reading. Day 1 has a draft deliverable; Day 2's paper note is prepared, while its data inspection remains pending.
