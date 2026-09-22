@@ -4,6 +4,18 @@ Goal: arrive at the meeting with an evidence-based synthesis, two scope options,
 
 Indicative target: screen 15–20 references, read 5–7 carefully, compare 3 data sources, complete 2 documentary spikes, and prepare a 2–3-page synthesis. If time is limited, reduce the number of papers while preserving the quality of the notes.
 
+## Progress as of 22 September 2026
+
+- Completed: reviewed the repository's README and exploration plan against the supplied proposal and the student's clarification.
+- Completed: drafted the [six-sentence problem statement and three clinical questions](problem-statement.md) for an agent assisting physicians using synthetic patient records.
+- Completed: added the [initial proposal in English](../docs/proposal/README.md) with provenance and separate qualifications.
+- Completed: prepared the [P01 MedRAG first-pass reading note](papers/P01-medrag.md), including one checked result, limitations, and implications for the thesis.
+- Pending: student review of these drafts, deeper appendix reading if needed, and inspection of actual synthetic record samples. No model experiment has been run.
+
+These are AI-assisted research outputs, not a record of the student's personal reading. Day 1 has a draft deliverable; Day 2's paper note is prepared, while its data inspection remains pending.
+
+## Working-day plan
+
 | Day | Work | Observable outcome |
 | --- | --- | --- |
 | 1 | Restate the problem, user, and tasks in plain language; open the first references | One page describing scope and questions |

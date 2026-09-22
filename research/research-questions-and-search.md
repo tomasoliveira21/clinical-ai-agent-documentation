@@ -1,5 +1,9 @@
 # Research questions and search strategy
 
+## Confirmed project context
+
+The intended agent assists physicians, and all patient records used for development and evaluation are synthetic. The [problem statement](problem-statement.md) defines the initial tasks and a candidate research question. Both longitudinal history review and medication safety remain in scope; the options below concern research emphasis and require discussion with the supervisors. General pharmacological knowledge may come from published sources.
+
 ## Scope options for discussion
 
 **Option A, suggested initial focus:** querying synthetic longitudinal histories in Portuguese by combining notes, structured events, and time. Candidate question: does this combination improve factual correctness, evidence retrieval, and citations compared with text-only RAG?

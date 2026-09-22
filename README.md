@@ -1,19 +1,20 @@
 # Thesis research on clinical history and medication safety
 
-This repository tracks the exploration of a system that queries synthetic clinical histories and provides evidence for allergy and drug interaction alerts. The current priority is to identify data, related work, and a research question that can be evaluated. The choices below are proposals for discussion with the supervisors.
+This repository tracks research on an agent that assists physicians by querying synthetic clinical histories and presenting evidence for allergy and drug interaction concerns. All patient records used for development and evaluation will be synthetic. The physician retains responsibility for clinical interpretation and decisions. The current priority is to identify data, related work, and a research question that can be evaluated.
 
 Initial research prepared on 22 September 2026. This is a targeted screening exercise, not a completed systematic review. Assisted summaries should be checked against the papers before being used in the dissertation.
 
 ## Getting started
 
-1. Follow the [two-week plan](research/two-week-plan.md).
-2. Review the [initial bibliography](research/literature.md) and complete a [reading note](research/papers/TEMPLATE.md) for each priority paper.
-3. Compare the [datasets](research/datasets.md) and [pharmacological sources](research/pharmacological-sources.md).
+1. Read the [problem statement and three clinical questions](research/problem-statement.md), together with the [initial proposal](docs/proposal/README.md).
+2. Review the completed [AI-assisted MedRAG reading note](research/papers/P01-medrag.md). The [bibliography](research/literature.md) and [reading template](research/papers/TEMPLATE.md) support subsequent papers.
+3. Follow the [two-week plan and current progress](research/two-week-plan.md), then compare the [datasets](research/datasets.md) and [pharmacological sources](research/pharmacological-sources.md).
 4. Bring the questions and proposals in the [next meeting agenda](meetings/next-meeting.md) to the supervisors.
 
 ## Organisation
 
 ```text
+docs/proposal/   initial proposal in English, provenance, and scope qualifications
 research/       questions, searches, papers, datasets, and evaluation
   papers/       one critical reading note per paper
 spikes/         short investigations answering a specific question
@@ -32,4 +33,4 @@ Use [Zotero](https://www.zotero.org/support/collections_and_tags) for references
 
 Being able to explain what already exists, which data can be used, what remains uncertain, and how a hypothesis could be tested. A finding that rules out a tool or reveals a limitation also counts as progress.
 
-Keep links and data versions; avoid adding large corpora or third-party materials to Git without checking redistribution terms. The original proposal remains outside these new documents. No remote repository has been created or published.
+Keep links and data versions; avoid adding large corpora or third-party materials to Git without checking redistribution terms. The original proposal is preserved as an English Markdown translation under `docs/proposal/`; current interpretations and changes are documented separately.
