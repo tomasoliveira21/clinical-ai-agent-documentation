@@ -1,0 +1,29 @@
+# Annotated initial bibliography
+
+Checked on 22 September 2026. This selection provides a starting point for reading. “Initial consultation” describes the assisted screening performed; it does not mean the student has read the paper. These are primary scientific sources. Tool documentation appears in other files and does not replace papers.
+
+## Suggested reading sequence
+
+For an introduction to RAG, start with MedRAG; then read Kruse and TIMER to understand the longitudinal problem. EHRAgent informs discussion of structured tools; ALCE helps with citation evaluation. Read Synthea alongside data exploration.
+
+| ID | Reference and publication status | What to look for and limits of applicability | Initial consultation |
+| --- | --- | --- | --- |
+| P01 | Xiong, G.; Jin, Q.; Lu, Z.; Zhang, A. (2024). **Benchmarking Retrieval-Augmented Generation for Medicine**. Findings of ACL. [Paper and DOI](https://aclanthology.org/2024.findings-acl.372/) | MIRAGE and MedRAG compare retrievers and corpora. Identify baselines and lexical/dense fusion. Medical knowledge questions are not equivalent to a patient's history. | Abstract and recommendations/limitations sections |
+| P02 | Kruse, M. et al. (2025). **Large Language Models with Temporal Reasoning for Longitudinal Clinical Summarization and Prediction**. Findings of EMNLP. [Paper and DOI](https://aclanthology.org/2025.findings-emnlp.1128/) | Closely related work comparing strategies using notes and structured information for longitudinal tasks. Examine time representation and coherence evaluation. Data and tasks differ from synthetic medication safety evaluation. | Abstract and data/tasks/limitations sections |
+| P03 | Cui, H. et al. (2025). **TIMER: temporal instruction modeling and evaluation for longitudinal clinical records**. npj Digital Medicine 8, 577. [Paper](https://www.nature.com/articles/s41746-025-01965-9) | Timestamped questions and temporal reasoning evaluation. Use as inspiration for cases spanning multiple moments. Do not assume the full benchmark is publicly available; the page indicates a minimal synthetic sample. | Abstract, methods, limitations, and availability |
+| P04 | Shi, W. et al. (2024). **EHRAgent: Code Empowers Large Language Models for Few-shot Complex Tabular Reasoning on Electronic Health Records**. EMNLP. [Paper and DOI](https://aclanthology.org/2024.emnlp-main.1245/) | Planning and code execution to query clinical tables. Informs discussion of structured tools. Successful execution does not imply a correct answer; examine cost and comparisons. | Abstract and tasks/limitations sections |
+| P05 | Gao, T.; Yen, H.; Yu, J.; Chen, D. (2023). **Enabling Large Language Models to Generate Text with Citations**. EMNLP. [Paper and DOI](https://aclanthology.org/2023.emnlp-main.398/) | ALCE separates answer correctness from citation quality. Useful for assessing evidence support and coverage. General-domain work requiring adaptation to the clinical task. | Abstract and metadata |
+| P06 | Walonoski, J. et al. (2018). **Synthea: An approach, method, and software mechanism for generating synthetic patients and the synthetic electronic health care record**. JAMIA 25(3), 230–238. DOI 10.1093/jamia/ocx079. [PubMed record](https://pubmed.ncbi.nlm.nih.gov/29025144/) | Foundations of synthetic trajectory generation. Examine simulation assumptions. Synthetic structured data do not guarantee realistic narrative notes or clinical validation of the application. | Abstract and approach section on the publisher's website |
+| P07 | Yim, W. et al. (2023). **Aci-bench: a Novel Ambient Clinical Intelligence Dataset for Benchmarking Automatic Visit Note Generation**. Scientific Data 10, 586. [Paper](https://www.nature.com/articles/s41597-023-02487-3) | Example of a clinical documentation dataset with dialogues and notes. Useful for studying faithfulness. It is not a sequence of visits for the same patient. | Abstract, description, availability, and README |
+| P08 | Cao, L.; Chen, Q.; Guo, Y. (2026). **EHR-RAG: Bridging Long-Horizon Structured Electronic Health Records and Large Language Models via Enhanced Retrieval-Augmented Generation**. [arXiv 2601.21340](https://arxiv.org/abs/2601.21340) | Retrieval sensitive to event type and time. Check overlap with the proposed solution. Prediction tasks differ from document queries with citations. **Preprint** in the consulted source. | Abstract and retrieval method section |
+
+## Two supplementary references
+
+- **Poulett, W. et al. (2026), A Pipeline for Generating Longitudinal Synthetic Clinical Notes Using Large Language Models.** [arXiv 2606.26879](https://arxiv.org/abs/2606.26879). Preprint associated with the NHS dataset. A priority if existing notes are selected; initial consultation covered the abstract and metadata.
+- **Es, S. et al. (2024), RAGAS: Automated Evaluation of Retrieval Augmented Generation.** [EACL System Demonstrations](https://aclanthology.org/2024.eacl-demo.16/). Reading should clarify what each metric measures. Supplement it with the [current metrics documentation](https://docs.ragas.io/en/latest/concepts/metrics/available_metrics/). Faithfulness and relevance metrics alone do not evaluate medication risk detection.
+
+## Provisional synthesis
+
+Research already addresses the proposal's central components. A candidate contribution is a controlled evaluation of combined temporal information, text, and structured fields in Portuguese synthetic scenarios, including analysis of errors and alert evidence. This is a proposed research positioning, not a claim of established novelty.
+
+During full reading, fill in a common matrix: task, data type, language, time, method, baseline, metrics, limitations, and implications for the thesis. Avoid directly comparing scores from papers with different tasks or datasets.

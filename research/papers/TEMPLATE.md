@@ -1,0 +1,32 @@
+# Paper reading note
+
+- Identifier and full reference:
+- DOI or official URL:
+- Year and publication; journal/conference or preprint:
+- Status: unread / abstract read / partially read / fully read.
+- Reading date and Zotero link:
+- Thesis question this work helps answer:
+
+## Problem and contribution
+
+What task does it address, and what contribution do the authors claim?
+
+## Data and method
+
+Source, size, language, real or synthetic, unit of analysis, and availability. Describe the method in your own words and identify the sections consulted.
+
+## Evaluation
+
+Which baselines and metrics are used? How are development and testing separated? What are the relevant results, including conditions, denominators, and table/page references? Avoid copying numbers without context.
+
+## Limitations
+
+Separate limitations acknowledged by the authors from those identified during reading. Distinguish demonstrated findings from your own interpretation.
+
+## Implications for the thesis
+
+What can be reused? What does not transfer to this use case? What remains uncertain? Which spike, decision, or experiment is affected?
+
+## Further references
+
+At most three references worth following, with a reason for each.
