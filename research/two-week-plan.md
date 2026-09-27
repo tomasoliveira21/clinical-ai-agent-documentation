@@ -12,9 +12,10 @@ Indicative target: screen 15–20 references, read 5–7 carefully, compare 3 da
 - Completed: prepared the [P01 MedRAG first-pass reading note](papers/P01-medrag.md), including results verified against the source with their experimental conditions, the authors’ limitations separated from those identified during reading, and implications for the thesis.
 - Completed: prepared the [P02 longitudinal clinical summarization reading note](papers/P02-temporal-clinical-summarization.md), including checked results, temporal evaluation boundaries, limitations, and five candidate questions for synthetic trajectories.
 - Completed: prepared the [P03 TIMER reading note](papers/P03-timer.md), including checked results, supplement review, public resource availability, and six proposed temporal scenarios using fully synthetic histories.
+- Completed: prepared the [P04 EHRAgent reading note](papers/P04-ehragent.md), including checked benchmark results, execution versus answer quality, memory feedback requirements, resource availability and implications for structured tools over synthetic histories.
 - Pending: student review of these drafts, deeper appendix reading if needed, and inspection of actual synthetic record samples. No model experiment has been run.
 
-These are AI-assisted research outputs, not a record of the student's personal reading. Day 1 has a draft deliverable; the paper notes associated with Days 2–4 are prepared, while synthetic-data inspection, follow-up reading and student review remain pending.
+These are AI-assisted research outputs, not a record of the student's personal reading. Day 1 has a draft deliverable; the paper notes associated with Days 2–4 and 6 are prepared, while synthetic-data inspection, follow-up reading and student review remain pending.
 
 ## Working-day plan
 
