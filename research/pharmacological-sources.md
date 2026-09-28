@@ -10,7 +10,7 @@ Checked on 22 September 2026. These sources contain knowledge about medications;
 | **[DDInter 2.0](https://ddinter2.scbdd.com/download/)** | Priority candidate for investigating interaction pairs and their evidence | Data under [CC BY-NC-SA 4.0](https://ddinter2.scbdd.com/terms/). Check which fields are actually included in downloads and coverage of the selected medications. An absent pair does not prove absence of risk. See also the [authors' paper](https://pmc.ncbi.nlm.nih.gov/articles/PMC11701621/) |
 | **[DrugCentral](https://drugcentral.org/download)** | Complementary source for ingredients, indications, and targets | [CC BY-SA 4.0](https://drugcentral.org/privacy). Drug–target interactions are not drug–drug interactions. It is not the proposed first choice for DDI labels |
 
-## Questions to resolve in the pharmacological spike
+## Questions to resolve in the pharmacological investigation
 
 1. Which ingredients appear in both the synthetic data and the knowledge base?
 2. Are compatible identifiers, severity, conditions, and bibliographic references available for export?

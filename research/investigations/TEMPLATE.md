@@ -1,4 +1,4 @@
-# SPIKE NNN Question to investigate
+# Investigation NNN: Question to investigate
 
 - Status: proposed / in progress / completed / inconclusive.
 - Specific question:
@@ -8,7 +8,7 @@
 
 ## Sources and method
 
-Papers, documentation, manual inspection, or a small experiment. A spike can be entirely based on documentary research.
+Papers, documentation, manual inspection, or a small experiment. An investigation can be entirely based on documentary research.
 
 ## Observed results
 
@@ -20,4 +20,4 @@ Separate evidence, inference, and open questions. “Could not be determined” 
 
 ## Recommendation
 
-Preferred alternative, reasons, conditions that would change the recommendation, and next step. Link to paper notes and, later, to architecture decisions and specs.
+Preferred alternative, reasons, conditions that would change the recommendation, and next step. Link to the review evidence, paper notes and research or evaluation choices that follow from the findings.

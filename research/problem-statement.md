@@ -35,6 +35,29 @@ The assistant supports physician review; it does not independently prescribe, ch
 
 The immediate work is literature reading, source inspection, and evaluation design. Agent orchestration and technology choices will follow explicit hypotheses about their benefit.
 
+## Scope options for discussion
+
+**Option A, suggested initial focus:** querying synthetic longitudinal histories in Portuguese by combining notes, structured events, and time. Candidate question: does this combination improve factual correctness, evidence retrieval, and citations compared with text-only RAG?
+
+**Option B, with a stronger safety focus:** evidence-based detection of a bounded set of allergies and drug interactions, comparing rules over structured data with LLM-assisted extraction and retrieval. Case selection and labels require explicit pharmacological sources and validation agreed with the supervisors.
+
+The options can be combined, but one should be the main contribution. Generating Portuguese notes can be a means of evaluating the system; making it an additional contribution increases the validation effort.
+
+Prioritising longitudinal queries as the main contribution would involve adjusting the original medication safety scope. This change should be discussed with the supervisors; the feasibility and evaluation emphasis of both components remain open during the review.
+
+Related work already combines EHRs, retrieval, and temporal reasoning. The originality of the intended combination has not yet been established. See the [literature](literature.md).
+
+## Questions guiding exploration
+
+1. Which clinical questions require narrative notes, and which can be answered exactly from structured fields?
+2. How should current medication, past medication, negated information, and uncertain allergies be represented?
+3. Which synthetic data preserve identity, encounter sequences, and traceable evidence?
+4. Which source provides usable interactions, and what information is missing for individual allergies?
+5. What measurable improvement would justify an agent rather than a fixed workflow?
+6. How can an answer containing citations be distinguished from one actually supported by those citations?
+
+Specify the meaning of “hybrid”: (a) lexical + vector retrieval; (b) text + structured queries; (c) combination with pharmacological rules. These are distinct dimensions and do not all need to be introduced in the same experiment.
+
 ## Candidate research question
 
 For a physician-assistance agent using synthetic longitudinal records, does combining narrative retrieval with structured and temporal evidence improve the correctness and traceability of history answers and medication risk alerts compared with task-appropriate text-only RAG and structured-rule baselines?
@@ -44,6 +67,7 @@ This question needs a bounded set of tasks and scenarios. It is a proposed direc
 ## Links to the investigation
 
 - [Initial proposal and interpretation](../docs/proposal/README.md)
+- [Review protocol and questions](review/protocol.md)
 - [MedRAG reading note](papers/P01-medrag.md)
-- [Dataset inspection spike](../spikes/001-longitudinal-data.md)
+- [Dataset investigation](investigations/001-longitudinal-data.md)
 - [Evaluation design](evaluation.md)

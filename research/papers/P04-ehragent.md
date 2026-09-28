@@ -7,6 +7,8 @@
 - Reading date: 27 September 2026. Zotero: not imported in this task.
 - Thesis question: when does answering a physician's question require structured operations across records, and how should we evaluate an agent that generates and executes those operations?
 
+- Review traceability (migration, 28 September 2026): previously identified exploratory reference P04; core candidate; formal query retrieval, record/report/study IDs and eligibility decision pending under [protocol 0.1](../review/protocol.md). See the [seed register](../review/seed-register.md). This addition does not change the original reading status.
+
 ## Problem and contribution
 
 EHRAgent translates natural-language questions about structured electronic health records into executable Python plans. These plans can call tools to load tables, filter records, retrieve values, calculate quantities and execute SQL. The agent uses execution feedback to revise its code, with a separate step that explains likely causes of errors. It also generates query-specific information from database descriptions and retrieves previous successful examples for its prompt (Sections 2-3, pp. 22317-22319).
@@ -92,7 +94,7 @@ The following are proposed research choices, not findings established by EHRAgen
 
 For [CQ01-CQ03](../problem-statement.md), an initially manageable comparison would give the same synthetic histories and reference answers to three approaches: direct chronological context, narrative retrieval, and narrative retrieval plus constrained structured tools. Keep the generation model, available facts, consultation date and pharmacological sources comparable. Begin with a fixed tool catalogue, such as selecting medication intervals or retrieving dated allergy evidence. Consider arbitrary code generation only as a later comparison if the simpler interface cannot express the required tasks.
 
-For the [synthetic-data spike](../../spikes/001-longitudinal-data.md), document the following requirements before implementing anything:
+For the [synthetic-data investigation](../investigations/001-longitudinal-data.md), document the following requirements before implementing anything:
 
 | Candidate question or failure case | Required synthetic evidence | What to check |
 | --- | --- | --- |

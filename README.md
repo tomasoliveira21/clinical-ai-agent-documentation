@@ -1,36 +1,35 @@
 # Thesis research on clinical history and medication safety
 
-This repository tracks research on an agent that assists physicians by querying synthetic clinical histories and presenting evidence for allergy and drug interaction concerns. All patient records used for development and evaluation will be synthetic. The physician retains responsibility for clinical interpretation and decisions. The current priority is to identify data, related work, and a research question that can be evaluated.
+This repository supports research on an agent that assists physicians by querying synthetic clinical histories and presenting evidence for allergy and drug interaction concerns. All patient records used for development and evaluation will be synthetic. The physician retains responsibility for clinical interpretation and decisions.
 
-Initial research prepared on 22 September 2026. This is a targeted screening exercise, not a completed systematic review. Assisted summaries should be checked against the papers before being used in the dissertation.
+The repository follows one literature-review strategy: the protocol, queries, selection logs and PRISMA flow in `research/review/`. Formal searches and screening under this protocol remain pending. Existing references and AI-assisted paper notes are research inputs awaiting eligibility checks and student verification.
 
-## Getting started
+## Start here
 
-1. Read the [problem statement and three clinical questions](research/problem-statement.md), together with the [initial proposal](docs/proposal/README.md).
-2. Review the completed [AI-assisted MedRAG reading note](research/papers/P01-medrag.md). The [bibliography](research/literature.md) and [reading template](research/papers/TEMPLATE.md) support subsequent papers.
-3. Follow the [two-week plan and current progress](research/two-week-plan.md), then compare the [datasets](research/datasets.md) and [pharmacological sources](research/pharmacological-sources.md).
-4. Bring the questions and proposals in the [next meeting agenda](meetings/next-meeting.md) to the supervisors.
+1. Read the [problem, scope and clinical questions](research/problem-statement.md).
+2. Follow the [review guide](research/review/README.md) and [broad-to-focused search strategy](research/review/search-strategy.md).
+3. Execute and document the review using the [work plan](research/review/work-plan.md), search logs, screening decisions and PRISMA counts.
+4. Use the [synthesis matrix](research/review/synthesis.md) to connect findings and limitations to the thesis question.
+5. Prepare decisions for the supervisors in [meetings](meetings/next-meeting.md).
 
-## Organisation
+## Folder guide
 
-```text
-docs/proposal/   initial proposal in English, provenance, and scope qualifications
-research/       questions, searches, papers, datasets, and evaluation
-  papers/       one critical reading note per paper
-spikes/         short investigations answering a specific question
-architecture/   alternatives and decisions supported by research
-specs/          verifiable behaviour once the scope stabilises
-meetings/       meeting preparation, decisions, and actions
-```
+| Folder | Contents and purpose |
+| --- | --- |
+| `docs/` | Source project documents and their provenance |
+| `docs/proposal/` | Initial thesis proposal translated into English, with separate scope qualifications |
+| `research/` | Problem definition, reference catalogue, dataset/pharmacological-source comparisons, evaluation and provisional design questions |
+| `research/review/` | The current review workflow: protocol, queries, search/selection logs, PRISMA flow, reference inventory, synthesis and work plan |
+| `research/papers/` | Individual critical paper analyses and the reading template, linked to review provenance |
+| `research/investigations/` | Focused studies combining sources to answer practical research questions, such as synthetic-data suitability |
+| `meetings/` | Supervisor meeting preparation, decisions and follow-up actions |
 
-A paper note records what a study demonstrates. A spike combines several sources to resolve a question: for example, whether the selected datasets allow medication status to be reconstructed for a particular date. It can produce a document without any code. Architecture translates findings into options; specs then describe behaviour and acceptance criteria.
+A paper note explains a study; an investigation resolves a bounded research question; the review synthesis compares the evidence and supports thesis positioning. The [design considerations](research/design-considerations.md) and [evaluation plan](research/evaluation.md) remain research proposals.
 
-Example of traceability: paper on temporal reasoning → spike on discontinued medications → decision to preserve time intervals → specification for medication queries at a given date → evaluation scenario.
+## Evidence and current status
 
-Use [Zotero](https://www.zotero.org/support/collections_and_tags) for references, PDFs, and reading tags; keep syntheses and decisions here. [Spec Kit](https://github.github.com/spec-kit/) may support a later development phase. At this stage, Markdown and Git are sufficient. An SDD framework is not required to organise research.
+The [reference inventory](research/review/seed-register.md) preserves 45 previously identified references. P01 supplies methodological background; P02-P04 are core-review candidates. Reading a paper does not itself establish inclusion in the review, and suggested queries are not evidence of actual retrieval.
 
-## What counts as progress at this stage
+Preserve source links, versions and decision provenance. Keep full-text PDFs in the reference library unless redistribution rights permit adding them. No patient corpus is stored here.
 
-Being able to explain what already exists, which data can be used, what remains uncertain, and how a hypothesis could be tested. A finding that rules out a tool or reveals a limitation also counts as progress.
-
-Keep links and data versions; avoid adding large corpora or third-party materials to Git without checking redistribution terms. The original proposal is preserved as an English Markdown translation under `docs/proposal/`; current interpretations and changes are documented separately.
+The supplied example thesis informs the review organization; its topic and counts are not adopted. The separate `tmdei-dissertation` template remains unchanged. The [review guide](research/review/README.md) explains a possible later chapter mapping.

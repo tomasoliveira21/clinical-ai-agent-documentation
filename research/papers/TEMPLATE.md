@@ -6,6 +6,9 @@
 - Status: unread / abstract read / partially read / fully read.
 - Reading date and Zotero link:
 - Thesis question this work helps answer:
+- Review traceability: protocol version; source/run and record ID; report/study IDs or pending; core/background candidate; eligibility decision/reason, reviewer and date. A reading note does not itself establish inclusion.
+- Query retrieval: verified run/export match or unverified exploratory reference; never infer retrieval from a suggested expression.
+- Extraction/appraisal: record the relevant fields from [the synthesis matrix](../review/synthesis.md), with evidence pages and not-reported/not-checked values.
 
 ## Problem and contribution
 
@@ -25,7 +28,7 @@ Separate limitations acknowledged by the authors from those identified during re
 
 ## Implications for the thesis
 
-What can be reused? What does not transfer to this use case? What remains uncertain? Which spike, decision, or experiment is affected?
+What can be reused? What does not transfer to this use case? What remains uncertain? Which investigation, decision, or experiment is affected?
 
 ## Further references
 

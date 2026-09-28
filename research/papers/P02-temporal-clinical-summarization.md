@@ -7,6 +7,8 @@
 - Reading date: 23 September 2026. Zotero: not imported in this task; use the publication link to add the reference.
 - Thesis question: how should a physician-assistance agent combine dated notes and structured records, and how can we detect failures to update its account when the evidence changes?
 
+- Review traceability (migration, 28 September 2026): previously identified exploratory reference P02; core candidate; formal query retrieval, record/report/study IDs and eligibility decision pending under [protocol 0.1](../review/protocol.md). See the [seed register](../review/seed-register.md). This addition does not change the original reading status.
+
 ## Problem and contribution
 
 The authors evaluate whether LLMs can integrate a patient's evolving record for discharge summaries, daily Assessment and Plan (A&P) sections, and future diagnosis prediction. They compare direct generation, retrieval-augmented generation (RAG), and an intermediate event-extraction step prompted through chain-of-thought (CoT). Their contribution is an experimental comparison of existing approaches on reformulated longitudinal tasks, rather than a validated clinical assistant or a new pharmacological risk detector (Sections 1, 3-4).
@@ -74,7 +76,7 @@ Use this study to shape evaluation before selecting an architecture. A manageabl
 
 For an answer at T, define both when an event occurred and when its documentation became available. Preserve source identifiers, status changes, explicit negatives and contradictions. Keep patient facts separate from external pharmacological knowledge and from the assistant's own summaries. Generated summaries should not silently replace the records used as evidence.
 
-Five candidate questions for the [synthetic-data spike](../../spikes/001-longitudinal-data.md), linked to [CQ01-CQ03](../problem-statement.md):
+Five candidate questions for the [synthetic-data investigation](../investigations/001-longitudinal-data.md), linked to [CQ01-CQ03](../problem-statement.md):
 
 1. Which medications were documented as active at T, and which had already been discontinued?
 2. Was an allergy report confirmed or refuted by T, and which record supports that status?

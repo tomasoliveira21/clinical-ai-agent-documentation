@@ -1,6 +1,10 @@
-# Annotated bibliography
+# Annotated bibliography and exploratory seed collection
 
 Initial selection checked on 22 September 2026; P02 reading status updated on 23 September 2026; P03 and P04 reading statuses updated on 27 September 2026. This selection provides a starting point for reading. “Initial consultation” describes the assisted screening performed; it does not mean the student has read the paper. The bibliography includes methodological studies, benchmarks, resource papers, and work combining reviews with empirical evaluation; these serve different roles in the state of the art. Tool documentation appears in other files and does not replace papers.
+
+## Role in the review after the PRISMA migration
+
+This catalogue preserves **P01-P43 plus S01-S02**, identified during earlier exploratory work. It is not the list of studies included through PRISMA. The [seed register](review/seed-register.md) gives provisional roles; the [review protocol](review/protocol.md), [queries](review/search-strategy.md) and [screening log](review/screening-log.md) govern subsequent selection. P01 remains a background-method candidate; P02-P04 are core candidates. Existing reading notes do not imply inclusion, verified query retrieval or student approval.
 
 ## Suggested reading sequence
 
@@ -83,12 +87,12 @@ Thirty-five additional references (P09–P43) were screened on 27 September 2026
 | P42 | Van Veen et al. (2024). **[Adapted large language models can outperform medical experts in clinical text summarization](https://www.nature.com/articles/s41591-024-02855-5)**. Nature Medicine. | Clinical evaluation of summary completeness, correctness, conciseness, and potential harm. The title’s finding applies to the studied tasks and experimental design. | AI-assisted initial screening; full reading and student review pending |
 | P43 | Hager et al. (2024). **[Evaluation and mitigation of the limitations of large language models in clinical decision-making](https://www.nature.com/articles/s41591-024-03097-1)**. Nature Medicine. | Identifies model limitations when using clinical data and informs demanding evaluations. Real-data decision-making scenarios differ from synthetic physician-assistance tasks. | AI-assisted initial screening; full reading and student review pending |
 
-For the next focused reading round, prioritize P15 (DrugEHRQA), P17 (LongHealth), P19 (EHRCon), P23 (MALADE), P26 (allergy reconciliation), and P32 (Synthea validation), alongside the original eight references. P36 adds a European Portuguese comparison.
+As exploratory priorities, subject to the new protocol and screening, consider P15 (DrugEHRQA), P17 (LongHealth), P19 (EHRCon), P23 (MALADE), P26 (allergy reconciliation), and P32 (Synthea validation), alongside the original eight references. P36 adds a European Portuguese comparison.
 
 ## Two supplementary references
 
-- **Poulett, W. et al. (2026), A Pipeline for Generating Longitudinal Synthetic Clinical Notes Using Large Language Models.** [arXiv 2606.26879](https://arxiv.org/abs/2606.26879). Preprint associated with the NHS dataset. A priority if existing notes are selected; initial consultation covered the abstract and metadata.
-- **Es, S. et al. (2024), RAGAS: Automated Evaluation of Retrieval Augmented Generation.** [EACL System Demonstrations](https://aclanthology.org/2024.eacl-demo.16/). Reading should clarify what each metric measures. Supplement it with the [current metrics documentation](https://docs.ragas.io/en/latest/concepts/metrics/available_metrics/). Faithfulness and relevance metrics alone do not evaluate medication risk detection.
+- **S01. Poulett, W. et al. (2026), A Pipeline for Generating Longitudinal Synthetic Clinical Notes Using Large Language Models.** [arXiv 2606.26879](https://arxiv.org/abs/2606.26879). Preprint associated with the NHS dataset. A priority if existing notes are selected; initial consultation covered the abstract and metadata.
+- **S02. Es, S. et al. (2024), RAGAS: Automated Evaluation of Retrieval Augmented Generation.** [EACL System Demonstrations](https://aclanthology.org/2024.eacl-demo.16/). Reading should clarify what each metric measures. Supplement it with the [current metrics documentation](https://docs.ragas.io/en/latest/concepts/metrics/available_metrics/). Faithfulness and relevance metrics alone do not evaluate medication risk detection.
 
 ## Provisional synthesis
 
@@ -102,4 +106,4 @@ Use the bibliography to establish what existing approaches demonstrate, what rem
 
 For each full reading, record the task, data provenance, language, use of narrative and structured evidence, temporal handling, citation support, medication-safety coverage, baselines, metrics, author-reported limitations, and implications for the thesis. Mark unexamined dimensions as pending rather than inferring that a capability is absent. Where possible, record the section or page supporting each limitation.
 
-A candidate experiment is to compare text-only RAG, structured queries or rules, and a combination of text, structured data, and temporal handling under controlled synthetic scenarios. Whether this addresses a defensible gap remains to be established through the comparative reading. The selection and detailed search protocol should remain distinct; see [research questions and search strategy](research-questions-and-search.md).
+A candidate experiment is to compare text-only RAG, structured queries or rules, and a combination of text, structured data, and temporal handling under controlled synthetic scenarios. Whether this addresses a defensible gap remains to be established through the comparative reading. The selection and detailed search protocol should remain distinct; see [review search strategy](review/search-strategy.md).

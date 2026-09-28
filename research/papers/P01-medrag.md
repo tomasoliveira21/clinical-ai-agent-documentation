@@ -8,6 +8,8 @@
 - Zotero: not imported in this task; use the publication link to add the reference.
 - Thesis question: how should retrieval and evidence use be evaluated for an assistant working with synthetic patient histories?
 
+- Review traceability (migration, 28 September 2026): previously identified exploratory reference P01; background-method candidate; formal query retrieval, record/report/study IDs and eligibility decision pending under [protocol 0.1](../review/protocol.md). See the [seed register](../review/seed-register.md). This addition does not change the original reading status.
+
 ## Problem and contribution
 
 The paper compares medical RAG configurations through the MIRAGE benchmark and the MedRAG toolkit. The authors claim three contributions: the benchmark, the toolkit, and a set of practical recommendations for medical RAG (p. 6234). The comparison covers 41 combinations of corpora, retrievers, and backbone LLMs, at a reported cost of over 1.8 trillion prompt tokens (Abstract; Section 5).
@@ -72,7 +74,7 @@ What remains uncertain:
 4. Who will review reference answers and medication-risk labels?
 5. What information helps a physician verify or reject an alert quickly?
 
-Next practical step: inspect a few synthetic records using the [data spike](../../spikes/001-longitudinal-data.md). Check dates, medication status, and allergy provenance before designing a dataset pipeline.
+Next practical step: inspect a few synthetic records using the [data investigation](../investigations/001-longitudinal-data.md). Check dates, medication status, and allergy provenance before designing a dataset pipeline.
 
 ## Further references
 

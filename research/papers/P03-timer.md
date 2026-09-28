@@ -7,6 +7,8 @@
 - Reading date: 27 September 2026. Zotero: not imported in this task.
 - Thesis question: how can we assess whether an assistant connects evidence across a patient's history, including older events that change the interpretation of current information?
 
+- Review traceability (migration, 28 September 2026): previously identified exploratory reference P03; core candidate; formal query retrieval, record/report/study IDs and eligibility decision pending under [protocol 0.1](../review/protocol.md). See the [seed register](../review/seed-register.md). This addition does not change the original reading status.
+
 ## Problem and contribution
 
 TIMER combines temporal instruction tuning with evaluation on longitudinal records. Its [public workflow](https://github.com/som-shahlab/TIMER#introduction) develops training questions and reference answers tied to dates, adjusts their coverage of the timeline, and compares generated answers against references.
@@ -67,7 +69,7 @@ The last change is **6.60 percentage points**. Table 1 reports bootstrap standar
 
 These are **proposed thesis choices**, not additional TIMER findings. Prioritize evaluation design now; defer fine-tuning until a measured failure justifies it.
 
-For the [synthetic-data spike](../../spikes/001-longitudinal-data.md), prepare a small documentary pilot using fully synthetic histories. Link each question to [CQ01–CQ03](../problem-statement.md), a consultation date T, supporting record IDs, an expected answer and acceptable uncertainty. Keep event dates and recording dates separately. Information recorded after T must be excluded from an answer about what was known at T.
+For the [synthetic-data investigation](../investigations/001-longitudinal-data.md), prepare a small documentary pilot using fully synthetic histories. Link each question to [CQ01–CQ03](../problem-statement.md), a consultation date T, supporting record IDs, an expected answer and acceptable uncertainty. Keep event dates and recording dates separately. Information recorded after T must be excluded from an answer about what was known at T.
 
 | Proposed scenario | What the reference answer should demonstrate |
 | --- | --- |
