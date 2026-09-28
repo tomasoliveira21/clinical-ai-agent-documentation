@@ -32,4 +32,4 @@ The [reference inventory](research/review/seed-register.md) preserves 45 previou
 
 Preserve source links, versions and decision provenance. Keep full-text PDFs in the reference library unless redistribution rights permit adding them. No patient corpus is stored here.
 
-The supplied example thesis informs the review organization; its topic and counts are not adopted. The separate `tmdei-dissertation` template remains unchanged. The [review guide](research/review/README.md) explains a possible later chapter mapping.
+The separate `tmdei-dissertation` template remains unchanged. The [review guide](research/review/README.md) explains a possible later chapter mapping.

@@ -1,6 +1,6 @@
 # PRISMA selection flow and count ledger
 
-Status on 28 September 2026: **template, not review results**. `Pending` means not established, not zero. No numbers from the example thesis or the exploratory bibliography have been inserted into the review flow.
+Status on 28 September 2026: **template, not review results**. `Pending` means not established, not zero. Counts will be populated only from documented searches and screening decisions.
 
 The supplied image is the PRISMA 2020 databases/registers-only layout. Because the proposed workflow also allows citation searching and identification from prior references, the final report should use the [official template including other methods](https://www.prisma-statement.org/prisma-2020-flow-diagram), or clearly report those supplementary routes separately. The diagram below is a simplified repository working adaptation, not the unmodified official figure. It follows PRISMA 2020 stage concepts; official templates are CC BY 4.0.
 

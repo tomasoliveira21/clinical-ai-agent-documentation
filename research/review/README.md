@@ -17,11 +17,9 @@ The review should establish what existing work demonstrates, where evidence is l
 
 [Seed register](seed-register.md) preserves the previously discovered P01-P43 and supplementary S01-S02. [Reading notes](../papers/TEMPLATE.md) remain under `research/papers/`; [literature.md](../literature.md) remains the annotated reference catalogue. Neither is the final included-study list. The [work plan](work-plan.md) sequences the review activities; focused data questions belong in [investigations](../investigations/README.md).
 
-## How the example is used
+## Reporting framework
 
-The supplied `TeseRAGFEUP.pdf`, João Pedro Oliveira Sequeira's *Retrieval-Augmented Generation (RAG) Systems and Large Language Models (LLMs) in Clinical Pharmacology Decision-Making*, is a methodological example with a different research objective. Its Chapter 2, printed pp. 5-10 / PDF pp. 22-27, separates collection, search strings, reference management, criteria and selection; Chapter 3 presents the state of the art. We adopt that organization, not its topic, queries, papers or counts.
-
-The inspected chapter describes a hybrid systematic/exploratory review, without a PRISMA flow diagram or exact counts at each stage. Its approximate totals cannot populate our flow. The supplied PRISMA image provides the selection-stage model; the [official PRISMA 2020 templates](https://www.prisma-statement.org/prisma-2020-flow-diagram) also offer a version including other identification methods, needed if citation searches or previously identified sources contribute studies.
+The [official PRISMA 2020 templates](https://www.prisma-statement.org/prisma-2020-flow-diagram) provide the selection-stage model. Use the version including other identification methods if citation searches or previously identified sources contribute studies. Populate the flow only from documented searches and screening decisions.
 
 PRISMA is reporting guidance, not a score certifying study quality or proof that a review is systematic. The [PRISMA-S extension](https://doi.org/10.1186/s13643-020-01542-z) informs our search documentation. All criteria and appraisal questions here are project-specific proposals; no claim of complete PRISMA compliance is made.
 
