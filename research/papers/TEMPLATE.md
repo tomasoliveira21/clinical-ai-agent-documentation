@@ -8,7 +8,7 @@
 - Thesis question this work helps answer:
 - Review traceability: protocol version; source/run and record ID; report/study IDs or pending; core/background candidate; eligibility decision/reason, reviewer and date. A reading note does not itself establish inclusion.
 - Query retrieval: verified run/export match or unverified exploratory reference; never infer retrieval from a suggested expression.
-- Extraction/appraisal: record the relevant fields from [the synthesis matrix](../review/synthesis.md), with evidence pages and not-reported/not-checked values.
+- Extraction/appraisal: record the relevant fields from [the synthesis matrix](../prisma/synthesis.md), with evidence pages and not-reported/not-checked values.
 
 ## Problem and contribution
 

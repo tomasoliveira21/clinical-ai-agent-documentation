@@ -1,8 +1,18 @@
-# Literature review: start here
+# PRISMA literature review: start here
 
 Prepared on 28 September 2026. Status: **draft protocol; formal searches and screening have not been performed under this protocol**. Repository text is in English; the project remains a physician-assistance agent using fully synthetic patient histories.
 
 The review should establish what existing work demonstrates, where evidence is limited, and whether the proposed experiment is worth doing. It must allow a conclusion that changes or narrows the thesis; it is not a process for confirming a predetermined novelty claim.
+
+## Scope of this folder
+
+This folder documents the literature search and selection of papers. Here, databases means bibliographic indexes such as Scopus and PubMed. Prototype datasets are documented in [datasets.md](../datasets.md); patient records do not enter the PRISMA counts. Individual paper analyses remain in [papers](../papers/TEMPLATE.md).
+
+## Understanding the broad-to-focused search
+
+The [search-development funnel](search-strategy.md#reading-the-funnel) starts with **Q0: methods in healthcare or patient records**, then **Q1: the same methods specifically in patient records**. The strategy contains complete generic/focused draft pairs for Scopus and PubMed, an explanation of the exact change and the expected roles of P01-P04. Both queries still need pilot execution.
+
+After piloting and freezing Q1, the formal exports enter deduplication, screening, full-text assessment and inclusion. This second funnel supplies the PRISMA counts. See the [mapping to the supplied image](prisma-flow.md#mapping-to-the-supplied-prisma-image) and the [pilot comparison record](search-log.md#q0q1-pilot-comparison). Existing papers are candidates to check, not a predetermined target result set.
 
 ## Workflow and files
 

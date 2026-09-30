@@ -7,7 +7,7 @@
 - Reading date: 27 September 2026. Zotero: not imported in this task.
 - Thesis question: when does answering a physician's question require structured operations across records, and how should we evaluate an agent that generates and executes those operations?
 
-- Review traceability (migration, 28 September 2026): previously identified exploratory reference P04; core candidate; formal query retrieval, record/report/study IDs and eligibility decision pending under [protocol 0.1](../review/protocol.md). See the [seed register](../review/seed-register.md). This addition does not change the original reading status.
+- Review traceability (migration, 28 September 2026): previously identified exploratory reference P04; core candidate; formal query retrieval, record/report/study IDs and eligibility decision pending under [protocol 0.1](../prisma/protocol.md). See the [seed register](../prisma/seed-register.md). This addition does not change the original reading status.
 
 ## Problem and contribution
 

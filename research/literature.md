@@ -4,7 +4,7 @@ Initial selection checked on 22 September 2026; P02 reading status updated on 23
 
 ## Role in the review after the PRISMA migration
 
-This catalogue preserves **P01-P43 plus S01-S02**, identified during earlier exploratory work. It is not the list of studies included through PRISMA. The [seed register](review/seed-register.md) gives provisional roles; the [review protocol](review/protocol.md), [queries](review/search-strategy.md) and [screening log](review/screening-log.md) govern subsequent selection. P01 remains a background-method candidate; P02-P04 are core candidates. Existing reading notes do not imply inclusion, verified query retrieval or student approval.
+This catalogue preserves **P01-P43 plus S01-S02**, identified during earlier exploratory work. It is not the list of studies included through PRISMA. The [seed register](prisma/seed-register.md) gives provisional roles; the [review protocol](prisma/protocol.md), [queries](prisma/search-strategy.md) and [screening log](prisma/screening-log.md) govern subsequent selection. P01 remains a background-method candidate; P02-P04 are core candidates. Existing reading notes do not imply inclusion, verified query retrieval or student approval.
 
 ## Suggested reading sequence
 
@@ -106,4 +106,4 @@ Use the bibliography to establish what existing approaches demonstrate, what rem
 
 For each full reading, record the task, data provenance, language, use of narrative and structured evidence, temporal handling, citation support, medication-safety coverage, baselines, metrics, author-reported limitations, and implications for the thesis. Mark unexamined dimensions as pending rather than inferring that a capability is absent. Where possible, record the section or page supporting each limitation.
 
-A candidate experiment is to compare text-only RAG, structured queries or rules, and a combination of text, structured data, and temporal handling under controlled synthetic scenarios. Whether this addresses a defensible gap remains to be established through the comparative reading. The selection and detailed search protocol should remain distinct; see [review search strategy](review/search-strategy.md).
+A candidate experiment is to compare text-only RAG, structured queries or rules, and a combination of text, structured data, and temporal handling under controlled synthetic scenarios. Whether this addresses a defensible gap remains to be established through the comparative reading. The selection and detailed search protocol should remain distinct; see [review search strategy](prisma/search-strategy.md).

@@ -24,6 +24,24 @@ flowchart TD
   P --> Q[Included reports: pending; included studies: pending]
 ```
 
+## Mapping to the supplied PRISMA image
+
+The attached image is the **database/register route** of the PRISMA 2020 flow. The repository covers its stages as follows; the labels below do not imply that the work has been completed.
+
+| Box or stage in the image | How this repository will produce it | Current status |
+| --- | --- | --- |
+| Records identified from databases/registers | Actual formal search exports and run IDs in [search-log.md](search-log.md); planned core query is frozen Q1 | Pending; registers are not planned |
+| Records removed before screening | Duplicate mappings and any explicit automation/other removal decisions in [screening-log.md](screening-log.md) | Pending; no automated removal performed |
+| Records screened / records excluded | Recorded title/abstract decisions | Pending |
+| Reports sought for retrieval / not retrieved | Full-text retrieval attempts and outcomes | Pending |
+| Reports assessed for eligibility | Full texts assessed against protocol C1-C6 | Pending |
+| Reports excluded, with reasons | One primary E1-E6 reason for each full-text exclusion, with supporting evidence | Pending |
+| Studies included / reports of included studies | Final included-report register and report-to-study mapping, feeding [synthesis.md](synthesis.md) | Pending |
+
+**Where are Q0 and Q1?** Their exploratory comparison happens before formal identification, in the [search-development funnel](search-strategy.md#reading-the-funnel). Under the current plan, freeze Q1 after piloting and then execute it to obtain the formal source records. Q0 minus Q1 is not a PRISMA exclusion count, and the four prepared paper notes do not fill the included-studies box.
+
+The screenshot alone has no branch for citation searching or previously identified candidates. If those routes contribute studies, use the official template including other methods, as reflected in the working diagram above. Keep their provenance and deduplicate across routes. The generic-query pilot and the final selection diagram answer different reporting questions.
+
 ## Counts to fill from the logs
 
 | Stage / count | Database route | Other-method route | Evidence source |

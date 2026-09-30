@@ -2,7 +2,7 @@
 
 Meeting date: to be confirmed. These questions are proposals, not decisions already made.
 
-Confirmed starting point: an agent to assist physicians, developed and evaluated using synthetic patient histories. Read the [problem statement](../research/problem-statement.md), [initial proposal notes](../docs/proposal/README.md), and [review protocol](../research/review/protocol.md) before refining the agenda.
+Confirmed starting point: an agent to assist physicians, developed and evaluated using synthetic patient histories. Read the [problem statement](../research/problem-statement.md), [initial proposal notes](../docs/proposal/README.md), and [review protocol](../research/prisma/protocol.md) before refining the agenda.
 
 ## Summary to prepare
 
@@ -23,7 +23,7 @@ The problem in one sentence. The closest eligible-study candidates and their con
 - Confirm access to Scopus/IEEE Xplore and the final source roster; PubMed and targeted supplementary routes are also planned.
 - Review the pilot query coverage and justify date/language limits before freezing the formal searches.
 - Agree who verifies screening/extraction and how uncertain decisions are resolved. Bring actual logs and pending counts, not a completed-looking PRISMA figure.
-- Use the [evidence/gap matrix](../research/review/synthesis.md) to test the proposed contribution, including evidence that may already solve parts of it.
+- Use the [evidence/gap matrix](../research/prisma/synthesis.md) to test the proposed contribution, including evidence that may already solve parts of it.
 
 ## Record after the meeting
 

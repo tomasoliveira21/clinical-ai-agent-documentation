@@ -76,5 +76,6 @@ Group findings by task and evidence source. Do not pool incompatible scores. Dis
 | --- | --- | --- | --- |
 | 0.1-draft / 2026-09-28 | Introduced a prospective review protocol and migrated exploratory references as seeds | User requested a query-to-selection process using PRISMA reporting guidance | No formal runs yet; prior references retain their exploratory provenance |
 | 0.1-draft / 2026-09-28 | Expanded method terms to cover retrieval, summarization and tool/code approaches; clarified uncertain seed roles | Internal review identified a mismatch between eligible non-LLM comparators and the initial method block | Draft queries only; no executed search or screening changed |
+| 0.1-draft / 2026-09-30 | Clarified the generic-to-focused funnel, added paired Q0/Q1 platform drafts, a pilot comparison record and screenshot mapping; refreshed the illustrative PubMed end date | Make the planned search narrowing explainable without implying prior retrieval or screening | Documentation only; concept blocks and eligibility unchanged; no searches executed |
 
 For each future change, specify whether searches must be rerun or earlier screening decisions reassessed. Preserve superseded queries and exports. References: [PRISMA 2020](https://www.prisma-statement.org/prisma-2020) and [PRISMA-S](https://doi.org/10.1186/s13643-020-01542-z).

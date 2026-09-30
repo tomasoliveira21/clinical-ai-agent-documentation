@@ -67,7 +67,7 @@ This question needs a bounded set of tasks and scenarios. It is a proposed direc
 ## Links to the investigation
 
 - [Initial proposal and interpretation](../docs/proposal/README.md)
-- [Review protocol and questions](review/protocol.md)
+- [Review protocol and questions](prisma/protocol.md)
 - [MedRAG reading note](papers/P01-medrag.md)
 - [Dataset investigation](investigations/001-longitudinal-data.md)
 - [Evaluation design](evaluation.md)
