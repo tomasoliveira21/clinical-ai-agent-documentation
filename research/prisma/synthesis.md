@@ -1,6 +1,6 @@
 # Evidence extraction and thesis positioning
 
-Status: structure and preliminary synthesis from four existing AI-assisted notes, 28 September 2026. This is not the final synthesis of a PRISMA-selected evidence set. Selection, full-text verification and student review remain pending.
+Status: structure and preliminary synthesis from five AI-assisted notes, last updated 30 September 2026. This is not the final synthesis of a PRISMA-selected evidence set. Selection, full-text verification and student review remain pending.
 
 ## Extraction fields for each eligible study
 
@@ -29,6 +29,7 @@ Provisional roles below do not replace eligibility. Details and source locations
 | [P02 longitudinal summarization](../papers/P02-temporal-clinical-summarization.md) | Historical context, direct generation, RAG and event-extraction comparisons | Test the effect of history and representation rather than assuming more context helps | Task/data differ; retrospective access can differ from information available at T |
 | [P03 TIMER](../papers/P03-timer.md) | Temporal instruction tuning and evaluation coverage | Design questions spanning multiple dates and evaluate their evidence | Temporal scores do not establish medication safety; patient provenance remains distinct from generated QA |
 | [P04 EHRAgent](../papers/P04-ehragent.md) | Structured multi-table QA with code and execution feedback | Compare structured operations with narrative retrieval | Executable code is not a correct answer; memory/scoring protocols affect interpretation |
+| [P05 ALCE](../papers/P05-alce.md) | General-domain cited-answer generation and separate correctness/citation metrics | Evaluate each clinical claim's answer correctness and source support separately | Background method only; its NLI metric and results are not validated for Portuguese patient histories |
 
 Do not compare the papers' numerical scores directly: their tasks, data and metrics differ. Expand this matrix with all eligible studies, including systems that already address the proposed combination.
 
@@ -38,7 +39,7 @@ Do not compare the papers' numerical scores directly: their tasks, data and metr
 | --- | --- | --- | --- |
 | Narrative and structured evidence may complement each other | P02/P04 address different representations and task settings | Closest combined approaches and matched comparisons; read P15/P19 and other formal-search candidates | Hold synthetic facts/questions/model constant; compare text retrieval, structured tools and combined access |
 | Dates and changing status can affect an answer | P02/P03 motivate temporal boundaries and multi-event questions | Evidence on medication discontinuation, allergy confirmation/refutation and timestamp provenance | Cases at explicit T with event and recording dates and known expected status |
-| Fluent or executable outputs may still lack support | P01/P04 and citation-method background motivate separate checks | Comparable source-support and abstention evaluations, including negative cases | Score facts, citations, temporal status and missing-information handling separately |
+| Fluent or executable outputs may still lack support | P01/P04 and P05's general-domain citation evaluation motivate separate checks | Comparable clinical source-support and abstention evaluations, including negative cases | Score facts, citations, temporal status and missing-information handling separately |
 | Transfer to synthetic Portuguese histories is uncertain | It is a project constraint, not an established literature gap | Data-generation validity, language-specific work and closest controlled evaluations | Bound claims to reviewed synthetic scenarios; test language/data effects explicitly where feasible |
 
 These are hypotheses to investigate. A failure to retrieve a paper is not proof that no such work exists. A different dataset/language alone does not prove novelty, and synthetic performance does not establish clinical effectiveness.

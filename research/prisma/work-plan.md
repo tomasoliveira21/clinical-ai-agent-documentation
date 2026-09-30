@@ -13,10 +13,11 @@ Current priority: establish a reproducible search and selection record, then syn
 - Completed: prepared the [P02 longitudinal clinical summarization reading note](../papers/P02-temporal-clinical-summarization.md), including checked results, temporal evaluation boundaries, limitations, and five candidate questions for synthetic trajectories.
 - Completed: prepared the [P03 TIMER reading note](../papers/P03-timer.md), including checked results, supplement review, public resource availability, and six proposed temporal scenarios using fully synthetic histories.
 - Completed: prepared the [P04 EHRAgent reading note](../papers/P04-ehragent.md), including checked benchmark results, execution versus answer quality, memory feedback requirements, resource availability and implications for structured tools over synthetic histories.
+- Completed: prepared the [P05 ALCE reading note](../papers/P05-alce.md) as background on answer correctness versus citation support; its general-domain scores do not establish clinical performance (30 September 2026).
 - Completed: restructured the research workflow around a [draft PRISMA-oriented protocol](README.md), planned queries, search/selection logs, a pending flow diagram and the preserved 45-reference seed inventory.
 - Pending: query piloting, formal search execution, deduplication, protocol-based screening, student review of paper notes, deeper reading as needed and inspection of synthetic record samples. No model experiment has been run.
 
-These are AI-assisted research outputs, not a record of the student's personal reading or a completed systematic review. P01-P04 notes remain available; their formal review eligibility is still pending.
+These are AI-assisted research outputs, not a record of the student's personal reading or a completed systematic review. P01-P05 notes remain available; their formal review eligibility is still pending.
 
 ## Next working sessions
 

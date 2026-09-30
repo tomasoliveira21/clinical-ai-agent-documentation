@@ -35,9 +35,9 @@ PRISMA is reporting guidance, not a score certifying study quality or proof that
 
 ## What happens to the papers already found?
 
-- Preserve their IDs, citations and four existing analyses.
+- Preserve their IDs, citations and five existing analyses.
 - Use relevant seeds to check whether the conceptual search misses an important term. A plausible keyword match is not a verified search hit.
-- P02, P03 and P04 are provisional core candidates. P01 is a provisional methodological/background reference because its medical-knowledge questions differ from patient-history questions.
+- P02, P03 and P04 are provisional core candidates. P01 and P05 are provisional methodological/background references: P01 asks medical-knowledge questions; P05 evaluates citations on general-domain QA, not patient histories.
 - Run the frozen queries and apply the same criteria to both familiar and newly found work. If a seed is actually retrieved, attach its run/record ID. Otherwise, a documented supplementary identification route can supply a candidate; it still needs screening.
 - A background reference can remain useful in the dissertation even if excluded from the core review. No paper is automatically included merely because a reading note exists.
 
