@@ -38,7 +38,7 @@ The attached image is the **database/register route** of the PRISMA 2020 flow. T
 | Reports excluded, with reasons | One primary E1-E6 reason for each full-text exclusion, with supporting evidence | Pending |
 | Studies included / reports of included studies | Final included-report register and report-to-study mapping, feeding [synthesis.md](synthesis.md) | Pending |
 
-**Where are Q0 and Q1?** Their exploratory comparison happens before formal identification, in the [search-development funnel](search-strategy.md#reading-the-funnel). Under the current plan, freeze Q1 after piloting and then execute it to obtain the formal source records. Q0 minus Q1 is not a PRISMA exclusion count, and the five prepared paper notes do not fill the included-studies box.
+**Where are Q0 and Q1?** Their exploratory comparison happens before formal identification, in the [search-development funnel](search-strategy.md#reading-the-funnel). Under the current plan, freeze Q1 after piloting and then execute it to obtain the formal source records. Q0 minus Q1 is not a PRISMA exclusion count, and the prepared paper notes do not fill the included-studies box.
 
 The screenshot alone has no branch for citation searching or previously identified candidates. If those routes contribute studies, use the official template including other methods, as reflected in the working diagram above. Keep their provenance and deduplicate across routes. The generic-query pilot and the final selection diagram answer different reporting questions.
 
@@ -66,7 +66,7 @@ Map retained records to distinct report IDs before counting retrieval; do not as
 
 Deduplicate across all source routes. Give each included report one primary route while retaining all origins. Count reports by unique report IDs and studies by unique study IDs; do not add a preprint and its journal version as two studies without evidence that they describe different studies.
 
-Do not add the hits of nested Q0/Q1/Q2 searches as if disjoint. Pilot searches and background-only collections stay outside core counts unless an explicitly documented identification route admits their records to the workflow. The **45 previously identified references are an inventory**, not 45 screened, eligible or included studies.
+Do not add the hits of nested Q0/Q1/Q2 searches as if disjoint. Pilot searches and background-only collections stay outside core counts unless an explicitly documented identification route admits their records to the workflow. The **66 previously identified references are an inventory**, not 66 screened, eligible or included studies.
 
 ## Full-text exclusion summary
 

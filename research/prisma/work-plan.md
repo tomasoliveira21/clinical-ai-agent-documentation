@@ -4,7 +4,7 @@ Goal: arrive at the meeting with an evidence-based synthesis, two scope options,
 
 Current priority: establish a reproducible search and selection record, then synthesize the eligible evidence. There is no target number of included papers. The working-session schedule is a planning aid; if screening is incomplete by the meeting, report progress and pending work explicitly instead of selecting only enough papers to meet a quota.
 
-## Progress as of 28 September 2026
+## Progress as of 1 October 2026
 
 - Completed: reviewed the repository's README and exploration plan against the supplied proposal and the student's clarification.
 - Completed: drafted the [six-sentence problem statement and three clinical questions](../problem-statement.md) for an agent assisting physicians using synthetic patient records.
@@ -14,10 +14,14 @@ Current priority: establish a reproducible search and selection record, then syn
 - Completed: prepared the [P03 TIMER reading note](../papers/P03-timer.md), including checked results, supplement review, public resource availability, and six proposed temporal scenarios using fully synthetic histories.
 - Completed: prepared the [P04 EHRAgent reading note](../papers/P04-ehragent.md), including checked benchmark results, execution versus answer quality, memory feedback requirements, resource availability and implications for structured tools over synthetic histories.
 - Completed: prepared the [P05 ALCE reading note](../papers/P05-alce.md) as background on answer correctness versus citation support; its general-domain scores do not establish clinical performance (30 September 2026).
-- Completed: restructured the research workflow around a [draft PRISMA-oriented protocol](README.md), planned queries, search/selection logs, a pending flow diagram and the preserved 45-reference seed inventory.
+- Completed: prepared [P06 Synthea](../papers/P06-synthea.md), [P07 ACI-BENCH](../papers/P07-aci-bench.md) and [P08 EHR-RAG](../papers/P08-ehr-rag.md) first-pass notes (1 October 2026). They address synthetic trajectories, note provenance and temporal retrieval respectively; P08's reported cross-model comparison needs clarification.
+- Completed: prepared P09–P43 AI-assisted first-pass notes (1 October 2026), with paper-specific source and access limits documented in each file. This expands the exploratory reading record but does not constitute a formal review inclusion decision or the student's own critical appraisal.
+- Completed: prepared P44–P64 exploratory notes (1 October 2026), including medication-safety comparators P47/P50/P52/P55/P63/P64, the synthetic longitudinal corpus candidate P53, and temporal/evidence comparisons P56–P62. P44/P48/P49 reuse the ArchEHR-QA dataset family; source-access caveats and preprint status remain in each note.
+- Completed: prepared the supplementary [S01 NHS synthetic notes](../papers/S01-nhs-synthetic-clinical-notes.md) and [S02 RAGAs](../papers/S02-ragas.md) first-pass notes (1 October 2026); inspect S01 raw files and independently check evaluation metric settings before use.
+- Completed: restructured the research workflow around a [draft PRISMA-oriented protocol](README.md), planned queries, search/selection logs, a pending flow diagram and the preserved 66-reference seed inventory.
 - Pending: query piloting, formal search execution, deduplication, protocol-based screening, student review of paper notes, deeper reading as needed and inspection of synthetic record samples. No model experiment has been run.
 
-These are AI-assisted research outputs, not a record of the student's personal reading or a completed systematic review. P01-P05 notes remain available; their formal review eligibility is still pending.
+These are AI-assisted research outputs, not a record of the student's personal reading or a completed systematic review. P01–P64 and S01–S02 notes remain available; their formal review eligibility is still pending.
 
 ## Next working sessions
 

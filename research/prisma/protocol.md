@@ -47,7 +47,7 @@ Before formal execution, record the actual source roster, fields and query versi
 5. **Assess full texts:** decide include, exclude or pending against C1-C6. Record one primary exclusion reason, its evidence/page, reviewer and date. Keep optional secondary reasons outside the count.
 6. **Extract and appraise:** link reports to study IDs, use the common matrix and record uncertainty. Only completed inclusion decisions enter the final included-study count.
 
-The planned reviewer is the student. AI may propose metadata, screening or extraction decisions, labelled as such; student confirmation is recorded separately. No second independent reviewer has been assigned. Seek supervisor review of uncertain decisions and a documented sample if available, and report the actual process rather than implying dual independent screening. The five existing AI-assisted notes remain pending student review.
+The planned reviewer is the student. AI may propose metadata, screening or extraction decisions, labelled as such; student confirmation is recorded separately. No second independent reviewer has been assigned. Seek supervisor review of uncertain decisions and a documented sample if available, and report the actual process rather than implying dual independent screening. The 66 existing AI-assisted notes (P01–P64 and S01–S02) remain pending student review; this note count is not a PRISMA inclusion count.
 
 ## Exclusion codes
 

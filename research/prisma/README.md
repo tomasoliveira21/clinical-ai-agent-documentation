@@ -25,7 +25,7 @@ After piloting and freezing Q1, the formal exports enter deduplication, screenin
 | 5. Report the selection process | [PRISMA flow](prisma-flow.md) | Reconciled counts and exclusion reasons |
 | 6. Compare the evidence | [Synthesis and gap analysis](synthesis.md) | Common extraction fields, limitations and testable thesis positioning |
 
-[Seed register](seed-register.md) preserves the previously discovered P01-P43 and supplementary S01-S02. [Reading notes](../papers/TEMPLATE.md) remain under `research/papers/`; [literature.md](../literature.md) remains the annotated reference catalogue. Neither is the final included-study list. The [work plan](work-plan.md) sequences the review activities; focused data questions belong in [investigations](../investigations/README.md).
+[Seed register](seed-register.md) preserves the exploratory P01-P64 and supplementary S01-S02. [Reading notes](../papers/TEMPLATE.md) remain under `research/papers/`; [literature.md](../literature.md) remains the annotated reference catalogue. Neither is the final included-study list. The [work plan](work-plan.md) sequences the review activities; focused data questions belong in [investigations](../investigations/README.md).
 
 ## Reporting framework
 
@@ -35,9 +35,9 @@ PRISMA is reporting guidance, not a score certifying study quality or proof that
 
 ## What happens to the papers already found?
 
-- Preserve their IDs, citations and five existing analyses.
+- Preserve their IDs, citations and 66 AI-assisted first-pass analyses; review eligibility is separate.
 - Use relevant seeds to check whether the conceptual search misses an important term. A plausible keyword match is not a verified search hit.
-- P02, P03 and P04 are provisional core candidates. P01 and P05 are provisional methodological/background references: P01 asks medical-knowledge questions; P05 evaluates citations on general-domain QA, not patient histories.
+- P02, P03 and P04 are provisional core candidates. P01 and P05-P08 are provisional methodological/data-background references: P01 and P05 have no patient-history evaluation; P06-P07 inform synthetic records/notes; P08 evaluates prediction-only tasks.
 - Run the frozen queries and apply the same criteria to both familiar and newly found work. If a seed is actually retrieved, attach its run/record ID. Otherwise, a documented supplementary identification route can supply a candidate; it still needs screening.
 - A background reference can remain useful in the dissertation even if excluded from the core review. No paper is automatically included merely because a reading note exists.
 
