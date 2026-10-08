@@ -6,7 +6,7 @@
 - Status: partially read; AI-assisted first pass, student review pending. Method overview, experimental comparison and Limitations inspected.
 - Reading date: 1 October 2026. Zotero: not imported in this task.
 - Thesis question: how can retrieval, factual grounding and answer usefulness be evaluated as separate parts of a clinical RAG system?
-- Review traceability: exploratory P39, provisional background evaluation-method candidate under [protocol 0.1](../prisma/protocol.md); formal hit and eligibility pending.
+- Review traceability: exploratory P39, provisional background evaluation-method candidate under [protocol 0.1](../prisma/README.md#review-protocol); formal hit and eligibility pending.
 - Query retrieval: unverified exploratory reference, no exported database hit claimed.
 - Extraction/appraisal: general knowledge-intensive QA datasets (KILT, SuperGLUE, AIS), no direct medication safety or patient history benchmark.
 

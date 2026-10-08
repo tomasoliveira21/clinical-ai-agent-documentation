@@ -6,7 +6,7 @@
 - Status: partially read; AI-assisted first pass, student review pending. Abstract, Methods, Results/Table 3, Discussion and limitations consulted.
 - Reading date: 1 October 2026. Zotero: not imported in this task.
 - Thesis question: which aspects of a generated EHR are realistic enough for a physician-assistance evaluation, and which require targeted construction?
-- Review traceability: exploratory P32, provisional core synthetic-data validity candidate under [protocol 0.1](../prisma/protocol.md); formal search hit and eligibility pending.
+- Review traceability: exploratory P32, provisional core synthetic-data validity candidate under [protocol 0.1](../prisma/README.md#review-protocol); formal search hit and eligibility pending.
 - Query retrieval: unverified exploratory reference, not a claimed Scopus hit.
 - Extraction/appraisal: **SyntheticMass**, 1,193,439 generated Massachusetts residents from a historical Synthea version; compared with public real-world aggregate measures, not patient-level real EHR access.
 

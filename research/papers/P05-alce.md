@@ -6,9 +6,9 @@
 - Status: partially read; AI-assisted first pass, student review pending. Main task, methods, evaluation, results and limitations read with selected appendices on metric validity and repeated runs. Code execution, full appendix audit and experimental reproduction remain open.
 - Reading date: 30 September 2026. Zotero: not imported in this task.
 - Thesis question: how can we distinguish a correct answer from one whose individual claims are actually supported by identifiable patient records and pharmacological sources?
-- Review traceability: previously identified exploratory reference P05; **background evaluation-method candidate (BG-E)**, not evidence of performance on patient histories. Formal query retrieval, source/run and record IDs, eligibility decision and student confirmation are pending under [protocol 0.1](../prisma/protocol.md) and the [seed register](../prisma/seed-register.md). This reading note does not add a study to the PRISMA flow.
+- Review traceability: previously identified exploratory reference P05; **background evaluation-method candidate (BG-E)**, not evidence of performance on patient histories. Formal query retrieval, source/run and record IDs, eligibility decision and student confirmation are pending under [protocol 0.1](../prisma/README.md#review-protocol) and the [seed register](../prisma/README.md#paper-route-register). This reading note does not add a study to the PRISMA flow.
 - Query retrieval: unverified exploratory reference. No executed Scopus, PubMed or other formal-search match is claimed.
-- Extraction/appraisal: general-domain QA; Wikipedia and web passages; answer correctness, citation support and citation relevance evaluated separately. Clinical validity, Portuguese language, synthetic patient histories and temporal status are **not assessed**. Evidence locations are identified below; see the [synthesis matrix](../prisma/synthesis.md).
+- Extraction/appraisal: general-domain QA; Wikipedia and web passages; answer correctness, citation support and citation relevance evaluated separately. Clinical validity, Portuguese language, synthetic patient histories and temporal status are **not assessed**. Evidence locations are identified below; see the [synthesis matrix](../prisma/README.md#evidence-synthesis).
 
 ## Problem and contribution
 

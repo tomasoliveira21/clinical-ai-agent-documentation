@@ -6,7 +6,7 @@
 - Status: partially read; AI-assisted first pass, student review pending. Main paper consulted, supplement and released annotations not exhaustively checked.
 - Reading date: 1 October 2026. Zotero: not imported in this task.
 - Thesis question: when a patient's narrative note and structured record disagree, can the system detect and *localize* the disagreement without declaring one source automatically true?
-- Review traceability: exploratory P19, provisional **core method/benchmark candidate** under [protocol 0.1](../prisma/protocol.md). Formal source/run, record/report IDs, eligibility and student confirmation pending.
+- Review traceability: exploratory P19, provisional **core method/benchmark candidate** under [protocol 0.1](../prisma/README.md#review-protocol). Formal source/run, record/report IDs, eligibility and student confirmation pending.
 - Query retrieval: unverified exploratory reference; no Scopus/PubMed search hit claimed.
 - Extraction/appraisal: **real de-identified MIMIC-III** ICU data; 105 English notes, 4,101 annotated entities compared with 13 tables; discharge, physician and nursing notes; original MIMIC and OMOP schema variants. It is a method/evaluation reference, not the project's synthetic patient corpus.
 

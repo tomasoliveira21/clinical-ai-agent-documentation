@@ -7,9 +7,9 @@ The repository follows one literature-review strategy: the protocol, queries, se
 ## Start here
 
 1. Read the [problem, scope and clinical questions](research/problem-statement.md).
-2. Follow the [review guide](research/prisma/README.md) and [broad-to-focused search strategy](research/prisma/search-strategy.md).
-3. Execute and document the review using the [work plan](research/prisma/work-plan.md), search logs, screening decisions and PRISMA counts.
-4. Use the [synthesis matrix](research/prisma/synthesis.md) to connect findings and limitations to the thesis question.
+2. Follow the [review guide](research/prisma/README.md) and [broad-to-focused search strategy](research/prisma/README.md#search-strategy).
+3. Execute and document the review using the [work plan](research/prisma/README.md#work-plan), search logs, screening decisions and PRISMA counts.
+4. Use the [synthesis matrix](research/prisma/README.md#evidence-synthesis) to connect findings and limitations to the thesis question.
 5. Prepare decisions for the supervisors in [meetings](meetings/next-meeting.md).
 
 ## Folder guide
@@ -28,7 +28,7 @@ A paper note explains a study; an investigation resolves a bounded research ques
 
 ## Evidence and current status
 
-The [reference inventory](research/prisma/seed-register.md) preserves 45 previously identified references. P01 supplies methodological background; P02-P04 are core-review candidates. Reading a paper does not itself establish inclusion in the review, and suggested queries are not evidence of actual retrieval.
+The [reference inventory](research/prisma/README.md#paper-route-register) preserves 66 previously identified references. P01 supplies methodological background; P02-P04 are core-review candidates. Reading a paper does not itself establish inclusion in the review, and suggested queries are not evidence of actual retrieval.
 
 Preserve source links, versions and decision provenance. Keep full-text PDFs in the reference library unless redistribution rights permit adding them. No patient corpus is stored here.
 

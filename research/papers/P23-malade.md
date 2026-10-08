@@ -6,7 +6,7 @@
 - Status: partially read; AI-assisted first pass, student review pending. Main paper and selected appendix passages reviewed; code and FDA queries not reproduced.
 - Reading date: 1 October 2026. Zotero: not imported in this task.
 - Thesis question: can tool-using RAG agents ground pharmacological risk statements in drug-label evidence, and what does that imply for a patient-specific assistant?
-- Review traceability: exploratory P23, provisional **background pharmacovigilance/method candidate** under [protocol 0.1](../prisma/protocol.md), since evaluation is drug-class/outcome association, not an individual patient's current regimen. Formal run/export, record/report ID, eligibility and student confirmation pending.
+- Review traceability: exploratory P23, provisional **background pharmacovigilance/method candidate** under [protocol 0.1](../prisma/README.md#review-protocol), since evaluation is drug-class/outcome association, not an individual patient's current regimen. Formal run/export, record/report ID, eligibility and student confirmation pending.
 - Query retrieval: unverified exploratory reference; no Scopus/PubMed result claimed.
 - Extraction/appraisal: FDA/openFDA **drug labels** are the demonstrated evidence source; MIMIC-IV is used to select representative frequently prescribed drugs within classes, not to test individual patients. English, class-level OMOP outcome labels; no fully synthetic patient test set. Main evidence: Sections 4–6, Tables 1–3 and Appendix B.
 

@@ -6,7 +6,7 @@
 - Status: partially read; AI-assisted first pass, student review pending. Publisher abstract, database additions, DDI discussion and table descriptions consulted via indexed official text; full database and its current terms not inspected.
 - Reading date: 1 October 2026. Zotero: not imported in this task.
 - Thesis question: what type of versioned, explainable drug-interaction knowledge could supplement retrieval for medication safety?
-- Review traceability: exploratory P27, likely background/resource candidate under [protocol 0.1](../prisma/protocol.md); formal search hit, record ID and eligibility decision pending.
+- Review traceability: exploratory P27, likely background/resource candidate under [protocol 0.1](../prisma/README.md#review-protocol); formal search hit, record ID and eligibility decision pending.
 - Query retrieval: unverified exploratory reference, not a claimed Scopus result.
 - Extraction/appraisal: curated drug knowledge base, not patient records; interaction count and coverage refer to the historical 5.0 release.
 

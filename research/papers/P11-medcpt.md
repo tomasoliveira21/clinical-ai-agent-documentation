@@ -6,7 +6,7 @@
 - Status: partially read; AI-assisted first pass, student review pending. Main method, results and discussion checked; supplementary BEIR configuration and independent runtime not reproduced.
 - Reading date: 1 October 2026. Zotero: not imported in this task.
 - Thesis question: when is a biomedical dense retriever and re-ranker preferable to lexical retrieval for *patient evidence* rather than literature search?
-- Review traceability: exploratory P11, provisional **background retrieval method** under [protocol 0.1](../prisma/protocol.md). Literature-query/article retrieval and semantic similarity do not themselves meet the patient-record C1 task. Formal search record/run and student eligibility decision pending.
+- Review traceability: exploratory P11, provisional **background retrieval method** under [protocol 0.1](../prisma/README.md#review-protocol). Literature-query/article retrieval and semantic similarity do not themselves meet the patient-record C1 task. Formal search record/run and student eligibility decision pending.
 - Query retrieval: unverified exploratory reference; no Scopus/PubMed query hit claimed.
 - Extraction/appraisal: PubMed logs from 2020–2022; literature articles/abstracts and biomedical/clinical sentence pairs. **No patient record is used as a retrievable longitudinal corpus** in its principal IR evaluation.
 

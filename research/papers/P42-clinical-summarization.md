@@ -6,7 +6,7 @@
 - Status: partially read; AI-assisted first pass, student review pending. Publisher page was inaccessible in the browser; claims below were checked against the author preprint (abstract, reader-study results, safety analysis and limitations), so verify against the final journal version before thesis quotation.
 - Reading date: 1 October 2026. Zotero: not imported in this task.
 - Thesis question: how should clinical summaries be judged for completeness, factual correctness, concision and potential harm?
-- Review traceability: exploratory P42, provisional core clinical-summary evaluation candidate under [protocol 0.1](../prisma/protocol.md); formal search hit, report ID and eligibility pending.
+- Review traceability: exploratory P42, provisional core clinical-summary evaluation candidate under [protocol 0.1](../prisma/README.md#review-protocol); formal search hit, report ID and eligibility pending.
 - Query retrieval: unverified exploratory reference; no Scopus/PubMed export hit claimed.
 - Extraction/appraisal: four summarization task families—radiology reports, patient questions, progress notes and doctor–patient dialogue—using real clinical text from study datasets; not a synthetic-only experimental corpus.
 

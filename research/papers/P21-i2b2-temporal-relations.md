@@ -6,7 +6,7 @@
 - Status: partially read; AI-assisted first pass, student review pending. Official metadata plus available indexed full-text excerpts reviewed; complete table verification and data access pending.
 - Reading date: 1 October 2026. Zotero: not imported in this task.
 - Thesis question: which temporal, polarity and certainty distinctions must be explicit before an assistant can call a medication or diagnosis 'current'?
-- Review traceability: exploratory P21, provisional **background methodological candidate** under [protocol 0.1](../prisma/protocol.md). It is an annotation/evaluation task, not a full physician-facing agent. Source/run, record/report ID, formal eligibility and student confirmation pending.
+- Review traceability: exploratory P21, provisional **background methodological candidate** under [protocol 0.1](../prisma/README.md#review-protocol). It is an annotation/evaluation task, not a full physician-facing agent. Source/run, record/report ID, formal eligibility and student confirmation pending.
 - Query retrieval: unverified exploratory reference; no Scopus/PubMed query hit claimed.
 - Extraction/appraisal: **real de-identified English discharge summaries**, 310 documents and about 178,000 tokens, from two institutions; temporal annotation challenge. Restricted resource, not synthetic prototype records. Exact annotated release and licence still to be checked.
 

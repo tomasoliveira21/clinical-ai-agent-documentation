@@ -6,7 +6,7 @@
 - Status: partially read; AI-assisted first pass, student review pending. Primary author manuscript methods, results, error analysis and discussion consulted through indexed full-text excerpts; source code/reimplementation not audited.
 - Reading date: 1 October 2026. Zotero: not imported in this task.
 - Thesis question: how can the assistant avoid turning negated, hypothetical, historical or family-member mentions into current patient facts?
-- Review traceability: exploratory P22, provisional **background method candidate** under [protocol 0.1](../prisma/protocol.md). Formal search-run/export, record/report ID, eligibility and student confirmation pending.
+- Review traceability: exploratory P22, provisional **background method candidate** under [protocol 0.1](../prisma/README.md#review-protocol). Formal search-run/export, record/report ID, eligibility and student confirmation pending.
 - Query retrieval: unverified exploratory reference; no Scopus/PubMed query hit claimed.
 - Extraction/appraisal: English clinical reports across six report types; rule/lexicon-based contextual classification of identified conditions. Real notes, no synthetic prototype data and no end-to-end clinical QA evaluation.
 

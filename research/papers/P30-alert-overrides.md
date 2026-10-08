@@ -6,7 +6,7 @@
 - Status: partially read; AI-assisted first pass, student review pending. Abstract, Methods, Results/Table 3 and stated limitations consulted.
 - Reading date: 1 October 2026. Zotero: not imported in this task.
 - Thesis question: how should the usefulness and safety of medication alerts be evaluated in a physician workflow?
-- Review traceability: exploratory P30, provisional core human-factors/safety candidate under [protocol 0.1](../prisma/protocol.md); formal run/export hit and eligibility pending.
+- Review traceability: exploratory P30, provisional core human-factors/safety candidate under [protocol 0.1](../prisma/README.md#review-protocol); formal run/export hit and eligibility pending.
 - Query retrieval: unverified exploratory reference, not a claimed search result.
 - Extraction/appraisal: real outpatient prescribing in one US academic health system (2009–2011); no synthetic data and no LLM intervention.
 

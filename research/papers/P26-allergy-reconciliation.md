@@ -6,7 +6,7 @@
 - Status: partially read; AI-assisted first pass, student review pending. Methods, Results and Discussion checked; no underlying encounter-level data inspected.
 - Reading date: 1 October 2026. Zotero: not imported in this task.
 - Thesis question: can an assistant detect a stale allergy label by comparing longitudinal evidence, while leaving the correction to a clinician?
-- Review traceability: exploratory P26, provisional core candidate under [protocol 0.1](../prisma/protocol.md); formal search-run hit, report ID, eligibility and reviewer decision pending.
+- Review traceability: exploratory P26, provisional core candidate under [protocol 0.1](../prisma/README.md#review-protocol); formal search-run hit, report ID, eligibility and reviewer decision pending.
 - Query retrieval: unverified exploratory reference; no Scopus or PubMed export hit claimed.
 - Extraction/appraisal: real US outpatient drug-challenge EHR records from a single health system. Candidate evidence is structured challenge flowsheets, clinical note NLP and the active allergy list; not a synthetic corpus.
 

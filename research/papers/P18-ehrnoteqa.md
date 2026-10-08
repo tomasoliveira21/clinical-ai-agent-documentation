@@ -6,7 +6,7 @@
 - Status: partially read; AI-assisted first pass, student review pending. Main text and selected appendices consulted; restricted data and code not reproduced.
 - Reading date: 1 October 2026. Zotero: not imported in this task.
 - Thesis question: how should patient-specific, cross-admission clinical questions and answer quality be evaluated, beyond general medical-exam QA?
-- Review traceability: exploratory P18, provisional **core benchmark candidate** under [protocol 0.1](../prisma/protocol.md). Formal run/export, record/report ID, eligibility and student confirmation pending.
+- Review traceability: exploratory P18, provisional **core benchmark candidate** under [protocol 0.1](../prisma/README.md#review-protocol). Formal run/export, record/report ID, eligibility and student confirmation pending.
 - Query retrieval: unverified exploratory reference; no Scopus/PubMed search hit claimed.
 - Extraction/appraisal: **real de-identified MIMIC-IV** discharge summaries, English, 962 patients/questions and 1,659 source notes (PDF Table 1). Narrative-only input; clinician-reviewed QA; no synthetic prototype corpus, structured-table integration or independently assessed prescription safety.
 

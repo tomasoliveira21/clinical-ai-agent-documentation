@@ -7,7 +7,7 @@
 - Reading date: 23 September 2026. Zotero: not imported in this task; use the publication link to add the reference.
 - Thesis question: how should a physician-assistance agent combine dated notes and structured records, and how can we detect failures to update its account when the evidence changes?
 
-- Review traceability (migration, 28 September 2026): previously identified exploratory reference P02; core candidate; formal query retrieval, record/report/study IDs and eligibility decision pending under [protocol 0.1](../prisma/protocol.md). See the [seed register](../prisma/seed-register.md). This addition does not change the original reading status.
+- Review traceability (migration, 28 September 2026): previously identified exploratory reference P02; core candidate; formal query retrieval, record/report/study IDs and eligibility decision pending under [protocol 0.1](../prisma/README.md#review-protocol). See the [seed register](../prisma/README.md#paper-route-register). This addition does not change the original reading status.
 
 ## Problem and contribution
 

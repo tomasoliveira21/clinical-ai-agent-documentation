@@ -6,7 +6,7 @@
 - Status: partially read; AI-assisted first pass, student review pending. Publisher PDF abstract, dataset/methods, performance discussion and stated limitations inspected.
 - Reading date: 1 October 2026. Zotero: not imported in this task.
 - Thesis question: why are medical exam or summary scores insufficient to justify autonomous clinical decisions, and which robustness tests should a physician-support agent face?
-- Review traceability: exploratory P43, provisional core safety/evaluation candidate under [protocol 0.1](../prisma/protocol.md); formal run hit and eligibility pending.
+- Review traceability: exploratory P43, provisional core safety/evaluation candidate under [protocol 0.1](../prisma/README.md#review-protocol); formal run hit and eligibility pending.
 - Query retrieval: unverified exploratory reference; no Scopus/PubMed export hit claimed.
 - Extraction/appraisal: **2,400 real MIMIC-IV-derived patient cases** across appendicitis, cholecystitis, diverticulitis and pancreatitis. The dataset cannot be incorporated into this thesis's synthetic-only prototype.
 

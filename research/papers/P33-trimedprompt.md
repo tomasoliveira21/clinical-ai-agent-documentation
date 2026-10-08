@@ -6,7 +6,7 @@
 - Status: **abstract and publisher section snippets read**; full text unavailable in the accessible source, so all detailed methods and numerical claims beyond the abstract remain unverified. AI-assisted first pass; student review pending.
 - Reading date: 1 October 2026. Zotero: not imported in this task.
 - Thesis question: how can synthetic clinical progress notes retain recognizable layout and biomedical consistency, and does the data-generation pipeline meet a synthetic-only rule?
-- Review traceability: exploratory P33, provisional background/method candidate under [protocol 0.1](../prisma/protocol.md); formal query hit and eligibility pending.
+- Review traceability: exploratory P33, provisional background/method candidate under [protocol 0.1](../prisma/README.md#review-protocol); formal query hit and eligibility pending.
 - Query retrieval: unverified exploratory reference, not a claimed Scopus hit.
 - Extraction/appraisal: source combines **real MIMIC-III notes**, public PMC-Patients case reports and PrimeKG; generated output is synthetic, but its inputs include restricted real notes. Exact source counts and split not verified.
 

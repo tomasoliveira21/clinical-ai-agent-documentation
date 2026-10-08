@@ -6,7 +6,7 @@
 - Status: partially read; AI-assisted first pass, student review pending. Abstract, search-method/flow paragraphs, empirical methods, results and discussion inspected; underlying 20 reports not accessed.
 - Reading date: 1 October 2026. Zotero: not imported in this task.
 - Thesis question: should European Portuguese clinical entity extraction use a domain-adapted encoder or a general local LLM, and how should this be measured?
-- Review traceability: exploratory P36, provisional core language/method candidate under [protocol 0.1](../prisma/protocol.md); formal search hit and eligibility pending. **Its PRISMA counts belong only to this different review and must never populate this thesis's flow.**
+- Review traceability: exploratory P36, provisional core language/method candidate under [protocol 0.1](../prisma/README.md#review-protocol); formal search hit and eligibility pending. **Its PRISMA counts belong only to this different review and must never populate this thesis's flow.**
 - Query retrieval: unverified exploratory reference; no thesis-run hit claimed.
 - Extraction/appraisal: **20 real European Portuguese clinical reports**, 149 gold entities, same local CPU-only setup; not a synthetic prototype dataset. Separate scoping review of NER/IE literature.
 

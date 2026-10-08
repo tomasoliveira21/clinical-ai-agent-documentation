@@ -7,7 +7,7 @@
 - Reading date: 27 September 2026. Zotero: not imported in this task.
 - Thesis question: how can we assess whether an assistant connects evidence across a patient's history, including older events that change the interpretation of current information?
 
-- Review traceability (migration, 28 September 2026): previously identified exploratory reference P03; core candidate; formal query retrieval, record/report/study IDs and eligibility decision pending under [protocol 0.1](../prisma/protocol.md). See the [seed register](../prisma/seed-register.md). This addition does not change the original reading status.
+- Review traceability (migration, 28 September 2026): previously identified exploratory reference P03; core candidate; formal query retrieval, record/report/study IDs and eligibility decision pending under [protocol 0.1](../prisma/README.md#review-protocol). See the [seed register](../prisma/README.md#paper-route-register). This addition does not change the original reading status.
 
 ## Problem and contribution
 

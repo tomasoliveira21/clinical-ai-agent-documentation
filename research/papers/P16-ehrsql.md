@@ -6,7 +6,7 @@
 - Status: partially read; AI-assisted first pass, student review pending. Main paper methods, benchmark design, results and limitations reviewed; supplement/code not reproduced.
 - Reading date: 1 October 2026. Zotero: not imported in this task.
 - Thesis question: how can a clinical assistant query structured, time-indexed records and identify questions that its available evidence cannot answer?
-- Review traceability: exploratory P16, provisional **core benchmark candidate** under [protocol 0.1](../prisma/protocol.md). It includes patient-specific structured-EHR questions and temporal QA, though also population-level and no-patient queries; evaluate relevant subset separately. Formal source/run, record/report ID, full eligibility and student confirmation pending.
+- Review traceability: exploratory P16, provisional **core benchmark candidate** under [protocol 0.1](../prisma/README.md#review-protocol). It includes patient-specific structured-EHR questions and temporal QA, though also population-level and no-patient queries; evaluate relevant subset separately. Formal source/run, record/report ID, full eligibility and student confirmation pending.
 - Query retrieval: unverified exploratory reference; no Scopus/PubMed search hit claimed.
 - Extraction/appraisal: real de-identified **MIMIC-III and eICU** database schemas/data; staff questions from one Korean university hospital; template-derived English QA. Real data can inform related work but cannot be used as this project's fully synthetic prototype records.
 

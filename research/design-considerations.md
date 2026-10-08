@@ -14,7 +14,7 @@ Distinguish patient facts, external pharmacological knowledge and the assistant'
 - What should happen when information is missing or a medication is not covered by a knowledge source?
 - Is a fixed workflow sufficient, or does dynamic tool selection offer a measurable advantage?
 
-Candidate technologies mentioned in the initial proposal remain examples, not selections. Record an actual design choice only after documenting the question, alternatives, supporting studies, rationale, consequences and conditions for revisiting it. Link decisions to the [review synthesis](prisma/synthesis.md), [investigations](investigations/README.md) and [evaluation design](evaluation.md).
+Candidate technologies mentioned in the initial proposal remain examples, not selections. Record an actual design choice only after documenting the question, alternatives, supporting studies, rationale, consequences and conditions for revisiting it. Link decisions to the [review synthesis](prisma/README.md#evidence-synthesis), [investigations](investigations/README.md) and [evaluation design](evaluation.md).
 
 ## Behaviours to evaluate later
 

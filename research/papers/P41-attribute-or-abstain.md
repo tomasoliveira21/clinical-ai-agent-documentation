@@ -6,7 +6,7 @@
 - Status: partially read; AI-assisted first pass, student review pending. Method framing, evaluation definitions, Conclusion and Limitations inspected.
 - Reading date: 1 October 2026. Zotero: not imported in this task.
 - Thesis question: should a long-chart assistant provide evidence for each answer, and when should it decline to answer?
-- Review traceability: exploratory P41, provisional background attribution/abstention candidate under [protocol 0.1](../prisma/protocol.md); formal hit and eligibility pending.
+- Review traceability: exploratory P41, provisional background attribution/abstention candidate under [protocol 0.1](../prisma/README.md#review-protocol); formal hit and eligibility pending.
 - Query retrieval: unverified exploratory reference, no thesis query run claimed.
 - Extraction/appraisal: LAB benchmark of **six general-domain long-document tasks** and **five LLMs**; no clinical record or physician safety validation.
 

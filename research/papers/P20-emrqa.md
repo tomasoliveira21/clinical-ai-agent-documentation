@@ -6,7 +6,7 @@
 - Status: partially read; AI-assisted first pass, student review pending. Main paper reviewed; restricted i2b2 data and generation scripts not reproduced.
 - Reading date: 1 October 2026. Zotero: not imported in this task.
 - Thesis question: how can patient-specific clinical QA questions, symbolic forms and answer evidence be generated and evaluated without confusing large template-derived datasets with diverse clinician questions?
-- Review traceability: exploratory P20, provisional **core benchmark/method candidate** under [protocol 0.1](../prisma/protocol.md); source/run, record/report IDs, formal eligibility and student confirmation pending.
+- Review traceability: exploratory P20, provisional **core benchmark/method candidate** under [protocol 0.1](../prisma/README.md#review-protocol); source/run, record/report IDs, formal eligibility and student confirmation pending.
 - Query retrieval: unverified exploratory reference, not a verified Scopus/PubMed search result.
 - Extraction/appraisal: **real, access-controlled i2b2** English clinical notes and expert NLP annotations; 2,425 notes; 455,837 question–answer-evidence pairs and 1,295,814 question–logical-form pairs in Table 1 (abstract rounds to 400,000+ and 1 million). No synthetic patient corpus or evaluated RAG agent.
 

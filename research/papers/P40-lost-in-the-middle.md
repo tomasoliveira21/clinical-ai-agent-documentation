@@ -6,7 +6,7 @@
 - Status: partially read; AI-assisted first pass, student review pending. Abstract, QA setup, Figure 5 results and later model analysis consulted.
 - Reading date: 1 October 2026. Zotero: not imported in this task.
 - Thesis question: does a model actually use a relevant historical event when that event appears in the middle of a long chart or retrieval context?
-- Review traceability: exploratory P40, provisional background long-context-evaluation candidate under [protocol 0.1](../prisma/protocol.md); formal run hit and eligibility pending.
+- Review traceability: exploratory P40, provisional background long-context-evaluation candidate under [protocol 0.1](../prisma/README.md#review-protocol); formal run hit and eligibility pending.
 - Query retrieval: unverified exploratory reference, no Scopus result claimed.
 - Extraction/appraisal: general-domain multi-document QA using Wikipedia/NaturalQuestions and synthetic key–value lookup; no clinical chart or patient-safety experiment.
 

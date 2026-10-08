@@ -6,7 +6,7 @@
 - Status: partially read; AI-assisted first pass, student review pending. Official abstract, highlights and corpus description checked; complete annotation manual and data not downloaded.
 - Reading date: 1 October 2026. Zotero: not imported in this task.
 - Thesis question: what annotated text is available for extracting drug entities and interaction statements from literature?
-- Review traceability: exploratory P29, provisional background/data-resource candidate under [protocol 0.1](../prisma/protocol.md); formal run hit and eligibility pending.
+- Review traceability: exploratory P29, provisional background/data-resource candidate under [protocol 0.1](../prisma/README.md#review-protocol); formal run hit and eligibility pending.
 - Query retrieval: unverified exploratory reference, not a Scopus export hit.
 - Extraction/appraisal: **1,025 documents** from drug-information and literature sources, not EHR patient histories or synthetic clinical cases.
 

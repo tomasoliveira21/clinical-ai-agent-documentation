@@ -6,7 +6,7 @@
 - Status: partially read; AI-assisted first pass, student review pending. Method, QA/fact-verification evaluation and failure analysis reviewed; interactive-game results only partly checked.
 - Reading date: 1 October 2026. Zotero: not imported in this task.
 - Thesis question: when might alternating retrieval/tool actions and evidence assessment help a physician assistant, and what failure modes must be controlled?
-- Review traceability: exploratory P14, provisional **background agent method** under [protocol 0.1](../prisma/protocol.md). Original experiments are general-domain Wikipedia QA/fact checking and simulated game/web shopping, not patient records. Formal search/run and student eligibility decision pending.
+- Review traceability: exploratory P14, provisional **background agent method** under [protocol 0.1](../prisma/README.md#review-protocol). Original experiments are general-domain Wikipedia QA/fact checking and simulated game/web shopping, not patient records. Formal search/run and student eligibility decision pending.
 - Query retrieval: unverified exploratory reference; no Scopus/PubMed hit claimed.
 - Extraction/appraisal: no real or synthetic EHR corpus, clinician evaluation, medication task or clinical safety outcome.
 

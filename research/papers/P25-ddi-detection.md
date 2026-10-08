@@ -6,7 +6,7 @@
 - Status: partially read; AI-assisted first pass, student review pending. Full article methods, Tables 1–2, results and limitations consulted; case-level restricted data not inspected.
 - Reading date: 1 October 2026. Zotero: not imported in this task.
 - Thesis question: do general LLMs distinguish a clinically implicated interaction from a plausible-sounding interaction when several drugs and symptoms appear together?
-- Review traceability: exploratory P25, provisional **core safety-evaluation candidate** under [protocol 0.1](../prisma/protocol.md), subject to the protocol's scope and student decision. Formal run/export, record/report ID and eligibility pending.
+- Review traceability: exploratory P25, provisional **core safety-evaluation candidate** under [protocol 0.1](../prisma/README.md#review-protocol), subject to the protocol's scope and student decision. Formal run/export, record/report ID and eligibility pending.
 - Query retrieval: unverified exploratory reference; no Scopus/PubMed run hit claimed.
 - Extraction/appraisal: **real French pharmacovigilance case summaries**, 82 DDI-positive and 22 DDI-negative adverse-reaction reports; 2022 records, three 2024 chatbot versions; patient-level narrative summaries. The cases are not freely released and cannot be used as this project's synthetic prototype corpus.
 

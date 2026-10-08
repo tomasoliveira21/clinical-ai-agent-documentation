@@ -4,7 +4,7 @@ Initial selection checked on 22 September 2026; AI-assisted first-pass reading n
 
 ## Role in the review after the PRISMA migration
 
-This catalogue preserves **P01-P64 plus S01-S02**, identified during earlier exploratory work. AI-assisted first-pass notes exist for all 66 references, with different depths and stated source-access limits. It is not the list of studies included through PRISMA. The [seed register](prisma/seed-register.md) gives provisional roles; the [review protocol](prisma/protocol.md), [queries](prisma/search-strategy.md) and [screening log](prisma/screening-log.md) govern subsequent selection. P02-P04 are provisional core candidates; P01 and P05-P08 are background-method/data candidates. Existing reading notes do not imply inclusion, verified query retrieval or student approval.
+This catalogue preserves **P01-P64 plus S01-S02**, identified during earlier exploratory work. AI-assisted first-pass notes exist for all 66 references, with different depths and stated source-access limits. It is not the list of studies included through PRISMA. The [seed register](prisma/README.md#paper-route-register) gives provisional roles; the [review protocol](prisma/README.md#review-protocol), [queries](prisma/README.md#search-strategy) and [screening log](prisma/README.md#screening-log) govern subsequent selection. P02-P04 are provisional core candidates; P01 and P05-P08 are background-method/data candidates. Existing reading notes do not imply inclusion, verified query retrieval or student approval.
 
 ## Suggested reading sequence
 
@@ -134,4 +134,4 @@ Use the bibliography to establish what existing approaches demonstrate, what rem
 
 For each full reading, record the task, data provenance, language, use of narrative and structured evidence, temporal handling, citation support, medication-safety coverage, baselines, metrics, author-reported limitations, and implications for the thesis. Mark unexamined dimensions as pending rather than inferring that a capability is absent. Where possible, record the section or page supporting each limitation.
 
-A candidate experiment is to compare text-only RAG, structured queries or rules, and a combination of text, structured data, and temporal handling under controlled synthetic scenarios. Whether this addresses a defensible gap remains to be established through the comparative reading. The selection and detailed search protocol should remain distinct; see [review search strategy](prisma/search-strategy.md).
+A candidate experiment is to compare text-only RAG, structured queries or rules, and a combination of text, structured data, and temporal handling under controlled synthetic scenarios. Whether this addresses a defensible gap remains to be established through the comparative reading. The selection and detailed search protocol should remain distinct; see [review search strategy](prisma/README.md#search-strategy).

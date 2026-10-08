@@ -6,7 +6,7 @@
 - Status: partially read through publisher-indexed abstract, Methods/Results/Discussion excerpts; direct article rendering was blocked by the publisher's browser check. AI-assisted first pass; student review pending.
 - Reading date: 1 October 2026. Zotero: not imported in this task.
 - Thesis question: can synthetic EHR generation create systematic demographic distortion even when records look complete?
-- Review traceability: exploratory P34, provisional core synthetic-data appraisal candidate under [protocol 0.1](../prisma/protocol.md); formal run hit and eligibility pending.
+- Review traceability: exploratory P34, provisional core synthetic-data appraisal candidate under [protocol 0.1](../prisma/README.md#review-protocol); formal run hit and eligibility pending.
 - Query retrieval: unverified exploratory reference; no database hit asserted.
 - Extraction/appraisal: **140,000 generated records**, 7 LLMs × 20 diseases × 10 prompts × 100 cases. The study compares generated demographic distributions with external disease-related reference distributions; it is not an assessment of this thesis's scenario generator.
 

@@ -5,7 +5,7 @@
 - Status: partially read; AI-assisted first pass, student review pending. Main article methods, data descriptions and result narrative reviewed; numerical table image/supplement and released data not independently audited.
 - Reading date: 1 October 2026. Zotero: not imported in this task.
 - Thesis question: what drug-related tasks have collaborative, knowledge-grounded LLM systems been tested on, and which tests genuinely cover a patient's medication/allergy context?
-- Review traceability: exploratory P24, provisional **core-adjacent drug-analysis candidate** under [protocol 0.1](../prisma/protocol.md). DDI and MIMIC-DrugQA tasks are close, but the paper is not a longitudinal synthetic EHR assistant evaluation. Formal source/run, record/report ID, eligibility and student confirmation pending.
+- Review traceability: exploratory P24, provisional **core-adjacent drug-analysis candidate** under [protocol 0.1](../prisma/README.md#review-protocol). DDI and MIMIC-DrugQA tasks are close, but the paper is not a longitudinal synthetic EHR assistant evaluation. Formal source/run, record/report ID, eligibility and student confirmation pending.
 - Query retrieval: unverified exploratory reference; no Scopus/PubMed search hit claimed.
 - Extraction/appraisal: eleven datasets spanning exam MCQ, drug effects, DDI, adverse events, patient-note questions and general pharmacology; mostly English. Drug knowledge from Drugs.com, NHS and PubMed; **MIMIC-IV is real restricted patient data**. Synthetic prototype data not supplied.
 

@@ -6,7 +6,7 @@
 - Status: partially read; AI-assisted first pass, student review pending. Dataset creation, cleaning, validation, baselines, main results and limitations reviewed. Supplementary information, released examples and model code not audited or reproduced.
 - Reading date: 1 October 2026. Zotero: not imported in this task.
 - Thesis question: can publicly available fictitious clinical dialogues and notes help design **faithful synthetic narrative evidence**, and what do they fail to provide for longitudinal patient-history QA?
-- Review traceability: previously identified exploratory reference P07; **background synthetic-data/note-generation candidate (BG-D)**. Formal query retrieval, source/run and record IDs, eligibility decision and student confirmation remain pending under [protocol 0.1](../prisma/protocol.md) and the [seed register](../prisma/seed-register.md). A prepared note is not a PRISMA inclusion.
+- Review traceability: previously identified exploratory reference P07; **background synthetic-data/note-generation candidate (BG-D)**. Formal query retrieval, source/run and record IDs, eligibility decision and student confirmation remain pending under [protocol 0.1](../prisma/README.md#review-protocol) and the [seed register](../prisma/README.md#paper-route-register). A prepared note is not a PRISMA inclusion.
 - Query retrieval: unverified exploratory reference; no formal-search hit claimed.
 - Extraction/appraisal: fictional English encounter dialogue–note pairs; note generation and source-alignment evaluation. Multi-visit patient histories, physician QA and medication risk alerts are **not the evaluated tasks**.
 

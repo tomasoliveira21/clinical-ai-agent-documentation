@@ -6,7 +6,7 @@
 - Status: partially read; AI-assisted first pass, student review pending. PDF Introduction, Sections 3–4, Figure 4, limitations and appendix result table inspected.
 - Reading date: 1 October 2026. Zotero: not imported in this task.
 - Thesis question: can publicly shareable synthetic note data support evaluation or development without directly using private EHR records?
-- Review traceability: exploratory P31, provisional core synthetic-data feasibility candidate under [protocol 0.1](../prisma/protocol.md); formal run hit and eligibility pending.
+- Review traceability: exploratory P31, provisional core synthetic-data feasibility candidate under [protocol 0.1](../prisma/README.md#review-protocol); formal run hit and eligibility pending.
 - Query retrieval: unverified exploratory reference, not an exported search hit.
 - Extraction/appraisal: 158k generated notes derived from published case reports; *evaluation* includes restricted real clinical notes, so paper evidence and thesis prototype data policies differ.
 

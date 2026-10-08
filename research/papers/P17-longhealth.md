@@ -6,7 +6,7 @@
 - Status: partially read; AI-assisted first pass, student review pending. Final article's methods, results, limitations and benchmark README consulted; individual case files and supplementary tables not audited.
 - Reading date: 1 October 2026. Zotero: not imported in this task.
 - Thesis question: can an assistant reliably locate and time-order facts in long, fully fictional patient histories, isolate the correct patient, and abstain when the required record is unavailable?
-- Review traceability: exploratory P17, provisional **core benchmark candidate** under [protocol 0.1](../prisma/protocol.md), particularly for synthetic longitudinal note QA. Source/run, record/report IDs, eligibility decision and student confirmation pending.
+- Review traceability: exploratory P17, provisional **core benchmark candidate** under [protocol 0.1](../prisma/README.md#review-protocol), particularly for synthetic longitudinal note QA. Source/run, record/report IDs, eligibility decision and student confirmation pending.
 - Query retrieval: unverified exploratory reference; no Scopus/PubMed result or PRISMA inclusion claimed.
 - Extraction/appraisal: physician-authored **fictional** records in English; 20 cases with 400 five-option questions; long narrative notes, no demonstrated structured EHR tables or medication-interaction safety evaluation. Evidence: final article Sections 2–4 and Tables 2–4. Dataset licence in the authors' repository is Apache-2.0, but README asks users not to republish examples to limit training contamination; check files and terms before reuse.
 

@@ -6,7 +6,7 @@
 - Status: partially read; AI-assisted first pass, student review pending. Full article's method, validation, discussion and future-work sections reviewed; software, generated records and newer releases not inspected or reproduced.
 - Reading date: 1 October 2026. Zotero: not imported in this task.
 - Thesis question: can a publicly described simulation provide **fully synthetic, dated patient trajectories** suitable as a starting point for testing an agent that assists physicians?
-- Review traceability: previously identified exploratory reference P06; **background synthetic-data candidate (BG-D)**, not an evaluation of a clinical AI assistant. Formal query retrieval, source/run and record IDs, eligibility decision and student confirmation remain pending under [protocol 0.1](../prisma/protocol.md) and the [seed register](../prisma/seed-register.md). This note does not add a study to the PRISMA count.
+- Review traceability: previously identified exploratory reference P06; **background synthetic-data candidate (BG-D)**, not an evaluation of a clinical AI assistant. Formal query retrieval, source/run and record IDs, eligibility decision and student confirmation remain pending under [protocol 0.1](../prisma/README.md#review-protocol) and the [seed register](../prisma/README.md#paper-route-register). This note does not add a study to the PRISMA count.
 - Query retrieval: unverified exploratory reference; no Scopus/PubMed export match inferred from the publication's indexing.
 - Extraction/appraisal: data-generation method, disease modules, temporal structure and internal validation extracted below. No LLM, QA accuracy, citation quality, Portuguese notes or physician evaluation is reported in this article.
 

@@ -8,7 +8,7 @@
 - Zotero: not imported in this task; use the publication link to add the reference.
 - Thesis question: how should retrieval and evidence use be evaluated for an assistant working with synthetic patient histories?
 
-- Review traceability (migration, 28 September 2026): previously identified exploratory reference P01; background-method candidate; formal query retrieval, record/report/study IDs and eligibility decision pending under [protocol 0.1](../prisma/protocol.md). See the [seed register](../prisma/seed-register.md). This addition does not change the original reading status.
+- Review traceability (migration, 28 September 2026): previously identified exploratory reference P01; background-method candidate; formal query retrieval, record/report/study IDs and eligibility decision pending under [protocol 0.1](../prisma/README.md#review-protocol). See the [seed register](../prisma/README.md#paper-route-register). This addition does not change the original reading status.
 
 ## Problem and contribution
 

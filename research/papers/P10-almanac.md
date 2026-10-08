@@ -6,7 +6,7 @@
 - Status: partially read; AI-assisted first pass, student review pending. Methods, main results and discussion reviewed; supplementary appendix and individual assessments not exhaustively checked.
 - Reading date: 1 October 2026. Zotero: not imported in this task.
 - Thesis question: how does medically curated retrieval affect clinician-rated answer quality and citation quality, and what does it leave untested about an individual patient's record?
-- Review traceability: exploratory P10, provisional **background clinical RAG** under [protocol 0.1](../prisma/protocol.md), because ClinicalQA is medical knowledge/guideline QA rather than answering from a longitudinal patient record. Formal source/run and record/report IDs, eligibility decision and student confirmation pending.
+- Review traceability: exploratory P10, provisional **background clinical RAG** under [protocol 0.1](../prisma/README.md#review-protocol), because ClinicalQA is medical knowledge/guideline QA rather than answering from a longitudinal patient record. Formal source/run and record/report IDs, eligibility decision and student confirmation pending.
 - Query retrieval: unverified exploratory reference; no Scopus/PubMed search match claimed.
 - Extraction/appraisal: 314 clinician-submitted English-language clinical questions; retrieved medical resources, not a patient-history corpus. No synthetic or real longitudinal patient records used as the evaluated input.
 

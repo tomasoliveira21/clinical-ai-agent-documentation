@@ -6,7 +6,7 @@
 - Status: partially read; AI-assisted first pass, student review pending. Training/inference, main comparisons, ablations and ethical concerns reviewed; not reproduced.
 - Reading date: 1 October 2026. Zotero: not imported in this task.
 - Thesis question: should an assistant retrieve evidence only when needed, and can automatic self-assessment substitute for independent source-support checks?
-- Review traceability: exploratory P13, provisional **background method** under [protocol 0.1](../prisma/protocol.md); no clinical-record task in original evaluation. Formal search/run and student eligibility decision pending.
+- Review traceability: exploratory P13, provisional **background method** under [protocol 0.1](../prisma/README.md#review-protocol); no clinical-record task in original evaluation. Formal search/run and student eligibility decision pending.
 - Query retrieval: unverified exploratory reference; no Scopus/PubMed match claimed.
 - Extraction/appraisal: general-domain tasks; retrieved web/Wikipedia-like passages. PubHealth is a *public-health claim* benchmark, not an EHR or patient-history dataset.
 

@@ -6,7 +6,7 @@
 - Status: partially read; AI-assisted first pass, student review pending. Full-text Methods, Results/Tables 1–2, Discussion and Limitations consulted.
 - Reading date: 1 October 2026. Zotero: not imported in this task.
 - Thesis question: how well do LLMs extract clinical variables from Portuguese notes, and what is lost when multiple encounters are collapsed?
-- Review traceability: exploratory P35, provisional background/Portuguese-language candidate under [protocol 0.1](../prisma/protocol.md); formal search run and eligibility pending.
+- Review traceability: exploratory P35, provisional background/Portuguese-language candidate under [protocol 0.1](../prisma/README.md#review-protocol); formal search run and eligibility pending.
 - Query retrieval: unverified exploratory reference, not a claimed Scopus hit.
 - Extraction/appraisal: **real, de-identified Brazilian Portuguese outpatient notes** (2019–2024); cannot be ingested into the thesis's synthetic-only prototype. Study is cross-sectional extraction, not longitudinal status reasoning.
 
