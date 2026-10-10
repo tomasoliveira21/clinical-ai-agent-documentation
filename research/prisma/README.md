@@ -374,6 +374,12 @@ The synthesis should distinguish general EHR extraction/classification or ambien
 
 Preserve the full extraction export before report generation. The Elicit UI previously indicated a report limited to **80 sources**; record the actual selected-source list and selection mechanism when generating the report rather than implying that a report necessarily synthesizes all 655. The report remains a provisional synthesis awaiting source verification and student critical appraisal.
 
+### Generated report assessment and raw evidence preservation
+
+The committed raw inputs are in [`elicit_files/`](../../elicit_files/). They are consultation evidence and were not modified. The [separate critical report assessment](../investigations/003-elicit-report-assessment.md) matches the PDF's 80 distinct DOI links to 80 extraction rows and records the exact source register, original-source checks, limitations and reading priorities. The report subset contains 69 records labelled 2026, whereas the extraction contains 154/655 labelled 2026. Its selection mechanism is not recorded; report membership must not be treated as final eligibility or an exhaustive state of the art.
+
+P02, TIMER, EHRAgent and LongHealth are retained and extracted but absent from those 80 report DOIs. Restore their task-specific evidence in the derived synthesis. Related preprint/journal reports, opaque Markdown citations, broad architectural claims and differing evaluation denominators require reconciliation before thesis use. The 655 automated retentions, the 80 report sources and the final manually confirmed study set are separate quantities. No source-selection or manual-reading provenance was rewritten to fit the report.
+
 ## PubMed pilot
 
 This is an **exploratory search-development record**, not a completed PRISMA identification or screening run. The goal was to show what changes when a general healthcare-method query is narrowed to patient records, and to test optional thematic views before choosing a formal search. No historical counts are reconstructed.
