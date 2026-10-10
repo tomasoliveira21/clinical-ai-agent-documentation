@@ -364,6 +364,16 @@ Among the 40 screened exclusions, **19 have at least one `no` criterion and 21 h
 
 Next: retain the full export as an audit trail, flag the 704 access cases and 21 uncertainty-only exclusions for follow-up, and configure extraction for the 655 currently retained candidates. Record any later reinstatements and how Elicit's report-limited subset is chosen; automated retention and a final included-study set remain distinct.
 
+### Data extraction export audit
+
+The supplied `Q1_data_extraction_results.csv` contains **655 rows with distinct Paper IDs** and the nine configured extraction fields: Main findings, Outcome measured, Study design, System and method, Data and availability, Temporal reasoning, Medication and allergy support, Ontologies and knowledge representation, and Evidence and limitations. All nine fields are populated for every record; populated text and `Not reported` answers do not establish factual accuracy or complete reporting.
+
+The export also preserves supporting quotes, tables and reasoning in separate columns. Some answer cells contain appended evidence-label text rather than usable page/section citations; retain those source-support columns and verify numerical claims against the report before incorporating them into the thesis. The P02/TIMER/EHRAgent/LongHealth extraction rows are present. This check concerns structure and a limited sample, not validation of all 655 paper analyses.
+
+The synthesis should distinguish general EHR extraction/classification or ambient documentation from the thesis's physician-facing record-understanding task. Focus the initial thematic report on patient-record QA/summarization, temporal reasoning, narrative/structured reconciliation, medication/allergy support, and ontologies/knowledge representation. Keep technical metrics separate from demonstrated clinician benefit, and synthetic patient histories separate from generated questions over real records. A feature marked `Not reported` is a reporting observation, not proof that no system provides it or that the thesis is novel.
+
+Preserve the full extraction export before report generation. The Elicit UI previously indicated a report limited to **80 sources**; record the actual selected-source list and selection mechanism when generating the report rather than implying that a report necessarily synthesizes all 655. The report remains a provisional synthesis awaiting source verification and student critical appraisal.
+
 ## PubMed pilot
 
 This is an **exploratory search-development record**, not a completed PRISMA identification or screening run. The goal was to show what changes when a general healthcare-method query is narrowed to patient records, and to test optional thematic views before choosing a formal search. No historical counts are reconstructed.
