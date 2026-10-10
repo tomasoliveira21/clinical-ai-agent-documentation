@@ -12,6 +12,8 @@ The repository follows one literature-review strategy: the protocol, queries, se
 4. Use the [synthesis matrix](research/prisma/README.md#evidence-synthesis) to connect findings and limitations to the thesis question.
 5. Prepare decisions for the supervisors in [meetings](meetings/next-meeting.md).
 
+The supervisors' RDF/OWL/SPARQL, terminology, Portuguese medication-rule and dataset leads are recorded with source checks and open questions in [semantic modelling and medication sources](research/investigations/002-semantic-medication-sources.md).
+
 ## Folder guide
 
 | Folder | Contents and purpose |
