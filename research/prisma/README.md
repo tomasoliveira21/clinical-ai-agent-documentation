@@ -1,6 +1,6 @@
 # PRISMA review
 
-Updated 6 October 2026. This is the **single Markdown document in `research/prisma/`** for the thesis literature search, paper rationale and selection workflow. The protocol is a draft; no formal searches, complete exports, screening decisions or PRISMA counts have been completed. The prototype uses fully synthetic patient histories, but that restriction does **not** exclude studies using real patient data from the literature review.
+Updated 10 October 2026. This is the **single Markdown document in `research/prisma/`** for the thesis literature search, paper rationale and selection workflow. The protocol is a draft; no formal searches, complete exports, screening decisions or PRISMA counts have been completed. The prototype uses fully synthetic patient histories, but that restriction does **not** exclude studies using real patient data from the literature review.
 
 ## How the queries relate to the 66 reading notes
 
@@ -14,12 +14,12 @@ The search narrows in two separate ways:
 | PubMed pilot query, 6 October 2026 | Displayed hits | Meaning |
 | --- | ---: | --- |
 | Q0: methods AND (healthcare OR patient records) | **14,701** | Generic starting point |
-| Q1: methods AND patient records | **2,871** | Focused candidate for the formal core search |
+| Q1: methods AND patient records | **2,871** | Superseded 0.1 pilot; corrected 0.2 draft needs a new run |
 | Q2-T: Q1 AND temporal terms | **222** | Optional temporal reading view |
 | Q2-M: Q1 AND medication/allergy terms | **385** | Optional medication reading view |
 | Q3: Q1 AND both thematic blocks | **29** | Very narrow title spot-check, not an inclusion gate |
 
-These are **PubMed displayed hit counts**, not unique eligible papers, screening exclusions or Scopus results. The exact submitted strings, date bounds, limits and caveats appear in the [PubMed pilot](#pubmed-pilot). Q0 to Q1 describes scope refinement; Q1 to included studies requires actual screening. A paper can be scientifically relevant even if Q3 misses it.
+These are **PubMed displayed hit counts from the superseded 6 October pilot**, not unique eligible papers, screening exclusions or Scopus results. The exact submitted strings, date bounds, limits and caveats appear in the [PubMed pilot](#pubmed-pilot). A 10 October Elicit spot-check exposed an overlapping term in the pilot Q1; see the [amendment](#10-october-2026-query-amendment). These counts must not be presented as yields of the revised query. Q0 to Q1 describes scope refinement; Q1 to included studies requires actual screening. A paper can be scientifically relevant even if Q3 misses it.
 
 The [bibliography](../literature.md) and [individual reading notes](../papers/TEMPLATE.md) contain citations and paper-level analyses. This document explains why each was examined and what must still be verified; it does not retrospectively manufacture search provenance.
 
@@ -37,7 +37,7 @@ The [bibliography](../literature.md) and [individual reading notes](../papers/TE
 
 ## Search strategy
 
-Version 0.1-draft, first drafted 28 September 2026; explanation and platform pairs expanded 30 September 2026. The concept blocks and eligibility scope are unchanged. **The PubMed Q0/Q1 pilot was executed on 6 October 2026; the Scopus translations and formal review searches remain unexecuted.** This replaces article-by-article keyword suggestions as the review's canonical search design. Exact executed syntax and counts are in the [PubMed pilot record](#pubmed-pilot) and [search log](#search-execution-log).
+Version 0.2-draft, amended 10 October 2026 to remove a duplicated broad term from the patient-record block. First drafted 28 September 2026; explanation and platform pairs expanded 30 September 2026. The eligibility scope is unchanged. **The PubMed Q0/Q1 pilot was executed on 6 October 2026 with the superseded 0.1 query; a limited-window 0.2 Elicit spot-check followed on 10 October. A full-range revised PubMed comparison, Scopus translations and formal review searches remain unexecuted.** This replaces article-by-article keyword suggestions as the review's canonical search design. Exact executed syntax and counts are in the [PubMed pilot record](#pubmed-pilot) and [search log](#search-execution-log).
 
 ### Reading the funnel
 
@@ -61,7 +61,7 @@ flowchart TD
     Q1 -.-> QM["Q2-M: optional medication view"]
 ```
 
-This diagram explains the database route. The PubMed pilot observed Q0 = **14,701** hits and Q1 = **2,871** hits with the same 2018-2026 publication-date bounds. These are displayed search totals, not exported or screened records. The [pilot record](#pubmed-pilot) also reports optional temporal and medication views. Citation searches and previously identified candidates have a separately documented supplementary route in the full [PRISMA working flow](#prisma-selection-flow). Q2 views do not gate inclusion.
+This diagram explains the database route. The superseded 0.1 PubMed pilot observed Q0 = **14,701** hits and Q1 = **2,871** hits with the same 2018-2026 publication-date bounds. These are displayed search totals, not exported or screened records; both queries must be rerun after the [0.2 amendment](#10-october-2026-query-amendment). The [pilot record](#pubmed-pilot) also reports optional temporal and medication views. Citation searches and previously identified candidates have a separately documented supplementary route in the full [PRISMA working flow](#prisma-selection-flow). Q2 views do not gate inclusion.
 
 | Stage | Question answered | What changes? | Role in this review |
 | --- | --- | --- | --- |
@@ -81,7 +81,7 @@ The search begins with methods for clinical information tasks, then focuses on p
 | --- | --- | --- |
 | M | Models, retrieval and relevant query methods | "large language model*", "language model*", LLM, LLMs, "retrieval augmented generation", "retrieval-augmented generation", "question answering", "text-to-SQL", "text to SQL", "information retrieval", "text summar*", "clinical summar*", "tool use", "tool-use", "code generation" |
 | H | Broad healthcare context | clinical, medical, biomedical, healthcare, pharmacology |
-| P | Patient-record context | "electronic health record*", "electronic medical record*", EHR, EHRs, EMR, EMRs, "clinical record*", "clinical note*", "patient record*", "patient histor*", "clinical document*", "discharge summar*", "clinical summar*" |
+| P | Patient-record context | "electronic health record*", "electronic medical record*", EHR, EHRs, EMR, EMRs, "clinical record*", "clinical note*", "patient record*", "patient histor*", "clinical document*", "discharge summar*" |
 | T | Time | longitudinal, temporal, timeline*, "time aware", "multi visit", "medication history" |
 | S | Medication/allergy focus | medication*, drug*, prescription*, allerg*, "medication reconciliation", "drug interaction*" |
 
@@ -102,7 +102,7 @@ AND
  OR "electronic health record*" OR "electronic medical record*"
  OR EHR OR EHRs OR EMR OR EMRs OR "clinical record*" OR "clinical note*"
  OR "patient record*" OR "patient histor*" OR "clinical document*"
- OR "discharge summar*" OR "clinical summar*")
+ OR "discharge summar*")
 ```
 
 **Q1: M AND P, proposed core-review query.** Require the P context block while retaining the entire M block. General medical-knowledge work can still match patient-record terms, so this focuses retrieval rather than proving eligibility. Pilot Q0 and Q1 with the same database, fields and limits. The full database-neutral Q1 is:
@@ -117,14 +117,14 @@ AND
 ("electronic health record*" OR "electronic medical record*"
  OR EHR OR EHRs OR EMR OR EMRs OR "clinical record*" OR "clinical note*"
  OR "patient record*" OR "patient histor*" OR "clinical document*"
- OR "discharge summar*" OR "clinical summar*")
+ OR "discharge summar*")
 ```
 
 **What exactly narrowed?** In Q0, `clinical`, `medical`, `biomedical`, `healthcare` or `pharmacology` can satisfy the context requirement without any patient-record term. Q1 removes that alternative: a record must now match P. `OR` joins alternatives within each block; `AND` requires both blocks. Asterisks express word variants subject to the database's syntax.
 
 For the same database snapshot, unchanged method/P blocks, fields and filters, every Q1 match should also match Q0: `Q1 = M AND P` implies `Q0 = M AND (H OR P)`. Check this in the pilot rather than assuming displayed totals prove it. Updates to the index or different platform translations can change the observed relationship. Counts across different databases are not nested sets.
 
-The paired strings below were drafted before execution. The PubMed pilot used the same expressions with the end date updated to `2026/10/06`; see the [exact executed queries](#exact-pubmed-queries). They do not reconstruct how the existing references were originally found. Preserve the old references' exploratory provenance.
+The paired strings below are the revised 0.2 drafts and have **not** been executed as written. The 6 October PubMed pilot used the 0.1 expressions with `"clinical summar*"` also in P and the end date updated to `2026/10/06`; see the [exact executed queries](#exact-pubmed-queries). They do not reconstruct how the existing references were originally found. Preserve the old references' exploratory provenance.
 
 **Q2-T = Q1 AND T** and **Q2-M = Q1 AND S** provide focused views of temporal and medication-related work. They are not consecutive requirements: a temporal summarization paper need not mention drugs, and a structured medication question need not use the word longitudinal. Their union is not the definition of all eligible work. Eligible Q1 results outside both views remain eligible.
 
@@ -152,7 +152,7 @@ TITLE-ABS-KEY(
    OR "electronic health record*" OR "electronic medical record*"
    OR EHR OR EHRs OR EMR OR EMRs OR "clinical record*" OR "clinical note*"
    OR "patient record*" OR "patient histor*" OR "clinical document*"
-   OR "discharge summar*" OR "clinical summar*")
+   OR "discharge summar*")
 )
 AND PUBYEAR > 2017 AND PUBYEAR < 2027
 ```
@@ -170,7 +170,7 @@ TITLE-ABS-KEY(
   ("electronic health record*" OR "electronic medical record*"
    OR EHR OR EHRs OR EMR OR EMRs OR "clinical record*" OR "clinical note*"
    OR "patient record*" OR "patient histor*" OR "clinical document*"
-   OR "discharge summar*" OR "clinical summar*")
+   OR "discharge summar*")
 )
 AND PUBYEAR > 2017 AND PUBYEAR < 2027
 ```
@@ -179,7 +179,7 @@ The upper year is drafted for a 2026 run; update it when running later. Record t
 
 #### 3.2 PubMed
 
-Use title/abstract plus the EHR subject heading. The full P block, including the MeSH alternative, is identical in Q0 and Q1; otherwise the intended nesting would not be preserved. The following strings are the original drafts; the [6 October pilot](#pubmed-pilot) used an updated end date.
+Use title/abstract plus the EHR subject heading. The full P block, including the MeSH alternative, is identical in Q0 and Q1; otherwise the intended nesting would not be preserved. The following strings are revised, unexecuted 0.2 drafts; the [6 October pilot](#pubmed-pilot) used 0.1 with an updated end date.
 
 **Q0 - generic healthcare-information pilot:**
 
@@ -199,8 +199,7 @@ AND
  OR EHR[tiab] OR EHRs[tiab] OR EMR[tiab] OR EMRs[tiab]
  OR "clinical record*"[tiab] OR "clinical note*"[tiab]
  OR "patient record*"[tiab] OR "patient histor*"[tiab]
- OR "clinical document*"[tiab] OR "discharge summar*"[tiab]
- OR "clinical summar*"[tiab])
+ OR "clinical document*"[tiab] OR "discharge summar*"[tiab])
 AND ("2018/01/01"[Date - Publication] : "2026/09/30"[Date - Publication])
 ```
 
@@ -220,12 +219,11 @@ AND
  OR EHR[tiab] OR EHRs[tiab] OR EMR[tiab] OR EMRs[tiab]
  OR "clinical record*"[tiab] OR "clinical note*"[tiab]
  OR "patient record*"[tiab] OR "patient histor*"[tiab]
- OR "clinical document*"[tiab] OR "discharge summar*"[tiab]
- OR "clinical summar*"[tiab])
+ OR "clinical document*"[tiab] OR "discharge summar*"[tiab])
 AND ("2018/01/01"[Date - Publication] : "2026/09/30"[Date - Publication])
 ```
 
-The end date `2026/09/30` above is a drafting example, **not the pilot's search date**. The pilot changed it to `2026/10/06` in both queries. The earlier unexecuted draft used `2026/09/28`; no historical run is being changed. Before a formal run, inspect Search Details and phrase warnings and document any changes. The controlled-vocabulary term intentionally supplements the text terms and therefore is not an identical field translation of Scopus. [PubMed search help](https://pubmed.ncbi.nlm.nih.gov/help/) explains field tags, phrases and wildcards.
+The end date `2026/09/30` above is a drafting example, **not the pilot's search date**. The 0.1 pilot used `2026/10/06` in both queries; the exact historical strings remain below. The earlier unexecuted draft used `2026/09/28`. Before a formal run, inspect Search Details and phrase warnings and document any changes. The controlled-vocabulary term intentionally supplements the text terms and therefore is not an identical field translation of Scopus. [PubMed search help](https://pubmed.ncbi.nlm.nih.gov/help/) explains field tags, phrases and wildcards.
 
 #### 3.3 Other sources
 
@@ -270,9 +268,51 @@ These are expected conceptual relationships, not observed query hits or final in
 
 Suggested wording **after the exploratory PubMed pilot and before formal screening**:
 
-> On 6 October 2026, a PubMed pilot found 14,701 displayed hits for a broad query about language-model, retrieval and question-answering methods in healthcare (Q0). Requiring a patient-record context while keeping the same methods and publication-date bounds produced 2,871 hits (Q1). These numbers show how the search scope changes; they do not tell us how many studies are eligible. We will validate the vocabulary, freeze and export the formal searches, then screen records against the protocol. Temporal and medication branches help prioritise reading but will not automatically exclude other studies. Previously identified papers still need retrieval and eligibility checks.
+> On 6 October 2026, a PubMed vocabulary pilot returned 14,701 displayed hits for broad Q0 and 2,871 for Q1. A later spot-check showed that the old Q1 could retrieve unrelated cardiology trials because `clinical summar*` appeared in both its method and patient-record blocks. We have corrected the draft and will rerun both searches before reporting a defensible broad-to-focused comparison. These old numbers are retained as an audit trail, not PRISMA counts or yields of the corrected query. The final set will come from exported, deduplicated and screened records. Previously identified papers still need retrieval and eligibility checks.
 
 After formal execution, add the actual sources, dates, query versions, exported counts and decisions from the [search log](#search-execution-log). Do not write that Q0 retrieved the existing papers unless the recorded run demonstrates it. The [pilot comparison record](#q0q1-pilot-comparison) separates query refinement from PRISMA exclusions.
+
+### 10 October 2026 query amendment
+
+An Elicit PubMed-only keyword search using the 0.1 Q1 syntax and the 2018-01-01 to 2022-12-31 date window displayed **363 of 363** results. Its first visible results included drug trials on mavacamten, angiotensin–neprilysin inhibition and dapagliflozin, which are outside the review question. The [mavacamten PubMed abstract](https://pubmed.ncbi.nlm.nih.gov/32871100/) contains “Questionnaire-Clinical Summary Score” but no patient-record AI method. The 0.1 query put `"clinical summar*"` in **both** M and P, allowing that clinical outcome phrase to satisfy both concept blocks. This is a query-design defect; Elicit's displayed result alone does not establish how its backend parsed every field or term.
+
+After removing that term from P and rerunning the same PubMed-only Elicit window, the interface displayed **216 of 216** results (10 October 2026 screenshot). The 147-hit difference is a **query-revision effect**, not a PRISMA screening exclusion. The first visible result, on automated EHR diagnosis in traditional Chinese medicine, uses EHR terminology but still requires title/abstract screening against the thesis criteria. Elicit also displayed “Removed before screening (4)”; its reason has not yet been inspected via “View” and must not be labelled as duplicates or another exclusion category without that check. The “All papers” total mixes this search with older Elicit tabs and is not a formal identification count.
+
+Version **0.2 draft** removes `"clinical summar*"` from P in the database-neutral, Scopus and PubMed draft queries above. It remains in M as a summarisation-method candidate, but P now requires an actual EHR/clinical-note/patient-record term (or PubMed's EHR MeSH heading). The 6 October submitted strings and counts below are preserved exactly as historical 0.1 evidence; they are **superseded for the proposed formal core search**. The Elicit 363 is an exploratory retrieved count, not a PRISMA screened or included count. Do not add the old Elicit result tabs to a formal set merely to preserve their totals.
+
+Next, rerun the corrected Q0 and Q1 with the same source and date bounds, inspect Search Details and a sample of both relevant and irrelevant hits, test known seed-paper retrieval, and then decide whether additional amendments are needed. Record the actual query, execution date, platform, complete retrieved/exported totals and duplicates before any PRISMA flow is populated. If Elicit caps a result list at 1,000, partition the *corrected* search into non-overlapping publication-date windows and reconcile duplicates; the displayed 363-window count needs no further split.
+
+### Elicit CSV export audit, 10 October 2026
+
+The user supplied five CSV exports. They are cumulative review snapshots, **not exports restricted to the active search tab**. The `Found in` column preserves the exact query and permits recovery of the four corrected Q1 windows. Do not concatenate these five files: earlier records would be counted repeatedly.
+
+| Supplied filename | Parsed data rows | Contents |
+| --- | ---: | --- |
+| `Elicit 1.csv` | 1,000 | Initial semantic-question search |
+| `Q1_2018-2022.csv.csv` | 1,216 | Semantic search plus the 216-record Q1 window |
+| `Q1_2023-2024.csv.csv` | 1,806 | Previous searches plus the 590-record Q1 window |
+| `Q1_2025.csv` | 3,646 | All four Q1 windows plus the semantic search |
+| `Q1_2026.csv` | 3,646 | Byte-identical to `Q1_2025.csv`; use one snapshot only |
+
+Both final snapshots have SHA-256 `bb83b6604999e3fe` as their first 16 hexadecimal characters. Parsed counts below come from the latest snapshot's `Found in` values, not from its filename or the `Year` column.
+
+| Corrected Q1 publication-date window | Source rows |
+| --- | ---: |
+| 2018-01-01 to 2022-12-31 | 216 |
+| 2023-01-01 to 2024-12-31 | 590 |
+| 2025-01-01 to 2025-12-31 | 865 |
+| 2026-01-01 to 2026-10-10 | 975 |
+| Total Q1 source occurrences | **2,646** |
+
+There are **2,489 distinct nonempty Paper IDs** in Q1: 157 IDs occur twice across date windows, yielding 157 repeated source occurrences. Two additional pairs with different IDs share the same normalized DOI and title: `10.1186/s12911-024-02554-8` and `10.1101/2024.08.11.24311828`. They require report-level confirmation before a final deduplicated count is assigned. Normalized-title matching also reveals candidate preprint/journal-version pairs; these must not all be collapsed automatically into a single report or study.
+
+The complete snapshot contains **3,334 distinct Paper IDs**, reconciling the screenshot's “All papers” count. That collection includes the initial 1,000-record semantic search as well as Q1, and therefore does not define the Q1 review set. The two-year 2025–2026 trial search returned 1,762 displayed hits, whereas the separate windows total 1,840 source occurrences; query-window overlap/version mapping and the index need reconciliation before calling either figure a unique-record total.
+
+The CSV `Status` value “Screened” is an Elicit export label, **not evidence that the thesis eligibility criteria have been assessed**. There are 19 Q1 source occurrences carrying “No abstract or full text”; across the complete snapshot, 17 distinct IDs carry that reason, matching the screenshot's pre-screening removal total. These access flags are not automatically thesis exclusions: seek an abstract or report and record retrieval outcomes before assigning a protocol decision. UI duplicate links/reasons are blank in the provided exports, so the 157 repeated occurrences were identified independently by Paper ID.
+
+The exported `Year` falls outside the assigned window in 390 Q1 occurrences (3, 43, 160 and 184 respectively). Do not delete them using that field alone. For example, Elicit labels the Merlin journal record 2024, but its DOI `10.1038/s41586-026-10181-8` identifies a [2026 Nature publication in PubMed](https://pubmed.ncbi.nlm.nih.gov/41781626/); the export has a separate 2024 preprint record. Verify publication versions and dates in primary records, retain search provenance, and apply the eligibility protocol to each report.
+
+Next action: recover Q1 by its four exact `Found in` strings from one final snapshot, preserve the semantic search as exploratory evidence, retain all source memberships during ID deduplication, review DOI/version candidates, and define the screening criteria before assessing abstracts. The exported files remain at the user-supplied Desktop paths; no original file was overwritten. These audited source counts still do not establish included studies or validated source-wide PubMed coverage.
 
 ## PubMed pilot
 
@@ -289,14 +329,14 @@ This is an **exploratory search-development record**, not a completed PRISMA ide
 | Run | Scope | Displayed PubMed hits | Relative to Q1 | Interpretation |
 | --- | --- | ---: | ---: | --- |
 | PUBMED-PILOT-20261006-Q0 | Methods in healthcare **or** patient records | **14,701** | — | Broad vocabulary/noise probe |
-| PUBMED-PILOT-20261006-Q1 | Same methods, patient-record context required | **2,871** | 100% | Candidate formal core after validation and freeze |
+| PUBMED-PILOT-20261006-Q1 | Same methods, patient-record context intended | **2,871** | 100% | Superseded 0.1 pilot; overlapping term allowed unrelated trials |
 | PUBMED-PILOT-20261006-Q2T | Q1 plus temporal terms | **222** | 7.7% | Optional temporal reading view |
 | PUBMED-PILOT-20261006-Q2M | Q1 plus medication/allergy terms | **385** | 13.4% | Optional safety/medication reading view |
 | PUBMED-PILOT-20261006-Q3 | Q1 plus **both** thematic blocks | **29** | 1.0% | Small intersection for title spot-check only |
 
 Changing Q0 to Q1 reduced the **displayed total** by 11,830 hits (about 80.5%). This arithmetic difference is **not** a verified record-level exclusion count: complete Q0/Q1 ID sets were not exported and compared. In particular, the table's rows overlap and **must not be summed**. An index update can change counts on a later date.
 
-Q1 is the broad enough patient-record candidate for formal review. Requiring both temporal and medication vocabulary would reduce it to 29 displayed hits, but that would miss relevant work using different wording or addressing only one aspect of the thesis. Thematic terms are useful for prioritising reading and analysing research gaps, **not automatic eligibility gates**.
+The 0.1 Q1 was intended as the patient-record candidate but is superseded by the [10 October amendment](#10-october-2026-query-amendment). Requiring both temporal and medication vocabulary reduced that old version to 29 displayed hits, but that would miss relevant work using different wording or addressing only one aspect of the thesis. Thematic terms are useful for prioritising reading and analysing research gaps, **not automatic eligibility gates**.
 
 ### Exact PubMed queries
 
@@ -523,6 +563,7 @@ Group findings by task and evidence source. Do not pool incompatible scores. Dis
 | 0.1-draft / 2026-09-28 | Introduced a prospective review protocol and migrated exploratory references as seeds | User requested a query-to-selection process using PRISMA reporting guidance | No formal runs yet; prior references retain their exploratory provenance |
 | 0.1-draft / 2026-09-28 | Expanded method terms to cover retrieval, summarization and tool/code approaches; clarified uncertain seed roles | Internal review identified a mismatch between eligible non-LLM comparators and the initial method block | Draft queries only; no executed search or screening changed |
 | 0.1-draft / 2026-09-30 | Clarified the generic-to-focused funnel, added paired Q0/Q1 platform drafts, a pilot comparison record and screenshot mapping; refreshed the illustrative PubMed end date | Make the planned search narrowing explainable without implying prior retrieval or screening | Documentation only; concept blocks and eligibility unchanged; no searches executed |
+| 0.2-draft / 2026-10-10 | Removed `"clinical summar*"` from P while preserving it in M; retained exact 0.1 pilot strings and counts | An Elicit spot-check exposed drug-trial false positives where “Clinical Summary Score” satisfied both blocks | Supersedes the 0.1 pilot as a formal-search candidate; rerun Q0/Q1 and thematic views before freezing; no screening decisions existed to reassess |
 
 For each future change, specify whether searches must be rerun or earlier screening decisions reassessed. Preserve superseded queries and exports. References: [PRISMA 2020](https://www.prisma-statement.org/prisma-2020) and [PRISMA-S](https://doi.org/10.1186/s13643-020-01542-z).
 
@@ -566,7 +607,7 @@ The attached image is the **database/register route** of the PRISMA 2020 flow. T
 | Reports excluded, with reasons | One primary E1-E6 reason for each full-text exclusion, with supporting evidence | Pending |
 | Studies included / reports of included studies | Final included-report register and report-to-study mapping, feeding [synthesis.md](#evidence-synthesis) | Pending |
 
-**Where are Q0 and Q1?** Their exploratory comparison happens before formal identification, in the [search-development funnel](#reading-the-funnel). The [6 October PubMed pilot](#pubmed-pilot) observed 14,701 Q0 and 2,871 Q1 displayed hits. Under the current plan, validate and freeze Q1 after piloting, then execute it to obtain the formal source records. The arithmetic difference of 11,830 hits is not a PRISMA exclusion count, and the prepared paper notes do not fill the included-studies box.
+**Where are Q0 and Q1?** Their exploratory comparison happens before formal identification, in the [search-development funnel](#reading-the-funnel). The superseded [6 October PubMed pilot](#pubmed-pilot) observed 14,701 Q0 and 2,871 Q1 displayed hits. Under the current plan, rerun corrected 0.2 Q0/Q1, validate and freeze Q1, then execute it to obtain the formal source records. The old arithmetic difference of 11,830 hits is not a PRISMA exclusion count or a result of the corrected query, and the prepared paper notes do not fill the included-studies box.
 
 The screenshot alone has no branch for citation searching or previously identified candidates. If those routes contribute studies, use the official template including other methods, as reflected in the working diagram above. Keep their provenance and deduplicate across routes. The generic-query pilot and the final selection diagram answer different reporting questions.
 
