@@ -1,6 +1,6 @@
 # PRISMA review
 
-Updated 10 October 2026. This is the **single Markdown document in `research/prisma/`** for the thesis literature search, paper rationale and selection workflow. The protocol is a draft; no formal searches, complete exports, screening decisions or PRISMA counts have been completed. The prototype uses fully synthetic patient histories, but that restriction does **not** exclude studies using real patient data from the literature review.
+Updated 10 October 2026. This is the **single Markdown document in `research/prisma/`** for the thesis literature search, paper rationale and selection workflow. The protocol is a draft. Four corrected Q1 Elicit/PubMed-only search windows have been exported and AI-assisted abstract screening has been completed; manual validation, source-coverage verification, full-text eligibility and final PRISMA counts remain pending. The prototype uses fully synthetic patient histories, but that restriction does **not** exclude studies using real patient data from the literature review.
 
 ## How the queries relate to the 66 reading notes
 
@@ -313,6 +313,56 @@ The CSV `Status` value “Screened” is an Elicit export label, **not evidence 
 The exported `Year` falls outside the assigned window in 390 Q1 occurrences (3, 43, 160 and 184 respectively). Do not delete them using that field alone. For example, Elicit labels the Merlin journal record 2024, but its DOI `10.1038/s41586-026-10181-8` identifies a [2026 Nature publication in PubMed](https://pubmed.ncbi.nlm.nih.gov/41781626/); the export has a separate 2024 preprint record. Verify publication versions and dates in primary records, retain search provenance, and apply the eligibility protocol to each report.
 
 Next action: recover Q1 by its four exact `Found in` strings from one final snapshot, preserve the semantic search as exploratory evidence, retain all source memberships during ID deduplication, review DOI/version candidates, and define the screening criteria before assessing abstracts. The exported files remain at the user-supplied Desktop paths; no original file was overwritten. These audited source counts still do not establish included studies or validated source-wide PubMed coverage.
+
+### Abstract screening export audit
+
+The supplied `Q1_all_periods_before_screening.csv` contains only the four Q1 windows: 2,646 source occurrences, 2,489 distinct Paper IDs and 17 distinct records carrying an access flag. The later `Q1_abstract_screening_results.csv` contains **2,472 rows with distinct Paper IDs**, reconciling 2,489 minus 17. It records Elicit's completed **abstract-only, AI-assisted** screening, not student-confirmed decisions or final review inclusion.
+
+| Automated abstract outcome | Records |
+| --- | ---: |
+| Include / retain for further assessment | **1,399** |
+| Exclude / proposed exclusion | **1,073** |
+| Total evaluated | **2,472** |
+
+Of the retained records, **210 have at least one criterion marked `maybe`**; none has a criterion marked `no`. All 1,399 therefore require subsequent eligibility verification, including explicit handling of uncertainty. The export's relevance rating is not a validated quality score or a substitute for eligibility decisions. Do not reduce the set by keeping only the highest 80/150 ratings.
+
+A targeted audit of the export's decisions and explanations found:
+
+- P02 (*Large Language Models with Temporal Reasoning for Longitudinal Clinical Summarization and Prediction*), P03 TIMER, P04 EHRAgent and LongHealth are retained. This is a limited seed spot-check, not evidence of complete search sensitivity.
+- The `Target Task` explanations sometimes treat standalone classification, staging, phenotyping or entity extraction as information retrieval/QA. Examples include TNM staging and discharge-diagnosis prediction; these are candidates for decision review, not validated conclusions about the full papers. The existing protocol places standalone extraction in background unless an eligible record-understanding task is evaluated. An explanation of predicted outcomes does not automatically establish a separate eligible task.
+- Several language exclusions infer full-text language from the title, journal or brackets rather than verified report metadata/text. Four records have `Language` as their primary exported exclusion reason. Verify them and route unknown full-text language to manual checking; corpus language is not the report's reading language.
+- The CogStack record is excluded using a 2017 preprint date although its supplied DOI points to a later journal report. Verify which report/version is being assessed before assigning a date exclusion; other criteria also need checking.
+
+Recommended clarification of `Target Task`, **pending user application and another pilot**:
+
+```text
+Does the study evaluate at least one of the following tasks using patient-specific clinical records: answering clinical questions, summarizing records, retrieving evidence to answer patient-specific clinical questions, reconciling records, or reviewing medication/allergy information? Standalone entity extraction, coding, staging, phenotyping/classification, registry data abstraction or outcome prediction does not qualify merely because it extracts information from EHRs. Retain a study if it separately evaluates an eligible task. If the abstract provides insufficient information, mark the criterion as uncertain for full-text verification.
+```
+
+Recommended clarification of `Language`, **pending user application**:
+
+```text
+Is the report's full text written in English or Portuguese? Assess the language of the report, not the patient data, prompts or corpus. Do not require open access. If full-text language is not established by reliable metadata or the text itself, mark it as uncertain for manual verification rather than excluding it solely from the title or journal name.
+```
+
+Save the original automated export, review a sample of retained/excluded/uncertain decisions against these existing scope boundaries, and record any clarified wording and rerun as an amendment. Keep task/period/language uncertainty pending where the abstract is insufficient. Proceed to full-text assessment after that check; the desired 100–150 in-depth readings is a workload-planning target, not an eligibility rule. Proposed exclusion reasons from this export have not yet populated final PRISMA exclusion counts.
+
+### Full-text screening export audit
+
+The supplied `Q1_full_text_screening_results.csv` contains **1,399 rows and distinct Paper IDs**, including the unavailable reports. Its exported `Screening judgement` values are 655 `Include` and 744 `Exclude`, but these must be reconciled with the UI and retrieval status:
+
+| Export interpretation | Records |
+| --- | ---: |
+| AI-retained after full-text screening | **655** |
+| Screened, then excluded by Elicit's current settings | **40** |
+| Not screened because full text was unavailable to Elicit | **704** |
+| Total candidates from abstract screening | **1,399** |
+
+The 704 unavailable reports have `Exclusion reason = Full text not available`; their criterion cells are exported as `no` across all nine criteria. Those cells are missing-access placeholders, **not assessed failures of language, date, method or task eligibility**. Do not report 744 assessed full-text exclusions or assume these articles cannot be retrieved elsewhere. Record further retrieval attempts separately.
+
+Among the 40 screened exclusions, **19 have at least one `no` criterion and 21 have only `yes`/`maybe` criteria**. The screenshot's “Exclude all” setting for Maybe papers explains the latter group. These 21 uncertain decisions require manual/full-text verification before becoming confirmed exclusions; do not equate uncertainty with established ineligibility. P02, TIMER, EHRAgent and LongHealth remain `Include` in the full-text export. That limited spot-check is not a validation of all 655 decisions.
+
+Next: retain the full export as an audit trail, flag the 704 access cases and 21 uncertainty-only exclusions for follow-up, and configure extraction for the 655 currently retained candidates. Record any later reinstatements and how Elicit's report-limited subset is chosen; automated retention and a final included-study set remain distinct.
 
 ## PubMed pilot
 
