@@ -45,3 +45,7 @@ LongHealth is a strong **synthetic benchmark candidate** for patient isolation, 
 - [P03 TIMER](P03-timer.md): broader temporal question types across longitudinal records.
 - [P16 EHRSQL](P16-ehrsql.md): complementary structured-time and answerability benchmark.
 - [P40 Lost in the Middle](P40-lost-in-the-middle.md): evidence-position sensitivity, which the LongHealth article also discusses.
+
+## Export traceability check on 13 October 2026
+
+Exact DOI `10.1007/s41666-025-00204-w` matches Elicit Paper ID `ss-267301250` in the committed abstract/full-text/extraction exports. The report is retained/extracted by the automated workflow. This establishes export membership, not final student-confirmed inclusion or validated source-wide PubMed retrieval. The earlier exploratory discovery provenance and reading status remain preserved. See the [offline calibration](../investigations/003-elicit-report-assessment.md#targeted-calibration-register).

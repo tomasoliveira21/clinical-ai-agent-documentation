@@ -115,3 +115,7 @@ The next documentary deliverable could be a small matrix mapping clinical questi
 - [P16: EHRSQL: A Practical Text-to-SQL Benchmark for Electronic Health Records](https://proceedings.neurips.cc/paper_files/paper/2022/hash/643e347250cf9289e5a2a6c1ed5ee42e-Abstract-Datasets_and_Benchmarks.html): examine the original question design and treatment of unanswerable queries before adapting a structured-query benchmark.
 - [P03: TIMER](P03-timer.md): combine structured-query evaluation with explicit checks of temporal coverage and information available by T.
 - [P05: Enabling Large Language Models to Generate Text with Citations](https://aclanthology.org/2023.emnlp-main.398/): investigate how to assess whether final claims are supported by the cited records, separately from successful code execution.
+
+## Export traceability check on 13 October 2026
+
+Exact DOI `10.18653/v1/2024.emnlp-main.1245` matches Elicit Paper ID `ss-266998862` in the committed abstract/full-text/extraction exports. The report is retained/extracted by the automated workflow. This establishes export membership, not final student-confirmed inclusion or validated source-wide PubMed retrieval. The earlier exploratory discovery provenance and reading status remain preserved. See the [offline calibration](../investigations/003-elicit-report-assessment.md#targeted-calibration-register).

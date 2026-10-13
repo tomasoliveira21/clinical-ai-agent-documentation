@@ -1,43 +1,73 @@
-# Supervisor leads: semantic modelling and Portuguese medication rules
+# Investigation 002: Portuguese medication sources and semantic modelling
 
-Recorded 10 October 2026. These are leads from the supervisors, checked against primary sources. They are research questions, **not** adopted architecture requirements, validated clinical rules, or PRISMA-included studies. Patient records for the prototype remain fully synthetic; published clinical and regulatory knowledge can be studied separately.
+- Updated: 13 October 2026; preserves the supervisors' leads recorded on 10 October.
+- Question: which Portuguese/SNS sources can support a bounded medication/allergy review and the accepted semantic investigation?
+- Status: targeted official-source verification and small rule-evidence assessment completed. Comprehensive machine-readable rule coverage, exact national product mappings and independent clinical adjudication remain unestablished.
+- Decision: use Portuguese workflow/terminology requirements and a small versioned set of approved Portuguese-language product evidence. Keep RDF/OWL/SPARQL as an explicit comparison, not an assumed interaction database.
 
-## Terminologies, ontologies and data
+## Method and authority of the sources
 
-| Lead | Possible role | Source check and limitation |
+On 13 October, searched official DGS, INFARMED, SPMS/CTC and EMA sources. Query examples included `site.dgs.pt norma 018/2016 reconciliação medicação`, `site.spms.min-saude.pt catálogo português alergias reações adversas CPARA medicamentos`, and INFARMED queries for FNM/CNFT, prescribing specifications and RCM interactions. Followed primary source links and checked selected Portuguese SmPC sections, including visual inspection. These are targeted resource searches, not exhaustive database searches or final PRISMA inclusion counts.
+
+Distinguish SNS care-process requirements, Portuguese terminology/recording conventions, product-specific clinical knowledge, and dispensing/access rules. A valid source in one category is not automatically a comprehensive interaction checker. Use the exact source version and preserve its conditions when deriving a candidate rule.
+
+## Verified Portuguese and Portuguese-applicable sources
+
+| ID | Primary source and observed version | Verified finding and use | Access/coverage boundary |
+| --- | --- | --- | --- |
+| PT01 | [DGS Norma 018/2016, updated 01/03/2024](https://www.dgs.pt/normas-orientacoes-e-informacoes/normas-e-circulares-normativas/norma-182016-de-30122016-atualizada-a-01032024-pdf.aspx), pp. 2–4 | Reconciliation uses multiple information sources; medication history includes non-prescribed products/supplements, RAM/allergies, ingredient/product details and dated changes. Discrepancies and medication-risk alerts are relevant | Care-process requirements, not an exported drug-pair rule catalogue or proof of implementation in every SNS system |
+| PT02 | [DGS Norma 002/2012, webpage identifies update 11/08/2015](https://www.dgs.pt/directrizes-da-dgs/normas-e-circulares-normativas/norma-n-0022012-de-04072012.aspx) | Portuguese allergy/adverse-reaction recording and CPARA are directly relevant requirements | Webpage verified; its current PDF link redirected to a generic page. Full normative clauses/current operational edition require retrieval |
+| PT03 | [CTC CPARA](https://interop-pt.atlassian.net/wiki/spaces/CTCPT/pages/58884219/CPARA%2BV3.1.1), page updated 07/08/2019; body identifies v3.2 dated 31/07/2019 | Seven interdependent tables and SNOMED CT-based normalisation for structured allergy/adverse-reaction information | URL suffix v3.1.1 does not identify the body's latest listed version. Current distribution, complete tables and reuse terms were not validated |
+| PT04 | [SPMS IAM interoperability segment](https://spmspt.atlassian.net/wiki/spaces/DIS/pages/1504477473/IAM%2B-%2BPatient%2BAdverse%2BReaction%2BInformation%2BSegment), updated 09/12/2024 | Allergen type/severity reference CPARA; allergen identification distinguishes medication identifiers and non-medication catalogues | A national interface specification, not clinical interaction knowledge or an implemented prototype connection |
+| PT05 | [INFARMED FNM/CNFT prescribing links](https://www.infarmed.pt/web/infarmed/profissionais-de-saude/prescricao-e-dispensa/-/journal_content/56_INSTANCE_evaqxpu28Em8/15786/1209567?_56_INSTANCE_evaqxpu28Em8_page=1&_56_INSTANCE_evaqxpu28Em8_viewMode=print&p_p_state=pop_up) and [CNFT Orientation 21, February 2026](https://www.infarmed.pt/documents/15786/1816213/Orienta%C3%A7%C3%A3o%2Bn%C2%BA.%2B21%2BCNFT%2BFevereiro%2B2026/28ad3245-8bb5-2e8f-69c4-e85b6e5ce241?version=1.0) | FNM/CNFT material supplies SNS medication-use/access criteria; the newer orientation concerns access/CFT procedures | Document/topic identification checked; no current FNM bulk export or complete therapeutic module was audited. Access/economic criteria must not become DDI risk labels |
+| PT06 | [INFARMED Medicines with AIM](https://www.infarmed.pt/web/infarmed/profissionais-de-saude/prescricao-e-dispensa/medicamentos_com_aim) | The RCM describes approved product conditions; changes require regulatory approval; INFOMED is the official route to RCMs | Approval/product evidence, not a single ready-to-execute SNS knowledge base. Selected national registration/commercialisation and bulk reuse remain to be checked |
+| PT07 | [EMA Brilique Portuguese product information](https://www.ema.europa.eu/pt/documents/product-information/brilique-epar-product-information_pt.pdf), retrieved 13/10/2026; adult SmPC pp. 3 and 6 | Ingredient ticagrelor, hypersensitivity contraindication and named concomitant interaction evidence; see bounded rule register below | EU-authorised product evidence in Portuguese. Portuguese commercialisation/CNP was not independently checked. [EPAR](https://www.ema.europa.eu/en/medicines/human/EPAR/brilique) identifies AstraZeneca AB as AIM holder |
+| PT08 | [EMA Eliquis Portuguese product information](https://www.ema.europa.eu/pt/documents/product-information/eliquis-epar-product-information_pt.pdf), retrieved 13/10/2026; adult SmPC pp. 8 and 12–13 | Apixabano interactions distinguish precautions, not-recommended combinations and indication-dependent conditions | Portuguese-language EU regulatory evidence is applicable context, but does not replace SNS protocols or verified national product availability |
+
+PT01 supports modelling discrepancies for physician review; it does not authorise the assistant to change prescriptions. Local experiments should distinguish prescribed medication, reported use and non-prescribed products, while retaining source and change dates. This is an operational requirement derived for the thesis, not an assertion that the prototype implements the entire reconciliation norm.
+
+## Small candidate rule register
+
+The following are source-supported **candidate benchmark rules**, not a deployed prescribing engine. Clinical interpretation and reference labels require independent checking before experiment freeze. Do not infer a universal severity scale from a contraindication/precaution section.
+
+| Rule | Trigger facts to establish in the synthetic case | Source proposition and locator | Expected research output | Required checks |
+| --- | --- | --- | --- | --- |
+| R01 | Proposed claritromicina and established contemporaneous ticagrelor exposure | PT07, §§4.3/4.5, pp. 3/6: concomitant use is contraindicated | Show the documented contraindication concern with patient-state evidence and source | Ingredient mapping; relevant exposure interval; clinical interpretation of start/stop/last-dose timing |
+| R02 | Proposed ticagrelor and independently confirmed hypersensitivity to that ingredient | PT07, §4.3, p. 3: hypersensitivity is a contraindication | Show the source-backed concern and confirmation evidence | Distinguish confirmed, suspected, refuted and unknown allergy; no automatic class-wide cross-reactivity |
+| R03 | Established apixabano exposure and documented NSAID use, initially the explicitly discussed naproxeno example | PT08, §§4.4/4.5, pp. 8/12–13: concomitant NSAIDs require precaution owing to bleeding concerns | Report a precaution with its source wording category | Preserve precaution versus absolute contraindication, co-use evidence, scope and missing context |
+
+The same evidence can support bounded non-trigger controls, such as an explicitly established lack of contemporary exposure for R01. Such a control means that this particular rule is not applicable; it is not a statement that the proposed medication is globally safe. Unknown ingredients, unresolved exposure and absent rules produce an incomplete assessment.
+
+Source snapshot hashes:
+
+- PT07 PDF: `866e73f59dcb4a4f8fede6c24b7a22b00d9f1b1df52c7131740df71062d1ec33`.
+- PT08 PDF: `e67ec210edb6f238444653d0998ba8fc824b35fe283e1c7d191ba9b3bc7872a9`.
+
+These are exact downloaded-file identifiers. Retrieval date is not assumed to be the document's revision date. Before experiments, capture the regulator's procedure/revision metadata as well as these hashes.
+
+## Portugal, the pharmaceutical industry and other products
+
+For each selected medicine, investigate DCI, authorised brand/generic product, form/strength, national registration or CNP when available, AIM holder and current RCM. Preserve the distinction between an ingredient and a marketed presentation. Industry-authored material matters when it is approved product information; promotional pages do not replace regulatory evidence. AIM holder, regulator and SNS formulary roles are different.
+
+Do not import an unverified US brand/RxNorm mapping into a Portuguese scenario. A European authorisation does not itself prove a presentation is currently commercialised or supplied in Portugal. National mappings/access status remain a specific INFOMED follow-up, not an invented field in the reference cases.
+
+The investigation also covers medication outside a prescription list: patient-reported non-prescribed use, herbal products and supplements. PT08 specifically discusses strong inducers including hipericão (§4.5, p. 12), with indication-dependent conditions. Retain this as an extension candidate rather than a blanket interaction label; do not assume every supplement has a defined ingredient or evidence entry.
+
+## Semantic technologies and terminology leads
+
+| Lead | Role in this thesis | Finding or remaining boundary |
 | --- | --- | --- |
-| RDF / OWL / SPARQL | Linked representation of patient facts, clinical concepts, medicines, sources and dates. | [RDF](https://www.w3.org/TR/rdf11-concepts/) is a graph data model; [OWL](https://www.w3.org/TR/owl2-overview/) defines ontology semantics; [SPARQL](https://www.w3.org/TR/sparql11-overview/) queries RDF graphs. OWL does not supply medication-risk facts. Compare a small graph with a simpler structured/rules baseline before selecting it. |
-| SNOMED CT | Candidate to normalise clinical concepts such as findings and allergies. | It has an [OWL reference set](https://docs.snomed.org/snomed-ct-specifications/snomed-ct-owl-reference-set-specification/introduction/1-introduction). [Portugal is a member](https://www.snomed.org/members/portugal); check affiliate access, version, Portuguese terms and redistribution rights. It is not a comprehensive drug–drug interaction database. |
-| Human Disease Ontology (DO) | Optional disease classification/mapping. | [OWL/OBO releases](https://disease-ontology.org/downloads/) are available. Use if diagnosis mapping becomes central to selected questions. |
-| Gene Ontology (GO) | Background semantic-web example. | [GO concerns molecular functions, biological processes and cellular components](https://geneontology.org/docs/ontology-documentation/). It is not a priority for the current history/medication-safety tasks. |
-| OntoDrug | Example of a medication ontology combined with extraction and regulatory data. | The [USP thesis](https://teses.usp.br/teses/disponiveis/55/55134/tde-25042025-085137/pt-br.html) concerns the Brazilian regulatory setting. Inspect the underlying publications and artefact access; do not assume Brazilian lists map to Portuguese medicines or that OntoDrug is a general interaction database. |
-| RxNorm | Medication names, ingredients and identifiers; mapping candidate. | [NLM](https://www.nlm.nih.gov/research/umls/rxnorm/index.html) describes a US-oriented naming/interoperability terminology. [RxNav discontinued drug–drug interaction functionality in 2024](https://lhncbc-portal.lhcaws-prod-pub.nlm.nih.gov/RxNav/information/FAQs.html). Check coverage and [release terms](https://www.nlm.nih.gov/research/umls/rxnorm/docs/rxnormfiles.html). |
-| Portuguese/European synthetic data; “SNS Guião” | Candidate for patient trajectories and Portuguese workflow context. | “SNS Guião” remains an **unverified title**; request the exact link or name. The [French SNDS synthetic-data catalogue](https://documentation-snds.health-data-hub.fr/snds/aller_plus_loin/donnees_synthetiques/) is one European lead, but does not establish suitability for Portuguese notes, longitudinal questions or medication-safety labels. Compare the existing [dataset inventory](../datasets.md). |
+| [RDF](https://www.w3.org/TR/rdf11-concepts/), [OWL](https://www.w3.org/TR/owl2-overview/), [SPARQL](https://www.w3.org/TR/sparql11-query/) | Represent/query typed facts, evidence links and clinical/product concepts | These supply representation/query semantics, not pharmacological facts or an automatic temporal medication state. Compare equivalent facts/rules in a simpler representation |
+| SNOMED CT / CPARA | Clinical/allergy concept normalisation compatible with Portuguese reference material | Check the exact national/affiliate edition, descriptions and terms before redistribution; do not invent code mappings |
+| RxNorm | Additional ingredient/code mapping for Synthea-origin records | US-oriented mapping needs local verification. DDI functionality is not supplied by RxNav; do not plan it as the rule source |
+| Disease Ontology / OntoDrug | Optional disease mapping and a medication-ontology research example | OntoDrug is a Brazilian lead, not verified Portuguese prescribing knowledge. Inspect artefacts only if needed for the selected tasks |
+| Gene Ontology | General semantic-web background | Not a current priority for medication/allergy histories |
+| “SNS Guião” | Supervisor dataset/workflow lead | Exact resource title/link remains unidentified; do not relabel a DGS norm or CPARA as that resource |
 
-## Official Portuguese medication-rule sources found
+The [information-model comparison](../design-considerations.md) specifies assertion type, time, uncertainty and provenance. A six-query pilot returned equivalent facts/provenance through plain lookup and RDF/SPARQL; it tests technical feasibility, not OWL reasoning or clinical superiority. Clinical rule execution should be explicit and inspectable even if facts are represented in OWL/RDF. Open-world reasoning cannot make an absent allergy or interaction become a negative clinical label.
 
-“SNS medication rules” refers to different source types, not a single public machine-readable interaction-rule catalogue.
+## Feasibility conclusion and remaining work
 
-| Source | Verified content | Relevance and boundary |
-| --- | --- | --- |
-| [Infarmed: National Medicines Formulary (FNM) and CNFT protocols](https://www.infarmed.pt/web/infarmed/institucional/documentacao_e_informacao/publicacoes/tematicos/formulario-hospitalar-nacional-de-medicamentos) | Infarmed states that prescribers in SNS services must use the FNM and observe medication-use protocols from the National Pharmacy and Therapeutics Commission (CNFT). | Strong lead for **SNS-specific medicine-use criteria**. Select a narrow therapeutic area and inspect current entries and protocols. FNM criteria are not automatically patient-specific interaction alerts. Structured exports and reuse terms have not been verified. |
-| [Infarmed: prescribing standards](https://www.infarmed.pt/documents/15786/17838/Normas_Prescri%C3%A7%C3%A3o) | Standards specify active-ingredient name (DCI), pharmaceutical form, strength, presentation, posology, technical exceptions and prescription validity; the document describes validation of inconsistent prescription records. | Useful for modelling **prescription fields and workflow**. It is not a comprehensive drug–drug interaction or allergy rule set. Record the exact version/current status before applying a provision. |
-| [Infarmed: Infomed and approved Summary of Product Characteristics (RCM)](https://www.infarmed.pt/web/infarmed/profissionais-de-saude/prescricao-e-dispensa/medicamentos_com_aim) | The RCM is approved professional product information; sections 4.3, 4.4 and 4.5 cover contraindications, warnings and interactions. Infomed links individual RCMs. | Strong candidate for **product-specific evidence** behind a small, clinically reviewed set of alerts. Record product/ingredient, section, version/date, applicable conditions and evidence wording. An RCM is a document, not an executable rule set. |
-| [SPMS: Shared Health Record user manual](https://spms.min-saude.pt/wp-content/uploads/2024/08/SPMS_RSE_AP_MANUAL_UTILIZADOR_v3-6.pdf) | The *Resumo de Saúde* includes allergies, diagnoses and chronic medication. The manual names SClínico as the allergy source and PEM as the chronic-medication source, with dates, state and source metadata. | Useful as a **Portuguese workflow/data-model reference** for synthetic scenarios. It does not provide SNS patient data or prove that records are complete or reconciled. |
+**Yes: concrete Portuguese/SNS workflow rules, allergy-recording references and approved Portuguese-language product evidence were found.** This pass did not establish a comprehensive openly exportable, executable SNS interaction/allergy database. A small curated, versioned rule set is feasible for the accepted research; coverage is bounded by its documented sources.
 
-**Initial finding:** FNM/CNFT criteria, prescribing standards and RCMs are real official sources, but the current search has **not established** a single openly downloadable, SNS-wide, machine-readable interaction/allergy rule dataset. An absent rule or pair must not be interpreted as proof of safety.
-
-## Next investigation, before committing to a graph
-
-1. Confirm whether the primary thesis question is longitudinal history QA, medication safety, or a bounded combination. Choose a few synthetic, dated scenarios.
-2. Inspect current Infomed RCMs and matching FNM/CNFT material for a small number of Portuguese-authorised medicines. Preserve version, source passage and conditional wording. Seek qualified review of rule interpretation and reference answers.
-3. Check identifier coverage and mappings for the selected medicines/concepts. Record unresolved terms explicitly.
-4. Compare structured/rule lookup with a small RDF/OWL/SPARQL representation on the same cases. Evaluate correctness, traceability, time handling, uncertainty and maintenance effort. Use a graph only if it demonstrably helps.
-5. In Elicit Systematic Review, document a **supplementary** semantic-web/ontology/knowledge-graph search family. Preserve the existing PRISMA pilot and counts; do not claim that the earlier exploratory paper notes came from a new formal search. Log actual exports and screening decisions in [PRISMA](../prisma/README.md).
-
-## Questions for the supervisors
-
-- What exact resource was meant by “SNS Guião”: a dataset, workflow guide or treatment guide?
-- Is RDF/OWL/SPARQL a required deliverable, or an approach to evaluate against simpler alternatives?
-- Which FNM/CNFT therapeutic area and RCM-backed safety questions matter most?
-- Who can review the proposed clinical rules and synthetic reference answers?
+Remaining work is now specific: obtain the current CPARA distribution/terms; verify selected national product identifiers and commercialisation; obtain independent checking of R01–R03 and reference cases; choose any relevant FNM therapeutic module; and clarify the exact “SNS Guião” lead. Broader foreign resources remain optional supplementary coverage, subject to mapping and applicability checks. No paid Elicit service, SNS patient access or clinical integration is required for the completed source investigation.

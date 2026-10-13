@@ -1,6 +1,6 @@
 # PRISMA review
 
-Updated 10 October 2026. This is the **single Markdown document in `research/prisma/`** for the thesis literature search, paper rationale and selection workflow. The protocol is a draft. Four corrected Q1 Elicit/PubMed-only search windows have been exported and AI-assisted abstract screening has been completed; manual validation, source-coverage verification, full-text eligibility and final PRISMA counts remain pending. The prototype uses fully synthetic patient histories, but that restriction does **not** exclude studies using real patient data from the literature review.
+Updated 13 October 2026. This is the **single Markdown document in `research/prisma/`** for the thesis literature search, paper rationale and selection workflow. The protocol remains a draft. Four corrected Q1 Elicit/PubMed-only windows, automated abstract/full-text screening, 655 extraction rows and an 80-source report have been preserved and audited. Current work uses those committed artefacts offline because the student no longer has an Elicit subscription. Student validation, source-coverage verification, full-text eligibility and final PRISMA counts remain pending. The prototype uses fully synthetic patient histories, but that restriction does **not** exclude studies using real patient data from the literature review.
 
 ## How the queries relate to the 66 reading notes
 
@@ -37,7 +37,7 @@ The [bibliography](../literature.md) and [individual reading notes](../papers/TE
 
 ## Search strategy
 
-Version 0.2-draft, amended 10 October 2026 to remove a duplicated broad term from the patient-record block. First drafted 28 September 2026; explanation and platform pairs expanded 30 September 2026. The eligibility scope is unchanged. **The PubMed Q0/Q1 pilot was executed on 6 October 2026 with the superseded 0.1 query; a limited-window 0.2 Elicit spot-check followed on 10 October. A full-range revised PubMed comparison, Scopus translations and formal review searches remain unexecuted.** This replaces article-by-article keyword suggestions as the review's canonical search design. Exact executed syntax and counts are in the [PubMed pilot record](#pubmed-pilot) and [search log](#search-execution-log).
+Version 0.2-draft, amended 10 October 2026 to remove a duplicated broad term from the patient-record block. First drafted 28 September 2026; explanation and platform pairs expanded 30 September 2026. The eligibility scope is unchanged. **The PubMed Q0/Q1 pilot was executed on 6 October 2026 with the superseded 0.1 query; a limited-window 0.2 Elicit spot-check followed on 10 October. A direct revised PubMed Q0/Q1 pilot with a 10 October cutoff was executed on 13 October; Scopus/other formal-source completion and confirmed eligibility remain pending.** This replaces article-by-article keyword suggestions as the review's canonical search design. Exact executed syntax and counts are in the [PubMed pilot record](#pubmed-pilot) and [search log](#search-execution-log).
 
 ### Reading the funnel
 
@@ -179,7 +179,7 @@ The upper year is drafted for a 2026 run; update it when running later. Record t
 
 #### 3.2 PubMed
 
-Use title/abstract plus the EHR subject heading. The full P block, including the MeSH alternative, is identical in Q0 and Q1; otherwise the intended nesting would not be preserved. The following strings are revised, unexecuted 0.2 drafts; the [6 October pilot](#pubmed-pilot) used 0.1 with an updated end date.
+Use title/abstract plus the EHR subject heading. The full P block, including the MeSH alternative, is identical in Q0 and Q1; otherwise the intended nesting would not be preserved. The following strings retain the v0.2 drafting example. A normalised version with end date 10 October was executed in the [13 October direct-source pilot](#direct-pubmed-v02-pilot-13-october-2026). The [6 October pilot](#pubmed-pilot) used v0.1 with a different end date.
 
 **Q0 - generic healthcare-information pilot:**
 
@@ -280,7 +280,7 @@ After removing that term from P and rerunning the same PubMed-only Elicit window
 
 Version **0.2 draft** removes `"clinical summar*"` from P in the database-neutral, Scopus and PubMed draft queries above. It remains in M as a summarisation-method candidate, but P now requires an actual EHR/clinical-note/patient-record term (or PubMed's EHR MeSH heading). The 6 October submitted strings and counts below are preserved exactly as historical 0.1 evidence; they are **superseded for the proposed formal core search**. The Elicit 363 is an exploratory retrieved count, not a PRISMA screened or included count. Do not add the old Elicit result tabs to a formal set merely to preserve their totals.
 
-Next, rerun the corrected Q0 and Q1 with the same source and date bounds, inspect Search Details and a sample of both relevant and irrelevant hits, test known seed-paper retrieval, and then decide whether additional amendments are needed. Record the actual query, execution date, platform, complete retrieved/exported totals and duplicates before any PRISMA flow is populated. If Elicit caps a result list at 1,000, partition the *corrected* search into non-overlapping publication-date windows and reconcile duplicates; the displayed 363-window count needs no further split.
+The corrected direct Q0/Q1 count and four-seed sensitivity pilot were subsequently executed on 13 October, with query translations archived below. Further relevance/coverage validation and formal-source completion remain needed; the corrected pilot does not retrospectively validate all Elicit source memberships. Record the actual query, execution date, platform, complete retrieved/exported totals and duplicates before any PRISMA flow is populated. If Elicit caps a result list at 1,000, partition the *corrected* search into non-overlapping publication-date windows and reconcile duplicates; the displayed 363-window count needs no further split.
 
 ### Elicit CSV export audit, 10 October 2026
 
@@ -379,6 +379,87 @@ Preserve the full extraction export before report generation. The Elicit UI prev
 The committed raw inputs are in [`elicit_files/`](../../elicit_files/). They are consultation evidence and were not modified. The [separate critical report assessment](../investigations/003-elicit-report-assessment.md) matches the PDF's 80 distinct DOI links to 80 extraction rows and records the exact source register, original-source checks, limitations and reading priorities. The report subset contains 69 records labelled 2026, whereas the extraction contains 154/655 labelled 2026. Its selection mechanism is not recorded; report membership must not be treated as final eligibility or an exhaustive state of the art.
 
 P02, TIMER, EHRAgent and LongHealth are retained and extracted but absent from those 80 report DOIs. Restore their task-specific evidence in the derived synthesis. Related preprint/journal reports, opaque Markdown citations, broad architectural claims and differing evaluation denominators require reconciliation before thesis use. The 655 automated retentions, the 80 report sources and the final manually confirmed study set are separate quantities. No source-selection or manual-reading provenance was rewritten to fit the report.
+
+### Offline continuation and current investigation status, 13 October 2026
+
+The [offline audit](../investigations/003-elicit-report-assessment.md#offline-follow-up-on-13-october-2026) reproduces export counts/hashes, records a 13-record diagnostic calibration, distinguishes automated from confirmed decisions, and recovers an existing access-limited longitudinal report. No Elicit rerun or subscription is required. Earlier wording recommending interface reruns is historical; clarified criteria can now be assessed offline without rewriting the raw exports.
+
+The [accepted scope synthesis](../investigations/004-approved-scope-and-comparative-synthesis.md), [sample-based data assessment](../investigations/001-longitudinal-data.md), [Portuguese sources](../investigations/002-semantic-medication-sources.md) and [14-case evaluation specification](../evaluation.md) complete the current bounded resource/design investigations. They do not complete eligibility/appraisal of every search result or a model experiment.
+
+### Direct PubMed v0.2 pilot, 13 October 2026
+
+Executed directly through NCBI E-utilities, without Elicit. Publication bounds were 1 January 2018 through **10 October 2026**, chosen to match the endpoint of the supplied Elicit windows. Execution occurred on 13 October, Europe/Lisbon; clock time was not captured. These are exploratory source/query checks, not frozen formal identification or final screening results.
+
+Endpoint: `https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esearch.fcgi`, `db=pubmed`, `retmode=json`, `retstart=0`, `retmax=20` for Q0/Q1; PubMed default ordering, no additional language/type filters. The seed checks requested `retmax=50` and returned four IDs. The executed queries below were whitespace-normalised from the v0.2 draft, with only the end date changed. Inspectable `querytranslation` fields and returned sample IDs are recorded below.
+
+| Run ID | Total matches | IDs returned | Meaning |
+| --- | ---: | ---: | --- |
+| PUBMED-PILOT-20261013-Q0-V02 | 14,821 | 20 | Broad corrected count/sample pilot |
+| PUBMED-PILOT-20261013-Q1-V02 | 2,493 | 20 | Corrected patient-record count/sample pilot |
+| PUBMED-PILOT-20261013-SEED-INDEX | 4 | 4 | Exact DOI lookup of P02/P03/P04/P17 |
+| PUBMED-PILOT-20261013-Q1-SEEDS | 4 | 4 | Intersection of the same DOI set with corrected Q1/date bounds |
+
+#### Exact executed Q0
+
+```text
+("large language model*"[tiab] OR "language model*"[tiab] OR LLM[tiab] OR LLMs[tiab] OR "retrieval augmented generation"[tiab] OR "retrieval-augmented generation"[tiab] OR "question answering"[tiab] OR "text-to-SQL"[tiab] OR "text to SQL"[tiab] OR "information retrieval"[tiab] OR "text summar*"[tiab] OR "clinical summar*"[tiab] OR "tool use"[tiab] OR "tool-use"[tiab] OR "code generation"[tiab]) AND (clinical[tiab] OR medical[tiab] OR biomedical[tiab] OR healthcare[tiab] OR pharmacology[tiab] OR "Electronic Health Records"[Mesh] OR "electronic health record*"[tiab] OR "electronic medical record*"[tiab] OR EHR[tiab] OR EHRs[tiab] OR EMR[tiab] OR EMRs[tiab] OR "clinical record*"[tiab] OR "clinical note*"[tiab] OR "patient record*"[tiab] OR "patient histor*"[tiab] OR "clinical document*"[tiab] OR "discharge summar*"[tiab]) AND ("2018/01/01"[Date - Publication] : "2026/10/10"[Date - Publication])
+```
+
+#### Exact executed Q1
+
+```text
+("large language model*"[tiab] OR "language model*"[tiab] OR LLM[tiab] OR LLMs[tiab] OR "retrieval augmented generation"[tiab] OR "retrieval-augmented generation"[tiab] OR "question answering"[tiab] OR "text-to-SQL"[tiab] OR "text to SQL"[tiab] OR "information retrieval"[tiab] OR "text summar*"[tiab] OR "clinical summar*"[tiab] OR "tool use"[tiab] OR "tool-use"[tiab] OR "code generation"[tiab]) AND ("Electronic Health Records"[Mesh] OR "electronic health record*"[tiab] OR "electronic medical record*"[tiab] OR EHR[tiab] OR EHRs[tiab] OR EMR[tiab] OR EMRs[tiab] OR "clinical record*"[tiab] OR "clinical note*"[tiab] OR "patient record*"[tiab] OR "patient histor*"[tiab] OR "clinical document*"[tiab] OR "discharge summar*"[tiab]) AND ("2018/01/01"[Date - Publication] : "2026/10/10"[Date - Publication])
+```
+
+#### Seed query and verified membership
+
+```text
+(10.18653/v1/2025.findings-emnlp.1128[AID] OR 10.1038/s41746-025-01965-9[AID] OR 10.18653/v1/2024.emnlp-main.1245[AID] OR 10.1007/s41666-025-00204-w[AID])
+```
+
+The intersection query was `(<exact Q1 above>) AND (<seed query above>)`. ESearch returned the same four IDs in both seed runs. ESummary was queried with `db=pubmed`, the union of the 20 Q1 sample IDs and these seed IDs, and `retmode=json`; it confirmed the exact title/DOI identities:
+
+| Note | PMID | Verified DOI | In corrected Q1 |
+| --- | --- | --- | --- |
+| P02 | [41399802](https://pubmed.ncbi.nlm.nih.gov/41399802/) | `10.18653/v1/2025.findings-emnlp.1128` | Yes |
+| P03 TIMER | [41006898](https://pubmed.ncbi.nlm.nih.gov/41006898/) | `10.1038/s41746-025-01965-9` | Yes |
+| P04 EHRAgent | [40018366](https://pubmed.ncbi.nlm.nih.gov/40018366/) | `10.18653/v1/2024.emnlp-main.1245` | Yes |
+| P17 LongHealth | [40726742](https://pubmed.ncbi.nlm.nih.gov/40726742/) | `10.1007/s41666-025-00204-w` | Yes |
+
+This is four-seed sensitivity, not comprehensive search sensitivity or inclusion confirmation. No phrase/error-warning list was returned. PubMed normalises some spelling/hyphen alternatives into repeated equivalent branches; this is query translation, not a record exclusion.
+
+#### Query translations and sampled IDs
+
+**Q0 actual query translation:**
+
+```text
+("large language model*"[Title/Abstract] OR "language model*"[Title/Abstract] OR "LLM"[Title/Abstract] OR "LLMs"[Title/Abstract] OR "retrieval-augmented generation"[Title/Abstract] OR "retrieval-augmented generation"[Title/Abstract] OR "question answering"[Title/Abstract] OR "text to sql"[Title/Abstract] OR "text to sql"[Title/Abstract] OR "information retrieval"[Title/Abstract] OR "text summar*"[Title/Abstract] OR "clinical summar*"[Title/Abstract] OR "tool-use"[Title/Abstract] OR "tool-use"[Title/Abstract] OR "code generation"[Title/Abstract]) AND ("clinical"[Title/Abstract] OR "medical"[Title/Abstract] OR "biomedical"[Title/Abstract] OR "healthcare"[Title/Abstract] OR "pharmacology"[Title/Abstract] OR "Electronic Health Records"[MeSH Terms] OR "electronic health record*"[Title/Abstract] OR "electronic medical record*"[Title/Abstract] OR "EHR"[Title/Abstract] OR "EHRs"[Title/Abstract] OR "EMR"[Title/Abstract] OR "EMRs"[Title/Abstract] OR "clinical record*"[Title/Abstract] OR "clinical note*"[Title/Abstract] OR "patient record*"[Title/Abstract] OR "patient histor*"[Title/Abstract] OR "clinical document*"[Title/Abstract] OR "discharge summar*"[Title/Abstract]) AND 2018/01/01:2026/10/10[Date - Publication]
+```
+
+**Q0 returned sample PMIDs:** 42865521, 42864330, 42863903, 42863433, 42863432, 42862883, 42861246, 42861239, 42861221, 42860351, 42860282, 42859883, 42859563, 42859550, 42859266, 42859098, 42857748, 42857695, 42857616, 42857471.
+
+**Q1 actual query translation:**
+
+```text
+("large language model*"[Title/Abstract] OR "language model*"[Title/Abstract] OR "LLM"[Title/Abstract] OR "LLMs"[Title/Abstract] OR "retrieval-augmented generation"[Title/Abstract] OR "retrieval-augmented generation"[Title/Abstract] OR "question answering"[Title/Abstract] OR "text to sql"[Title/Abstract] OR "text to sql"[Title/Abstract] OR "information retrieval"[Title/Abstract] OR "text summar*"[Title/Abstract] OR "clinical summar*"[Title/Abstract] OR "tool-use"[Title/Abstract] OR "tool-use"[Title/Abstract] OR "code generation"[Title/Abstract]) AND ("Electronic Health Records"[MeSH Terms] OR "electronic health record*"[Title/Abstract] OR "electronic medical record*"[Title/Abstract] OR "EHR"[Title/Abstract] OR "EHRs"[Title/Abstract] OR "EMR"[Title/Abstract] OR "EMRs"[Title/Abstract] OR "clinical record*"[Title/Abstract] OR "clinical note*"[Title/Abstract] OR "patient record*"[Title/Abstract] OR "patient histor*"[Title/Abstract] OR "clinical document*"[Title/Abstract] OR "discharge summar*"[Title/Abstract]) AND 2018/01/01:2026/10/10[Date - Publication]
+```
+
+**Q1 returned sample PMIDs:** 42863433, 42857748, 42856947, 42856654, 42855592, 42853293, 42852445, 42850622, 42849028, 42846468, 42845517, 42842937, 42842900, 42837528, 42835900, 42835277, 42832766, 42832687, 42828363, 42828300.
+
+Inspected the first five Q1 titles via ESummary: a diagnostic-model review (42863433), RxReduce deprescribing (42857748), a hepatocellular-carcinoma review (42856947), immunodeficiency diagnosis from patient-described symptoms (42856654), and pneumatic-retinopexy identification (42855592). These titles illustrate that a record/method query still retrieves reviews and potentially non-eligible tasks. No title-only eligibility decisions were assigned.
+
+The Q1 count of 2,493 is numerically close to the 2,489 Elicit Paper IDs but does not establish identical sets. Query translation, platform behaviour, execution/index date, identifiers and report versions still require record-level matching. The old v0.1 Q1 count of 2,871 and these v0.2 counts cannot be subtracted into a screening exclusion count. Only sample IDs/metadata were retrieved: no complete bibliographic export or final PRISMA count is claimed.
+
+#### Response checksums
+
+| Response | SHA-256 |
+| --- | --- |
+| `q0-v02` ESearch JSON | `d3e110a22f5a5248bc5c50696398155c6bc8a728ceef2865e7f5f0fd559487a4` |
+| `q1-v02` ESearch JSON | `0b873894109ddb8c1177a29f9ea23939ae4d8bc2ced20ba34e3a1d08536fd89b` |
+| `seeds` ESearch JSON | `029b5f7c8a11bbcf7693d25ee9fe5cdd7c52e4df661b8954c26b0a4198e1219d` |
+| `q1-seeds` ESearch JSON | `9d469a987975b564593cd24fb218b160d09f488843270dfce5d0b1876ebe3503` |
+
+Raw pilot responses are in temporary research storage; exact executed and translated queries, sample IDs and hashes are preserved here. Formal execution requires a frozen source/query roster, complete source exports, deduplication and student-confirmed selection.
 
 ## PubMed pilot
 
@@ -635,7 +716,7 @@ For each future change, specify whether searches must be rerun or earlier screen
 
 ## PRISMA selection flow
 
-Status updated 6 October 2026: **template, not review results**. `Pending` means not established, not zero. A [PubMed Q0-to-Q1 pilot](#pubmed-pilot) produced displayed query totals, but no formal exports or screening decisions; therefore none of its numbers populate this flow. Counts will be populated only from documented formal searches and screening decisions.
+Status updated 13 October 2026: **final-review flow template, not confirmed review results**. `Pending` means not established, not zero. The 6 October count-only pilot and the later Elicit exports are different records. Automated Elicit stage counts are established in the audits above; their admission to a validated formal identification ledger and student-confirmed decisions remain pending. Do not fill the final included-study boxes from the 655 retentions or 80-source report. Preserve interim automated/retrieval outcomes separately.
 
 The supplied image is the PRISMA 2020 databases/registers-only layout. Because the proposed workflow also allows citation searching and identification from prior references, the final report should use the [official template including other methods](https://www.prisma-statement.org/prisma-2020-flow-diagram), or clearly report those supplementary routes separately. The diagram below is a simplified repository working adaptation, not the unmodified official figure. It follows PRISMA 2020 stage concepts; official templates are CC BY 4.0.
 
@@ -665,8 +746,8 @@ The attached image is the **database/register route** of the PRISMA 2020 flow. T
 
 | Box or stage in the image | How this repository will produce it | Current status |
 | --- | --- | --- |
-| Records identified from databases/registers | Actual formal search exports and run IDs in [search-log.md](#search-execution-log); planned core query is frozen Q1 | Pending; registers are not planned |
-| Records removed before screening | Duplicate mappings and any explicit automation/other removal decisions in [screening-log.md](#screening-log) | Pending; no automated removal performed |
+| Records identified from databases/registers | Actual formal search exports and run IDs in [search-log.md](#search-execution-log); corrected Q1 source coverage/freeze remains to be finalised | Pending; registers are not planned |
+| Records removed before screening | Duplicate mappings and any explicit automation/other removal decisions in [screening-log.md](#screening-log) | Elicit access flags/removals audited; final categories and source record mapping pending |
 | Records screened / records excluded | Recorded title/abstract decisions | Pending |
 | Reports sought for retrieval / not retrieved | Full-text retrieval attempts and outcomes | Pending |
 | Reports assessed for eligibility | Full texts assessed against protocol C1-C6 | Pending |
@@ -684,7 +765,7 @@ The screenshot alone has no branch for citation searching or previously identifi
 | Source records actually identified | Pending, itemized per source/run | Pending, itemized per method | Search exports and identification log |
 | Duplicate source entries removed | Pending | Pending, including cross-route matches assigned here | Survivor/duplicate mappings |
 | Removed for another reason before screening | Pending, each reason explicit | Pending, each reason explicit | Individual recorded decisions |
-| Marked ineligible by automation before screening | Pending; none performed in this task | Pending; none performed in this task | Actual tool rules and decisions, if used |
+| Marked ineligible by automation before screening | Automated outcomes preserved separately; confirmed pre-screen category pending | Pending | Actual tool rules and decisions, if used |
 | Unique records screened / screened out | Pending / pending | Pending / pending if this step is used | Title/abstract decisions |
 | Distinct reports sought / not retrieved | Pending / pending | Pending / pending | Retrieval log |
 | Reports assessed / excluded on full text | Pending / pending | Pending / pending | Eligibility decisions |
@@ -720,7 +801,7 @@ Before publication, replace pending values from the reconciled logs, report inco
 
 ## Search execution log
 
-Updated 6 October 2026: **five exploratory PubMed pilot queries were executed**, with displayed totals and exact submitted strings recorded in the [pilot record](#pubmed-pilot). **No formal database searches, complete bibliographic exports or screening have been performed under protocol 0.1.** Pilot counts are not PRISMA identification or exclusion counts. Empty formal logs and `pending` counts do not mean a search returned zero records.
+Updated 13 October 2026: five exploratory PubMed pilot queries are preserved below. Corrected four-window Elicit keyword exports and automated screening/extraction were subsequently supplied and audited. These are actual artefacts, while complete source-wide coverage, frozen formal-source identification and confirmed eligibility remain unestablished. Keep the 6 October pilot counts distinct from the later exports and final PRISMA counts. `Pending` does not mean a search returned zero records.
 
 ### Planned runs
 
@@ -728,9 +809,9 @@ Updated 6 October 2026: **five exploratory PubMed pilot queries were executed**,
 | --- | --- | --- | --- |
 | Broad pilot in PubMed | Q0 | Inspect terminology and noise | Count-only run 6 October 2026; sample and vocabulary checks pending |
 | Focused pilot in PubMed | Q1 | Check patient-record coverage and P02-P04 conceptual sensitivity | Count-only run 6 October 2026; seed checks pending |
-| Core searches in confirmed sources | Frozen Q1, translated per platform | Identify records for the core review | Not run |
+| Core searches in confirmed sources | Q1 v0.2 draft, translated per platform | Identify records for the core review | Four Elicit/PubMed-only windows exported; direct-source coverage/freeze and additional databases pending |
 | Thematic refinement in PubMed | Q2-T / Q2-M, plus Q3 intersection spot-check | Prioritize temporal/medication reading; not an automatic exclusion step | Counts obtained 6 October 2026; 29 Q3 titles inspected |
-| Supplementary identification | Citation/website/prior-reference routes; BG queries | Find missed core candidates and background material | Not run |
+| Supplementary identification | Citation/website/prior-reference routes; BG queries | Find missed core candidates and background material | Targeted primary-source/resource checks documented on 10/13 October; systematic citation chasing pending |
 
 Pilot query revisions are not PRISMA screening exclusions. Do not sum Q0, Q1 and nested Q2 totals into the identified count. Select the formal version and preserve/export its results; if multiple formal runs contribute records, merge their exports and explicitly deduplicate them.
 
@@ -748,10 +829,10 @@ The [pilot record](#exact-pubmed-queries) preserves the exact paired PubMed stri
 | Complete exports, or sampled/truncated records? | Neither Q0 nor Q1 was exported. Q3's 29 PubMed IDs/titles were inspected separately. |
 | Verified Q1 records also in Q0 | Not verified at the record-ID level; requires complete comparable ID sets |
 | Records found in Q0 but not Q1 | Not enumerated; the 11,830-hit difference is only arithmetic on displayed totals |
-| P01-P04 indexing and exact-run matches | Not checked; existing notes remain exploratory |
-| Useful/missing terminology and irrelevant-match examples | Q3 title spot-check in [pilot record](#what-the-29-title-spot-check-showed); Q0/Q1 samples pending |
-| Change proposed and concept-based reason | No query amendment yet; inspect noise, missed vocabulary and seed coverage first |
-| Rerun IDs after any correction | Pending |
+| P01-P04 indexing and exact-run matches | Not checked in the historical 6 October run. The separate 13 October v0.2 pilot confirms P02/P03/P04 and P17 by exact DOI and PMID |
+| Useful/missing terminology and irrelevant-match examples | Historical Q3 spot-check preserved; first five v0.2 Q1 sample titles inspected on 13 October, with reviews/classification candidates still requiring eligibility checks |
+| Change proposed and concept-based reason | v0.2 amendment on 10 October removes duplicated patient-record block term; preserve the historical v0.1 pilot and verify corrected source behaviour |
+| Rerun IDs after any correction | PUBMED-PILOT-20261013-Q0-V02 / PUBMED-PILOT-20261013-Q1-V02; exact runs below |
 | Final source roster, query version and reviewer decision | Pending; do not label the draft frozen yet |
 
 Do not infer record-set differences from a subtraction of displayed totals alone. If Q1 returns records not present in Q0, check translations (including the PubMed MeSH term), filters, query warnings, retrieval completeness and changes to the index. A sample can reveal problems but cannot establish complete coverage.
@@ -767,6 +848,18 @@ The Q0-to-Q1 comparison documents **search development**. It does not populate t
 | PUBMED-PILOT-20261006-Q2T | 2026-10-06, Europe/Lisbon; time not captured | PubMed E-utilities | Q2-T, exploratory | Pilot | Count obtained; no export | 222 | 0 | None |
 | PUBMED-PILOT-20261006-Q2M | 2026-10-06, Europe/Lisbon; time not captured | PubMed E-utilities | Q2-M, exploratory | Pilot | Count obtained; no export | 385 | 0 | None |
 | PUBMED-PILOT-20261006-Q3 | 2026-10-06, Europe/Lisbon; time not captured | PubMed E-utilities | Q1 + T + S, exploratory | Pilot | Count obtained; 29 IDs/titles spot-checked, no export | 29 | 0 | None |
+
+Later artefacts/checks are registered separately from the five historical pilot rows:
+
+| Record ID | Date | Source/input | Action and status | Count interpretation |
+| --- | --- | --- | --- | --- |
+| ELICIT-Q1-20261010-WINDOWS | 10 October | Corrected Q1 Elicit/PubMed-only exports | Four windows and membership audited above; direct-source coverage/freeze pending | 2,646 occurrences / 2,489 Paper IDs from the earlier export audit; not a final report/study count |
+| ELICIT-Q1-20261010-SCREEN-EXTRACT | 10 October | Committed abstract/full-text/extraction CSVs | Automated workflow preserved; not student-confirmed decisions | 2,472 abstracts / 1,399 full-text-stage candidates / 655 extraction rows |
+| OFFLINE-AUDIT-20261013 | 13 October | The three committed CSVs | Recomputed counts/hashes and targeted calibration; no Elicit call | 13 diagnostic records; not a final inclusion set or estimated error rate |
+| RETRIEVAL-20261013-JOURNEYS | 13 October | Existing Elicit record `ss-291996762`; DOI `10.1038/s41591-026-04695-x` | Original publisher text successfully retrieved after Elicit access flag | Same record/report; no new identification counted |
+| RESOURCES-20261013-PT-DATA | 13 October | Official Portuguese/regulatory sources and public synthetic files | Targeted resource checks and three patient samples per candidate | Resource investigation, not a formal database export |
+
+Targeted web query examples and exact source URLs/access dates appear in Investigations 001–004. No exhaustive source total or unrecorded Scopus/IEEE search is inferred. Core-source completion or a justified protocol amendment remains outstanding.
 
 Exact strings, run parameters, limitations and the 29 inspected IDs are in the [pilot record](#pubmed-pilot). Here, `0` exported means no bibliographic export was made; it is **not** a zero-hit search or zero formal records after screening.
 
@@ -806,7 +899,7 @@ Keep background-only searches in this log with their purpose, but outside the co
 
 ## Screening log
 
-Status: no formal records entered or decisions completed under protocol 0.1. The [seed register](#paper-route-register) is a migration inventory, not a completed screening log. Templates below are intentionally empty; add rows from actual exports or documented supplementary identification.
+Status updated 13 October 2026: automated Elicit decisions and a targeted offline calibration exist; final student-confirmed eligibility is not recorded. The [seed register](#paper-route-register) preserves exploratory provenance. The decision templates below remain for confirmed review records; they do not erase the actual automated workflow or replace the [offline register](../investigations/003-elicit-report-assessment.md#targeted-calibration-register). Templates below are intentionally empty; add rows from actual exports or documented supplementary identification.
 
 ### Identifiers and counting units
 
@@ -856,7 +949,7 @@ Only confirmed inclusions enter this register. Generate PRISMA totals from secti
 
 ## Evidence synthesis
 
-Status: structure and preliminary synthesis from 66 AI-assisted notes (P01–P64, S01–S02), last updated 1 October 2026. This is not the final synthesis of a PRISMA-selected evidence set. Selection, source verification where needed, critical appraisal and student review remain pending.
+Status updated 13 October 2026: the preserved preliminary synthesis from 66 AI-assisted notes is supplemented by the [accepted-scope comparative investigation](../investigations/004-approved-scope-and-comparative-synthesis.md), primary-source checks and resource findings. This is not the final synthesis of a PRISMA-selected evidence set. Selection, source verification where needed, critical appraisal and student review remain pending.
 
 The next four comparators sharpen the test design. [P56 clinical RAG versus long context](../papers/P56-clinical-rag-versus-long-context.md) finds that retrieval's value differs across imaging, antibiotic timelines and diagnosis and documents missing gold medication mentions; compare architecture conditions per task, including an evidence-oracle diagnostic. [P57 hindsight bias](../papers/P57-clinical-hindsight-bias.md) supports a strict consultation-time cutoff, while [P58 ChemoTimelines](../papers/P58-chemotimelines.md) separates note-level medication/time extraction from patient-level aggregation. [P59 ExpRAG](../papers/P59-exprag-discharge-qa.md) retrieves *other patients* for discharge decisions, a distinct condition that should never be conflated with evidence from the target patient's chart. Together they motivate synthetic cases with dated contradictions, stopped/restarted drugs, held-out future events and clinically similar but treatment-incompatible patients; these hypotheses need formal screening and empirical testing.
 
@@ -938,11 +1031,11 @@ The final included set and completed appraisal are still pending. The existing a
 
 ## Work plan
 
-Goal: arrive at the meeting with an evidence-based synthesis, two scope options, and questions the supervisors can resolve. This plan uses working days and should be adjusted to availability and the actual meeting date.
+Goal: complete the evidence and feasibility decisions within the accepted thesis scope, then freeze independently checked cases and experimental comparisons. The accepted title/topic is preserved; alternative implementation/comparison choices do not reopen it. This plan uses working days and should be adjusted to availability and the actual meeting date.
 
-Current priority: establish a reproducible search and selection record, then synthesize the eligible evidence. There is no target number of included papers. The working-session schedule is a planning aid; if screening is incomplete by the meeting, report progress and pending work explicitly instead of selecting only enough papers to meet a quota.
+Current priority: consolidate the existing search/selection artefacts offline, confirm eligibility/source coverage and refine the source-supported synthesis. Resource investigations and an initial case protocol have now been completed. There is no target number of included papers. The working-session schedule is a planning aid; if screening is incomplete by the meeting, report progress and pending work explicitly instead of selecting only enough papers to meet a quota.
 
-### Progress as of 6 October 2026
+### Historical progress as of 6 October 2026
 
 - Completed: reviewed the repository's README and exploration plan against the supplied proposal and the student's clarification.
 - Completed: drafted the [six-sentence problem statement and three clinical questions](../problem-statement.md) for an agent assisting physicians using synthetic patient records.
@@ -957,26 +1050,24 @@ Current priority: establish a reproducible search and selection record, then syn
 - Completed: prepared P44–P64 exploratory notes (1 October 2026), including medication-safety comparators P47/P50/P52/P55/P63/P64, the synthetic longitudinal corpus candidate P53, and temporal/evidence comparisons P56–P62. P44/P48/P49 reuse the ArchEHR-QA dataset family; source-access caveats and preprint status remain in each note.
 - Completed: prepared the supplementary [S01 NHS synthetic notes](../papers/S01-nhs-synthetic-clinical-notes.md) and [S02 RAGAs](../papers/S02-ragas.md) first-pass notes (1 October 2026); inspect S01 raw files and independently check evaluation metric settings before use.
 - Completed: restructured the research workflow around a [draft PRISMA-oriented protocol](#prisma-review), search/selection logs, a pending flow diagram and the preserved 66-reference seed inventory. A [PubMed count pilot](#pubmed-pilot) compared broad Q0 and focused Q1 on 6 October 2026.
-- Pending: validation of PubMed query behavior and seed coverage, Scopus/other-source piloting, formal search execution, deduplication, protocol-based screening, student review of paper notes, deeper reading as needed and inspection of synthetic record samples. No model experiment has been run.
+- Historical pending list on 6 October: query/seed validation, other-source piloting, formal selection, student review and raw sample inspection. The 13 October progress table below supersedes the query/seed and sample-inspection items; comprehensive eligibility and model experiments remain outstanding.
 
 These are AI-assisted research outputs, not a record of the student's personal reading or a completed systematic review. P01–P64 and S01–S02 notes remain available; their formal review eligibility is still pending.
 
-### Next working sessions
+### Current progress and next working sessions, 13 October 2026
 
-| Session | Work | Observable outcome |
+| Work item | Result now available | Remaining action |
 | --- | --- | --- |
-| 1 | Review scope/criteria and confirm available sources | Protocol choices and source roster recorded |
-| 2 | Review the completed PubMed Q0/Q1 count pilot; check terminology and seed sensitivity; pilot other sources | Validated pilot logs, counts and reasons for refinements |
-| 3 | Freeze query versions and execute core searches | Full query strings, dates, filters and complete exports |
-| 4 | Merge records and deduplicate with provenance | Survivor/duplicate mappings and count reconciliation |
-| 5 | Screen titles and abstracts using the criteria | Retain/uncertain/exclude decisions with verification status |
-| 6 | Retrieve retained reports and assess eligibility | Retrieval outcomes and explicit full-text exclusion reasons |
-| 7 | Conduct documented supplementary/citation identification | Additional candidates screened without duplicate counting |
-| 8 | Extract and appraise eligible studies; verify existing notes | Common evidence matrix with source pages and uncertainties |
-| 9 | Compare findings and inspect synthetic-data suitability | Bounded research question and proposed evaluation comparison |
-| 10 | Reconcile the PRISMA ledger and prepare the meeting | Honest current flow, synthesis and open decisions |
+| Accepted scope | Formalization transcribed with source hash; operational question and objectives mapped | Agree final bounded clinical coverage without changing the topic |
+| Elicit evidence | Frozen committed exports, recomputed counts, 13-record diagnostic register and one recovered report | Student screening/appraisal, version matching and access follow-up across the selected set |
+| Source coverage | Direct v0.2 PubMed pilot executed: Q0 14,821 / Q1 2,493, four DOI-matched seeds retrieved; Elicit and additional-source history preserved | Complete record-level coverage/export validation; execute accessible planned sources or document a justified amendment |
+| Comparative synthesis | Close studies, limits and H1–H4 hypotheses in Investigation 004 | Verify remaining source/report uncertainties and final literature positioning |
+| Synthetic data | Actual sample/file audit for Synthea, NHS Silver and Synthetic Hospital | Pin the final backbone and construct/check Portuguese scenario layers |
+| Portuguese medication/semantic sources | Official source families, R01–R03 candidate evidence and six equivalent plain/RDF query outputs | Independent clinical review; national mappings; CPARA distribution/terms; full semantic comparison |
+| Evaluation | Fourteen illustrative case cards, reference semantics, outcomes and comparisons | Independent case/narrative adjudication, final split and outcome freeze before implementation |
+| Writing/article | Thematic review structure and reproducibility requirements specified | Draft chapters progressively; prepare article around actual experimental results |
 
-Run steps iteratively where necessary, but preserve query versions and decisions. Assess all records in the chosen formal search set; do not silently cap screening at a convenient number. If volume exceeds the schedule, revise the plan or make a documented protocol amendment before selectively dropping records. Dataset/pharmacological investigations continue after the review establishes which comparisons matter.
+No paid Elicit rerun is a prerequisite. Reading priorities guide scheduling, not eligibility quotas. Confirm every ultimately included report, record one primary full-text exclusion reason where applicable, and retain pending retrieval/uncertainty outcomes explicitly. A reviewer sample cannot substitute for final inclusion decisions across the selected set.
 
 ### What to bring to the meeting
 
@@ -985,7 +1076,7 @@ Run steps iteratively where necessary, but preserve query versions and decisions
 - A comparison of assessed papers: task, data, method, metrics, limitations and relevance, labelled by review status.
 - A preferred dataset candidate, an alternative, and identified gaps.
 - A proposed experimental comparison, with expected outcomes defined before implementation.
-- Two scope options and 4–6 specific questions.
+- The accepted topic, bounded case coverage, semantic comparison and specific source/clinical-review decisions.
 
 The initial files in this repository help with screening but do not count as completed personal reading. A working prototype is not necessary to demonstrate progress at this meeting.
 

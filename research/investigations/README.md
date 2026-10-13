@@ -1,12 +1,12 @@
 # Focused research investigations
 
-Use this folder to answer bounded questions raised by the literature review, such as whether a synthetic dataset contains the dates and medication states required for evaluation. Investigations combine evidence from several sources; individual paper analyses belong in [papers](../papers/TEMPLATE.md).
+Updated 13 October 2026. Investigations combine sources and actual resource checks to answer bounded research questions; individual study notes remain in [papers](../papers/TEMPLATE.md). The [accepted formalization](../../docs/proposal/accepted-formalization.md) governs the topic.
 
-Start from [the investigation template](TEMPLATE.md). Current investigation: [selection of longitudinal synthetic data](001-longitudinal-data.md), with documentary screening completed and actual sample inspection still pending.
+| Investigation | Current result | Remaining boundary |
+| --- | --- | --- |
+| [001 Synthetic longitudinal data](001-longitudinal-data.md) | Actual CSV/JSONL inspection, hashes and three distinct patients per candidate; primary Synthea recommendation | Final corpus creation, Portuguese adaptation and independent case validation |
+| [002 Portuguese sources and semantic modelling](002-semantic-medication-sources.md) | Official source register, bounded rule evidence and semantic comparison requirements | Clinical adjudication, exact national mappings, complete catalogue access/terms |
+| [003 Elicit report and offline audit](003-elicit-report-assessment.md) | Raw-export reconciliation, targeted calibration and primary-source retrieval without a subscription | Comprehensive student screening/appraisal and final PRISMA reconciliation |
+| [004 Accepted scope and comparative synthesis](004-approved-scope-and-comparative-synthesis.md) | Scope-preserving question, comparison matrix, hypotheses and article/writing direction | Final review positioning and measured experiments |
 
-Additional investigations:
-
-- [Semantic medication sources and supervisor leads](002-semantic-medication-sources.md): terminology, Semantic Web technologies and Portuguese medication knowledge sources.
-- [Critical assessment of the Elicit report](003-elicit-report-assessment.md): report/export coverage, claim qualifications, targeted primary-source checks, reading priorities and an exact 80-DOI source register. Raw files in `elicit_files/` remain unchanged.
-
-Connect each conclusion to the [review synthesis](../prisma/README.md#evidence-synthesis) and [evaluation design](../evaluation.md). This folder does not define an implementation backlog.
+Use [the template](TEMPLATE.md) only when another distinct question merits a new investigation. Connect decisions to [PRISMA](../prisma/README.md), [the information model](../design-considerations.md) and [evaluation](../evaluation.md). Completed resource checks do not imply an implemented system or final student/clinical approval.

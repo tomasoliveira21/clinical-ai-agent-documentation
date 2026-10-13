@@ -44,3 +44,9 @@ Prioritize a **read-only dataset feasibility review**: inspect the data card, li
 1. [P03 TIMER](P03-timer.md): real-EHR temporal task taxonomy; access and data conditions differ.
 2. [P52 CKD benchmark](P52-ckd-medication-benchmark.md): synthetic medication safety tasks absent here.
 3. [S01 NHS synthetic notes](S01-nhs-synthetic-clinical-notes.md): another synthetic longitudinal corpus candidate with different release conditions.
+
+## Actual source-file check on 13 October 2026
+
+The JSONL was downloaded and inspected in [Investigation 001](../investigations/001-longitudinal-data.md), superseding the earlier “not downloaded” status for that file only. It contains 1,268 patients/5,602 encounters; patients 1672–1674 were sampled. Patient 1672's encounter 6803 has a medication-prose/list contradiction. Static profile fields do not encode complete medication-state or allergy-verification histories.
+
+The current author README/data card explicitly warn that raw simulator diagnosis tools expose reference labels; protected environment routes differ. Audit the actual route before a new experiment. The SQLite benchmark labels/splits, generation pipeline and clinical correctness remain unaudited here. No benchmark model run or student eligibility decision is claimed.

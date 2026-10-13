@@ -91,3 +91,7 @@ Three next research steps require no implementation: agree the temporal rubric w
 - [P02: Longitudinal clinical summarization and prediction](P02-temporal-clinical-summarization.md): compare handling of historical context and the distinction between retrospective reconstruction and an answer restricted to information available at T.
 - [P05: Enabling Large Language Models to Generate Text with Citations](https://aclanthology.org/2023.emnlp-main.398/): investigate assessment of evidence support separately from answer quality.
 - [P06: Synthea](https://pubmed.ncbi.nlm.nih.gov/29025144/): inspect whether a fully synthetic trajectory source supplies the events needed for the proposed temporal cases.
+
+## Export traceability check on 13 October 2026
+
+Exact DOI `10.1038/s41746-025-01965-9` matches Elicit Paper ID `ss-276813703` in the committed abstract/full-text/extraction exports. The report is retained/extracted by the automated workflow. This establishes export membership, not final student-confirmed inclusion or validated source-wide PubMed retrieval. The earlier exploratory discovery provenance and reading status remain preserved. See the [offline calibration](../investigations/003-elicit-report-assessment.md#targeted-calibration-register).

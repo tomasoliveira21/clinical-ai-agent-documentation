@@ -42,3 +42,9 @@ Treat this dataset as a strong **candidate backbone for realistic multi-note syn
 1. [P06 Synthea](P06-synthea.md): alternative event backbone and provenance comparison.
 2. [P32 Synthea validity](P32-synthea-validity.md): independent caution about assuming synthetic-data realism.
 3. [P07 ACI-BENCH](P07-aci-bench.md): note-generation faithfulness, with different encounter-level scope.
+
+## Actual Silver file check on 13 October 2026
+
+The three CSV files were downloaded and parsed in [Investigation 001](../investigations/001-longitudinal-data.md). The inspected snapshot contains 69 patient rows but 50 distinct person IDs, 69 admissions and 1,602 notes. These empirical file counts supersede earlier approximate dataset-card counts for this snapshot. Three distinct patient samples span days/weeks; separate creation/ingestion/update timestamps exist, but dedicated structured medication/allergy state tables were not found in these CSV schemas.
+
+Age/date discrepancies and possible encoding markers are documented with source hashes and IDs. The corpus is useful as a short-episode documentation reference, not a validated Portuguese longitudinal medication-risk benchmark. Clinical/language checking and final eligibility remain separate.

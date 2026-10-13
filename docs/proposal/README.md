@@ -1,4 +1,12 @@
-# Initial proposal and current scope
+# Accepted formalization and initial proposal
+
+## Accepted scope as reported on 13 October 2026
+
+The [accepted formalization](accepted-formalization.md) is the current scope reference. Preserve its title, **An Evidence-Grounded Clinical Agent for Longitudinal Record Review and Medication Safety Using Synthetic Data**, and its objectives: literature systematisation; dated medication/allergy information and provenance; investigation of RDF/OWL/SPARQL and clinical terminologies; synthetic Portuguese histories and checked cases; a prototype with narrative/structured access and bounded pharmacological checks; controlled comparisons; evaluation; and a scientific article.
+
+Selecting clinical cases, data sources and ablations operationalises that accepted scope. It does not authorise dropping medication safety, Portuguese notes or the semantic investigation. The [13 October synthesis](../../research/investigations/004-approved-scope-and-comparative-synthesis.md) connects the accepted objectives to research hypotheses.
+
+## Initial proposal baseline
 
 The [English proposal](initial-proposal.en.md) preserves the content and structure of the initial project proposal. Keeping it in the repository makes the original objectives and timetable available when research leads to later decisions. It is a reference document, not evidence that its proposed tools or assumptions have been validated.
 

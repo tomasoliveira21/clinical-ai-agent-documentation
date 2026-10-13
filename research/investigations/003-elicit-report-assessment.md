@@ -225,3 +225,55 @@ SHA-256 hashes recorded before assessment. All were checked unchanged after writ
 | `Q1_data_extraction_results.csv` | `435cf44b8838e865ac789ecebc2f0e47b4f998ea3536d08c82398cb0c32575ae` |
 | `report.pdf` | `c1a68ac41822d02c3a03198d0632abdc3dab1c0572fbb4b95e45ba453d7b5ab5` |
 | `Q1_abstract_screening_results.csv` | `84a29503ad1d420a2f7d7192157199be326d53f0650b05ac5bec063375bfc36d` |
+
+## Offline follow-up on 13 October 2026
+
+The student no longer has an Elicit subscription. Continue from the committed CSV/XLSX/report inputs and primary sources. No new Elicit run, extraction, report or paid service was used. Keep the original automated outcomes immutable; proposed corrections belong in a derived review register and require student confirmation.
+
+### Recomputed export checks
+
+Parsed the three committed CSVs with UTF-8 BOM handling and the standard CSV parser, preserving embedded newlines. Counted rows/distinct Paper IDs, grouped exact exported judgments/access reasons and checked the nine screening criteria. Confirmed 2,472 abstract rows (1,399 retained, 1,073 proposed exclusions), 1,399 full-text rows (655 retained, 40 screened exclusions, 704 unavailable) and 655 extraction rows. The 210 uncertain abstract retentions and 21 uncertainty-only full-text exclusions are reproduced. All 655 extraction rows have nonempty DOI fields; normalized DOI matching within that file finds no repeated DOI. Different reports of one study still require version-aware matching.
+
+| Input | SHA-256 on 13 October |
+| --- | --- |
+| `Q1_abstract_screening_results.csv` | `84a29503ad1d420a2f7d7192157199be326d53f0650b05ac5bec063375bfc36d` |
+| `Q1_full_text_screening_results.csv` | `57c14627fc7612920b0d2aae81e9eb80479f25b02c263fccef631688c8cd7a1b` |
+| `Q1_data_extraction_results.csv` | `435cf44b8838e865ac789ecebc2f0e47b4f998ea3536d08c82398cb0c32575ae` |
+
+### Targeted calibration register
+
+Inspected 13 deliberately chosen records: four retained core seeds, four primary-language exclusions, two uncertainty-only exclusions, two access-limited candidates and one questionable task retention. This is a diagnostic sample, not a representative error-rate estimate or a cap on final review size. The proposals below are agent-assisted; **student-confirmed eligibility remains pending for every row**.
+
+| Paper ID / report | Exported status | Evidence inspected / proposed follow-up |
+| --- | --- | --- |
+| `ss-276079569`, P02, DOI `10.18653/v1/2025.findings-emnlp.1128` | Retained/extracted | Exact DOI matched; keep longitudinal summarisation comparisons in synthesis; prior full-source note reused |
+| `ss-276813703`, TIMER, DOI `10.1038/s41746-025-01965-9` | Retained/extracted | Exact DOI matched and publisher article consulted; temporal method is relevant, final eligibility remains separate |
+| `ss-266998862`, EHRAgent, DOI `10.18653/v1/2024.emnlp-main.1245` | Retained/extracted | Exact DOI matched and author/publisher abstract consulted; structured comparator retained for appraisal |
+| `ss-267301250`, LongHealth, DOI `10.1007/s41666-025-00204-w` | Retained/extracted | Exact DOI matched; prior note establishes fictional QA task; restore coverage missing from the 80-source report |
+| `ss-282392172`, DOI `10.11817/j.issn.1672-7347.2025.240651` | Abstract language exclusion | Export reasoning infers report language from Chinese abstract/journal; verify original report language before confirming E2 |
+| `ss-291677340`, DOI `10.12182/20260760210` | Abstract language exclusion | Title/abstract language does not itself establish full-report language; original metadata/text verification pending |
+| `PUBMED-42551937`, patient-summary report | Abstract language exclusion | Bracketed translated title/Japanese journal is not sufficient report-language evidence; retrieve/verify |
+| `ss-289831875`, DOI `10.3760/cma.j.cn112144-20260405-00214` | Abstract language exclusion | Same language-inference issue; other eligibility criteria also remain to assess |
+| `ss-273199803`, DOI `10.1038/s41467-024-52415-1` | Uncertainty-only full-text exclusion | [Original Methods](https://www.nature.com/articles/s41467-024-52415-1) evaluate admission/imaging/antibiotic recommendations from ED notes. This is not automatically record QA; resolve the C1 task boundary, not exclusion merely because of Maybe |
+| `ss-267365381`, DOI `10.1038/s41598-024-81170-y` | Uncertainty-only full-text exclusion | [Original article](https://www.nature.com/articles/s41598-024-81170-y) concerns synthetic-note generation and privacy/task utility. Background candidate; synthetic generation terminology does not establish fully fictional prototype eligibility |
+| `ss-291996762`, DOI `10.1038/s41591-026-04695-x` | Full text unavailable to Elicit | [Publisher full text](https://www.nature.com/articles/s41591-026-04695-x) retrieved 13 October. Structured/narrative longitudinal graph integration is a close comparator; core versus background eligibility needs C1/C2 assessment |
+| `ss-272016439`, DOI `10.1016/j.rcsop.2024.100492` | Full text unavailable to Elicit | Medication review/reconciliation candidate; DOI route failed in this pass. Keep retrieval pending, not an E1–E6 exclusion |
+| `ss-274858827`, DOI `10.1186/s12911-024-02814-7` | Abstract retained | Export abstract describes TNM classification; Target Task reasoning treats extraction as eligible retrieval. Propose background/E4 only if full text confirms no separately eligible task |
+
+For the retained TNM record, the checked abstract and exported justification expose the criterion ambiguity already identified on 10 October. This does not estimate how often the ambiguity occurs across 2,472 records. Clarify C1 offline, preserve the amendment and reassess affected records rather than silently relabel the raw export.
+
+### Retrieval and new source checks
+
+Successful retrieval of the longitudinal-journey report changes our retrieval knowledge, not Elicit's preserved 704-access-flag count or final inclusion counts. The recovered article joins the [comparative synthesis](004-approved-scope-and-comparative-synthesis.md). Prior unavailable reports should be checked by DOI/publisher, author repository and legitimate institutional access; record attempts and a stopping rule. No subscription is needed to reuse existing annotations.
+
+Retrieved [SAFE-AI's journal XML](https://journals.plos.org/digitalhealth/article/file?id=10.1371/journal.pdig.0001174&type=manuscript) and checked Methods and Tables 1–4. Methods describe a directed computational graph, LLM extraction and explicit execution; they do not establish RDF/OWL/SPARQL use. Table 2 reports different overdose accuracies for ontology prompting and SAFE-AI (0.72/0.85), while Table 3 reports zero discordant correctness pairs for those conditions. Reconcile denominators/subsets before reusing superiority claims. Deterministic execution still requires checked inputs, code and clinical predicates. This updates the earlier abstract-only journal access limitation.
+
+### Practical continuation without Elicit
+
+Use Paper ID/DOI to link the frozen inputs; preserve automated judgment, retrieval outcome, agent proposal and student decision as distinct fields. Prioritise the close comparisons for reading, then apply the same eligibility criteria to the full selected search set. The 21 uncertainty-only cases, four language exclusions and access-limited reports have explicit follow-up routes. Check preprint/journal report relationships and source-coverage completeness before final PRISMA reconciliation.
+
+The focused synthesis now combines omitted core studies and primary-source checks rather than adopting the report's prose or 80-source subset. This follow-up completes a bounded audit and calibration investigation; it does not claim manual appraisal of all 655 candidates or a completed systematic review.
+
+### Direct source/query check without a subscription
+
+The [13 October direct PubMed pilot](../prisma/README.md#direct-pubmed-v02-pilot-13-october-2026) executed corrected v0.2 Q0/Q1 with the same 2018–10 October publication bounds: 14,821 and 2,493 matches. Exact DOI lookup and intersection confirmed P02, TIMER, EHRAgent and LongHealth in Q1, with PMID/DOI checks from ESummary. These are actual new source checks, not an Elicit rerun. Only sample records were retrieved; complete set equivalence to Elicit and final inclusion remain unestablished.

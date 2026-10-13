@@ -1,73 +1,55 @@
-# Problem statement and initial clinical questions
+# Problem statement within the accepted thesis
 
-Prepared on 22 September 2026 from the initial proposal and the student's clarification. This is a working research description for supervisor discussion.
+Updated 13 October 2026 against the [accepted formalization](../docs/proposal/accepted-formalization.md). The student explicitly requires preservation of the accepted topic. The initial proposal remains a historical baseline in [docs/proposal](../docs/proposal/README.md).
 
-## The problem in six sentences
+## Accepted topic and contribution to investigate
 
-Physicians need to review a patient's history and relevant medication information during a consultation.
-The information they need may be spread across dated narrative notes and structured records, making its current meaning difficult to establish quickly.
-This project investigates an assistant that retrieves and connects that evidence, answers history questions, and highlights potential allergy or drug interaction concerns for physician review.
-All patient histories used to develop and evaluate the prototype will be synthetic, including any narrative notes derived from them.
-The assistant should explain its answers using identifiable records, relevant dates, and pharmacological sources, while making missing or conflicting evidence visible.
-The intended contribution is an evaluated form of physician assistance, with clinical interpretation and decisions remaining with the physician.
+**An Evidence-Grounded Clinical Agent for Longitudinal Record Review and Medication Safety Using Synthetic Data** investigates physician assistance using complementary clinical evidence. A medication-related question may require narrative notes, structured prescriptions or reported use, dates, allergy verification and external medication knowledge. The system must show the evidence behind answers and bounded concerns while identifying missing or conflicting information.
 
-## Intended user and useful output
+Development and evaluation use fully synthetic patient histories, including Portuguese narrative notes. Real-record studies remain eligible literature; their patient data do not become prototype inputs. Clinical interpretation and decisions remain with the physician. Experimental performance concerns the tested synthetic setting.
 
-The primary user is a physician reviewing a history or a proposed prescription in a simulated consultation. A useful answer is concise, specific to the selected synthetic patient and date, and accompanied by evidence the physician can inspect. A potential risk alert should connect the relevant patient facts to a documented pharmacological source and identify uncertainty or missing context.
+## Operational research question
 
-Success will initially mean correctness and traceability in controlled synthetic scenarios. Reduced consultation time or improved clinical outcomes would require separate evidence; neither is an established result of this project.
+On fully synthetic longitudinal histories with Portuguese notes, does combining narrative retrieval, structured medication/allergy evidence and temporal-state handling improve the correctness, temporal consistency and evidence support of physician-facing answers and bounded medication alerts over task-appropriate narrative and structured/rule baselines?
 
-## Three questions the assistant should support
+This question concretises the accepted problem. Medication safety is retained as an evaluated task, rather than replaced by general summarisation. A small, explicitly sourced clinical rule set bounds the first experiment. The [comparative synthesis](investigations/004-approved-scope-and-comparative-synthesis.md) documents the evidence and hypotheses, including contrary evidence and close systems.
 
-These are proposed tasks, not completed tests. No specific drug pair or clinical risk label has been assigned.
+## Clinical questions and useful output
 
-| ID | Physician's question | Evidence needed | What a useful response should contain |
+| ID | Physician's question | Required evidence | Expected response |
 | --- | --- | --- | --- |
-| CQ01 | What medication was documented for this patient at date T, and which treatments had already been discontinued? | Dated medication events and notes, including their recording dates and statuses | A dated list, distinction between prescriptions and documented use, discontinued items identified separately, and citations. Information recorded after T must not be used for an as-of-T answer |
-| CQ02 | Where was this patient's drug allergy recorded, and was that report subsequently confirmed or refuted? | Allergy records and relevant notes available by the consultation date | The recorded substance, reported reaction if present, verification history, and source records. Missing documentation must remain an unknown |
-| CQ03 | What documented allergy or interaction concerns should I review before proceeding with this proposed medication? | Proposed medication, relevant patient history, medication status at the consultation date, and a versioned pharmacological source | Potential concerns with the patient evidence and knowledge source, or an explicit statement that the assessment is incomplete. A missing database entry must not be interpreted as proof of safety |
+| CQ01 | What medication was documented at date T, and what had been stopped or restarted? | Dated prescriptions, use reports and state-change events known by T | Ingredient/product, documented state, relevant dates, evidence IDs and uncertainty; separate prescribed from reported use |
+| CQ02 | Where was a drug allergy recorded, and was it confirmed, refuted or left uncertain by T? | Allergy assertions, verification/retraction records and notes available by T | Substance, reaction where documented, verification chronology and sources; missing documentation remains unknown |
+| CQ03 | Which documented allergy or interaction concerns require review for this proposed medication? | Proposed medication, dated patient state, product/ingredient mappings and a versioned rule source | Bounded concern or incomplete assessment, with patient evidence and source section; distinguish contraindication, precaution and unknown coverage |
 
-## Working boundaries and open decisions
+The main outcomes are correctness, temporal consistency and traceability across these questions. Physician time savings, usability and clinical outcomes require their own evaluation and are not inferred from synthetic answer accuracy.
 
-Synthetic patient records are required. De-identified real records are not part of the prototype corpus. Real medical publications and pharmacological knowledge remain eligible sources of general evidence. Reading papers that use real clinical records does not change the project's data requirement.
+## Portuguese context and bounded case coverage
 
-The assistant supports physician review; it does not independently prescribe, change treatment, or make a clinical decision. The original proposal includes Portuguese notes; repository documentation remains in English. The exact note language variant, drug coverage, and process for reviewing reference answers are still to be agreed.
+Use the [Portuguese-source investigation](investigations/002-semantic-medication-sources.md) for reconciliation requirements, allergy recording, terminology and product-specific evidence. Start with adult, simulated medication review and a small number of documented interactions/allergy situations. Medication identities should use DCI and verified Portuguese/EU product evidence; US brands and codes require explicit mapping rather than automatic transfer.
 
-The immediate work is literature reading, source inspection, and evaluation design. Agent orchestration and technology choices will follow explicit hypotheses about their benefit.
+European Portuguese is the working localisation target, following the student's requested Portuguese context. Preserve that as a data/design choice and have terminology and narratives checked before experiment freeze. The accepted document requires Portuguese, but does not itself stipulate a particular Portuguese variant.
 
-## Scope options for discussion
+## Research questions and hypotheses
 
-**Option A, suggested initial focus:** querying synthetic longitudinal histories in Portuguese by combining notes, structured events, and time. Candidate question: does this combination improve factual correctness, evidence retrieval, and citations compared with text-only RAG?
+1. Which questions require complementary notes and structured facts, and when is a structured lookup sufficient?
+2. Does explicit start/stop/restart and allergy-verification state improve answers and reduce outdated alerts?
+3. Can RDF/OWL/SPARQL or terminology/tool support improve mapping, provenance, inspectability or maintenance compared with a simpler representation of the same facts and rules?
+4. Does agent tool selection improve the chosen tasks over an equivalent fixed workflow with the same tools and budget?
+5. Which Portuguese sources and synthetic-data limitations constrain coverage and reference-answer checking?
 
-**Option B, with a stronger safety focus:** evidence-based detection of a bounded set of allergies and drug interactions, comparing rules over structured data with LLM-assisted extraction and retrieval. Case selection and labels require explicit pharmacological sources and validation agreed with the supervisors.
+The first two questions define the primary matched comparisons. The semantic investigation remains an accepted objective. Agent orchestration is evaluated where feasible; no architecture or model is assumed optimal.
 
-The options can be combined, but one should be the main contribution. Generating Portuguese notes can be a means of evaluating the system; making it an additional contribution increases the validation effort.
+## Information semantics to establish before implementation
 
-Prioritising longitudinal queries as the main contribution would involve adjusting the original medication safety scope. This change should be discussed with the supervisors; the feasibility and evaluation emphasis of both components remain open during the review.
+Distinguish event/effective time from the time evidence becomes available. For a simulated consultation at T, exclude later-available records from all compared conditions. A retrospective question that intentionally uses later evidence is a different task and must be labelled separately.
 
-Related work already combines EHRs, retrieval, and temporal reasoning. The originality of the intended combination has not yet been established. See the [literature](literature.md).
+Keep prescription, dispensing, administration and reported use as different assertions. Do not resolve conflicts by universally preferring tables or the most recent note. An allergy statement, intolerance, absent record and explicitly refuted allergy have different meanings. The [information model](design-considerations.md) and [case protocol](evaluation.md) define the proposed operational conventions.
 
-## Questions guiding exploration
+“Hybrid” may mean lexical/vector retrieval, narrative/structured access or pharmacological rules. Here the primary hypothesis is complementary narrative/structured evidence with temporal state; lexical/vector retrieval is a separate possible implementation choice.
 
-1. Which clinical questions require narrative notes, and which can be answered exactly from structured fields?
-2. How should current medication, past medication, negated information, and uncertain allergies be represented?
-3. Which synthetic data preserve identity, encounter sequences, and traceable evidence?
-4. Which source provides usable interactions, and what information is missing for individual allergies?
-5. What measurable improvement would justify an agent rather than a fixed workflow?
-6. How can an answer containing citations be distinguished from one actually supported by those citations?
+## Deliverables and outstanding validation
 
-Specify the meaning of “hybrid”: (a) lexical + vector retrieval; (b) text + structured queries; (c) combination with pharmacological rules. These are distinct dimensions and do not all need to be introduced in the same experiment.
+The accepted work includes a research prototype, demonstration interface, checked synthetic cases, knowledge-source configuration, evaluation scripts, error analysis and a scientific article. Research documentation can be completed before implementation; it does not establish measured results.
 
-## Candidate research question
-
-For a physician-assistance agent using synthetic longitudinal records, does combining narrative retrieval with structured and temporal evidence improve the correctness and traceability of history answers and medication risk alerts compared with task-appropriate text-only RAG and structured-rule baselines?
-
-This question needs a bounded set of tasks and scenarios. It is a proposed direction, not a demonstrated claim of novelty.
-
-## Links to the investigation
-
-- [Initial proposal and interpretation](../docs/proposal/README.md)
-- [Review protocol and questions](prisma/README.md#review-protocol)
-- [MedRAG reading note](papers/P01-medrag.md)
-- [Dataset investigation](investigations/001-longitudinal-data.md)
-- [Evaluation design](evaluation.md)
+Outstanding decisions concern the final bounded clinical coverage, independent checking of narratives/rules, source/version selection and the exact semantic comparison. They refine the accepted objectives without reopening the thesis title. No target paper count, model brand or preferred architecture establishes a research contribution by itself.

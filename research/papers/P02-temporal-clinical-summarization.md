@@ -93,3 +93,7 @@ Open decisions for the supervisors: the allowed time horizon, the distinction be
 - [Croxford et al. (2025), Development and validation of the Provider Documentation Summarization Quality Instrument](https://pmc.ncbi.nlm.nih.gov/articles/PMC12089781/): examine the original PDSQI-9 dimensions and validation before adapting a physician-review rubric; an adaptation does not automatically inherit that validation.
 - [P03, TIMER: temporal instruction modeling and evaluation for longitudinal clinical records](https://www.nature.com/articles/s41746-025-01965-9): investigate explicit temporal tasks and their evaluation, including whether any available synthetic material covers our candidate questions.
 - [P05, Enabling Large Language Models to Generate Text with Citations](https://aclanthology.org/2023.emnlp-main.398/): develop a separate assessment of claim support and citation coverage instead of treating reference similarity as evidence quality.
+
+## Export traceability check on 13 October 2026
+
+Exact DOI `10.18653/v1/2025.findings-emnlp.1128` matches Elicit Paper ID `ss-276079569` in the committed abstract/full-text/extraction exports. The report is retained/extracted by the automated workflow. This establishes export membership, not final student-confirmed inclusion or validated source-wide PubMed retrieval. The earlier exploratory discovery provenance and reading status remain preserved. See the [offline calibration](../investigations/003-elicit-report-assessment.md#targeted-calibration-register).

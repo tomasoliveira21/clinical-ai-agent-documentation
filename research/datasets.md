@@ -1,26 +1,29 @@
-# Candidate datasets for the thesis
+# Synthetic data candidates for the accepted thesis
 
-Documentation checked on 22 September 2026. The complete datasets have not been downloaded or audited. Size and licence information below comes from the linked pages. “Available online”, “de-identified”, and “synthetic” are not equivalent.
+Updated 13 October 2026. [Investigation 001](investigations/001-longitudinal-data.md) now records actual public file inspection, patient samples, hashes and limitations. Development/evaluation continue to require fully synthetic histories and Portuguese notes under the [accepted formalization](../docs/proposal/accepted-formalization.md).
 
-## Exploration priorities
+## Current sample-based decision
 
-| Resource | Content and language | Access and declared licence | Usefulness and limitations |
-| --- | --- | --- | --- |
-| **[Synthea](https://synthetichealth.github.io/downloads.html)** | Structured synthetic trajectories; FHIR, CSV, and C-CDA formats; primarily US context and English descriptions | Official public samples of 100 patients, described as usable without restrictions. The [software](https://github.com/synthetichealth/synthea) is Apache-2.0; distinguish the generator licence from data terms | Leading candidate for chronology, medications, and allergies. Field and scenario coverage must be checked. Portuguese notes require additional work |
-| **[NHS England synthetic_clinical_notes](https://huggingface.co/datasets/NHSEDataScience/synthetic_clinical_notes)** | 70 synthetic patients, approximately 20–50 notes per patient; English; CSV files for patients, admissions, and timestamped notes | Public; MIT declared in the dataset card | Good candidate for exploring temporal retrieval within admissions. The Silver version lacks clinical review of each note; do not assume a multi-year history. The card reports encoding issues, and the viewer shows a mixed-schema error |
-| **[ACI-BENCH](https://github.com/wyim/aci-bench)** | 207 pairs of staged consultation dialogue and visit notes; English | Public; CC BY 4.0 in the repository | Useful for clinical language and note faithfulness. It is not a longitudinal cohort. Scenario construction drew on clinical experience and the study of real encounters; do not describe the process as entirely detached from real-world observation |
-| **[Brazilian Portuguese Anaphylaxis](https://huggingface.co/datasets/matos1012/brazilian-portuguese-anaphylaxis)**, only `source=synthetic` | The card reports 75 fictional notes written by allergists in Brazilian Portuguese; anaphylaxis classification | CC BY 4.0 declared; verify files and composition before use | Optional resource for Portuguese clinical language. The full corpus mixes sources, including real/adapted material; only the synthetic subset is a candidate. No longitudinal follow-up or DDI labels; Brazilian Portuguese is not equivalent to European Portuguese |
+| Resource | Verified snapshot and role | Work needed for the thesis |
+| --- | --- | --- |
+| [Synthea CSV sample](https://synthetichealth.github.io/downloads.html) | Actual ZIP: 108 patients, 5,571 encounters, 3,850 medication rows and 105 allergy rows. Preferred structured backbone | Add checked Portuguese notes, separate availability time, verification states and a bounded local product/rule mapping. Interpret open and point-event intervals explicitly |
+| [NHS synthetic notes, Silver](https://huggingface.co/datasets/NHSEDataScience/synthetic_clinical_notes) | Actual files: 50 distinct patients in 69 patient rows, 69 admissions and 1,602 notes. Useful short-episode note reference | Reconcile duplicate patient rows, age/date and encoding issues; independently construct structured medication states and labels; localise English text |
+| [Synthetic Hospital](https://github.com/sparkcpark/synthetic_hospital) | Actual JSONL: 1,268 patients and 5,602 encounters. Secondary multi-encounter retrieval comparator | Audit state/label availability, one observed medication contradiction, simulator label exposure, terminology terms and Portuguese adaptation. SQLite labels/splits not audited here |
 
-This search did not identify a ready-made dataset satisfying all requirements: fully synthetic patients, longitudinal follow-up, European Portuguese notes, associated structured data, and reviewed allergy and interaction labels. This describes the search outcome, not proof that such a dataset does not exist.
+The source code licences and data-use statements need to be recorded for the exact selected snapshots. Public availability and a software licence alone do not establish every data/terminology redistribution permission. The NHS card declares MIT; Synthetic Hospital's author data card includes separate terminology/source qualifications; the Synthea generator uses Apache-2.0. No corpus or upstream medical-education material was added to Git.
 
-## Sources in the proposal that need reconsideration
+The recommendation is **Synthea plus an independently checked, controlled Portuguese scenario layer**, subject to final case and source choices. It follows actual field suitability rather than the largest advertised corpus. Existing English corpora are useful references, but none inspected supplies a complete Portuguese longitudinal medication/allergy benchmark with independently reviewed labels.
 
-**[MIMIC-IV-Note](https://physionet.org/content/mimic-iv-note/2.2/)** contains real, de-identified notes. Access requires credentialing, training, and a data use agreement; it does not meet an exclusively synthetic corpus requirement. Papers using it remain relevant to the literature review.
+## Additional references and exclusions
 
-**MTSamples:** this search could not confirm from the original source that the corpus is fully synthetic or establish its current licence. Do not classify it as an open synthetic source without that verification. Labels on Hugging Face or Kaggle copies do not establish data provenance or usage rights.
+- [LongHealth](papers/P17-longhealth.md): physician-authored fictional longitudinal notes and QA; useful for patient isolation, chronology and missing-information tasks. New raw-file inspection remains pending.
+- [ACI-BENCH](https://github.com/wyim/aci-bench): staged consultation dialogue/note pairs, not linked longitudinal patients. Prior documentary assessment; no new download in this pass.
+- [Brazilian Portuguese anaphylaxis](https://huggingface.co/datasets/matos1012/brazilian-portuguese-anaphylaxis): only the documented synthetic subset is a possible language reference; no new file/composition audit or longitudinal safety-label validation.
+- [MIMIC-IV-Note](https://physionet.org/content/mimic-iv-note/2.2/): real de-identified patient notes, excluded from the prototype corpus; relevant studies remain literature.
+- MTSamples: fully synthetic provenance and current terms remain unverified; do not adopt as an eligible synthetic source.
 
-## Recommendation for this phase
+## Acquisition and evaluation requirements
 
-Inspect Synthea and NHS samples separately. Then select a primary source and an alternative according to the approved scope. If notes are generated from events, retain those events as a reference and check whether the text adds, omits, or changes facts. Translation also requires checking dates, negation, medications, and dosages.
+Use the URL/date/hash manifest in [Investigation 001](investigations/001-longitudinal-data.md), then pin a release/commit before experiments. Preserve patient and encounter IDs, event/effective time, recording/availability time, source passages, medication assertion type and allergy verification. Synthetic patients from different sources do not correspond and must not be joined as if they do.
 
-For each version used later, record the URL, date, version/commit identifier, licence, required fields, acquisition method, and limitations. Store this metadata in Git; the corpora themselves do not need to be in the repository.
+Validate notes for changed dates, negation, ingredients, dose/route where used and added/omitted facts. Preserve source facts and authored scenario changes separately from narrative rendering. Split by patient and scenario family, and keep reference labels out of retrieval/agent tools. Synthetic plausibility and model benchmark scores do not independently validate medication safety.
