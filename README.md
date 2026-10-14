@@ -38,3 +38,5 @@ These are research findings and specifications. The final included-study set, in
 The preserved P01–P64 and S01–S02 inventory contains 66 exploratory notes. It is not a final inclusion count and does not include every additional Elicit reference. The 655 automated extractions and 80 report sources are also separate quantities. Preserve report/study relationships, access outcomes and manual confirmation rather than selecting papers to meet a quota.
 
 Patient corpora and downloaded source snapshots were not added to Git. No real patient data or model experiments were used in the 13 October research pass. The separate dissertation template remains unchanged.
+
+Author: Tomás Oliveira
