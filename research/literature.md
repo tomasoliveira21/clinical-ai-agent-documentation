@@ -10,7 +10,7 @@ This catalogue preserves **P01-P64 plus S01-S02**, identified during earlier exp
 
 This is a discovery inventory with assisted support notes, not a record of personal reading. The [active guide and student reading log](prisma/README.md#student-reading-log) require explicit student confirmation of the sections personally read. An “Assisted source consultation”, earlier “Initial consultation” or “partially read” label in an assisted note describes that assisted pass; it must not be reported as the student's own reading. There is no reading quota and no inferred personal completion count.
 
-Use the original sources and corrected direct queries for the next steps. The [historical tool audit](investigations/003-elicit-report-assessment.md) preserves earlier discovery details only; neither its automated decisions nor the full export collection is an active dependency. Prioritise references by the thesis questions and contrary evidence; apply the declared criteria to every candidate admitted to formal selection.
+Use the original sources and corrected direct queries for the next steps. The [bounded primary-source checks](investigations/003-primary-source-checks.md) preserve earlier source-depth qualifications; the [new direct run](prisma/runs/2026-10-17/README.md) records current execution independently. Prioritise references by the thesis questions and contrary evidence; apply the declared criteria to every candidate admitted to formal selection.
 
 ## Suggested reading sequence
 

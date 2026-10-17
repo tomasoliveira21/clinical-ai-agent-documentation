@@ -1,0 +1,240 @@
+[
+  {
+    "pmid": "42832687",
+    "title": "Liability and Standard of Care in AI-Driven Psychiatric Practice: European Viewpoint.",
+    "old": "proposed_exclude",
+    "new": "retain_or_uncertain",
+    "reason": "Avoid treating mention of guideline/consensus/perspective as proof of nonprimary publication"
+  },
+  {
+    "pmid": "42602689",
+    "title": "Artificial intelligence in pediatric arrhythmias: current landscape, unique challenges, and translational perspectives.",
+    "old": "proposed_exclude",
+    "new": "retain_or_uncertain",
+    "reason": "Avoid treating mention of guideline/consensus/perspective as proof of nonprimary publication"
+  },
+  {
+    "pmid": "42477060",
+    "title": "Generating guideline-concordant and safe recommendations for diabetic kidney disease management via a hierarchical retrieval-augmented large language model.",
+    "old": "proposed_exclude",
+    "new": "retain_or_uncertain",
+    "reason": "Avoid treating mention of guideline/consensus/perspective as proof of nonprimary publication"
+  },
+  {
+    "pmid": "42364021",
+    "title": "Pediatric clinician perspectives on clinical decision support tools for chronic kidney disease risk after preterm birth.",
+    "old": "proposed_exclude",
+    "new": "retain_or_uncertain",
+    "reason": "Avoid treating mention of guideline/consensus/perspective as proof of nonprimary publication"
+  },
+  {
+    "pmid": "42315965",
+    "title": "Synthesized annotation guidelines are knowledge-lite boosters for clinical information extraction.",
+    "old": "proposed_exclude",
+    "new": "retain_or_uncertain",
+    "reason": "Avoid treating mention of guideline/consensus/perspective as proof of nonprimary publication"
+  },
+  {
+    "pmid": "42114040",
+    "title": "Expert Evaluation and Consensus on GPT-4o Summaries of Clinical Letters: Validation and Results of the Framework and Implementation of AI Tools Project.",
+    "old": "proposed_exclude",
+    "new": "retain_or_uncertain",
+    "reason": "Avoid treating mention of guideline/consensus/perspective as proof of nonprimary publication"
+  },
+  {
+    "pmid": "42052564",
+    "title": "The AI Health Arms Race: A Critical Perspective on Big Tech and the Widening Global Health Equity Gap.",
+    "old": "proposed_exclude",
+    "new": "retain_or_uncertain",
+    "reason": "Avoid treating mention of guideline/consensus/perspective as proof of nonprimary publication"
+  },
+  {
+    "pmid": "41920212",
+    "title": "Artificial intelligence for tailoring complex clinical information to patients and families: A technical perspective.",
+    "old": "proposed_exclude",
+    "new": "retain_or_uncertain",
+    "reason": "Avoid treating mention of guideline/consensus/perspective as proof of nonprimary publication"
+  },
+  {
+    "pmid": "41832322",
+    "title": "Guideline-based benchmarking of large language models in otorhinolaryngology using 250 real-world cases.",
+    "old": "proposed_exclude",
+    "new": "retain_or_uncertain",
+    "reason": "Avoid treating mention of guideline/consensus/perspective as proof of nonprimary publication"
+  },
+  {
+    "pmid": "41830877",
+    "title": "PHENO-RAG: An artificial intelligence tool for guideline-informed management decisions in hepatocellular carcinoma.",
+    "old": "proposed_exclude",
+    "new": "retain_or_uncertain",
+    "reason": "Avoid treating mention of guideline/consensus/perspective as proof of nonprimary publication"
+  },
+  {
+    "pmid": "41655522",
+    "title": "Large language models as second reviewers for medical errors in real-world internal medicine reports: a prospective comparative study of open- and closed-source models.",
+    "old": "proposed_exclude",
+    "new": "retain_or_uncertain",
+    "reason": "Avoid treating mention of guideline/consensus/perspective as proof of nonprimary publication"
+  },
+  {
+    "pmid": "41624314",
+    "title": "AI and Big Data in Oncology: A Physician-Centered Perspective on Emerging Clinical and Research Applications.",
+    "old": "proposed_exclude",
+    "new": "retain_or_uncertain",
+    "reason": "Avoid treating mention of guideline/consensus/perspective as proof of nonprimary publication"
+  },
+  {
+    "pmid": "41364573",
+    "title": "Refine Medical Diagnosis Using Generation Augmented Retrieval and Clinical Practice Guidelines.",
+    "old": "proposed_exclude",
+    "new": "retain_or_uncertain",
+    "reason": "Avoid treating mention of guideline/consensus/perspective as proof of nonprimary publication"
+  },
+  {
+    "pmid": "41334427",
+    "title": "Perspective on Using Artificial Intelligence in Alcohol Research and Treatment: Opportunities and Ethical Considerations.",
+    "old": "proposed_exclude",
+    "new": "retain_or_uncertain",
+    "reason": "Avoid treating mention of guideline/consensus/perspective as proof of nonprimary publication"
+  },
+  {
+    "pmid": "41250772",
+    "title": "Exploring the potential of large language models for assessing medication adherence to the ESC heart failure guidelines.",
+    "old": "proposed_exclude",
+    "new": "retain_or_uncertain",
+    "reason": "Avoid treating mention of guideline/consensus/perspective as proof of nonprimary publication"
+  },
+  {
+    "pmid": "41191848",
+    "title": "Augmenting Large Language Models With National Comprehensive Cancer Network Guidelines for Improved and Standardized Adjuvant Therapy Recommendations in Postoperative Breast Cancer Cases.",
+    "old": "proposed_exclude",
+    "new": "retain_or_uncertain",
+    "reason": "Avoid treating mention of guideline/consensus/perspective as proof of nonprimary publication"
+  },
+  {
+    "pmid": "40992430",
+    "title": "Leveraging Electronic Health Record Data and Up-to-Date Clinical Guidelines for High-Accuracy Clinical Diabetes Drug and Dosage Recommendation.",
+    "old": "proposed_exclude",
+    "new": "retain_or_uncertain",
+    "reason": "Avoid treating mention of guideline/consensus/perspective as proof of nonprimary publication"
+  },
+  {
+    "pmid": "40807108",
+    "title": "Large Language Models for Adverse Drug Events: A Clinical Perspective.",
+    "old": "proposed_exclude",
+    "new": "retain_or_uncertain",
+    "reason": "Avoid treating mention of guideline/consensus/perspective as proof of nonprimary publication"
+  },
+  {
+    "pmid": "40759336",
+    "title": "Artificial intelligence and infectious diseases: Scope and perspectives.",
+    "old": "proposed_exclude",
+    "new": "retain_or_uncertain",
+    "reason": "Avoid treating mention of guideline/consensus/perspective as proof of nonprimary publication"
+  },
+  {
+    "pmid": "40272831",
+    "title": "Guideline-Incorporated Large Language Model-Driven Evaluation of Medical Records Using MedCheckLLM.",
+    "old": "proposed_exclude",
+    "new": "retain_or_uncertain",
+    "reason": "Avoid treating mention of guideline/consensus/perspective as proof of nonprimary publication"
+  },
+  {
+    "pmid": "39985409",
+    "title": "ChatGPT Achieves Only Fair Agreement with ACFAS Expert Panelist Clinical Consensus Statements.",
+    "old": "proposed_exclude",
+    "new": "retain_or_uncertain",
+    "reason": "Avoid treating mention of guideline/consensus/perspective as proof of nonprimary publication"
+  },
+  {
+    "pmid": "39176845",
+    "title": "Integrated Perspectives on Clinical Decision Support: A Comparative Analysis of Knowledge Management Approaches.",
+    "old": "proposed_exclude",
+    "new": "retain_or_uncertain",
+    "reason": "Avoid treating mention of guideline/consensus/perspective as proof of nonprimary publication"
+  },
+  {
+    "pmid": "38929638",
+    "title": "The Sociodemographic Biases in Machine Learning Algorithms: A Biomedical Informatics Perspective.",
+    "old": "proposed_exclude",
+    "new": "retain_or_uncertain",
+    "reason": "Avoid treating mention of guideline/consensus/perspective as proof of nonprimary publication"
+  },
+  {
+    "pmid": "38900185",
+    "title": "Zero-shot learning to extract assessment criteria and medical services from the preventive healthcare guidelines using large language models.",
+    "old": "proposed_exclude",
+    "new": "retain_or_uncertain",
+    "reason": "Avoid treating mention of guideline/consensus/perspective as proof of nonprimary publication"
+  },
+  {
+    "pmid": "38483426",
+    "title": "Harnessing the Power of Generative AI for Clinical Summaries: Perspectives From Emergency Physicians.",
+    "old": "proposed_exclude",
+    "new": "retain_or_uncertain",
+    "reason": "Avoid treating mention of guideline/consensus/perspective as proof of nonprimary publication"
+  },
+  {
+    "pmid": "38366043",
+    "title": "The Breakthrough of Large Language Models Release for Medical Applications: 1-Year Timeline and Perspectives.",
+    "old": "proposed_exclude",
+    "new": "retain_or_uncertain",
+    "reason": "Avoid treating mention of guideline/consensus/perspective as proof of nonprimary publication"
+  },
+  {
+    "pmid": "38077659",
+    "title": "Medical Note Quality Audit at the Vascular Surgical Unit Compared With the British Medical Journal (BMJ) Guidelines.",
+    "old": "proposed_exclude",
+    "new": "retain_or_uncertain",
+    "reason": "Avoid treating mention of guideline/consensus/perspective as proof of nonprimary publication"
+  },
+  {
+    "pmid": "37945307",
+    "title": "Infographic summaries for clinical practice guidelines: results from user testing of the BMJ Rapid Recommendations in primary care.",
+    "old": "proposed_exclude",
+    "new": "retain_or_uncertain",
+    "reason": "Avoid treating mention of guideline/consensus/perspective as proof of nonprimary publication"
+  },
+  {
+    "pmid": "37855067",
+    "title": "ChatGPT on guidelines: Providing contextual knowledge to GPT allows it to provide advice on appropriate colonoscopy intervals.",
+    "old": "proposed_exclude",
+    "new": "retain_or_uncertain",
+    "reason": "Avoid treating mention of guideline/consensus/perspective as proof of nonprimary publication"
+  },
+  {
+    "pmid": "37748215",
+    "title": "Frontline perspectives on adoption and non-adoption of care management tools for high-risk patients in primary care.",
+    "old": "proposed_exclude",
+    "new": "retain_or_uncertain",
+    "reason": "Avoid treating mention of guideline/consensus/perspective as proof of nonprimary publication"
+  },
+  {
+    "pmid": "37058305",
+    "title": "Adherence to the 2017 Clinical Practice Guidelines for Pediatric Hypertension in Safety-Net Clinics.",
+    "old": "proposed_exclude",
+    "new": "retain_or_uncertain",
+    "reason": "Avoid treating mention of guideline/consensus/perspective as proof of nonprimary publication"
+  },
+  {
+    "pmid": "32398346",
+    "title": "GP perspectives on hospital discharge letters: an interview and focus group study.",
+    "old": "proposed_exclude",
+    "new": "retain_or_uncertain",
+    "reason": "Avoid treating mention of guideline/consensus/perspective as proof of nonprimary publication"
+  },
+  {
+    "pmid": "30914186",
+    "title": "Effect of computer use on physician-patient communication using interviews: A patient perspective.",
+    "old": "proposed_exclude",
+    "new": "retain_or_uncertain",
+    "reason": "Avoid treating mention of guideline/consensus/perspective as proof of nonprimary publication"
+  },
+  {
+    "pmid": "29081349",
+    "title": "Person-centred care in a digital hospital: observations and perspectives from a specialist rehabilitation setting.",
+    "old": "proposed_exclude",
+    "new": "retain_or_uncertain",
+    "reason": "Avoid treating mention of guideline/consensus/perspective as proof of nonprimary publication"
+  }
+]

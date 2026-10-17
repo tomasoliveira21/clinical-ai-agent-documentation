@@ -1,0 +1,20 @@
+{
+  "version": "AUTO-TA-2",
+  "recorded_before_execution_utc": "2026-10-17T15:23:26.546086+00:00",
+  "operator": "Reproducible automated triage by assistant; human verification pending",
+  "decision_scope": "Proposed title/abstract triage only. Never final full-text eligibility or student reading.",
+  "protected_title": "question.answer|summari[sz]|reconcil|retriev|longitudinal synthesis|patient histor|patient journey|record review|clinical timeline|patient timeline|medication review|deprescrib|allerg|medication.{0,30}(status|discontinu|safety|reconcil|review)|drug.{0,20}(safety|interaction)|patient safety|adverse (drug|event)|medication|drug|agent|clinical reasoning|tabular reasoning",
+  "protected_abstract": "question.answer|summari[sz]ation|reconcil|clinical timeline|patient timeline|longitudinal synthesis",
+  "nonprimary_title": "review|survey|meta.analysis|bibliometric|viewpoint|perspective|consensus|guideline",
+  "review_exception": "chart review|record review|medication review|review of.{0,20}(record|chart)|retrospective review",
+  "explicit_other_task": "predict|classif|phenotyp|entity recognition|information extraction|data extraction|extracting|extraction of|extraction from|code mapping|coding|concept mapping|normaliz|detection of|identif|detecting|detect |risk stratification|risk assessment|sentiment|de-identif|deidentif|anonymiz|anonymis|privacy|note generation|generating clinical|generating synthetic|synthetic.{0,25}generation|speech.to.text|ambient|documentation|scrib[ei]|annotation|annotating|annotated|named.entit|trial match|trial screen|trial recruit|patient.trial",
+  "ordering": [
+    "Exact PMID/DOI/title duplicate candidates inspected first; no automatic version collapse",
+    "Missing abstracts retained unless explicit nonresearch type",
+    "Nonprimary-labelled title without clinical-review exception: proposed E3",
+    "Editorial/Comment/Published Erratum: proposed E3",
+    "Explicit different task in title and no protected task signal: proposed E4",
+    "Everything else retained/uncertain for retrieval"
+  ],
+  "caveats": "Broad lexical rules can miss mixed empirical reviews and can confuse extraction with fact retrieval. Every proposed exclusion is reversible and requires human audit before final thesis use. No exclusion based solely on missing keywords, unavailable text, model type, language or dataset provenance."
+}

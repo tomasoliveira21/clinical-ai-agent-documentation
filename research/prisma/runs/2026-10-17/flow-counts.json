@@ -1,0 +1,27 @@
+{
+  "date": "2026-10-17",
+  "operator": "assistant; machine/assistant work only; no personal reading inferred",
+  "q0_matches": 14955,
+  "q1_identified": 2509,
+  "metadata_exported": 2509,
+  "duplicate_pmids": 0,
+  "duplicate_nonempty_doi": 0,
+  "duplicate_records_removed": 0,
+  "equal_title_groups_preserved": 49,
+  "automated_title_abstract_proposals": 2509,
+  "proposed_exclusions": 1032,
+  "proposed_exclusions_by_code": {
+    "E4": 817,
+    "E3": 215
+  },
+  "retained_or_uncertain": 1477,
+  "confirmed_fulltexts_retrieved": 787,
+  "fulltext_not_confirmed_via_attempted_routes": 690,
+  "supplementary_candidates": 71,
+  "supplementary_fulltexts_retrieved": 59,
+  "supplementary_exact_doi_core_overlaps": 16,
+  "final_included_studies": null,
+  "final_fulltext_exclusion_counts": null,
+  "human_confirmed_screening": null,
+  "student_personal_reading_count": null
+}

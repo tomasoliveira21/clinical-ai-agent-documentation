@@ -1,0 +1,212 @@
+{
+  "identified_pubmed": 2509,
+  "unique_pmids": 2509,
+  "duplicate_candidates": {
+    "title:identificationofprimarysclerosingcholangitisicd10codevalidationandcomparisonwithalargelanguagemodelapproach": [
+      "42681290",
+      "41960311"
+    ],
+    "title:identifypatientsatriskofhivusingaclinicallargelanguagemodelfromelectronichealthrecords": [
+      "42639544",
+      "42078370"
+    ],
+    "title:designandrationaleofthemyheartcountscardiovascularhealthstudyalargescalefullydigitalbiobankandrandomizedtrialoflargelanguagemodeldrivencoachingofphysicalactivity": [
+      "42395096",
+      "41867233"
+    ],
+    "title:understandinguncertaintyinlargelanguagemodelpredictionsofearlydeathincriticallyillpatientsaconformalpredictionapproach": [
+      "42333248",
+      "41445631"
+    ],
+    "title:evaluatinglargelanguagemodelsfortranslatingmultimodalphenotypedocumentationsintoexecutableehrphenotypingalgorithms": [
+      "42245796",
+      "42238406"
+    ],
+    "title:identificationofriskfactorsforglaucomaprogressioninfreetextclinicalnotesusingalocallargelanguagemodel": [
+      "42153777",
+      "41256109"
+    ],
+    "title:iraegptleveraginglargelanguagemodelstoidentifyimmunerelatedadverseeventsinelectronichealthrecordsandclinicaltrialdatasets": [
+      "41951517",
+      "40093199"
+    ],
+    "title:developmentandevaluationofmachinelearningmodelsforthedetectionofemergencydepartmentpatientswithopioidmisusefromclinicalnotes": [
+      "41937806",
+      "39711725"
+    ],
+    "title:synthehrevictionenhancingevictionsdohdetectionwithllmaugmentedsyntheticehrdata": [
+      "41760885",
+      "40791675"
+    ],
+    "title:adatasetforaddressingpatientsinformationneedsrelatedtoclinicalcourseofhospitalization": [
+      "41741485",
+      "40735090"
+    ],
+    "title:shrecaframeworkforadvancingnextgenerationcomputationalphenotypingwithlargelanguagemodels": [
+      "41686877",
+      "40709309"
+    ],
+    "title:detectingstigmatizinglanguageinclinicalnoteswithlargelanguagemodelsforaddictioncare": [
+      "41640508",
+      "40832420"
+    ],
+    "title:leveragingredditdataforcontextenhancedsynthetichealthdatagenerationtoidentifylowselfesteem": [
+      "41614102",
+      "41282755"
+    ],
+    "title:mobilityfunctionalstatusascertainmentinelectronichealthrecordsusinglargelanguagemodels": [
+      "41577802",
+      "40766236"
+    ],
+    "title:largelanguagemodelsimprovetransferabilityofelectronichealthrecordbasedpredictionsacrosscountriesandcodingsystems": [
+      "41571946",
+      "39974125"
+    ],
+    "title:enhancedlanguagemodelsforpredictingandunderstandinghivcaredisengagementacasestudyintanzania": [
+      "41565873",
+      "40386417"
+    ],
+    "title:testingandevaluationofgenerativelargelanguagemodelsinelectronichealthrecordapplicationsasystematicreview": [
+      "41528313",
+      "39228726"
+    ],
+    "title:identifyingpsychosisepisodesinpsychiatricadmissionnotesviarulebasedmethodsmachinelearningandpretrainedlanguagemodels": [
+      "41318582",
+      "38562731",
+      "38562701"
+    ],
+    "title:enhancingpredictivemodelingforrespiratorysupportwithllmdrivenguidelineadherence": [
+      "41239417",
+      "40831496"
+    ],
+    "title:enhancingsubstanceusedetectioninclinicalnoteswithlargelanguagemodels": [
+      "41106291",
+      "40470194"
+    ],
+    "title:assessmentofazeroshotlargelanguagemodelinmeasuringdocumentedgoalsofcarediscussions": [
+      "41061943",
+      "40475148"
+    ],
+    "title:towarddigitaltwinsintheintensivecareunitamedicationmanagementcasestudy": [
+      "40981526",
+      "40766145"
+    ],
+    "title:largelanguagemodelsforextractinghistopathologicdiagnosesofcolorectalcanceranddysplasiafromelectronichealthrecords": [
+      "40973184",
+      "40313292"
+    ],
+    "title:anovelplaybookforpragmatictrialoperationstomonitorandevaluateambientartificialintelligenceinclinicalpractice": [
+      "40959192",
+      "39763559"
+    ],
+    "title:leveragingunstructureddatainelectronichealthrecordstodetectadverseeventsfrompediatricdruguseascopingreview": [
+      "40789734",
+      "40166566"
+    ],
+    "title:alargelanguagemodelframeworkforrelativetimelineextractionfrompubmedcasereports": [
+      "40735098",
+      "40502242"
+    ],
+    "title:exposingvulnerabilitiesinclinicalllmsthroughdatapoisoningattackscasestudyinbreastcancer": [
+      "40417494",
+      "38562849"
+    ],
+    "title:biomedicaltextnormalizationthroughgenerativemodeling": [
+      "40381869",
+      "40093227"
+    ],
+    "title:developmentandprospectiveimplementationofalargelanguagemodelbasedsystemforearlysepsisprediction": [
+      "40379845",
+      "40162268"
+    ],
+    "title:cdtronleveraginglargeclinicallanguagemodelforearlydetectionofcognitivedeclinefromelectronichealthrecords": [
+      "40320101",
+      "39574862"
+    ],
+    "title:leveraginglargelanguagemodelsforknowledgefreeweaksupervisioninclinicalnaturallanguageprocessing": [
+      "40064991",
+      "38978609"
+    ],
+    "title:inductivereasoningwithlargelanguagemodelsasimulatedrandomizedcontrolledtrialforepilepsy": [
+      "40020525",
+      "38562831"
+    ],
+    "title:synopticreportingbysummarizingcancerpathologyreportsusinglargelanguagemodels": [
+      "41623418",
+      "38746270"
+    ],
+    "title:evaluatinglargelanguagemodelsinextractingcognitiveexamdatesandscores": [
+      "39661652",
+      "38405784"
+    ],
+    "title:lcdbenchmarklongclinicaldocumentbenchmarkonmortalitypredictionforlanguagemodels": [
+      "39602813",
+      "38585973"
+    ],
+    "title:automatedidentificationofheartfailurewithreducedejectionfractionusingdeeplearningbasednaturallanguageprocessing": [
+      "39453355",
+      "37745445"
+    ],
+    "title:enhancingearlydetectionofcognitivedeclineintheelderlyacomparativestudyutilizinglargelanguagemodelsinclinicalnotes": [
+      "39396423",
+      "38633810"
+    ],
+    "title:scalableincidentdetectionvianaturallanguageprocessingandprobabilisticlanguagemodels": [
+      "39379449",
+      "38076830"
+    ],
+    "title:enhancingposttraumaticstressdisorderpatientassessmentleveragingnaturallanguageprocessingforresearchofdomaincriteriaidentificationusingelectronicmedicalrecords": [
+      "38835009",
+      "38464073"
+    ],
+    "title:voiceenabledresponseanalysisagentveraaleveraginglargelanguagemodelstomapvoiceresponsesinsdohsurvey": [
+      "38827075",
+      "37808815"
+    ],
+    "title:comparisonofpromptengineeringandfinetuningstrategiesinlargelanguagemodelsintheclassificationofclinicalnotes": [
+      "38827053",
+      "38370673"
+    ],
+    "title:largelanguagemodelsfacilitatethegenerationofelectronichealthrecordphenotypingalgorithms": [
+      "38613820",
+      "38196578"
+    ],
+    "title:alargelanguagemodelbasedgenerativenaturallanguageprocessingframeworkfinetunedonclinicalnotesaccuratelyextractsheadachefrequencyfromelectronichealthrecords": [
+      "38525734",
+      "37873417"
+    ],
+    "title:disparitiesinseizureoutcomesrevealedbylargelanguagemodels": [
+      "38481027",
+      "37790442"
+    ],
+    "title:diseaseprogressionstrikinglydiffersinresearchandrealworldparkinsonspopulations": [
+      "38480700",
+      "38405736"
+    ],
+    "title:algorithmicidentificationoftreatmentemergentadverseeventsfromclinicalnotesusinglargelanguagemodelsapilotstudyininflammatoryboweldisease": [
+      "38459719",
+      "37732220"
+    ],
+    "title:improvinglargelanguagemodelsforclinicalnamedentityrecognitionviapromptengineering": [
+      "38281112",
+      "41031077"
+    ],
+    "title:enhancingphenotyperecognitioninclinicalnotesusinglargelanguagemodelsphenobcbertandphenogpt": [
+      "38264716",
+      "37986722"
+    ],
+    "title:zeroshotinterpretablephenotypingofpostpartumhemorrhageusinglargelanguagemodels": [
+      "38036723",
+      "37398230"
+    ]
+  },
+  "automated_triage_processed": 2509,
+  "proposed_exclusions": 1066,
+  "proposed_exclusion_codes": {
+    "E4": 808,
+    "E3": 258
+  },
+  "retained_or_uncertain": 1443,
+  "human_confirmed_decisions": null,
+  "student_reading_count": null
+}

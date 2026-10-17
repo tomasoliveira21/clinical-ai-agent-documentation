@@ -1,0 +1,92 @@
+<?xml version='1.0' encoding='utf-8'?>
+<mxfile host="app.diagrams.net" version="24.7.17">
+  <diagram id="prisma-current-state" name="PRISMA — estado atual">
+    <mxGraphModel dx="1120" dy="1400" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1120" pageHeight="1400" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="title" value="PRISMA — fluxo operacional assistido" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontFamily=Arial;fontSize=25;fontColor=#333333;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="35" y="16" width="1040" height="32" as="geometry" />
+        </mxCell>
+        <mxCell id="subtitle" value="17 de outubro de 2026 · Propostas automáticas e confirmação humana separadas" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontFamily=Arial;fontSize=17;fontColor=#666666;fontStyle=0;" vertex="1" parent="1">
+          <mxGeometry x="35" y="49" width="1040" height="25" as="geometry" />
+        </mxCell>
+        <mxCell id="header" value="Identificação de estudos através de bases de dados e registos" style="rounded=1;arcSize=12;whiteSpace=wrap;html=1;fillColor=#f6c640;strokeColor=#111111;strokeWidth=1.6;fontColor=#111111;fontFamily=Arial;fontSize=20;fontStyle=1;align=center;verticalAlign=middle;spacing=16;shadow=0;" vertex="1" parent="1">
+          <mxGeometry x="110" y="85" width="960" height="50" as="geometry" />
+        </mxCell>
+        <mxCell id="phase-id" value="Identificação" style="rounded=1;arcSize=12;whiteSpace=wrap;html=1;fillColor=#a8c7e4;strokeColor=#111111;strokeWidth=1.6;fontColor=#111111;fontFamily=Arial;fontSize=20;fontStyle=1;align=left;verticalAlign=middle;spacing=16;shadow=0;horizontal=0;" vertex="1" parent="1">
+          <mxGeometry x="35" y="160" width="44" height="225" as="geometry" />
+        </mxCell>
+        <mxCell id="phase-screen" value="Seleção" style="rounded=1;arcSize=12;whiteSpace=wrap;html=1;fillColor=#a8c7e4;strokeColor=#111111;strokeWidth=1.6;fontColor=#111111;fontFamily=Arial;fontSize=20;fontStyle=1;align=left;verticalAlign=middle;spacing=16;shadow=0;horizontal=0;" vertex="1" parent="1">
+          <mxGeometry x="35" y="445" width="44" height="620" as="geometry" />
+        </mxCell>
+        <mxCell id="phase-included" value="Inclusão" style="rounded=1;arcSize=12;whiteSpace=wrap;html=1;fillColor=#a8c7e4;strokeColor=#111111;strokeWidth=1.6;fontColor=#111111;fontFamily=Arial;fontSize=20;fontStyle=1;align=left;verticalAlign=middle;spacing=16;shadow=0;horizontal=0;" vertex="1" parent="1">
+          <mxGeometry x="35" y="1125" width="44" height="130" as="geometry" />
+        </mxCell>
+        <mxCell id="identified" value="Registos identificados no PubMed Q1&lt;br&gt;(n = 2509)&lt;br&gt;Metadados exportados integralmente&lt;br&gt;Outras bases/registos: não executados" style="rounded=0;arcSize=12;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#111111;strokeWidth=1.6;fontColor=#111111;fontFamily=Arial;fontSize=19;fontStyle=0;align=left;verticalAlign=middle;spacing=16;shadow=0;" vertex="1" parent="1">
+          <mxGeometry x="110" y="160" width="445" height="225" as="geometry" />
+        </mxCell>
+        <mxCell id="removed" value="Remoções por PMID/DOI exato (n = 0)&lt;br&gt;49 grupos de títulos iguais preservados&lt;br&gt;Relação entre versões por confirmar&lt;br&gt;&lt;br&gt;Sem remoção automática antes da triagem" style="rounded=0;arcSize=12;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#111111;strokeWidth=1.6;fontColor=#111111;fontFamily=Arial;fontSize=19;fontStyle=0;align=left;verticalAlign=middle;spacing=16;shadow=0;" vertex="1" parent="1">
+          <mxGeometry x="600" y="160" width="470" height="225" as="geometry" />
+        </mxCell>
+        <mxCell id="screened" value="Registos com proposta automática&lt;br&gt;de triagem (n = 2509)" style="rounded=0;arcSize=12;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#111111;strokeWidth=1.6;fontColor=#111111;fontFamily=Arial;fontSize=19;fontStyle=0;align=left;verticalAlign=middle;spacing=16;shadow=0;" vertex="1" parent="1">
+          <mxGeometry x="110" y="445" width="445" height="98" as="geometry" />
+        </mxCell>
+        <mxCell id="excluded-records" value="Propostas automáticas de exclusão (n = 1032)&lt;br&gt;E3: 215 · E4: 817&lt;br&gt;Por validar; não são exclusões finais" style="rounded=0;arcSize=12;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#111111;strokeWidth=1.6;fontColor=#111111;fontFamily=Arial;fontSize=17;fontStyle=0;align=left;verticalAlign=middle;spacing=16;shadow=0;" vertex="1" parent="1">
+          <mxGeometry x="600" y="445" width="470" height="98" as="geometry" />
+        </mxCell>
+        <mxCell id="sought" value="Publicações com tentativa de recuperação&lt;br&gt;(n = 1477)" style="rounded=0;arcSize=12;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#111111;strokeWidth=1.6;fontColor=#111111;fontFamily=Arial;fontSize=19;fontStyle=0;align=left;verticalAlign=middle;spacing=16;shadow=0;" vertex="1" parent="1">
+          <mxGeometry x="110" y="610" width="445" height="98" as="geometry" />
+        </mxCell>
+        <mxCell id="not-retrieved" value="Texto completo não confirmado&lt;br&gt;nas rotas tentadas (n = 690)&lt;br&gt;Acesso ou inspeção ainda pendentes" style="rounded=0;arcSize=12;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#111111;strokeWidth=1.6;fontColor=#111111;fontFamily=Arial;fontSize=17;fontStyle=0;align=left;verticalAlign=middle;spacing=16;shadow=0;" vertex="1" parent="1">
+          <mxGeometry x="600" y="610" width="470" height="98" as="geometry" />
+        </mxCell>
+        <mxCell id="assessed" value="Textos completos recuperados (n = 787)&lt;br&gt;Avaliação integral de elegibilidade&lt;br&gt;ainda por concluir" style="rounded=0;arcSize=12;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#111111;strokeWidth=1.6;fontColor=#111111;fontFamily=Arial;fontSize=17;fontStyle=0;align=left;verticalAlign=middle;spacing=16;shadow=0;" vertex="1" parent="1">
+          <mxGeometry x="110" y="775" width="445" height="98" as="geometry" />
+        </mxCell>
+        <mxCell id="excluded-reports" value="Exclusões finais em texto completo:&lt;br&gt;Contagens ainda por estabelecer&lt;br&gt;&lt;br&gt;E1 — Fora do período&lt;br&gt;E2 — Idioma não elegível&lt;br&gt;E3 — Tipo não elegível&lt;br&gt;E4 — Sem tarefa elegível&lt;br&gt;E5 — Sem método/benchmark elegível&lt;br&gt;E6 — Informação insuficiente&lt;br&gt;&lt;br&gt;Propostas dirigidas disponíveis no CSV" style="rounded=0;arcSize=12;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#111111;strokeWidth=1.6;fontColor=#111111;fontFamily=Arial;fontSize=17;fontStyle=0;align=left;verticalAlign=middle;spacing=16;shadow=0;" vertex="1" parent="1">
+          <mxGeometry x="600" y="775" width="470" height="290" as="geometry" />
+        </mxCell>
+        <mxCell id="included" value="Estudos e publicações incluídos&lt;br&gt;na revisão final: por estabelecer&lt;br&gt;&lt;br&gt;Sem contagem de leituras pessoais" style="rounded=0;arcSize=12;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#111111;strokeWidth=1.6;fontColor=#111111;fontFamily=Arial;fontSize=19;fontStyle=0;align=left;verticalAlign=middle;spacing=16;shadow=0;" vertex="1" parent="1">
+          <mxGeometry x="110" y="1125" width="445" height="130" as="geometry" />
+        </mxCell>
+        <mxCell id="id-removed" edge="1" parent="1" source="identified" target="removed" style="edgeStyle=none;rounded=0;html=1;endArrow=block;endFill=1;strokeColor=#111111;strokeWidth=1.3;exitX=1;exitY=0.5;entryX=0;entryY=0.5;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="id-screen" edge="1" parent="1" source="identified" target="screened" style="edgeStyle=none;rounded=0;html=1;endArrow=block;endFill=1;strokeColor=#111111;strokeWidth=1.3;exitX=0.5;exitY=1;entryX=0.5;entryY=0;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="screen-excluded" edge="1" parent="1" source="screened" target="excluded-records" style="edgeStyle=none;rounded=0;html=1;endArrow=block;endFill=1;strokeColor=#111111;strokeWidth=1.3;exitX=1;exitY=0.5;entryX=0;entryY=0.5;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="screen-sought" edge="1" parent="1" source="screened" target="sought" style="edgeStyle=none;rounded=0;html=1;endArrow=block;endFill=1;strokeColor=#111111;strokeWidth=1.3;exitX=0.5;exitY=1;entryX=0.5;entryY=0;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="sought-missing" edge="1" parent="1" source="sought" target="not-retrieved" style="edgeStyle=none;rounded=0;html=1;endArrow=block;endFill=1;strokeColor=#111111;strokeWidth=1.3;exitX=1;exitY=0.5;entryX=0;entryY=0.5;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="sought-assessed" edge="1" parent="1" source="sought" target="assessed" style="edgeStyle=none;rounded=0;html=1;endArrow=block;endFill=1;strokeColor=#111111;strokeWidth=1.3;exitX=0.5;exitY=1;entryX=0.5;entryY=0;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="assessed-excluded" edge="1" parent="1" source="assessed" target="excluded-reports" style="edgeStyle=none;rounded=0;html=1;endArrow=block;endFill=1;strokeColor=#111111;strokeWidth=1.3;exitX=1;exitY=0.5;entryX=0;entryY=0.5;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="assessed-included" edge="1" parent="1" source="assessed" target="included" style="edgeStyle=none;rounded=0;html=1;endArrow=block;endFill=1;strokeColor=#111111;strokeWidth=1.3;exitX=0.5;exitY=1;entryX=0.5;entryY=0;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="pilot" value="Q0 exploratória: 14 955 correspondências; não é triagem nem se soma a Q1." style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontFamily=Arial;fontSize=18;fontColor=#333333;fontStyle=0;" vertex="1" parent="1">
+          <mxGeometry x="35" y="1265" width="1040" height="28" as="geometry" />
+        </mxCell>
+        <mxCell id="sample" value="Rota suplementar: 71 candidatos; 59 textos recuperados; há sobreposições com PubMed." style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontFamily=Arial;fontSize=18;fontColor=#333333;fontStyle=0;" vertex="1" parent="1">
+          <mxGeometry x="35" y="1292" width="1040" height="28" as="geometry" />
+        </mxCell>
+        <mxCell id="legend" value="Contagens de operações assistidas. Recuperação não significa leitura ou inclusão final." style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontFamily=Arial;fontSize=17;fontColor=#333333;fontStyle=0;" vertex="1" parent="1">
+          <mxGeometry x="35" y="1319" width="1040" height="28" as="geometry" />
+        </mxCell>
+        <mxCell id="source" value="Adaptado de PRISMA 2020 · PRISMA Executive · prisma-statement.org/prisma-2020-flow-diagram · CC BY 4.0" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontFamily=Arial;fontSize=13;fontColor=#666666;fontStyle=0;" vertex="1" parent="1">
+          <mxGeometry x="35" y="1355" width="1040" height="28" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

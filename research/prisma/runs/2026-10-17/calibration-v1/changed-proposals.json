@@ -1,0 +1,436 @@
+[
+  {
+    "pmid": "42809845",
+    "title": "Detecting Misspelled Drug Names Using Transformer-Based Language Models: Model Development and External Validation.",
+    "old_proposal": "proposed_exclude",
+    "new_proposal": "retain_or_uncertain",
+    "reason": "Calibration: protect agent, clinical-reasoning and medication/patient-safety titles from isolated-task lexical exclusion"
+  },
+  {
+    "pmid": "42774337",
+    "title": "LLM and CQL computable phenotypes for myocarditis adverse event feature and outcome determinations using patient FHIR data: a feasibility study.",
+    "old_proposal": "proposed_exclude",
+    "new_proposal": "retain_or_uncertain",
+    "reason": "Calibration: protect agent, clinical-reasoning and medication/patient-safety titles from isolated-task lexical exclusion"
+  },
+  {
+    "pmid": "42752617",
+    "title": "A medically grounded LLM agent-based tool to detect patient safety events in medical records.",
+    "old_proposal": "proposed_exclude",
+    "new_proposal": "retain_or_uncertain",
+    "reason": "Calibration: protect agent, clinical-reasoning and medication/patient-safety titles from isolated-task lexical exclusion"
+  },
+  {
+    "pmid": "42752481",
+    "title": "Clinical Code Mapping with LLM Tool Use: A Pilot for Automated Data Extraction of Medication and Diagnosis Information from Unstructured Clinical Notes.",
+    "old_proposal": "proposed_exclude",
+    "new_proposal": "retain_or_uncertain",
+    "reason": "Calibration: protect agent, clinical-reasoning and medication/patient-safety titles from isolated-task lexical exclusion"
+  },
+  {
+    "pmid": "42742847",
+    "title": "CPS-Net (Collaborating Physicians in Silico Network): A Decentralized Multi-Agent Transformer Framework for Specialty-Aware Disease Prediction.",
+    "old_proposal": "proposed_exclude",
+    "new_proposal": "retain_or_uncertain",
+    "reason": "Calibration: protect agent, clinical-reasoning and medication/patient-safety titles from isolated-task lexical exclusion"
+  },
+  {
+    "pmid": "42742183",
+    "title": "Prediction of maternal and infant outcomes from longitudinal electronic health records with a mother-child AI agent.",
+    "old_proposal": "proposed_exclude",
+    "new_proposal": "retain_or_uncertain",
+    "reason": "Calibration: protect agent, clinical-reasoning and medication/patient-safety titles from isolated-task lexical exclusion"
+  },
+  {
+    "pmid": "42658846",
+    "title": "Extracting adverse event nature, severity, timelines and resulting interventions from clinical notes of patients receiving CAR-T cell therapy using large language models.",
+    "old_proposal": "proposed_exclude",
+    "new_proposal": "retain_or_uncertain",
+    "reason": "Calibration: protect agent, clinical-reasoning and medication/patient-safety titles from isolated-task lexical exclusion"
+  },
+  {
+    "pmid": "42591605",
+    "title": "DrugPred: an EdgeConv-GNN and Bio_ClinicalBERT based polypharmacy ADR prediction and specialist recommendation model.",
+    "old_proposal": "proposed_exclude",
+    "new_proposal": "retain_or_uncertain",
+    "reason": "Calibration: protect agent, clinical-reasoning and medication/patient-safety titles from isolated-task lexical exclusion"
+  },
+  {
+    "pmid": "42574465",
+    "title": "Using Natural Language Processing to Identify Adverse Drug Events Characterized by Medication Replacement in Primary Care Electronic Medical Records: Algorithm and Validation Study.",
+    "old_proposal": "proposed_exclude",
+    "new_proposal": "retain_or_uncertain",
+    "reason": "Calibration: protect agent, clinical-reasoning and medication/patient-safety titles from isolated-task lexical exclusion"
+  },
+  {
+    "pmid": "42428062",
+    "title": "PHO-Agents: A Large Language Model-Powered Multi-Agent System for Predicting Health Outcomes.",
+    "old_proposal": "proposed_exclude",
+    "new_proposal": "retain_or_uncertain",
+    "reason": "Calibration: protect agent, clinical-reasoning and medication/patient-safety titles from isolated-task lexical exclusion"
+  },
+  {
+    "pmid": "42418605",
+    "title": "Closing the Loop: A Custom Artificial Intelligence Agent to Improve Detection of Radiologist Follow-Up Recommendations.",
+    "old_proposal": "proposed_exclude",
+    "new_proposal": "retain_or_uncertain",
+    "reason": "Calibration: protect agent, clinical-reasoning and medication/patient-safety titles from isolated-task lexical exclusion"
+  },
+  {
+    "pmid": "42369494",
+    "title": "GLLaucoMed: A Secure LLM-Powered Agentic Workflow for Automated Medication Extraction from Free-Text Glaucoma Clinical Notes.",
+    "old_proposal": "proposed_exclude",
+    "new_proposal": "retain_or_uncertain",
+    "reason": "Calibration: protect agent, clinical-reasoning and medication/patient-safety titles from isolated-task lexical exclusion"
+  },
+  {
+    "pmid": "42368306",
+    "title": "Artificial intelligence (AI)-assisted diagnosis of skin diseases: From image classification to dermatology-specific multimodal clinical reasoning.",
+    "old_proposal": "proposed_exclude",
+    "new_proposal": "retain_or_uncertain",
+    "reason": "Calibration: protect agent, clinical-reasoning and medication/patient-safety titles from isolated-task lexical exclusion"
+  },
+  {
+    "pmid": "42317861",
+    "title": "ClinNoteAgents: An LLM Multi-Agent System for Predicting and Interpreting Heart Failure 30-Day Readmission from Clinical Notes.",
+    "old_proposal": "proposed_exclude",
+    "new_proposal": "retain_or_uncertain",
+    "reason": "Calibration: protect agent, clinical-reasoning and medication/patient-safety titles from isolated-task lexical exclusion"
+  },
+  {
+    "pmid": "42308511",
+    "title": "Extracting and Classifying Drug Discontinuations From Estonian Electronic Health Records: Development and Validation Study.",
+    "old_proposal": "proposed_exclude",
+    "new_proposal": "retain_or_uncertain",
+    "reason": "Calibration: protect agent, clinical-reasoning and medication/patient-safety titles from isolated-task lexical exclusion"
+  },
+  {
+    "pmid": "42284021",
+    "title": "Bridging the outcome documentation gap in epilepsy surgery: Validating large language model agents for automated Engel and International League Against Epilepsy scoring from clinical notes.",
+    "old_proposal": "proposed_exclude",
+    "new_proposal": "retain_or_uncertain",
+    "reason": "Calibration: protect agent, clinical-reasoning and medication/patient-safety titles from isolated-task lexical exclusion"
+  },
+  {
+    "pmid": "42283794",
+    "title": "A Large Language Model for Extracting Post-marketing Adverse Drug Events from Clinical Notes in the Electronic Health Record.",
+    "old_proposal": "proposed_exclude",
+    "new_proposal": "retain_or_uncertain",
+    "reason": "Calibration: protect agent, clinical-reasoning and medication/patient-safety titles from isolated-task lexical exclusion"
+  },
+  {
+    "pmid": "42200993",
+    "title": "Responsible AI for Personalized Patient Education and Engagement Across Medical Conditions: Leveraging Multi-Agent LLMs, Ambient Technology, and NotebookLM-A Case Study in Diabetes Education and Limb Preservation.",
+    "old_proposal": "proposed_exclude",
+    "new_proposal": "retain_or_uncertain",
+    "reason": "Calibration: protect agent, clinical-reasoning and medication/patient-safety titles from isolated-task lexical exclusion"
+  },
+  {
+    "pmid": "42174946",
+    "title": "Making LLM Predictions Interpretable: Fine-Tuning GPT-4o for Early Discontinuation of Cancer Medication.",
+    "old_proposal": "proposed_exclude",
+    "new_proposal": "retain_or_uncertain",
+    "reason": "Calibration: protect agent, clinical-reasoning and medication/patient-safety titles from isolated-task lexical exclusion"
+  },
+  {
+    "pmid": "42146755",
+    "title": "OEMA: ontology-enhanced multi-agent collaboration framework for zero-shot clinical named entity recognition.",
+    "old_proposal": "proposed_exclude",
+    "new_proposal": "retain_or_uncertain",
+    "reason": "Calibration: protect agent, clinical-reasoning and medication/patient-safety titles from isolated-task lexical exclusion"
+  },
+  {
+    "pmid": "42145597",
+    "title": "Extracting adverse event nature, severity, timelines and resulting interventions from clinical notes of patients receiving CAR-T therapy using large language models.",
+    "old_proposal": "proposed_exclude",
+    "new_proposal": "retain_or_uncertain",
+    "reason": "Calibration: protect agent, clinical-reasoning and medication/patient-safety titles from isolated-task lexical exclusion"
+  },
+  {
+    "pmid": "42135575",
+    "title": "Large Language Models Accurately Identify People Who Inject Drugs From Infectious Diseases Discharge Summaries in an Australian Hospital.",
+    "old_proposal": "proposed_exclude",
+    "new_proposal": "retain_or_uncertain",
+    "reason": "Calibration: protect agent, clinical-reasoning and medication/patient-safety titles from isolated-task lexical exclusion"
+  },
+  {
+    "pmid": "41951517",
+    "title": "irAE-GPT: leveraging large language models to identify immune-related adverse events in electronic health records and clinical trial datasets.",
+    "old_proposal": "proposed_exclude",
+    "new_proposal": "retain_or_uncertain",
+    "reason": "Calibration: protect agent, clinical-reasoning and medication/patient-safety titles from isolated-task lexical exclusion"
+  },
+  {
+    "pmid": "41867215",
+    "title": "An agentic AI system enhances clinical detection of immunotherapy toxicities: a multi-phase validation study.",
+    "old_proposal": "proposed_exclude",
+    "new_proposal": "retain_or_uncertain",
+    "reason": "Calibration: protect agent, clinical-reasoning and medication/patient-safety titles from isolated-task lexical exclusion"
+  },
+  {
+    "pmid": "41775818",
+    "title": "Prediction of antibiotic-associated cutaneous adverse drug reactions using electronic health record foundation models.",
+    "old_proposal": "proposed_exclude",
+    "new_proposal": "retain_or_uncertain",
+    "reason": "Calibration: protect agent, clinical-reasoning and medication/patient-safety titles from isolated-task lexical exclusion"
+  },
+  {
+    "pmid": "41756715",
+    "title": "Agent-based large language model system for extracting structured data from breast cancer synoptic reports: a dual-validation study.",
+    "old_proposal": "proposed_exclude",
+    "new_proposal": "retain_or_uncertain",
+    "reason": "Calibration: protect agent, clinical-reasoning and medication/patient-safety titles from isolated-task lexical exclusion"
+  },
+  {
+    "pmid": "41726403",
+    "title": "AKI-Detector: A Multi-Agent Framework by Integrating Machine Learning and Large Language Models for Early Prediction of Acute Kidney Injury in ICU.",
+    "old_proposal": "proposed_exclude",
+    "new_proposal": "retain_or_uncertain",
+    "reason": "Calibration: protect agent, clinical-reasoning and medication/patient-safety titles from isolated-task lexical exclusion"
+  },
+  {
+    "pmid": "41678526",
+    "title": "EC2Seq2Sql: Patient-trial matching with LLM agents.",
+    "old_proposal": "proposed_exclude",
+    "new_proposal": "retain_or_uncertain",
+    "reason": "Calibration: protect agent, clinical-reasoning and medication/patient-safety titles from isolated-task lexical exclusion"
+  },
+  {
+    "pmid": "41501421",
+    "title": "An autonomous agentic workflow for clinical detection of cognitive concerns using large language models.",
+    "old_proposal": "proposed_exclude",
+    "new_proposal": "retain_or_uncertain",
+    "reason": "Calibration: protect agent, clinical-reasoning and medication/patient-safety titles from isolated-task lexical exclusion"
+  },
+  {
+    "pmid": "41494139",
+    "title": "Artificial Intelligence-Assisted Error Detection in Complex Clinical Documentation: Leveraging Large Language Models to Enhance Patient Safety in Oncology.",
+    "old_proposal": "proposed_exclude",
+    "new_proposal": "retain_or_uncertain",
+    "reason": "Calibration: protect agent, clinical-reasoning and medication/patient-safety titles from isolated-task lexical exclusion"
+  },
+  {
+    "pmid": "41445638",
+    "title": "A medically grounded LLM agent-based tool to detect patient safety events in medical records: Identifying patient safety events with large language models.",
+    "old_proposal": "proposed_exclude",
+    "new_proposal": "retain_or_uncertain",
+    "reason": "Calibration: protect agent, clinical-reasoning and medication/patient-safety titles from isolated-task lexical exclusion"
+  },
+  {
+    "pmid": "41383823",
+    "title": "Interpretable large language models for early prediction of antimicrobial multidrug resistance.",
+    "old_proposal": "proposed_exclude",
+    "new_proposal": "retain_or_uncertain",
+    "reason": "Calibration: protect agent, clinical-reasoning and medication/patient-safety titles from isolated-task lexical exclusion"
+  },
+  {
+    "pmid": "41366502",
+    "title": "MoMA: a mixture-of-multimodal-agents architecture for enhancing clinical prediction modelling.",
+    "old_proposal": "proposed_exclude",
+    "new_proposal": "retain_or_uncertain",
+    "reason": "Calibration: protect agent, clinical-reasoning and medication/patient-safety titles from isolated-task lexical exclusion"
+  },
+  {
+    "pmid": "41332803",
+    "title": "ClinPreAI: An Agentic AI System for Early Postpartum Depression Risk Prediction from Multimodal EHR Data.",
+    "old_proposal": "proposed_exclude",
+    "new_proposal": "retain_or_uncertain",
+    "reason": "Calibration: protect agent, clinical-reasoning and medication/patient-safety titles from isolated-task lexical exclusion"
+  },
+  {
+    "pmid": "41282783",
+    "title": "Agentic Generative Artificial Intelligence System for Classification of Pathology-Confirmed Primary Progressive Aphasia Variants.",
+    "old_proposal": "proposed_exclude",
+    "new_proposal": "retain_or_uncertain",
+    "reason": "Calibration: protect agent, clinical-reasoning and medication/patient-safety titles from isolated-task lexical exclusion"
+  },
+  {
+    "pmid": "41211069",
+    "title": "Enabling Drug-Induced Liver Injury Surveillance Through Automated Medication Extraction From Clinical Notes: A Medical Information Mart for Intensive Care IV Real-World Large Language Models Validation Study.",
+    "old_proposal": "proposed_exclude",
+    "new_proposal": "retain_or_uncertain",
+    "reason": "Calibration: protect agent, clinical-reasoning and medication/patient-safety titles from isolated-task lexical exclusion"
+  },
+  {
+    "pmid": "41114543",
+    "title": "Unlocking Potential of Generative Large Language Models for Adverse Drug Reaction Relation Prediction in Discharge Summaries: Analysis and Strategy.",
+    "old_proposal": "proposed_exclude",
+    "new_proposal": "retain_or_uncertain",
+    "reason": "Calibration: protect agent, clinical-reasoning and medication/patient-safety titles from isolated-task lexical exclusion"
+  },
+  {
+    "pmid": "41036253",
+    "title": "Privacy-, linguistic-, and information-preserving synthesis of clinical documentation through generative agents.",
+    "old_proposal": "proposed_exclude",
+    "new_proposal": "retain_or_uncertain",
+    "reason": "Calibration: protect agent, clinical-reasoning and medication/patient-safety titles from isolated-task lexical exclusion"
+  },
+  {
+    "pmid": "40977375",
+    "title": "Predicting treatment retention in medication for opioid use disorder: a machine learning approach using NLP and LLM-derived clinical features.",
+    "old_proposal": "proposed_exclude",
+    "new_proposal": "retain_or_uncertain",
+    "reason": "Calibration: protect agent, clinical-reasoning and medication/patient-safety titles from isolated-task lexical exclusion"
+  },
+  {
+    "pmid": "40934508",
+    "title": "Identifying Adverse Drug Events in Clinical Text Using Fine-Tuned Clinical Language Models: Machine Learning Study.",
+    "old_proposal": "proposed_exclude",
+    "new_proposal": "retain_or_uncertain",
+    "reason": "Calibration: protect agent, clinical-reasoning and medication/patient-safety titles from isolated-task lexical exclusion"
+  },
+  {
+    "pmid": "40849361",
+    "title": "CARE-AD: a multi-agent large language model framework for Alzheimer's disease prediction using longitudinal clinical notes.",
+    "old_proposal": "proposed_exclude",
+    "new_proposal": "retain_or_uncertain",
+    "reason": "Calibration: protect agent, clinical-reasoning and medication/patient-safety titles from isolated-task lexical exclusion"
+  },
+  {
+    "pmid": "40845221",
+    "title": "Teaching Critical Thinking in the Age of AI: Safeguarding Clinical Reasoning in Healthcare Documentation.",
+    "old_proposal": "proposed_exclude",
+    "new_proposal": "retain_or_uncertain",
+    "reason": "Calibration: protect agent, clinical-reasoning and medication/patient-safety titles from isolated-task lexical exclusion"
+  },
+  {
+    "pmid": "40775956",
+    "title": "Exploring Prompt-Based Large Language Model (LLM) Approach for Medication Error-Related Named Entity Recognition in Medical Incident Reports.",
+    "old_proposal": "proposed_exclude",
+    "new_proposal": "retain_or_uncertain",
+    "reason": "Calibration: protect agent, clinical-reasoning and medication/patient-safety titles from isolated-task lexical exclusion"
+  },
+  {
+    "pmid": "40689366",
+    "title": "Toward Real-time Detection of Drug-induced Liver Injury Using Large Language Models: A Feasibility Study From Clinical Notes.",
+    "old_proposal": "proposed_exclude",
+    "new_proposal": "retain_or_uncertain",
+    "reason": "Calibration: protect agent, clinical-reasoning and medication/patient-safety titles from isolated-task lexical exclusion"
+  },
+  {
+    "pmid": "40602231",
+    "title": "Zero- and few-shot Named Entity Recognition and Text Expansion in medication prescriptions using large language models.",
+    "old_proposal": "proposed_exclude",
+    "new_proposal": "retain_or_uncertain",
+    "reason": "Calibration: protect agent, clinical-reasoning and medication/patient-safety titles from isolated-task lexical exclusion"
+  },
+  {
+    "pmid": "40514403",
+    "title": "Pretrained patient trajectories for adverse drug event prediction using common data model-based electronic health records.",
+    "old_proposal": "proposed_exclude",
+    "new_proposal": "retain_or_uncertain",
+    "reason": "Calibration: protect agent, clinical-reasoning and medication/patient-safety titles from isolated-task lexical exclusion"
+  },
+  {
+    "pmid": "40417470",
+    "title": "LLMs-based Few-Shot Disease Predictions using EHR: A Novel Approach Combining Predictive Agent Reasoning and Critical Agent Instruction.",
+    "old_proposal": "proposed_exclude",
+    "new_proposal": "retain_or_uncertain",
+    "reason": "Calibration: protect agent, clinical-reasoning and medication/patient-safety titles from isolated-task lexical exclusion"
+  },
+  {
+    "pmid": "40380603",
+    "title": "Detecting Adverse Drug Events in Clinical Notes Using Large Language Models.",
+    "old_proposal": "proposed_exclude",
+    "new_proposal": "retain_or_uncertain",
+    "reason": "Calibration: protect agent, clinical-reasoning and medication/patient-safety titles from isolated-task lexical exclusion"
+  },
+  {
+    "pmid": "40117575",
+    "title": "Large Language Model-Based Assessment of Clinical Reasoning Documentation in the Electronic Health Record Across Two Institutions: Development and Validation Study.",
+    "old_proposal": "proposed_exclude",
+    "new_proposal": "retain_or_uncertain",
+    "reason": "Calibration: protect agent, clinical-reasoning and medication/patient-safety titles from isolated-task lexical exclusion"
+  },
+  {
+    "pmid": "40093199",
+    "title": "irAE-GPT: Leveraging large language models to identify immune-related adverse events in electronic health records and clinical trial datasets.",
+    "old_proposal": "proposed_exclude",
+    "new_proposal": "retain_or_uncertain",
+    "reason": "Calibration: protect agent, clinical-reasoning and medication/patient-safety titles from isolated-task lexical exclusion"
+  },
+  {
+    "pmid": "39982676",
+    "title": "Effectiveness of Transformer-Based Large Language Models in Identifying Adverse Drug Reaction Relations from Unstructured Discharge Summaries in Singapore.",
+    "old_proposal": "proposed_exclude",
+    "new_proposal": "retain_or_uncertain",
+    "reason": "Calibration: protect agent, clinical-reasoning and medication/patient-safety titles from isolated-task lexical exclusion"
+  },
+  {
+    "pmid": "39753358",
+    "title": "Development of a Preliminary Patient Safety Classification System for Generative AI.",
+    "old_proposal": "proposed_exclude",
+    "new_proposal": "retain_or_uncertain",
+    "reason": "Calibration: protect agent, clinical-reasoning and medication/patient-safety titles from isolated-task lexical exclusion"
+  },
+  {
+    "pmid": "39689449",
+    "title": "Active learning for extracting rare adverse events from electronic health records: A study in pediatric cardiology.",
+    "old_proposal": "proposed_exclude",
+    "new_proposal": "retain_or_uncertain",
+    "reason": "Calibration: protect agent, clinical-reasoning and medication/patient-safety titles from isolated-task lexical exclusion"
+  },
+  {
+    "pmid": "39226489",
+    "title": "Enhancing Precision in Detecting Severe Immune-Related Adverse Events: Comparative Analysis of Large Language Models and International Classification of Disease Codes in Patient Records.",
+    "old_proposal": "proposed_exclude",
+    "new_proposal": "retain_or_uncertain",
+    "reason": "Calibration: protect agent, clinical-reasoning and medication/patient-safety titles from isolated-task lexical exclusion"
+  },
+  {
+    "pmid": "38459719",
+    "title": "Algorithmic Identification of Treatment-Emergent Adverse Events From Clinical Notes Using Large Language Models: A Pilot Study in Inflammatory Bowel Disease.",
+    "old_proposal": "proposed_exclude",
+    "new_proposal": "retain_or_uncertain",
+    "reason": "Calibration: protect agent, clinical-reasoning and medication/patient-safety titles from isolated-task lexical exclusion"
+  },
+  {
+    "pmid": "41031066",
+    "title": "AgentMD: Empowering Language Agents for Risk Prediction with Large-Scale Clinical Tool Learning.",
+    "old_proposal": "proposed_exclude",
+    "new_proposal": "retain_or_uncertain",
+    "reason": "Calibration: protect agent, clinical-reasoning and medication/patient-safety titles from isolated-task lexical exclusion"
+  },
+  {
+    "pmid": "37732220",
+    "title": "Algorithmic identification of treatment-emergent adverse events from clinical notes using large language models: a pilot study in inflammatory bowel disease.",
+    "old_proposal": "proposed_exclude",
+    "new_proposal": "retain_or_uncertain",
+    "reason": "Calibration: protect agent, clinical-reasoning and medication/patient-safety titles from isolated-task lexical exclusion"
+  },
+  {
+    "pmid": "37100106",
+    "title": "Contextualized medication information extraction using Transformer-based deep learning architectures.",
+    "old_proposal": "proposed_exclude",
+    "new_proposal": "retain_or_uncertain",
+    "reason": "Calibration: protect agent, clinical-reasoning and medication/patient-safety titles from isolated-task lexical exclusion"
+  },
+  {
+    "pmid": "36184274",
+    "title": "Impact of an Electronic Health Record Pain Medication Prescribing Tool on Opioid Prescriptions for Postoperative Pain in Hand, Orthopedic, Plastic, and Spine Surgery Across a Health Care System.",
+    "old_proposal": "proposed_exclude",
+    "new_proposal": "retain_or_uncertain",
+    "reason": "Calibration: protect agent, clinical-reasoning and medication/patient-safety titles from isolated-task lexical exclusion"
+  },
+  {
+    "pmid": "35925971",
+    "title": "Multi-label classification of symptom terms from free-text bilingual adverse drug reaction reports using natural language processing.",
+    "old_proposal": "proposed_exclude",
+    "new_proposal": "retain_or_uncertain",
+    "reason": "Calibration: protect agent, clinical-reasoning and medication/patient-safety titles from isolated-task lexical exclusion"
+  },
+  {
+    "pmid": "34457157",
+    "title": "Extracting Adverse Drug Events from Clinical Notes.",
+    "old_proposal": "proposed_exclude",
+    "new_proposal": "retain_or_uncertain",
+    "reason": "Calibration: protect agent, clinical-reasoning and medication/patient-safety titles from isolated-task lexical exclusion"
+  },
+  {
+    "pmid": "33724196",
+    "title": "Hybrid Deep Learning for Medication-Related Information Extraction From Clinical Texts in French: MedExt Algorithm Development Study.",
+    "old_proposal": "proposed_exclude",
+    "new_proposal": "retain_or_uncertain",
+    "reason": "Calibration: protect agent, clinical-reasoning and medication/patient-safety titles from isolated-task lexical exclusion"
+  }
+]

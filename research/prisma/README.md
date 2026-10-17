@@ -2,9 +2,13 @@
 
 Updated **17 October 2026**. The active review uses direct database queries, original publications and documented supplementary identification. No Elicit account, export-processing step, screening decision or generated report is required to continue. The accepted thesis topic remains unchanged.
 
+## Direct execution on 17 October 2026
+
+A new [direct-source run and operational flow](runs/2026-10-17/README.md) exported **2509 PubMed records** in full, checked identities, generated **2509 automated title/abstract proposals**, and attempted original-source retrieval for every retained/uncertain candidate. These are machine/assistant actions, not papers read by the student or confirmed final exclusions/inclusions. The execution is a PubMed-based technical-review pass with a separately logged supplementary candidate set; it is not an exhaustive multi-database systematic review.
+
 ## Current position and reporting boundaries
 
-The repository contains an exploratory reference collection, AI-assisted notes, targeted original-source checks and a direct PubMed query pilot. These support drafting and prioritisation. They do not establish a completed literature review, a final included-study set or the student's personal reading history.
+The repository contains an exploratory reference collection, AI-assisted notes, targeted original-source checks a direct PubMed query pilot and a complete metadata export with automated proposals and retrieval logs. These support drafting and prioritisation. They do not establish a completed literature review, a final included-study set or the student's personal reading history.
 
 | Evidence available | What it establishes | What it does not establish |
 | --- | --- | --- |
@@ -18,13 +22,13 @@ Do not write “I analysed 200/250 papers”, “we reviewed hundreds of papers�
 
 Suggested meeting wording, adjusted to what the student can actually substantiate:
 
-> O repositório reúne uma base exploratória de referências e notas preparadas com apoio de IA. Está documentado um piloto de pesquisa direta no PubMed e verificações dirigidas de algumas fontes. A seleção final e a leitura crítica pessoal precisam de ser consolidadas; os resultados das pesquisas não representam artigos que eu tenha lido.
+> O repositório reúne uma base exploratória de referências e notas preparadas com apoio de IA. Está documentada uma pesquisa direta no PubMed com exportação completa de metadados, propostas automáticas de triagem e verificações dirigidas de algumas fontes. A seleção final e a leitura crítica pessoal precisam de ser consolidadas; os resultados das pesquisas não representam artigos que eu tenha lido.
 
 When describing a particular paper, name the sections personally read, the finding the student can explain, and the remaining uncertainty. Only claim a completed reading after the student confirms it. Report progress through documented work and remaining tasks, rather than an unmeasured completion percentage.
 
 ## Working sequence
 
-1. Use the corrected Q0/Q1 concepts and the exact direct pilot below; retain Q2 temporal/medication views for orientation. Do not return to the defective v0.1 expression.
+1. Use the corrected Q0/Q1 concepts and the complete 17 October run; preserve the earlier pilot as history; retain Q2 temporal/medication views for orientation. Do not return to the defective v0.1 expression.
 2. Agree the review's breadth, sources and eligibility boundaries before freezing formal searches. Prioritise close comparators for reading now; priorities are not inclusion quotas.
 3. Record only actual runs/exports and supplementary discoveries; identify duplicates and publication versions. Admit an old tool-discovered article only through an explicit, honest supplementary provenance entry and the same eligibility criteria.
 4. Build student-confirmed reading/appraisal entries and write the thematic synthesis progressively. Access failures and uncertainty stay explicit.
@@ -32,12 +36,13 @@ When describing a particular paper, name the sections personally read, the findi
 
 There is no obligation to read the entire historical automated collection. Removing a tool from the workflow does not remove relevant publications or rewrite how they were discovered.
 
-## Historical material
+## Research provenance
 
-The [earlier review guide](history-2026-10-13.md), [tool audit](../investigations/003-elicit-report-assessment.md) and original [exports](../../elicit_files/README.md) preserve what happened during exploration. They are optional provenance, not the operating plan or a scientific evidence authority. No historical automated total is transferred into the active selection flow. Relevant primary-source findings in the [comparative synthesis](../investigations/004-approved-scope-and-comparative-synthesis.md) remain usable with their original access qualifications.
+Obsolete exploratory tool payloads and their long audit/guide were removed from the active checkout; [Git provenance](provenance.md) preserves recovery details. The [bounded primary-source checks](../investigations/003-primary-source-checks.md) and [comparative synthesis](../investigations/004-approved-scope-and-comparative-synthesis.md) retain useful source-level findings. No earlier automated total is imported into the new direct run.
 
 ## Contents
 
+- [Current direct execution](#direct-execution-on-17-october-2026)
 - [Search strategy](#search-strategy)
 - [PubMed pilot](#pubmed-pilot)
 - [Paper-route register](#paper-route-register)
@@ -193,7 +198,7 @@ The upper year is drafted for a 2026 run; update it when running later. Record t
 
 #### 3.2 PubMed
 
-Use title/abstract plus the EHR subject heading. The full P block, including the MeSH alternative, is identical in Q0 and Q1; otherwise the intended nesting would not be preserved. The following strings retain the v0.2 drafting example. A normalised version with end date 10 October was executed in the [13 October direct-source pilot](#direct-pubmed-v02-pilot-13-october-2026). The superseded 6 October v0.1 pilot is retained in the [history](history-2026-10-13.md#pubmed-pilot).
+Use title/abstract plus the EHR subject heading. The full P block, including the MeSH alternative, is identical in Q0 and Q1; otherwise the intended nesting would not be preserved. The following strings retain the v0.2 drafting example. A normalised version with end date 10 October was executed in the [13 October direct-source pilot](#direct-pubmed-v02-pilot-13-october-2026). The superseded v0.1 pilot remains recoverable through [Git provenance](provenance.md).
 
 **Q0 - generic healthcare-information pilot:**
 
@@ -280,7 +285,7 @@ Conceptual roles do not establish final inclusion. Only the separately recorded 
 
 ## PubMed pilot
 
-The latest executed direct-source check is reproduced here. The [superseded v0.1 pilot](history-2026-10-13.md#pubmed-pilot) remains historical only.
+The 13 October pilot is reproduced here as historical execution evidence. The [17 October complete export and assisted pass](runs/2026-10-17/README.md) is the current execution; [Git provenance](provenance.md) retains the superseded v0.1 record.
 
 ### Direct PubMed v0.2 pilot, 13 October 2026
 
@@ -290,6 +295,7 @@ Endpoint: `https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esearch.fcgi`, `db=pubm
 
 | Run ID | Total matches | IDs returned | Meaning |
 | --- | ---: | ---: | --- |
+| PUBMED-DIRECT-20261017-Q1-V02 | 17 October 2026 / NCBI E-utilities | Complete direct identification and metadata export | 2509 IDs and metadata records; machine triage/retrieval logs in the run folder; not a student reading count |
 | PUBMED-PILOT-20261013-Q0-V02 | 14,821 | 20 | Broad corrected count/sample pilot |
 | PUBMED-PILOT-20261013-Q1-V02 | 2,493 | 20 | Corrected patient-record count/sample pilot |
 | PUBMED-PILOT-20261013-SEED-INDEX | 4 | 4 | Exact DOI lookup of P02/P03/P04/P17 |
@@ -359,7 +365,7 @@ Raw pilot responses are in temporary research storage; exact executed and transl
 
 ## Paper-route register
 
-P01–P64 and S01–S02 are aliases for the earlier exploratory inventory, preserved in the [bibliography](../literature.md). Its exact original queries were not captured. The [historical route matrix](history-2026-10-13.md#paper-route-register) records conceptual reasons to inspect each reference; neither matrix is proof of search retrieval, inclusion or personal reading.
+P01–P64 and S01–S02 are aliases for the earlier exploratory inventory, preserved in the [bibliography](../literature.md). Its exact original queries were not captured. The former route matrix remains in [Git provenance](provenance.md); conceptual roles are not proof of retrieval or inclusion. The current supplementary register records source checks and exact DOI overlaps without inventing original query provenance.
 
 | Candidate / strand | Present use | Verified direct retrieval / next action |
 | --- | --- | --- |
@@ -374,7 +380,7 @@ Discovery through a tool is not a reason to discard a paper. For a reused candid
 
 ## Review protocol
 
-Original eligibility draft: 28 September 2026; active workflow amendment: **0.3-draft, 17 October 2026**. Query concepts remain v0.2. The protocol is not registered or approved by the supervisors. No new searches, student reading or eligibility decisions were performed by this documentation amendment.
+Original eligibility draft: 28 September 2026; active execution amendment: **0.4, 17 October 2026**. Query concepts remain v0.2. Execution amendment **0.4, 17 October**, records a complete direct PubMed export, versioned automated triage proposals, retrieval attempts and supplementary source checks. It does not establish supervisor approval, student reading or final eligibility. The protocol is not registered or approved by the supervisors.
 
 The current deliverable is a structured qualitative literature review. PRISMA-oriented logs support transparent reporting; their existence does not establish a completed systematic review. Agree the required breadth with the supervisors. If the final work claims a systematic search/selection, complete and reconcile that declared workflow. A deliberately focused narrative review must describe its selection and coverage limitations instead of implying exhaustive screening.
 
@@ -410,7 +416,7 @@ Standalone entity extraction or note creation from encounter dialogue belongs in
 
 ### Sources and supplementary identification
 
-Proposed core sources: **Scopus** for broad technical/journal coverage, **PubMed** for biomedical coverage, and **IEEE Xplore** for additional engineering coverage. Access has not been verified. **ACL Anthology** targeted searches and citation chasing provide supplementary routes; use **ACM Digital Library** if coverage/access during piloting warrants an additional formal source. ScienceDirect is a publisher platform, not a substitute for all these sources.
+The **17 October executed source is PubMed**. Public API access checks returned Scopus HTTP 401 and IEEE HTTP 403 without credentials; this does not establish whether institutional web access is available. Scopus and IEEE remain proposed additions, not executed sources. The current pass explicitly accepts limited PubMed coverage and a separately documented supplementary candidate register; no exhaustive technical-database coverage is claimed. **ACL Anthology** targeted searches and citation chasing provide supplementary routes; use **ACM Digital Library** if coverage/access during piloting warrants an additional formal source. ScienceDirect is a publisher platform, not a substitute for all these sources.
 
 Before formal execution, record the actual source roster, fields and query version. If Scopus/IEEE access is unavailable, document the change and coverage limitation before replacing a source. Do not call a restricted web search an exhaustive search of that database. Record arXiv/title/DOI lookups and backward/forward citation searches as supplementary methods, not as a recovered historical database run.
 
@@ -453,27 +459,28 @@ Group findings by task and evidence source. Do not pool incompatible scores. Dis
 | 28–30 September / original draft | Developed Q0/Q1 and prospective criteria/logs | Exploratory references retained their original provenance |
 | 10 October / query v0.2 | Removed duplicated `clinical summar*` from the patient-record block after unrelated clinical-trial matches | Corrected patient-record requirement; exact historical evidence in the archive |
 | 13 October / direct pilot | Executed corrected Q0/Q1 and DOI seed checks directly in PubMed | Pilot retrieval established at recorded depth; no final selection or personal reading inferred |
+| 17 October / execution 0.4 | Complete PubMed Q1 export, exact-identity checks, versioned conservative automatic proposals and original-source retrieval; supplementary sources logged separately | Machine/assistant counts only; no student reading or final inclusion inferred; obsolete payloads removed with Git recovery |
 | 17 October / workflow 0.3-draft | Direct searches and original sources become the active basis; Elicit material becomes historical; separate student reading from assisted checks | No new search or eligibility decision; no wholesale import of automated retentions/exclusions; no need to process all old exports |
 
 Existing source/query dates and results have not been relabelled as 17 October executions. Record future changes before execution, including their effect on earlier decisions. [PRISMA 2020](https://www.prisma-statement.org/prisma-2020) and [PRISMA-S](https://doi.org/10.1186/s13643-020-01542-z) remain reporting references, not evidence that the draft workflow has been completed.
 
 ## PRISMA selection flow
 
-**Pending: no completed formal flow is claimed.** Search hits, imported references, assisted checks, student reading, eligible reports and distinct studies are different units. Historical automated decisions remain outside this active flow.
+**Current operational counts are available in the [17 October run](runs/2026-10-17/README.md); no completed final selection flow is claimed.** Search hits, imported references, assisted checks, student reading, eligible reports and distinct studies are different units. Historical automated decisions remain outside this active flow.
 
 | Stage | Current defensible status |
 | --- | --- |
-| Pilot searches | Exact direct PubMed Q0/Q1 and seed checks documented below |
-| Formal source roster, frozen queries and complete exports | Pending |
-| Deduplication and source/report/study mapping | Pending for the active formal set |
-| Title/abstract screening and full-text eligibility | Record actual decisions; no completed student-confirmed set recorded |
+| Direct identification | 17 October Q1 complete metadata export; 13 October pilot retained separately |
+| Source roster, queries and exports | PubMed Q1 executed/exported; Scopus/IEEE not executed; supplementary origins recorded separately |
+| Identity checks | Unique PMID and nonempty DOI checks completed; 49 equal-title/version groups preserved; final study mapping pending |
+| Title/abstract and full text | Versioned automatic proposals and public retrieval attempts recorded for the full core export; final eligibility/human verification pending |
 | Included reports/studies | Not established; never fill from historical tool totals or note inventory |
 
 At each completed stage reconcile actual inputs and mutually exclusive outcomes. Not retrieved is not full-text exclusion; uncertainty is not proof of ineligibility. Give each included report a primary route while retaining all origins; link preprint/final reports to the same underlying study where justified. Do not sum nested Q0/Q1/Q2 totals or describe query refinements as screening exclusions. If formal records enter from supplementary routes, show and deduplicate that route explicitly.
 
 ## Search execution log
 
-No search was executed by the 17 October documentation change. The direct pilot is the current execution evidence; older runs and all automated-export counts are preserved in the history.
+The [17 October direct run](runs/2026-10-17/README.md) is the current execution evidence. The earlier documentation-only amendment performed no searches; this later execution is recorded separately. Older tool workflows remain in Git history and supply no current counts.
 
 | Run | Date / source | Purpose | Recorded outcome and boundary |
 | --- | --- | --- | --- |
@@ -498,11 +505,11 @@ Supplementary route: actual origin, seed/direction if applicable:
 Student verification status:
 ```
 
-Keep actual bibliographic exports under `exports/` once created. Preserve provider restrictions and raw records; do not redistribute PDFs without checking rights. Any future narrowing must follow a conceptual scope decision, with dated amendments and explicit limitations, rather than a preferred number of papers.
+The complete current export is under `runs/2026-10-17/`; preserve future runs in separate dated folders. Preserve provider restrictions and raw records; do not redistribute PDFs without checking rights. Any future narrowing must follow a conceptual scope decision, with dated amendments and explicit limitations, rather than a preferred number of papers.
 
 ## Screening log
 
-The tables below record the active direct-search workflow. No student-confirmed final inclusion set is documented here. Empty logs mean unrecorded/pending, not zero reading or zero relevant studies. Historical automated decisions remain in the archive and are not imported as confirmed decisions.
+The populated [17 October CSV/JSON ledgers](runs/2026-10-17/README.md) record actual machine/assistant operations. The templates below remain for human confirmation and final eligibility. No student-confirmed final inclusion set is documented here. Empty logs mean unrecorded/pending, not zero reading or zero relevant studies. Historical automated decisions remain in the archive and are not imported as confirmed decisions.
 
 ### Identifiers and counting units
 

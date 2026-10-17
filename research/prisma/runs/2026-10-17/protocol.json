@@ -1,0 +1,24 @@
+{
+  "protocol_version": "0.4-assistant-execution-2026-10-17",
+  "operator": "OpenAI Codex assistant; no student reading or verification inferred",
+  "scope": "Structured qualitative technical review; direct PubMed core with explicitly separate supplementary original-source candidates. Not an exhaustive multi-database systematic review.",
+  "core_source": "PubMed E-utilities; complete Q1 IDs and metadata export requested",
+  "other_sources": "Scopus/IEEE not declared executed; access feasibility recorded separately. Existing bibliography candidates are a supplementary route, not Q1 discoveries without a match.",
+  "q0": "(\"large language model*\"[tiab] OR \"language model*\"[tiab] OR LLM[tiab] OR LLMs[tiab] OR \"retrieval augmented generation\"[tiab] OR \"retrieval-augmented generation\"[tiab] OR \"question answering\"[tiab] OR \"text-to-SQL\"[tiab] OR \"text to SQL\"[tiab] OR \"information retrieval\"[tiab] OR \"text summar*\"[tiab] OR \"clinical summar*\"[tiab] OR \"tool use\"[tiab] OR \"tool-use\"[tiab] OR \"code generation\"[tiab]) AND (clinical[tiab] OR medical[tiab] OR biomedical[tiab] OR healthcare[tiab] OR pharmacology[tiab] OR \"Electronic Health Records\"[Mesh] OR \"electronic health record*\"[tiab] OR \"electronic medical record*\"[tiab] OR EHR[tiab] OR EHRs[tiab] OR EMR[tiab] OR EMRs[tiab] OR \"clinical record*\"[tiab] OR \"clinical note*\"[tiab] OR \"patient record*\"[tiab] OR \"patient histor*\"[tiab] OR \"clinical document*\"[tiab] OR \"discharge summar*\"[tiab]) AND (\"2018/01/01\"[Date - Publication] : \"2026/10/17\"[Date - Publication])",
+  "q1": "(\"large language model*\"[tiab] OR \"language model*\"[tiab] OR LLM[tiab] OR LLMs[tiab] OR \"retrieval augmented generation\"[tiab] OR \"retrieval-augmented generation\"[tiab] OR \"question answering\"[tiab] OR \"text-to-SQL\"[tiab] OR \"text to SQL\"[tiab] OR \"information retrieval\"[tiab] OR \"text summar*\"[tiab] OR \"clinical summar*\"[tiab] OR \"tool use\"[tiab] OR \"tool-use\"[tiab] OR \"code generation\"[tiab]) AND (\"Electronic Health Records\"[Mesh] OR \"electronic health record*\"[tiab] OR \"electronic medical record*\"[tiab] OR EHR[tiab] OR EHRs[tiab] OR EMR[tiab] OR EMRs[tiab] OR \"clinical record*\"[tiab] OR \"clinical note*\"[tiab] OR \"patient record*\"[tiab] OR \"patient histor*\"[tiab] OR \"clinical document*\"[tiab] OR \"discharge summar*\"[tiab]) AND (\"2018/01/01\"[Date - Publication] : \"2026/10/17\"[Date - Publication])",
+  "publication_bounds": [
+    "2018-01-01",
+    "2026-10-17"
+  ],
+  "q0_role": "Exploratory count only, never a screening denominator",
+  "q1_role": "Core identification set for this assistant-executed pass",
+  "screening": "Conservative reproducible automated triage followed by explicit assistant source assessment. All machine decisions retain evidence, rule, uncertainty and human verification status. Missing task/method keywords alone never imply exclusion.",
+  "fulltext": "Try PMC/Europe PMC XML, original publisher/author HTML and original PDF. Missing full text remains retrieval pending or not retrieved, not exclusion. Full-text eligibility requires actual source inspection; existing notes alone do not establish it.",
+  "eligibility": "C1-C6 and E1-E6 as in active guide. Assess empirically evaluated patient-record QA, summarisation, evidence retrieval or reconciliation. Reviews/background and prediction-only/extraction-only work distinguished; ambiguous abstracts retained.",
+  "supplementary": "All 66 existing P/S reference notes logged as a bounded candidate register, regardless of discovery tool. Original provenance retained; no Elicit payloads, counts or decisions imported.",
+  "human_status": "All execution and screening by assistant; student reading and approval unrecorded. Counts describe tool/assistant actions only.",
+  "stop_rule": "No numeric inclusion target. Complete metadata triage for all exported records. Record every unresolved full-text/eligibility action honestly; never relabel unfinished work as completed.",
+  "collection_manifest_regenerated_utc": "2026-10-17T15:19:35.955115+00:00",
+  "manifest_note": "Collection manifest regenerated when resuming parsing to include five PubmedBookArticle records; not a preregistered protocol. Queries and cutoff unchanged. Automated screening rules were versioned separately before their respective execution.",
+  "first_source_response_utc": "2026-10-17T15:18:45.722289+00:00"
+}

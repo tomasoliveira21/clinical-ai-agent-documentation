@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="1400" viewBox="0 0 1120 1400" role="img" aria-labelledby="title desc">
+<title id="title">PRISMA 2020 — estado atual da revisão</title>
+<desc id="desc">Fluxo com identificação, seleção e inclusão. Contagens de operações assistidas; exclusões e inclusões finais por estabelecer. A pesquisa exploratória e a rota suplementar estão em notas separadas.</desc>
+<rect width="100%" height="100%" fill="white"/>
+<defs><marker id="arrow" markerWidth="10" markerHeight="8" refX="9" refY="4" orient="auto"><path d="M0,0 L9,4 L0,8 Z" fill="#111111"/></marker></defs>
+<text x="35" y="39" font-family="Arial, Helvetica, sans-serif" font-size="25" font-weight="700" text-anchor="start" fill="#333333"><tspan x="35" dy="0">PRISMA — fluxo operacional assistido</tspan></text>
+<text x="35" y="66" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="400" text-anchor="start" fill="#666666"><tspan x="35" dy="0">17 de outubro de 2026 · Propostas automáticas e confirmação humana separadas</tspan></text>
+<rect x="110" y="85" width="960" height="50" rx="8" fill="#f6c640" stroke="#111111" stroke-width="1.6"/>
+<text x="590.0" y="116.8" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="700" text-anchor="middle" fill="#111111"><tspan x="590.0" dy="0">Identificação de estudos através de bases de dados e registos</tspan></text>
+<rect x="35" y="160" width="44" height="225" rx="8" fill="#a8c7e4" stroke="#111111" stroke-width="1.6"/>
+<g transform="translate(57.0,272.5) rotate(-90)"><text x="0" y="7" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="700" text-anchor="middle" fill="#111111"><tspan x="0" dy="0">Identificação</tspan></text></g>
+<rect x="35" y="445" width="44" height="620" rx="8" fill="#a8c7e4" stroke="#111111" stroke-width="1.6"/>
+<g transform="translate(57.0,755.0) rotate(-90)"><text x="0" y="7" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="700" text-anchor="middle" fill="#111111"><tspan x="0" dy="0">Seleção</tspan></text></g>
+<rect x="35" y="1125" width="44" height="130" rx="8" fill="#a8c7e4" stroke="#111111" stroke-width="1.6"/>
+<g transform="translate(57.0,1190.0) rotate(-90)"><text x="0" y="7" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="700" text-anchor="middle" fill="#111111"><tspan x="0" dy="0">Inclusão</tspan></text></g>
+<rect x="110" y="160" width="445" height="225" rx="0" fill="#ffffff" stroke="#111111" stroke-width="1.6"/>
+<text x="127" y="241.34" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="400" text-anchor="start" fill="#111111"><tspan x="127" dy="0">Registos identificados no PubMed Q1</tspan><tspan x="127" dy="25.080000000000002">(n = 2509)</tspan><tspan x="127" dy="25.080000000000002">Metadados exportados integralmente</tspan><tspan x="127" dy="25.080000000000002">Outras bases/registos: não executados</tspan></text>
+<rect x="600" y="160" width="470" height="225" rx="0" fill="#ffffff" stroke="#111111" stroke-width="1.6"/>
+<text x="617" y="228.8" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="400" text-anchor="start" fill="#111111"><tspan x="617" dy="0">Remoções por PMID/DOI exato (n = 0)</tspan><tspan x="617" dy="25.080000000000002">49 grupos de títulos iguais preservados</tspan><tspan x="617" dy="25.080000000000002">Relação entre versões por confirmar</tspan><tspan x="617" dy="25.080000000000002">&#160;</tspan><tspan x="617" dy="25.080000000000002">Sem remoção automática antes da triagem</tspan></text>
+<rect x="110" y="445" width="445" height="98" rx="0" fill="#ffffff" stroke="#111111" stroke-width="1.6"/>
+<text x="127" y="487.91999999999996" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="400" text-anchor="start" fill="#111111"><tspan x="127" dy="0">Registos com proposta automática</tspan><tspan x="127" dy="25.080000000000002">de triagem (n = 2509)</tspan></text>
+<rect x="600" y="445" width="470" height="98" rx="0" fill="#ffffff" stroke="#111111" stroke-width="1.6"/>
+<text x="617" y="477.34" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="400" text-anchor="start" fill="#111111"><tspan x="617" dy="0">Propostas automáticas de exclusão (n = 1032)</tspan><tspan x="617" dy="22.44">E3: 215 · E4: 817</tspan><tspan x="617" dy="22.44">Por validar; não são exclusões finais</tspan></text>
+<rect x="110" y="610" width="445" height="98" rx="0" fill="#ffffff" stroke="#111111" stroke-width="1.6"/>
+<text x="127" y="652.9200000000001" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="400" text-anchor="start" fill="#111111"><tspan x="127" dy="0">Publicações com tentativa de recuperação</tspan><tspan x="127" dy="25.080000000000002">(n = 1477)</tspan></text>
+<rect x="600" y="610" width="470" height="98" rx="0" fill="#ffffff" stroke="#111111" stroke-width="1.6"/>
+<text x="617" y="642.3399999999999" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="400" text-anchor="start" fill="#111111"><tspan x="617" dy="0">Texto completo não confirmado</tspan><tspan x="617" dy="22.44">nas rotas tentadas (n = 690)</tspan><tspan x="617" dy="22.44">Acesso ou inspeção ainda pendentes</tspan></text>
+<rect x="110" y="775" width="445" height="98" rx="0" fill="#ffffff" stroke="#111111" stroke-width="1.6"/>
+<text x="127" y="807.3399999999999" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="400" text-anchor="start" fill="#111111"><tspan x="127" dy="0">Textos completos recuperados (n = 787)</tspan><tspan x="127" dy="22.44">Avaliação integral de elegibilidade</tspan><tspan x="127" dy="22.44">ainda por concluir</tspan></text>
+<rect x="600" y="775" width="470" height="290" rx="0" fill="#ffffff" stroke="#111111" stroke-width="1.6"/>
+<text x="617" y="813.5799999999999" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="400" text-anchor="start" fill="#111111"><tspan x="617" dy="0">Exclusões finais em texto completo:</tspan><tspan x="617" dy="22.44">Contagens ainda por estabelecer</tspan><tspan x="617" dy="22.44">&#160;</tspan><tspan x="617" dy="22.44">E1 — Fora do período</tspan><tspan x="617" dy="22.44">E2 — Idioma não elegível</tspan><tspan x="617" dy="22.44">E3 — Tipo não elegível</tspan><tspan x="617" dy="22.44">E4 — Sem tarefa elegível</tspan><tspan x="617" dy="22.44">E5 — Sem método/benchmark elegível</tspan><tspan x="617" dy="22.44">E6 — Informação insuficiente</tspan><tspan x="617" dy="22.44">&#160;</tspan><tspan x="617" dy="22.44">Propostas dirigidas disponíveis no CSV</tspan></text>
+<rect x="110" y="1125" width="445" height="130" rx="0" fill="#ffffff" stroke="#111111" stroke-width="1.6"/>
+<text x="127" y="1158.8400000000001" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="400" text-anchor="start" fill="#111111"><tspan x="127" dy="0">Estudos e publicações incluídos</tspan><tspan x="127" dy="25.080000000000002">na revisão final: por estabelecer</tspan><tspan x="127" dy="25.080000000000002">&#160;</tspan><tspan x="127" dy="25.080000000000002">Sem contagem de leituras pessoais</tspan></text>
+<polyline points="555,272.5 600,272.5" fill="none" stroke="#111111" stroke-width="1.3" marker-end="url(#arrow)"/>
+<polyline points="332.5,385 332.5,445" fill="none" stroke="#111111" stroke-width="1.3" marker-end="url(#arrow)"/>
+<polyline points="555,494 600,494" fill="none" stroke="#111111" stroke-width="1.3" marker-end="url(#arrow)"/>
+<polyline points="332.5,543 332.5,610" fill="none" stroke="#111111" stroke-width="1.3" marker-end="url(#arrow)"/>
+<polyline points="555,659 600,659" fill="none" stroke="#111111" stroke-width="1.3" marker-end="url(#arrow)"/>
+<polyline points="332.5,708 332.5,775" fill="none" stroke="#111111" stroke-width="1.3" marker-end="url(#arrow)"/>
+<polyline points="555,824 600,824" fill="none" stroke="#111111" stroke-width="1.3" marker-end="url(#arrow)"/>
+<polyline points="332.5,873 332.5,1125" fill="none" stroke="#111111" stroke-width="1.3" marker-end="url(#arrow)"/>
+<text x="35" y="1280" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="400" text-anchor="start" fill="#333333"><tspan x="35" dy="0">Q0 exploratória: 14 955 correspondências; não é triagem nem se soma a Q1.</tspan></text>
+<text x="35" y="1307" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="400" text-anchor="start" fill="#333333"><tspan x="35" dy="0">Rota suplementar: 71 candidatos; 59 textos recuperados; há sobreposições com PubMed.</tspan></text>
+<text x="35" y="1334" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="400" text-anchor="start" fill="#333333"><tspan x="35" dy="0">Contagens de operações assistidas. Recuperação não significa leitura ou inclusão final.</tspan></text>
+<text x="35" y="1370" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="400" text-anchor="start" fill="#666666"><tspan x="35" dy="0">Adaptado de PRISMA 2020 · PRISMA Executive · prisma-statement.org/prisma-2020-flow-diagram · CC BY 4.0</tspan></text>
+</svg>

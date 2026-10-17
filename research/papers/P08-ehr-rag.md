@@ -71,3 +71,8 @@ Do not use the paper's Macro-F1 to justify medication alert effectiveness. First
 - [P02 longitudinal clinical summarization](P02-temporal-clinical-summarization.md): compare retrospective prediction with physician-facing summaries and information available at T.
 - [P03 TIMER](P03-timer.md): test explicitly whether a retrieval method covers temporal transitions, not only early/recent events.
 - [P05 ALCE](P05-alce.md): evaluate support for a final claim separately from retrieval success or a correct class label.
+
+
+## Direct-source scope check, 17 October 2026
+
+The [new source check](../prisma/runs/2026-10-17/README.md) identifies prediction-only tasks; retain as background under the current core criteria. This is an assistant scope proposal, not a student reading or final eligibility decision. The source remains useful and its original note is preserved.

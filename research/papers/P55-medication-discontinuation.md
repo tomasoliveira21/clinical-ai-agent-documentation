@@ -42,3 +42,8 @@ Represent medication states as **active / stopped / merely mentioned / uncertain
 1. [P53 Synthetic Hospital](P53-synthetic-hospital.md): candidate synthetic longitudinal charts needing additional medication-state labels.
 2. [P54 LongMedBench](P54-longmedbench.md): time-bounded retrieval and implicit chronology tests.
 3. [P52 CKD medication benchmark](P52-ckd-medication-benchmark.md): open-ended risk review after reliable state extraction.
+
+
+## Direct-source scope check, 17 October 2026
+
+The [new source check](../prisma/runs/2026-10-17/README.md) identifies isolated medication extraction/status classification; retain as component/background evidence. This is an assistant scope proposal, not a student reading or final eligibility decision. The source remains useful and its original note is preserved.

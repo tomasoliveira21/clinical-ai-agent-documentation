@@ -92,11 +92,13 @@ Three next research steps require no implementation: agree the temporal rubric w
 - [P05: Enabling Large Language Models to Generate Text with Citations](https://aclanthology.org/2023.emnlp-main.398/): investigate assessment of evidence support separately from answer quality.
 - [P06: Synthea](https://pubmed.ncbi.nlm.nih.gov/29025144/): inspect whether a fully synthetic trajectory source supplies the events needed for the proposed temporal cases.
 
-## Historical export traceability check on 13 October 2026
+## Earlier discovery provenance
 
-Exact DOI `10.1038/s41746-025-01965-9` matches Elicit Paper ID `ss-276813703` in the committed abstract/full-text/extraction exports. The report is retained/extracted by the automated workflow. This establishes export membership, not final student-confirmed inclusion or validated source-wide PubMed retrieval. The earlier exploratory discovery provenance and reading status remain preserved. See the [offline calibration](../investigations/003-elicit-report-assessment.md#targeted-calibration-register).
-
+Earlier exploratory export-membership checks remain in [Git provenance](../prisma/provenance.md). They supply no active selection count. The original discovery route and assisted reading status are not relabelled.
 
 ## Active direct-source traceability, clarified 17 October 2026
 
-The **13 October** direct PubMed v0.2 pilot verified PMID [41006898](https://pubmed.ncbi.nlm.nih.gov/41006898/) and its DOI in corrected Q1; the [exact query and seed check](../prisma/README.md#direct-pubmed-v02-pilot-13-october-2026) preserve the execution evidence. This is retrieval verification, not a new search on 17 October, final inclusion or confirmation that the student read the article. The historical export membership above remains provenance only. Continue through the active guide and record student reading separately; the source analysis and original access limits in this note are unchanged.
+The **13 October** direct PubMed v0.2 pilot verified PMID [41006898](https://pubmed.ncbi.nlm.nih.gov/41006898/) and its DOI in corrected Q1; the [exact query and seed check](../prisma/README.md#direct-pubmed-v02-pilot-13-october-2026) preserve the execution evidence. This is retrieval verification, not a new search on 17 October, final inclusion or confirmation that the student read the article. The earlier exploratory membership remains provenance only. Continue through the active guide and record student reading separately; the source analysis and original access limits in this note are unchanged.
+
+
+The [17 October complete direct run](../prisma/runs/2026-10-17/README.md) separately exported this article by PMID/DOI. This new run does not change the historical pilot date or the student reading status.

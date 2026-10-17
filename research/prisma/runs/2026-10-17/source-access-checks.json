@@ -1,0 +1,16 @@
+[
+  {
+    "source": "Scopus public API without credentials",
+    "url": "https://api.elsevier.com/content/search/scopus?query=TITLE-ABS-KEY%28%22electronic%20health%20record%22%29&count=1",
+    "utc": "2026-10-17T15:23:44.984759+00:00",
+    "status": 401,
+    "response_excerpt": "{\"service-error\":{\"status\":{\"statusCode\":\"AUTHENTICATION_ERROR\",\"statusText\":\"Invalid API Key\"}}}"
+  },
+  {
+    "source": "IEEE public API without credentials",
+    "url": "https://ieeexploreapi.ieee.org/api/v1/search/articles?querytext=electronic%20health%20record&max_records=1",
+    "utc": "2026-10-17T15:23:45.290157+00:00",
+    "status": 403,
+    "response_excerpt": "<h1>Developer Inactive</h1>"
+  }
+]

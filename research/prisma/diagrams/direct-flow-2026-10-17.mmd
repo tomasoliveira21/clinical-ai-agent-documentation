@@ -1,0 +1,37 @@
+flowchart TB
+    H["Identificação por pesquisa direta · passe assistido de 17/10/2026"]
+    subgraph ID["Identificação"]
+      A["PubMed Q1: 2509 registos<br/>Metadados completos exportados"]
+      R["Remoções por PMID/DOI exato: 0<br/>49 grupos de títulos iguais preservados<br/>Versões por relacionar"]
+      A --> R
+    end
+    subgraph SC["Seleção assistida em curso"]
+      B["Registos com proposta automática de triagem<br/>n = 2509"]
+      X["Propostas automáticas de exclusão<br/>n = 1032 · E3: 215 / E4: 817<br/>Por validar; não são exclusões finais"]
+      C["Publicações com tentativa de recuperação<br/>n = 1477"]
+      N["Texto completo não confirmado nas rotas tentadas<br/>n = 690<br/>Acesso/inspeção pendentes"]
+      D["Textos completos recuperados<br/>n = 787<br/>Avaliação integral de elegibilidade por concluir"]
+      E["Exclusões finais em texto completo<br/>Contagens E1–E6 ainda por estabelecer"]
+      B --> X
+      B --> C
+      C --> N
+      C --> D
+      D -.-> E
+    end
+    subgraph IN["Inclusão final por estabelecer"]
+      I["Estudos/publicações incluídos: por estabelecer<br/>Sem contagem de leitura pessoal inferida"]
+    end
+    H ~~~ A
+    A --> B
+    D -.-> I
+    classDef heading fill:#f6c640,stroke:#111111,color:#111111,font-weight:bold;
+    classDef box fill:#ffffff,stroke:#111111,color:#111111;
+    class H heading;
+    class A,R,B,X,C,N,D,E,I box;
+    style ID fill:#f0f6fb,stroke:#a8c7e4,color:#111111
+    style SC fill:#f0f6fb,stroke:#a8c7e4,color:#111111
+    style IN fill:#f0f6fb,stroke:#a8c7e4,color:#111111
+%% Q0 14955: exploração separada, não exclusões após leitura.
+%% Rota suplementar: 71 candidatos e 59 textos; não somar aos core devido a sobreposição.
+%% Fluxo operacional assistido, não PRISMA final validado.
+%% Adaptado de PRISMA 2020, PRISMA Executive, CC BY 4.0.

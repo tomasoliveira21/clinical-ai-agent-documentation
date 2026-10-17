@@ -1,0 +1,6 @@
+# Obsolete exploratory tool payloads must not re-enter the active review.
+elicit_files/
+# Local original-publication caches are research access copies, not redistributable repository assets.
+source-cache/
+supplementary-cache/
+__pycache__/

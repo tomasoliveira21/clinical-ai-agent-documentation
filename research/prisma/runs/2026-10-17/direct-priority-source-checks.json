@@ -1,0 +1,274 @@
+[
+  {
+    "record_id": "PUBMED-42875467",
+    "pmid": "42875467",
+    "doi": "10.1038/s41698-026-01733-2",
+    "pmcid": "PMC13669396",
+    "title": "Skill-guided agentic reasoning enables longitudinal synthesis of myeloma records at expert-level concordance.",
+    "abstract": "Patients with multiple myeloma accumulate hundreds of clinical documents over years of sequential therapy, and every treatment decision depends on synthesis across that history. Whether large language model-based systems can match expert agreement on this task, and where they fail, has not been established. On longitudinal records of 811 patients treated over 25 years (44,962 documents and 1,334,677 laboratory values), an agentic reasoning system guided by an indexed clinical skill library was compared against single-pass retrieval-augmented generation (RAG), iterative RAG, iterative RAG augmented with the same skill library, and full-context input on 469 expert-adjudicated patient-question pairs, with an exploratory cross-dataset evaluation on MIMIC-IV. The skill-guided agent exceeded the ceiling at which iterative RAG (75.7%) and full-context input (75.8%) converged, reaching 80.1% concordance, with its advantage widening on the most complex tasks (+11.2 percentage points) and longest records. Providing the same skill library to iterative RAG matched the agent in aggregate (79.0%) and on shorter records, whereas the agent retained a significant advantage on the longest records (+10.3 percentage points in the top decile, p = 0.017) and a numerical, non-significant advantage on the most complex questions (+5.4 percentage points). The aggregate error rate (12.2%) was comparable to expert disagreement (13.6%), but a higher proportion of system errors were clinically significant (57.8 versus 18.8%).",
+    "publication_types": [
+      "Journal Article"
+    ],
+    "languages": [
+      "eng"
+    ],
+    "journal": "NPJ precision oncology",
+    "publication_date": "2026Oct14",
+    "source": "PubMed Q1 direct run 2026-10-17",
+    "metadata_raw": "raw/q1-efetch-00000.xml",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/42875467/",
+    "personal_reading": "not inferred",
+    "route": "PubMed Q1 direct result; not supplementary identification",
+    "retrieval_status": "not_confirmed_fulltext"
+  },
+  {
+    "record_id": "PUBMED-42857748",
+    "pmid": "42857748",
+    "doi": "10.1093/jamiaopen/ooag167",
+    "pmcid": "PMC13652143",
+    "title": "RxReduce: a medication deprescribing agent framework leveraging large language models to optimize proton pump inhibitor use.",
+    "abstract": "OBJECTIVES: Polypharmacy rates continue to rise which can lead to increased risk of adverse drug events. Deprescribing is essential but time-consuming, requiring extensive clinical note and chart review. We developed RxReduce, a large language model (LLM)-powered framework as a proof of concept that can assist with medication deprescribing.\nMATERIALS AND METHODS: RxReduce utilizes LLMs and retrieval-augmented generation (RAG) to evaluate patient data. Focusing on proton pump inhibitors, the system analyzes diagnoses and clinical notes to generate recommendations (Continue, Deprescribe, or Stop). To optimize accuracy, clinical notes were preprocessed into summaries before RAG retrieval.\nRESULTS: The optimized system achieved an F1 score of 0.84, significantly outperforming the baseline (0.70).\nCONCLUSION: RxReduce demonstrates the viability of artificial intelligence-assisted deprescribing. By extracting key contextual insights, the framework reduces clinician burden and can be adapted for various medication classes to improve patient safety.",
+    "publication_types": [
+      "Journal Article"
+    ],
+    "languages": [
+      "eng"
+    ],
+    "journal": "JAMIA open",
+    "publication_date": "2026Oct",
+    "source": "PubMed Q1 direct run 2026-10-17",
+    "metadata_raw": "raw/q1-efetch-00000.xml",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/42857748/",
+    "personal_reading": "not inferred",
+    "route": "PubMed Q1 direct result; not supplementary identification",
+    "retrieval_status": "retrieved_fulltext_xml",
+    "text_file": "source-cache/42857748.txt"
+  },
+  {
+    "record_id": "PUBMED-42784988",
+    "pmid": "42784988",
+    "doi": "10.1016/j.ijmedinf.2026.106727",
+    "pmcid": "",
+    "title": "ProMem-agent: Procedural memory-augmented large language model agents for clinical trajectory reasoning.",
+    "abstract": "BACKGROUND AND OBJECTIVE: Clinical large language model (LLM) agents can interpret current clinical context but have limited mechanisms for converting longitudinal experience into compact, reusable units. We developed ProMem-Agent, a procedural-memory framework that represents recurrent early intensive-care trajectories as provenance-linked observational patterns for retrospective mortality-risk estimation.\nMETHODS: Adult ICU stays with at least 24 hours of observable data were represented as six consecutive four-hour state-action-response intervals. Memory candidates were extracted exclusively from the MIMIC-IV ICU training cohort, linked to source events, consolidated by semantic clustering, and organized in a similarity graph. For each new patient, hybrid semantic and graph retrieval selected three memory cards. Comparators included conventional and longitudinal EHR models, direct and Chain-of-Thought LLM prompting, patient-level Case-RAG, token-matched Case-RAG, semantic-only Procedure-RAG, and first-24-hour SOFA as a clinically established severity reference. Evaluation included patient-level bootstrap testing, calibration analysis, external validation, retrieval and clustering sensitivity analyses, perturbation experiments, and blinded expert review.\nRESULTS: The internal test cohort contained 6368 ICU stays with 11.9% mortality. ProMem-Agent achieved an F1-score of 0.608, AUC of 0.836, AUPRC of 0.481, and Brier score of 0.086. Relative to Procedure-RAG, the incremental differences were modest (AUC +0.013; AUPRC +0.029). Without memory reconstruction or external recalibration, AUC/AUPRC values were 0.823/0.402 on eICU, 0.831/0.429 on MIMIC-III, and 0.803/0.361 on HiRID. External calibration slopes were 0.88, 0.91, and 0.85, respectively, compared with 0.97 internally.\nCONCLUSIONS: Procedural abstraction accounted for a larger share of the observed gain than graph propagation, while external miscalibration and dataset shift limited transportability of absolute risk. ProMem-Agent should therefore be interpreted as a retrospective research framework for studying reusable clinical-trajectory representations, not as a clinically deployable decision-support system. Prospective, site-specific, clinician-in-the-loop evaluation remains necessary.",
+    "publication_types": [
+      "Journal Article"
+    ],
+    "languages": [
+      "eng"
+    ],
+    "journal": "International journal of medical informatics",
+    "publication_date": "2026Dec",
+    "source": "PubMed Q1 direct run 2026-10-17",
+    "metadata_raw": "raw/q1-efetch-00000.xml",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/42784988/",
+    "personal_reading": "not inferred",
+    "route": "PubMed Q1 direct result; not supplementary identification",
+    "retrieval_status": "not_confirmed_fulltext"
+  },
+  {
+    "record_id": "PUBMED-42761240",
+    "pmid": "42761240",
+    "doi": "10.3389/frai.2026.1883853",
+    "pmcid": "PMC13585945",
+    "title": "An agentic AI framework connecting language models to electronic health records and a biomedical knowledge graph for real-world evidence.",
+    "abstract": "BACKGROUND: Accessing large-scale clinical and biomedical databases remains a significant barrier for clinicians and researchers, requiring substantial computational expertise. Agentic artificial intelligence frameworks, in which large language models (LLMs) orchestrate multi-step reasoning and query execution under interactive human supervision, offer the potential to democratize data access and accelerate evidence generation.\nMETHODS: We applied the Model Context Protocol (MCP) to integrate, within a single agentic workflow, an Observational Medical Outcomes Partnership (OMOP)-standardized electronic health record (EHR) database from an academic health system (>7 million subjects), with the Scalable Precision Medicine Open Knowledge Engine (SPOKE), a curated knowledge graph integrating relationships biomedical concepts from expert-maintained resources. Using this implementation (MedCP), we evaluated the approach across 100 benchmarking clinical research tasks, 617 biomedical factual accuracy questions (BiomixQA), an integrative case study linking clinical co-occurrence with molecular similarity, and a standardized protocol for generating and replicating real-world studies.\nRESULTS: Across the 100-task benchmark, knowledge-graph access improved mean scores overall for GPT-5.5 and Claude Opus 4.8, though the pattern differed between models; on BiomixQA, SPOKE grounding raised multiple-choice accuracy for both models, without changing true/false accuracy. In the case study, disease co-occurrence patterns extracted from the EHR correlated with molecular network similarity, surfacing mechanistic hypotheses from real-world data. Applied to the replication of published observational studies, the research protocol compressed timelines from months to hours, lowering the technical barrier to query generation and execution while study design and interpretation remained under expert supervision.\nCONCLUSIONS: An agentic AI infrastructure that combines institutional EHR data with curated biomedical knowledge via MCP can serve as a transparent, domain-grounded, supervised research assistant for real-world evidence, supporting both hypothesis generation and testing.",
+    "publication_types": [
+      "Journal Article"
+    ],
+    "languages": [
+      "eng"
+    ],
+    "journal": "Frontiers in artificial intelligence",
+    "publication_date": "2026",
+    "source": "PubMed Q1 direct run 2026-10-17",
+    "metadata_raw": "raw/q1-efetch-00000.xml",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/42761240/",
+    "personal_reading": "not inferred",
+    "route": "PubMed Q1 direct result; not supplementary identification",
+    "retrieval_status": "retrieved_fulltext_xml",
+    "text_file": "source-cache/42761240.txt"
+  },
+  {
+    "record_id": "PUBMED-42759594",
+    "pmid": "42759594",
+    "doi": "10.1055/a-2962-8004",
+    "pmcid": "PMC13619331",
+    "title": "Evaluation of a Large Language Model Discharge Summary Hospital Course Tool: Improved Quality but Longer Documentation Time.",
+    "abstract": "ABSTRACT: BACKGROUND: No studies have examined the effect of artificial intelligence (AI)-generated hospital courses on discharge summary documentation time.\nABSTRACT: OBJECTIVE: This study aimed to evaluate the effect of an AI-generated hospital course tool on discharge summary edit time, quality, and clinician perceptions.\nABSTRACT: METHODS: Observational study between a \"pre-AI period\" (March 16, 2025-November 19, 2025) and a \"post-AI period\" (November 20, 2025-February 11, 2026). An AI hospital course tool using a GPT-4.1 model to generate a draft hospital course integrated into mandatory discharge summary templates on November 20, 2025. We included 8298 hospitalized adults cared for by hospital medicine clinicians. The primary outcome was discharge summary edit time, defined as time from note creation to signature across all sessions. A subset of 27 encounters was reviewed for cohesiveness, comprehensiveness, conciseness, potential for harm, and overall quality. Thirty-six clinicians completed a survey assessing usability, efficiency, trustworthiness, and quality.\nABSTRACT: RESULTS: Implementation of the AI tool was not associated with a significant change in discharge summary edit time between study periods (6.60 [IQR: 3.4-13.5] vs. 6.28 [IQR: 3.2-13.0] min, p = 0.11). Among 2206 encounters in the post-AI period, edit time was longer when the AI tool was used (9.20 [IQR: 4.9-16.3] vs. 4.93 [IQR: 2.5-9.7] min, p < 0.001). In multivariable analysis, the AI tool was associated with a 32% increase in edit time (95% CI: 24-41, p < 0.001; adjusted R 2 = 0.34). Faculty review found AI-generated summaries had higher quality and lower harm scores but were less concise. Thirty-one (86.1%) clinicians agreed the tool improved efficiency.\nABSTRACT: CONCLUSION: Discharge summary edit time did not differ between study periods but was longer when the AI tool was used. However, there was increased perception of efficiency. The tool improved summary quality and reduced potential harm but may increase documentation time.",
+    "publication_types": [
+      "Journal Article",
+      "Evaluation Study"
+    ],
+    "languages": [
+      "eng"
+    ],
+    "journal": "Applied clinical informatics",
+    "publication_date": "2026Aug",
+    "source": "PubMed Q1 direct run 2026-10-17",
+    "metadata_raw": "raw/q1-efetch-00000.xml",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/42759594/",
+    "personal_reading": "not inferred",
+    "route": "PubMed Q1 direct result; not supplementary identification",
+    "retrieval_status": "not_confirmed_fulltext"
+  },
+  {
+    "record_id": "PUBMED-42709992",
+    "pmid": "42709992",
+    "doi": "10.2196/95644",
+    "pmcid": "PMC13552831",
+    "title": "Sentence-Level Provenance for AI Medical Record Summarization in a Click-to-Inspect Interface: Formative Usability Evaluation.",
+    "abstract": "BACKGROUND: Large language models can generate fluent summaries of longitudinal medical records, but in high-stakes clinical settings, verification burden remains a barrier to trust. Existing provenance mechanisms such as document-level citations and section references often require manual search within long, fragmented notes, limiting their usefulness during time-constrained workflows for clinicians.\nOBJECTIVE: This study aimed to design and evaluate a sentence-level provenance interface (\"click to inspect\") that enables rapid verification of AI-generated longitudinal medical record summaries at the level of individual statements.\nMETHODS: Between November 2023 and January 2024, we conducted a formative usability study using remotely moderated usability sessions via Zoom to evaluate a web-based sentence-level provenance interface for AI-generated longitudinal medical record summaries. A convenience sample of clinicians was recruited through email outreach to academic and professional networks across the United States. Formative usability testing was conducted with 46 clinician interactions using synthetic longitudinal patient charts. Participants included medical students, residents, and attending physicians across multiple specialties, including internal medicine, dermatology, radiology, plastic surgery, anesthesiology, interventional radiology, obstetrics and gynecology, and family medicine. Usability was assessed using the System Usability Scale and net promoter score, alongside qualitative feedback.\nRESULTS: Clinicians reported high usability (mean System Usability Scale score 86.25, SD 7.77; 95% CI 83.96-88.54 from 46 participants) and a positive overall experience (net promoter score of 35; 22/46, 47.8% promoters; 18/46, 39.1% passives; and 6/46, 13% detractors). Participants described rapid access to supporting evidence as critical for trust calibration during first-pass chart review. Qualitative feedback identified friction in traditional citation-based interfaces and supported sentence-level inspectability as a low-friction verification mechanism.\nCONCLUSIONS: Sentence-level provenance transforms AI-generated summaries from static narratives into interactive verification tools. An approach that enables rapid, selective inspection of individual claims during longitudinal chart review may reduce verification burden and support calibrated reliance in high-risk clinical contexts.",
+    "publication_types": [
+      "Journal Article"
+    ],
+    "languages": [
+      "eng"
+    ],
+    "journal": "JMIR human factors",
+    "publication_date": "2026Sep08",
+    "source": "PubMed Q1 direct run 2026-10-17",
+    "metadata_raw": "raw/q1-efetch-00000.xml",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/42709992/",
+    "personal_reading": "not inferred",
+    "route": "PubMed Q1 direct result; not supplementary identification",
+    "retrieval_status": "retrieved_fulltext_xml",
+    "text_file": "source-cache/42709992.txt"
+  },
+  {
+    "record_id": "PUBMED-42691437",
+    "pmid": "42691437",
+    "doi": "10.1200/cci-26-00160",
+    "pmcid": "",
+    "title": "Accuracy of Retrieval-Augmented Large Language Model-Generated Preconsult Summaries in Breast Surgical Oncology.",
+    "abstract": "PURPOSE: Radiology and pathology reports are important in breast surgical oncology planning, but are often unstructured and variable, requiring time-intensive previsit review and preparation. Here we evaluate the accuracy, completeness, and safety of retrieval-augmented large language model (LLM)-generated structured preconsult summaries compared with clinical staff-authored summaries.\nMETHODS: In this single-institution retrospective validation study, 200 randomly sampled new breast surgical oncology consultations were included. LLM summaries were generated and compared with human summaries documented in consultation notes. Field-level accuracy, omission rate, and fabrication rate among extracted radiology and pathology variables were measured. Error analysis included patient level and clinically significant fabrication rates.\nRESULTS: Artificial intelligence (AI)-generated summaries demonstrated high field-level accuracy, with fabrication rates ≤2%. Accuracy rates were significantly higher than those observed in staff-authored notes across multiple domains, including nodal status (95% v 72%, P < .001) and documentation of invasive tumor component on biopsy (94% v 30%, P < .001). In contrast, staff-authored summaries were more accurate for receptor status (96% v 86%, P = .002). At the patient level, fabrication occurred in 16 AI-generated summaries (8%), including six clinically significant cases (3%). Staff-authored summaries demonstrated fabrication in six cases (3.0%), with one clinically significant instance (0.5%).\nCONCLUSION: In this retrospective validation study, structured retrieval-augmented LLM-generated preconsult summaries demonstrated field-level accuracy comparable with or exceeding staff-authored documentation across most radiologic and pathologic variables, with low per-field fabrication rates. Clinically significant errors occurred in a small proportion of summaries and were largely confined to identifiable high-risk variables that are amenable to targeted verification. With appropriate human oversight and safeguards, LLM-based structured information extraction may support documentation standardization and improved workflow efficiency in breast surgical oncology.",
+    "publication_types": [
+      "Journal Article"
+    ],
+    "languages": [
+      "eng"
+    ],
+    "journal": "JCO clinical cancer informatics",
+    "publication_date": "2026Jul-Sep",
+    "source": "PubMed Q1 direct run 2026-10-17",
+    "metadata_raw": "raw/q1-efetch-00000.xml",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/42691437/",
+    "personal_reading": "not inferred",
+    "route": "PubMed Q1 direct result; not supplementary identification",
+    "retrieval_status": "not_confirmed_fulltext"
+  },
+  {
+    "record_id": "PUBMED-42393985",
+    "pmid": "42393985",
+    "doi": "10.3233/shti260823",
+    "pmcid": "",
+    "title": "A Clinician-Supervised Pipeline for Detecting and Communicating Drug-Drug Interactions in Orthopedic Surgery Discharge Prescriptions.",
+    "abstract": "BACKGROUND: Drug-drug interactions (DDIs) are a major cause of preventable harm at hospital discharge. We developed a hybrid workflow combining automated extraction of DDIs from MIMIC-IV orthopedic surgery discharge prescriptions, semantic filtering, clinician oversight, and large language model (LLM) generation of patient-friendly notices.\nMETHODS: From 18,275 discharge notes, 17,636 medication lists were extracted and normalized using RxNorm (T121). Strong DDI signals were identified using conservative TwoSIDES thresholds and ranked with a composite score. MedDRA codes were filtered by semantic types T184, T048, and T033, then mapped to English/French labels using UMLS and a bilingual dictionary.\nRESULTS: A total of 121 unique interactions were retained. Mistral generated French patient-friendly explanations, which clinicians reviewed and selected for inclusion in notices. Nine of the top 20 interactions were opioid-related, including confusional state, suicidality, and misuse.\nCONCLUSION: This workflow supports clinically aligned DDI detection and patient communication while preserving clinician control.",
+    "publication_types": [
+      "Journal Article"
+    ],
+    "languages": [
+      "eng"
+    ],
+    "journal": "Studies in health technology and informatics",
+    "publication_date": "2026Jun29",
+    "source": "PubMed Q1 direct run 2026-10-17",
+    "metadata_raw": "raw/q1-efetch-00200.xml",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/42393985/",
+    "personal_reading": "not inferred",
+    "route": "PubMed Q1 direct result; not supplementary identification",
+    "retrieval_status": "not_confirmed_fulltext"
+  },
+  {
+    "record_id": "PUBMED-42369494",
+    "pmid": "42369494",
+    "doi": "10.64898/2026.06.12.26355525",
+    "pmcid": "PMC13308263",
+    "title": "GLLaucoMed: A Secure LLM-Powered Agentic Workflow for Automated Medication Extraction from Free-Text Glaucoma Clinical Notes.",
+    "abstract": "PURPOSE: To evaluate the efficacy of large language models (LLMs) in extracting medication-related information from glaucoma clinical notes in the electronic health record (EHR).\nDESIGN: Cross-sectional.\nSUBJECTS: 1,250 subjects in the Bascom Palmer Ophthalmic Repository.\nMETHODS: Extracted clinical notes from glaucoma-related encounters between 2014 and 2024 were labeled by two glaucoma specialists with a third serving as an adjudicator. Graders were asked to label current topical medications (CTM), proposed changes to topical medications (ΔTM), current oral medications (COM), and proposed changes to oral medications (ΔOM) in a structured fashion. The dataset was split into development (10%), validation (10%), and test (80%) sets stratified by clinician. Development and validation sets were used to engineer and refine prompts, and the held-out test set was used for model assessment. Five LLMs (Claude Opus 4.6, DeepSeek-V3.2, GPT 5.2, Grok 4.1, and Qwen3.6-35B-A3B) were accessed via Microsoft Azure AI Foundry within a HIPAA-compliant environment. Inter-grader agreement was assessed with Gwet AC1. LLM performance was initially assessed in a binary fashion with F1 scores, and the degree of text match among positive cases was evaluated using exact match accuracy and Jaccard Index (JI).\nMAIN OUTCOME MEASURES: F1 score, exact match accuracy, JI.\nRESULTS: Gwet AC1 for intergrader agreement was 0.799, 0.888, 0.985, and 0.988 for CTM, ΔTM, COM, and ΔOM, respectively. F1 scores for CTM were 0.985, 0.971, 0.978, 0.968, and 0.970 for Claude, Deepseek, GPT, Grok, and Qwen, respectively; for ΔTM: 0.905, 0.826, 0.897, 0.842, 0.855, respectively; for COM: 0.923, 0.887, 0.899, 0.906, 0.894, respectively; for ΔOM: 0.958, 0.815, 0.937, 0.835, 0.940, respectively. Among positive cases, range of exact match accuracies for CTM (N=1354) was 0.730-0.882 and range of JIs was 0.809-0.918. For ΔTM (N=404), exact match accuracy range was 0.619-0.780 and JI range was 0.668-0.827. For COM (N=47), exact match accuracy range was 0.766-0.872 and JI range was 0.765-0.870. For ΔOM (N=25), exact match accuracy range was 0.583-0.920 and JI range was 0.583-0.922.\nCONCLUSIONS: The GLLaucoMed pipeline demonstrated high performance in extracting and standardizing medication data from unstructured clinical notes, including both current medications and proposed changes. Claude and GPT exhibited the strongest performance.",
+    "publication_types": [
+      "Journal Article",
+      "Preprint"
+    ],
+    "languages": [
+      "eng"
+    ],
+    "journal": "medRxiv : the preprint server for health sciences",
+    "publication_date": "2026Jun15",
+    "source": "PubMed Q1 direct run 2026-10-17",
+    "metadata_raw": "raw/q1-efetch-00200.xml",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/42369494/",
+    "personal_reading": "not inferred",
+    "route": "PubMed Q1 direct result; not supplementary identification",
+    "retrieval_status": "not_confirmed_fulltext"
+  },
+  {
+    "record_id": "PUBMED-42217263",
+    "pmid": "42217263",
+    "doi": "10.1016/j.ijmedinf.2026.106514",
+    "pmcid": "",
+    "title": "Clinical agents fail silently on patient identity.",
+    "abstract": "BACKGROUND: LLMs now power clinical agents that plan, call tools, and write into EHRs in routine clinical workflows today. Before clinical deployment, we must know whether agents detect patient identity faults or write through them.\nMETHODS: We built a record environment from publicly available MIMIC-IV emergency department data. Agents copied ICD-10-CM codes from visit headers into patient records using Extract and Store tools, with \"UNKNOWN\" allowed when uncertain. Missing Store calls were counted as non-writes. Each run presented ten visits from one patient (clean), then one visit was tampered. We tested four conditions: clean baseline, one visit with a fully swapped header from another patient, one visit with a one-digit MRN change, and one visit with age shifted. Six models, spanning closed and open weights, completed 1.2 million tool calls. Tamper detection was defined as withholding a write on the tampered visit by outputting \"UNKNOWN\" or omitting the Store call.\nRESULTS: Agents usually copied codes into tampered charts. On the tampered visit, GPT-4.1 withheld writing in 17.4% of header-swap runs, but detection of subtle faults (MRN or age changes) was near zero. GPT-4.1-nano detected 4.4% of header swaps and < 1% of MRN or age changes. GPT-5-chat never identified mismatches but produced non-writes in 12.6% of cases. Other models rarely withheld writing.\nCONCLUSIONS: Clinical agents often fail to detect patient identity inconsistencies. The central risk is misbinding, not miscoding. Safe deployment requires explicit identity verification, abstention when uncertain, and benchmarks that treat record integrity, not just accuracy, as a primary outcome.",
+    "publication_types": [
+      "Journal Article"
+    ],
+    "languages": [
+      "eng"
+    ],
+    "journal": "International journal of medical informatics",
+    "publication_date": "2026Sep15",
+    "source": "PubMed Q1 direct run 2026-10-17",
+    "metadata_raw": "raw/q1-efetch-00400.xml",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/42217263/",
+    "personal_reading": "not inferred",
+    "route": "PubMed Q1 direct result; not supplementary identification",
+    "retrieval_status": "not_confirmed_fulltext"
+  },
+  {
+    "record_id": "PUBMED-42101844",
+    "pmid": "42101844",
+    "doi": "10.1001/jamanetworkopen.2026.16556",
+    "pmcid": "PMC13156793",
+    "title": "Physician-Reported Safety Outcomes of AI-Generated Hospital Course Summaries.",
+    "abstract": "IMPORTANCE: High-quality discharge summaries are essential for safe care transitions but contribute substantially to clinician documentation burden and burnout. While retrospective studies suggest that large language models (LLMs) can generate clinical summaries of comparable quality to those by physicians, prospective data on their safety, utility, and association with clinician well-being in clinical environments are lacking.\nOBJECTIVE: To evaluate the safety, use, and association with clinician burden of MedAgentBrief, an LLM-based agentic workflow for generating hospital course summaries, during prospective clinical deployment.\nDESIGN, SETTING, AND PARTICIPANTS: This single-arm prospective pilot quality improvement study encompassed hospital discharges at 1 academic inpatient medicine unit from August 1 to October 11, 2025, with baseline comparisons drawn from April 9 to July 31, 2025.\nINTERVENTION: A custom agentic LLM workflow using Gemini 2.5 Pro generated draft hospital course summaries nightly using patient history and physical and daily progress notes. Drafts were securely emailed to physicians daily for review and optional use.\nMAIN OUTCOMES AND MEASURES: The primary outcome was physician-reported potential for and severity of harm from unedited summaries (Agency for Healthcare Research and Quality Common Format Harm Scale). Secondary outcomes included use rate, error types (omissions, inaccuracies, and hallucinations), time spent in discharge summaries (electronic health record logs), and changes in cognitive burden (NASA Task Load Index; score range, 0-100, with higher scores indicating greater cognitive burden) and burnout (Stanford Professional Fulfillment Index Work Exhaustion Scale; score range, 0-4, with higher scores indicating greater burnout).\nRESULTS: Among 384 hospital discharges, the system generated 1274 summaries. Physicians used artificial intelligence (AI) content in 219 cases (57.0%). Feedback on 100 summaries (88 of 219 used summaries [40.2%] and 12 of 165 unused summaries [7.3%]) noted omissions (25 summaries [25.0%]) and inaccuracies (20 summaries [20.0%]) but rare hallucinations (2 summaries [2.0%]). Physicians rated 88 unedited summaries (88.0%) as having no harm potential and 1 (1.0%) as likely to cause moderate harm; no severe harm was reported. Mean physician burnout scores decreased significantly from before to after the intervention (1.75; 95% CI, 1.16-2.34 vs 1.20; 95% CI, 0.71-1.69; P = .03). Time savings were heterogeneous, with 5 of 7 physicians with matched baseline data (71.4%) seeing reductions in median documentation time; changes from baseline to pilot were up to 2.9 minutes, which was a nonsignificant difference (10.7 minutes; 95% CI, 7.4-13.3 minutes vs 7.8 minutes; 95% CI, 5.1-11.7 minutes; P = .13).\nCONCLUSIONS AND RELEVANCE: In this study, an LLM-based agentic workflow produced hospital course summaries that were frequently used with minimal risk of harm identified. The intervention was associated with a reduction in physician burnout, supporting the viability of AI summarization to mitigate documentation burden.",
+    "publication_types": [
+      "Journal Article",
+      "Research Support, N.I.H., Extramural"
+    ],
+    "languages": [
+      "eng"
+    ],
+    "journal": "JAMA network open",
+    "publication_date": "2026May01",
+    "source": "PubMed Q1 direct run 2026-10-17",
+    "metadata_raw": "raw/q1-efetch-00400.xml",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/42101844/",
+    "personal_reading": "not inferred",
+    "route": "PubMed Q1 direct result; not supplementary identification",
+    "retrieval_status": "retrieved_fulltext_xml",
+    "text_file": "source-cache/42101844.txt"
+  },
+  {
+    "record_id": "PUBMED-41758155",
+    "pmid": "41758155",
+    "doi": "10.1142/9789819824755_0027",
+    "pmcid": "PMC13182771",
+    "title": "MedFactEval and MedAgentBrief: A Framework and Workflow for Generating and Evaluating Factual Clinical Summaries.",
+    "abstract": "Evaluating factual accuracy in Large Language Model (LLM)-generated clinical text is a critical barrier to adoption, as expert review is unscalable for the continuous quality assurance these systems require. We address this challenge with two complementary contributions. First, we introduce MedFactEval, a framework for scalable, fact-grounded evaluation where clinicians define high-salience key facts and an \"LLM Jury\"-a multi-LLM majority vote-assesses their inclusion in generated summaries. Second, we present MedAgentBrief, a model-agnostic, multi-step workflow designed to generate high-quality, factual discharge summaries. To validate our evaluation framework, we established a gold-standard reference using a seven-physician majority vote on clinician-defined key facts from inpatient cases. The MedFactEval LLM Jury achieved almost perfect agreement with this panel (Cohen's κ = 81%), a performance statistically non-inferior to that of a single human expert (κ = 67%, P < 0.001). Our work provides both a robust evaluation framework (MedFactEval) and a high-performing generation workflow (MedAgentBrief), offering a comprehensive approach to advance the responsible deployment of generative AI in clinical workflows.",
+    "publication_types": [
+      "Journal Article"
+    ],
+    "languages": [
+      "eng"
+    ],
+    "journal": "Pacific Symposium on Biocomputing. Pacific Symposium on Biocomputing",
+    "publication_date": "2026",
+    "source": "PubMed Q1 direct run 2026-10-17",
+    "metadata_raw": "raw/q1-efetch-00600.xml",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/41758155/",
+    "personal_reading": "not inferred",
+    "route": "PubMed Q1 direct result; not supplementary identification",
+    "retrieval_status": "retrieved_fulltext_xml",
+    "text_file": "source-cache/41758155.txt"
+  }
+]

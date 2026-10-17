@@ -40,3 +40,8 @@ Use this as a **test-design and method inspiration**, not a clinical baseline th
 1. [P03 TIMER](P03-timer.md): clinical longitudinal time reasoning rather than general-domain QA.
 2. [P02 longitudinal summarization](P02-temporal-clinical-summarization.md): event ordering in clinical records.
 3. [P39 ARES](P39-ares.md): another evaluation perspective for RAG, with its own scope limits.
+
+
+## Direct-source scope check, 17 October 2026
+
+The [new source check](../prisma/runs/2026-10-17/README.md) identifies general-domain temporal QA datasets; retain as methodological background. This is an assistant scope proposal, not a student reading or final eligibility decision. The source remains useful and its original note is preserved.

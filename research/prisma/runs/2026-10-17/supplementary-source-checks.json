@@ -1,0 +1,2789 @@
+[
+  {
+    "alias": "P01",
+    "note_path": "research/papers/P01-medrag.md",
+    "note_heading": "P01 MedRAG reading note",
+    "doi_candidate": "10.18653/v1/2024.findings-acl.372",
+    "original_url": "https://aclanthology.org/2024.findings-acl.372/",
+    "core_pmid": "",
+    "dedup_status": "supplementary_identity_pending",
+    "origin": "Existing exploratory bibliography; original discovery provenance retained in note",
+    "human_reading": "not inferred",
+    "attempts": [
+      {
+        "url": "https://aclanthology.org/2024.findings-acl.372/",
+        "utc": "2026-10-17T15:24:40.828453+00:00",
+        "http_status": 200,
+        "final_url": "https://aclanthology.org/2024.findings-acl.372/",
+        "bytes": 42744,
+        "sha256": "0e91fc3ccafa76c00e33863a54d1e6cc5f4c57a365b15c0ab0351919c90a4868"
+      },
+      {
+        "url": "https://aclanthology.org/2024.findings-acl.372.pdf",
+        "utc": "2026-10-17T15:24:41.395816+00:00",
+        "http_status": 200,
+        "final_url": "https://aclanthology.org/2024.findings-acl.372.pdf",
+        "bytes": 771621,
+        "sha256": "b8f47826d8a20a02c81644ff6b1d43bea5c0e5b7187da590edb015cab28f4640"
+      }
+    ],
+    "retrieval_status": "retrieved_fulltext_pdf",
+    "verified_doi": "10.18653/v1/2024.findings-acl.372",
+    "verified_title": "Benchmarking Retrieval-Augmented Generation for Medicine",
+    "text_file": "P01.txt",
+    "source_format": "pdf",
+    "sha256": "b8f47826d8a20a02c81644ff6b1d43bea5c0e5b7187da590edb015cab28f4640",
+    "text_characters": 72980,
+    "accessed_url": "https://aclanthology.org/2024.findings-acl.372.pdf",
+    "pdf_pages": 19,
+    "human_verification": "pending",
+    "personal_reading": "not inferred",
+    "preferred_report_doi": "10.18653/v1/2024.findings-acl.372"
+  },
+  {
+    "alias": "P02",
+    "note_path": "research/papers/P02-temporal-clinical-summarization.md",
+    "note_heading": "P02 Longitudinal clinical summarization and prediction reading note",
+    "doi_candidate": "10.18653/v1/2025.findings-emnlp.1128",
+    "original_url": "https://aclanthology.org/2025.findings-emnlp.1128/",
+    "core_pmid": "41399802",
+    "dedup_status": "exact_DOI_overlap_with_core",
+    "origin": "Existing exploratory bibliography; original discovery provenance retained in note",
+    "human_reading": "not inferred",
+    "attempts": [
+      {
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC12702291/fullTextXML",
+        "utc": "2026-10-17T15:24:40.829085+00:00",
+        "http_status": 500,
+        "error": "HTTP 500"
+      },
+      {
+        "url": "https://aclanthology.org/2025.findings-emnlp.1128/",
+        "utc": "2026-10-17T15:24:41.195034+00:00",
+        "http_status": 200,
+        "final_url": "https://aclanthology.org/2025.findings-emnlp.1128/",
+        "bytes": 46954,
+        "sha256": "12f4bd1768175fed872d5492c7768d3d07f9379e60aa1c73cfe51139e57a829a"
+      },
+      {
+        "url": "https://aclanthology.org/2025.findings-emnlp.1128.pdf",
+        "utc": "2026-10-17T15:24:41.678060+00:00",
+        "http_status": 200,
+        "final_url": "https://aclanthology.org/2025.findings-emnlp.1128.pdf",
+        "bytes": 2059516,
+        "sha256": "ba00ab567149cbcc194f227077d0be28f3170d652caf48f054f68079a9db8256"
+      }
+    ],
+    "retrieval_status": "retrieved_fulltext_pdf",
+    "verified_doi": "10.18653/v1/2025.findings-emnlp.1128",
+    "verified_title": "Large Language Models with Temporal Reasoning for Longitudinal Clinical Summarization and Prediction",
+    "text_file": "P02.txt",
+    "source_format": "pdf",
+    "sha256": "ba00ab567149cbcc194f227077d0be28f3170d652caf48f054f68079a9db8256",
+    "text_characters": 79203,
+    "accessed_url": "https://aclanthology.org/2025.findings-emnlp.1128.pdf",
+    "pdf_pages": 21,
+    "human_verification": "pending",
+    "personal_reading": "not inferred",
+    "preferred_report_doi": "10.18653/v1/2025.findings-emnlp.1128"
+  },
+  {
+    "alias": "P03",
+    "note_path": "research/papers/P03-timer.md",
+    "note_heading": "P03 TIMER reading note",
+    "doi_candidate": "10.1038/s41746-025-01965-9",
+    "original_url": "https://www.nature.com/articles/s41746-025-01965-9",
+    "core_pmid": "41006898",
+    "dedup_status": "exact_DOI_overlap_with_core",
+    "origin": "Existing exploratory bibliography; original discovery provenance retained in note",
+    "human_reading": "not inferred",
+    "attempts": [
+      {
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC12475073/fullTextXML",
+        "utc": "2026-10-17T15:24:40.829215+00:00",
+        "http_status": 200,
+        "final_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC12475073/fullTextXML",
+        "bytes": 95681,
+        "sha256": "f1bc023ed262a58d55f660f7b0a6b1cdb676c84db94e8a2b250f6abc4d15081b"
+      }
+    ],
+    "retrieval_status": "retrieved_fulltext_xml",
+    "verified_doi": "10.1038/s41746-025-01965-9",
+    "verified_title": "TIMER: temporal instruction modeling and evaluation for longitudinal clinical records",
+    "text_file": "P03.txt",
+    "source_format": "xml",
+    "sha256": "f1bc023ed262a58d55f660f7b0a6b1cdb676c84db94e8a2b250f6abc4d15081b",
+    "text_characters": 37079,
+    "accessed_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC12475073/fullTextXML",
+    "human_verification": "pending",
+    "personal_reading": "not inferred",
+    "preferred_report_doi": "10.1038/s41746-025-01965-9"
+  },
+  {
+    "alias": "P04",
+    "note_path": "research/papers/P04-ehragent.md",
+    "note_heading": "P04 EHRAgent reading note",
+    "doi_candidate": "10.18653/v1/2024.emnlp-main.1245",
+    "original_url": "https://aclanthology.org/2024.emnlp-main.1245/",
+    "core_pmid": "40018366",
+    "dedup_status": "exact_DOI_overlap_with_core",
+    "origin": "Existing exploratory bibliography; original discovery provenance retained in note",
+    "human_reading": "not inferred",
+    "attempts": [
+      {
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC11867733/fullTextXML",
+        "utc": "2026-10-17T15:24:40.829324+00:00",
+        "http_status": 500,
+        "error": "HTTP 500"
+      },
+      {
+        "url": "https://aclanthology.org/2024.emnlp-main.1245/",
+        "utc": "2026-10-17T15:24:41.229506+00:00",
+        "http_status": 200,
+        "final_url": "https://aclanthology.org/2024.emnlp-main.1245/",
+        "bytes": 47907,
+        "sha256": "56f1d4d75dba00e2c1573c8f5d02114f251cc020737f276114fe3b2232c5ad2c"
+      },
+      {
+        "url": "https://aclanthology.org/2024.emnlp-main.1245.pdf",
+        "utc": "2026-10-17T15:24:41.717211+00:00",
+        "http_status": 200,
+        "final_url": "https://aclanthology.org/2024.emnlp-main.1245.pdf",
+        "bytes": 1452610,
+        "sha256": "5e6cfeac0fff8a8f87d41fdbf4fe966c76bccbf196c795237daf53205f7e9309"
+      }
+    ],
+    "retrieval_status": "retrieved_fulltext_pdf",
+    "verified_doi": "10.18653/v1/2024.emnlp-main.1245",
+    "verified_title": "EHRAgent: Code Empowers Large Language Models for Few-shot Complex Tabular Reasoning on Electronic Health Records",
+    "text_file": "P04.txt",
+    "source_format": "pdf",
+    "sha256": "5e6cfeac0fff8a8f87d41fdbf4fe966c76bccbf196c795237daf53205f7e9309",
+    "text_characters": 116765,
+    "accessed_url": "https://aclanthology.org/2024.emnlp-main.1245.pdf",
+    "pdf_pages": 25,
+    "human_verification": "pending",
+    "personal_reading": "not inferred",
+    "preferred_report_doi": "10.18653/v1/2024.emnlp-main.1245"
+  },
+  {
+    "alias": "P05",
+    "note_path": "research/papers/P05-alce.md",
+    "note_heading": "P05 ALCE reading note",
+    "doi_candidate": "10.18653/v1/2023.emnlp-main.398",
+    "original_url": "https://aclanthology.org/2023.emnlp-main.398/",
+    "core_pmid": "",
+    "dedup_status": "supplementary_identity_pending",
+    "origin": "Existing exploratory bibliography; original discovery provenance retained in note",
+    "human_reading": "not inferred",
+    "attempts": [
+      {
+        "url": "https://aclanthology.org/2023.emnlp-main.398/",
+        "utc": "2026-10-17T15:24:40.829443+00:00",
+        "http_status": 200,
+        "final_url": "https://aclanthology.org/2023.emnlp-main.398/",
+        "bytes": 42989,
+        "sha256": "053fd047da17d9422ab11ecb5a89fee3f6872ecc0d34a505fa10fe85d43a018c"
+      },
+      {
+        "url": "https://aclanthology.org/2023.emnlp-main.398.pdf",
+        "utc": "2026-10-17T15:24:41.395978+00:00",
+        "http_status": 200,
+        "final_url": "https://aclanthology.org/2023.emnlp-main.398.pdf",
+        "bytes": 481920,
+        "sha256": "ae9868f07f0f7ffaae5346778f79b7827d9ec6b13b1e6aae4dff6b2ffc37a2e1"
+      }
+    ],
+    "retrieval_status": "retrieved_fulltext_pdf",
+    "verified_doi": "10.18653/v1/2023.emnlp-main.398",
+    "verified_title": "Enabling Large Language Models to Generate Text with Citations",
+    "text_file": "P05.txt",
+    "source_format": "pdf",
+    "sha256": "ae9868f07f0f7ffaae5346778f79b7827d9ec6b13b1e6aae4dff6b2ffc37a2e1",
+    "text_characters": 97080,
+    "accessed_url": "https://aclanthology.org/2023.emnlp-main.398.pdf",
+    "pdf_pages": 24,
+    "human_verification": "pending",
+    "personal_reading": "not inferred",
+    "preferred_report_doi": "10.18653/v1/2023.emnlp-main.398"
+  },
+  {
+    "alias": "P06",
+    "note_path": "research/papers/P06-synthea.md",
+    "note_heading": "P06 Synthea reading note",
+    "doi_candidate": "10.1093/jamia/ocx079",
+    "original_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7651916/",
+    "core_pmid": "",
+    "dedup_status": "supplementary_identity_pending",
+    "origin": "Existing exploratory bibliography; original discovery provenance retained in note",
+    "human_reading": "not inferred",
+    "attempts": [
+      {
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC7651916/fullTextXML",
+        "utc": "2026-10-17T15:24:40.830976+00:00",
+        "http_status": 200,
+        "final_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC7651916/fullTextXML",
+        "bytes": 82862,
+        "sha256": "64099c4cb56ab05e55aa3ef506e82e2ffa1b12fbab8eca6fad96b9a03bca027b"
+      }
+    ],
+    "retrieval_status": "retrieved_fulltext_xml",
+    "verified_doi": "10.1093/jamia/ocx079",
+    "verified_title": "Synthea: An approach, method, and software mechanism for generating synthetic patients and the synthetic electronic health care record",
+    "text_file": "P06.txt",
+    "source_format": "xml",
+    "sha256": "64099c4cb56ab05e55aa3ef506e82e2ffa1b12fbab8eca6fad96b9a03bca027b",
+    "text_characters": 38721,
+    "accessed_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC7651916/fullTextXML",
+    "human_verification": "pending",
+    "personal_reading": "not inferred",
+    "preferred_report_doi": "10.1093/jamia/ocx079"
+  },
+  {
+    "alias": "P07",
+    "note_path": "research/papers/P07-aci-bench.md",
+    "note_heading": "P07 ACI-BENCH reading note",
+    "doi_candidate": "10.1038/s41597-023-02487-3",
+    "original_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10482860/",
+    "core_pmid": "",
+    "dedup_status": "supplementary_identity_pending",
+    "origin": "Existing exploratory bibliography; original discovery provenance retained in note",
+    "human_reading": "not inferred",
+    "attempts": [
+      {
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC10482860/fullTextXML",
+        "utc": "2026-10-17T15:24:41.556906+00:00",
+        "http_status": 200,
+        "final_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC10482860/fullTextXML",
+        "bytes": 148494,
+        "sha256": "d905cfe41bf73e55cb92c0d61ea653be8b66efed1bfff1f863c882583d84aa15"
+      }
+    ],
+    "retrieval_status": "retrieved_fulltext_xml",
+    "verified_doi": "10.1038/s41597-023-02487-3",
+    "verified_title": "Aci-bench: a Novel Ambient Clinical Intelligence Dataset for Benchmarking Automatic Visit Note Generation",
+    "text_file": "P07.txt",
+    "source_format": "xml",
+    "sha256": "d905cfe41bf73e55cb92c0d61ea653be8b66efed1bfff1f863c882583d84aa15",
+    "text_characters": 75385,
+    "accessed_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC10482860/fullTextXML",
+    "human_verification": "pending",
+    "personal_reading": "not inferred",
+    "preferred_report_doi": "10.1038/s41597-023-02487-3"
+  },
+  {
+    "alias": "P08",
+    "note_path": "research/papers/P08-ehr-rag.md",
+    "note_heading": "P08 EHR-RAG reading note",
+    "doi_candidate": "10.48550/arXiv.2601.21340",
+    "original_url": "https://arxiv.org/abs/2601.21340",
+    "core_pmid": "",
+    "dedup_status": "supplementary_identity_pending",
+    "origin": "Existing exploratory bibliography; original discovery provenance retained in note",
+    "human_reading": "not inferred",
+    "attempts": [
+      {
+        "url": "https://arxiv.org/abs/2601.21340",
+        "utc": "2026-10-17T15:24:41.654152+00:00",
+        "http_status": 200,
+        "final_url": "https://arxiv.org/abs/2601.21340",
+        "bytes": 42084,
+        "sha256": "51ee3eb4eff108bbd11dbb497bc0fa96d7a7045fbf04418b131dbdff9da2b35e"
+      },
+      {
+        "url": "https://arxiv.org/pdf/2601.21340",
+        "utc": "2026-10-17T15:24:41.940362+00:00",
+        "http_status": 200,
+        "final_url": "https://arxiv.org/pdf/2601.21340",
+        "bytes": 1000198,
+        "sha256": "1dbadf199fa2c350f0c32ae25e3af2e11e9942ece18b840da4911c18fbb97bc3"
+      }
+    ],
+    "retrieval_status": "retrieved_fulltext_pdf",
+    "verified_doi": "",
+    "verified_title": "EHR-RAG: Bridging Long-Horizon Structured Electronic Health Records and Large Language Models via Enhanced Retrieval-Augmented Generation",
+    "text_file": "P08.txt",
+    "source_format": "pdf",
+    "sha256": "1dbadf199fa2c350f0c32ae25e3af2e11e9942ece18b840da4911c18fbb97bc3",
+    "text_characters": 85539,
+    "accessed_url": "https://arxiv.org/pdf/2601.21340",
+    "pdf_pages": 24,
+    "human_verification": "pending",
+    "personal_reading": "not inferred",
+    "preferred_report_doi": "10.48550/arxiv.2601.21340"
+  },
+  {
+    "alias": "P09",
+    "note_path": "research/papers/P09-rag.md",
+    "note_heading": "P09 RAG reading note",
+    "doi_candidate": "",
+    "original_url": "https://proceedings.neurips.cc/paper/2020/hash/6b493230-Abstract.html",
+    "core_pmid": "",
+    "dedup_status": "supplementary_identity_pending",
+    "origin": "Existing exploratory bibliography; original discovery provenance retained in note",
+    "human_reading": "not inferred",
+    "attempts": [
+      {
+        "url": "https://proceedings.neurips.cc/paper/2020/hash/6b493230-Abstract.html",
+        "utc": "2026-10-17T15:24:42.413308+00:00",
+        "http_status": 200,
+        "final_url": "https://proceedings.neurips.cc/paper/2020/hash/6b493230-Abstract.html",
+        "bytes": 10881,
+        "sha256": "5a425ab1b904e69e8ec394bc5f3cf61cd84db96b72c6cfd2a6c1c139443a73e8"
+      },
+      {
+        "url": "https://proceedings.neurips.cc/paper_files/paper/2020/file/6b493230205f780e1bc26945df7481e5-Paper.pdf",
+        "utc": "2026-10-17T15:24:43.600515+00:00",
+        "http_status": 200,
+        "final_url": "https://proceedings.neurips.cc/paper_files/paper/2020/file/6b493230205f780e1bc26945df7481e5-Paper.pdf",
+        "bytes": 946122,
+        "sha256": "720f67eb41aa49995d5fcf3d24ac7efe431fbe08ce109b14b5a9fa4d4ebe2f8b"
+      }
+    ],
+    "retrieval_status": "retrieved_fulltext_pdf",
+    "verified_doi": "",
+    "verified_title": "Retrieval-Augmented Generation for Knowledge-Intensive NLP Tasks",
+    "text_file": "P09.txt",
+    "source_format": "pdf",
+    "sha256": "720f67eb41aa49995d5fcf3d24ac7efe431fbe08ce109b14b5a9fa4d4ebe2f8b",
+    "text_characters": 60433,
+    "accessed_url": "https://proceedings.neurips.cc/paper_files/paper/2020/file/6b493230205f780e1bc26945df7481e5-Paper.pdf",
+    "pdf_pages": 16,
+    "human_verification": "pending",
+    "personal_reading": "not inferred",
+    "preferred_report_doi": ""
+  },
+  {
+    "alias": "P10",
+    "note_path": "research/papers/P10-almanac.md",
+    "note_heading": "P10 Almanac reading note",
+    "doi_candidate": "10.1056/AIoa2300068",
+    "original_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10857783/",
+    "core_pmid": "",
+    "dedup_status": "supplementary_identity_pending",
+    "origin": "Existing exploratory bibliography; original discovery provenance retained in note",
+    "human_reading": "not inferred",
+    "attempts": [
+      {
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC10857783/fullTextXML",
+        "utc": "2026-10-17T15:24:43.418940+00:00",
+        "http_status": 500,
+        "error": "HTTP 500"
+      },
+      {
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10857783/",
+        "utc": "2026-10-17T15:24:43.909015+00:00",
+        "http_status": 200,
+        "final_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10857783/",
+        "bytes": 205717,
+        "sha256": "a1664f82d8865ac8360feef013955f6739c56706b87c6637eef9c8a4d80a04cb"
+      },
+      {
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10857783/pdf/nihms-1962112.pdf",
+        "utc": "2026-10-17T15:24:44.790638+00:00",
+        "http_status": 200,
+        "final_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10857783/pdf/nihms-1962112.pdf",
+        "bytes": 21370,
+        "sha256": "4922c415e3291fcd74db3f0a61664ad6cefccdbfeccc497d8e8428de63682a48",
+        "error": "PdfStreamError: Stream has ended unexpectedly"
+      }
+    ],
+    "retrieval_status": "retrieved_fulltext_html_confirmed",
+    "verified_doi": "10.1056/aioa2300068",
+    "verified_title": "Almanac — Retrieval-Augmented Language Models for Clinical Medicine",
+    "text_file": "P10.txt",
+    "source_format": "html",
+    "sha256": "a1664f82d8865ac8360feef013955f6739c56706b87c6637eef9c8a4d80a04cb",
+    "text_characters": 48613,
+    "accessed_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10857783/",
+    "human_verification": "pending",
+    "personal_reading": "not inferred",
+    "preferred_report_doi": "10.1056/aioa2300068",
+    "confirmation_scope": "Assistant checked substantive article sections in original HTML text; no student reading or final eligibility inferred"
+  },
+  {
+    "alias": "P11",
+    "note_path": "research/papers/P11-medcpt.md",
+    "note_heading": "P11 MedCPT reading note",
+    "doi_candidate": "10.1093/bioinformatics/btad651",
+    "original_url": "https://academic.oup.com/bioinformatics/article/39/11/btad651/7335842",
+    "core_pmid": "",
+    "dedup_status": "supplementary_identity_pending",
+    "origin": "Existing exploratory bibliography; original discovery provenance retained in note",
+    "human_reading": "not inferred",
+    "attempts": [
+      {
+        "url": "https://academic.oup.com/bioinformatics/article/39/11/btad651/7335842",
+        "utc": "2026-10-17T15:24:43.607775+00:00",
+        "http_status": 403,
+        "error": "HTTP 403"
+      },
+      {
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A%2210.1093%2Fbioinformatics%2Fbtad651%22&format=json&resultType=core&pageSize=20",
+        "utc": "2026-10-17T15:29:43.276125+00:00",
+        "sha256": "8abe0bf0f87ea7a89493ab05644f61f491569b5887b635d6082e4e3ce66b5a3c",
+        "error": "HTTPError: HTTP Error 500: "
+      }
+    ],
+    "retrieval_status": "not_retrieved",
+    "verified_doi": "",
+    "verified_title": "",
+    "text_file": "",
+    "source_format": "",
+    "sha256": "",
+    "human_verification": "pending",
+    "personal_reading": "not inferred",
+    "preferred_report_doi": "10.1093/bioinformatics/btad651"
+  },
+  {
+    "alias": "P12",
+    "note_path": "research/papers/P12-medical-graph-rag.md",
+    "note_heading": "P12 Medical Graph RAG reading note",
+    "doi_candidate": "10.18653/v1/2025.acl-long.1381",
+    "original_url": "https://aclanthology.org/2025.acl-long.1381/",
+    "core_pmid": "",
+    "dedup_status": "supplementary_identity_pending",
+    "origin": "Existing exploratory bibliography; original discovery provenance retained in note",
+    "human_reading": "not inferred",
+    "attempts": [
+      {
+        "url": "https://aclanthology.org/2025.acl-long.1381/",
+        "utc": "2026-10-17T15:24:43.662291+00:00",
+        "http_status": 200,
+        "final_url": "https://aclanthology.org/2025.acl-long.1381/",
+        "bytes": 43900,
+        "sha256": "23a68de66c3ceb29a5bba9bb07c309db4dc5139193ce32d65a711e567becdf1f"
+      },
+      {
+        "url": "https://aclanthology.org/2025.acl-long.1381.pdf",
+        "utc": "2026-10-17T15:24:44.363097+00:00",
+        "http_status": 200,
+        "final_url": "https://aclanthology.org/2025.acl-long.1381.pdf",
+        "bytes": 15000000,
+        "sha256": "ad302df353c1b4cd94e586838ce793dd176edf84ad3e57b79a26763f8b11b994",
+        "error": "PdfStreamError: Stream has ended unexpectedly"
+      },
+      {
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A%2210.18653%2Fv1%2F2025.acl-long.1381%22&format=json&resultType=core&pageSize=20",
+        "utc": "2026-10-17T15:29:43.276602+00:00",
+        "sha256": "2f5302a883f7ec14c55ad84df142b2b0fa09aa9491a92a1c0e6571cad62750a4"
+      }
+    ],
+    "retrieval_status": "publisher_response_needs_fulltext_check",
+    "verified_doi": "10.18653/v1/2025.acl-long.1381",
+    "verified_title": "Medical Graph RAG: Evidence-based Medical Large Language Model via Graph Retrieval-Augmented Generation",
+    "text_file": "P12.txt",
+    "source_format": "html",
+    "sha256": "23a68de66c3ceb29a5bba9bb07c309db4dc5139193ce32d65a711e567becdf1f",
+    "text_characters": 12053,
+    "accessed_url": "https://aclanthology.org/2025.acl-long.1381/",
+    "human_verification": "pending",
+    "personal_reading": "not inferred",
+    "preferred_report_doi": "10.18653/v1/2025.acl-long.1381"
+  },
+  {
+    "alias": "P13",
+    "note_path": "research/papers/P13-self-rag.md",
+    "note_heading": "P13 Self-RAG reading note",
+    "doi_candidate": "",
+    "original_url": "https://proceedings.iclr.cc/paper_files/paper/2024/hash/25f7be9694d7b32d5cc670927b8091e1-Abstract-Conference.html",
+    "core_pmid": "",
+    "dedup_status": "supplementary_identity_pending",
+    "origin": "Existing exploratory bibliography; original discovery provenance retained in note",
+    "human_reading": "not inferred",
+    "attempts": [
+      {
+        "url": "https://proceedings.iclr.cc/paper_files/paper/2024/hash/25f7be9694d7b32d5cc670927b8091e1-Abstract-Conference.html",
+        "utc": "2026-10-17T15:24:43.719507+00:00",
+        "http_status": 200,
+        "final_url": "https://proceedings.iclr.cc/paper_files/paper/2024/hash/25f7be9694d7b32d5cc670927b8091e1-Abstract-Conference.html",
+        "bytes": 9827,
+        "sha256": "c0189bf7fd563e04ee9bb8bfe2474ac1762f57a97d87d1439e9e236430392b24"
+      },
+      {
+        "url": "https://proceedings.iclr.cc/paper_files/paper/2024/file/25f7be9694d7b32d5cc670927b8091e1-Paper-Conference.pdf",
+        "utc": "2026-10-17T15:24:44.582322+00:00",
+        "http_status": 200,
+        "final_url": "https://proceedings.iclr.cc/paper_files/paper/2024/file/25f7be9694d7b32d5cc670927b8091e1-Paper-Conference.pdf",
+        "bytes": 1244749,
+        "sha256": "b1b57b5d9c1e71ebbebc2a18b625889c467e3f6bced88d049b6ee29067666e7e"
+      }
+    ],
+    "retrieval_status": "retrieved_fulltext_pdf",
+    "verified_doi": "",
+    "verified_title": "Self-RAG: Learning to Retrieve, Generate, and Critique through Self-Reflection",
+    "text_file": "P13.txt",
+    "source_format": "pdf",
+    "sha256": "b1b57b5d9c1e71ebbebc2a18b625889c467e3f6bced88d049b6ee29067666e7e",
+    "text_characters": 107476,
+    "accessed_url": "https://proceedings.iclr.cc/paper_files/paper/2024/file/25f7be9694d7b32d5cc670927b8091e1-Paper-Conference.pdf",
+    "pdf_pages": 30,
+    "human_verification": "pending",
+    "personal_reading": "not inferred",
+    "preferred_report_doi": ""
+  },
+  {
+    "alias": "P14",
+    "note_path": "research/papers/P14-react.md",
+    "note_heading": "P14 ReAct reading note",
+    "doi_candidate": "10.48550/arXiv.2210.03629",
+    "original_url": "https://arxiv.org/abs/2210.03629",
+    "core_pmid": "",
+    "dedup_status": "supplementary_identity_pending",
+    "origin": "Existing exploratory bibliography; original discovery provenance retained in note",
+    "human_reading": "not inferred",
+    "attempts": [
+      {
+        "url": "https://arxiv.org/abs/2210.03629",
+        "utc": "2026-10-17T15:24:44.274726+00:00",
+        "http_status": 200,
+        "final_url": "https://arxiv.org/abs/2210.03629",
+        "bytes": 44231,
+        "sha256": "66a324b6bf6075b6534db3df10867474023791818c05099d5d6e7e776a624d87"
+      },
+      {
+        "url": "https://arxiv.org/pdf/2210.03629",
+        "utc": "2026-10-17T15:24:44.432565+00:00",
+        "http_status": 200,
+        "final_url": "https://arxiv.org/pdf/2210.03629",
+        "bytes": 633805,
+        "sha256": "f285b0971ae4a790e402fb93966bed3adde2cf0a04977d08b2b40d6ab0cace69"
+      }
+    ],
+    "retrieval_status": "retrieved_fulltext_pdf",
+    "verified_doi": "",
+    "verified_title": "ReAct: Synergizing Reasoning and Acting in Language Models",
+    "text_file": "P14.txt",
+    "source_format": "pdf",
+    "sha256": "f285b0971ae4a790e402fb93966bed3adde2cf0a04977d08b2b40d6ab0cace69",
+    "text_characters": 110087,
+    "accessed_url": "https://arxiv.org/pdf/2210.03629",
+    "pdf_pages": 33,
+    "human_verification": "pending",
+    "personal_reading": "not inferred",
+    "preferred_report_doi": "10.48550/arxiv.2210.03629"
+  },
+  {
+    "alias": "P15",
+    "note_path": "research/papers/P15-drugehrqa.md",
+    "note_heading": "P15 DrugEHRQA reading note",
+    "doi_candidate": "10.18653/v1/2022.lrec-1.117",
+    "original_url": "https://aclanthology.org/2022.lrec-1.117/",
+    "core_pmid": "",
+    "dedup_status": "supplementary_identity_pending",
+    "origin": "Existing exploratory bibliography; original discovery provenance retained in note",
+    "human_reading": "not inferred",
+    "attempts": [
+      {
+        "url": "https://aclanthology.org/2022.lrec-1.117/",
+        "utc": "2026-10-17T15:24:44.378302+00:00",
+        "http_status": 200,
+        "final_url": "https://aclanthology.org/2022.lrec-1.117/",
+        "bytes": 48235,
+        "sha256": "5f5e7094c846ee1e1b6750916a4116bf572a4fc20156ee6088c08a6bafee88dc"
+      },
+      {
+        "url": "https://aclanthology.org/2022.lrec-1.117.pdf",
+        "utc": "2026-10-17T15:24:44.925171+00:00",
+        "http_status": 200,
+        "final_url": "https://aclanthology.org/2022.lrec-1.117.pdf",
+        "bytes": 547576,
+        "sha256": "4163dd526d262f26611a76f4c5563f7d576b24a4247a381a3b204a2078007a38"
+      }
+    ],
+    "retrieval_status": "retrieved_fulltext_pdf",
+    "verified_doi": "",
+    "verified_title": "DrugEHRQA: A Question Answering Dataset on Structured and Unstructured Electronic Health Records For Medicine Related Queries",
+    "text_file": "P15.txt",
+    "source_format": "pdf",
+    "sha256": "4163dd526d262f26611a76f4c5563f7d576b24a4247a381a3b204a2078007a38",
+    "text_characters": 52799,
+    "accessed_url": "https://aclanthology.org/2022.lrec-1.117.pdf",
+    "pdf_pages": 15,
+    "human_verification": "pending",
+    "personal_reading": "not inferred",
+    "preferred_report_doi": "10.18653/v1/2022.lrec-1.117"
+  },
+  {
+    "alias": "P16",
+    "note_path": "research/papers/P16-ehrsql.md",
+    "note_heading": "P16 EHRSQL reading note",
+    "doi_candidate": "10.52202/068431-1134",
+    "original_url": "https://proceedings.neurips.cc/paper_files/paper/2022/hash/643e347250cf9289e5a2a6c1ed5ee42e-Abstract-Datasets_and_Benchmarks.html",
+    "core_pmid": "",
+    "dedup_status": "supplementary_identity_pending",
+    "origin": "Existing exploratory bibliography; original discovery provenance retained in note",
+    "human_reading": "not inferred",
+    "attempts": [
+      {
+        "url": "https://proceedings.neurips.cc/paper_files/paper/2022/hash/643e347250cf9289e5a2a6c1ed5ee42e-Abstract-Datasets_and_Benchmarks.html",
+        "utc": "2026-10-17T15:24:45.005041+00:00",
+        "http_status": 200,
+        "final_url": "https://proceedings.neurips.cc/paper_files/paper/2022/hash/643e347250cf9289e5a2a6c1ed5ee42e-Abstract-Datasets_and_Benchmarks.html",
+        "bytes": 10344,
+        "sha256": "fad653d1c4f7de2fc1eb78bf5564db7652bf816ca8c394e08354e23bae506fc0"
+      },
+      {
+        "url": "https://proceedings.neurips.cc/paper_files/paper/2022/file/643e347250cf9289e5a2a6c1ed5ee42e-Paper-Datasets_and_Benchmarks.pdf",
+        "utc": "2026-10-17T15:24:45.953799+00:00",
+        "http_status": 200,
+        "final_url": "https://proceedings.neurips.cc/paper_files/paper/2022/file/643e347250cf9289e5a2a6c1ed5ee42e-Paper-Datasets_and_Benchmarks.pdf",
+        "bytes": 589597,
+        "sha256": "d562f31ad80ec612e59901432540cd4b1ed62bfbb5ba780e555a6e7f924b48b0"
+      }
+    ],
+    "retrieval_status": "retrieved_fulltext_pdf",
+    "verified_doi": "10.52202/068431-1134",
+    "verified_title": "EHRSQL: A Practical Text-to-SQL Benchmark for Electronic Health Records",
+    "text_file": "P16.txt",
+    "source_format": "pdf",
+    "sha256": "d562f31ad80ec612e59901432540cd4b1ed62bfbb5ba780e555a6e7f924b48b0",
+    "text_characters": 50913,
+    "accessed_url": "https://proceedings.neurips.cc/paper_files/paper/2022/file/643e347250cf9289e5a2a6c1ed5ee42e-Paper-Datasets_and_Benchmarks.pdf",
+    "pdf_pages": 13,
+    "human_verification": "pending",
+    "personal_reading": "not inferred",
+    "preferred_report_doi": "10.52202/068431-1134"
+  },
+  {
+    "alias": "P17",
+    "note_path": "research/papers/P17-longhealth.md",
+    "note_heading": "P17 LongHealth reading note",
+    "doi_candidate": "10.1007/s41666-025-00204-w",
+    "original_url": "https://link.springer.com/article/10.1007/s41666-025-00204-w",
+    "core_pmid": "40726742",
+    "dedup_status": "exact_DOI_overlap_with_core",
+    "origin": "Existing exploratory bibliography; original discovery provenance retained in note",
+    "human_reading": "not inferred",
+    "attempts": [
+      {
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC12290132/fullTextXML",
+        "utc": "2026-10-17T15:24:45.047877+00:00",
+        "http_status": 200,
+        "final_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC12290132/fullTextXML",
+        "bytes": 98185,
+        "sha256": "e51b233f8bebe869b28c16d1b5c79e511161b6de2a79db029b4605accfa46015"
+      }
+    ],
+    "retrieval_status": "retrieved_fulltext_xml",
+    "verified_doi": "10.1007/s41666-025-00204-w",
+    "verified_title": "LongHealth: A Question Answering Benchmark with Long Clinical Documents",
+    "text_file": "P17.txt",
+    "source_format": "xml",
+    "sha256": "e51b233f8bebe869b28c16d1b5c79e511161b6de2a79db029b4605accfa46015",
+    "text_characters": 31845,
+    "accessed_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC12290132/fullTextXML",
+    "human_verification": "pending",
+    "personal_reading": "not inferred",
+    "preferred_report_doi": "10.1007/s41666-025-00204-w"
+  },
+  {
+    "alias": "P18",
+    "note_path": "research/papers/P18-ehrnoteqa.md",
+    "note_heading": "P18 EHRNoteQA reading note",
+    "doi_candidate": "10.52202/079017-3958",
+    "original_url": "https://papers.nips.cc/paper_files/paper/2024/hash/e15c4afff22f12c4986c1fcb4e941e03-Abstract-Datasets_and_Benchmarks_Track.html",
+    "core_pmid": "",
+    "dedup_status": "supplementary_identity_pending",
+    "origin": "Existing exploratory bibliography; original discovery provenance retained in note",
+    "human_reading": "not inferred",
+    "attempts": [
+      {
+        "url": "https://papers.nips.cc/paper_files/paper/2024/hash/e15c4afff22f12c4986c1fcb4e941e03-Abstract-Datasets_and_Benchmarks_Track.html",
+        "utc": "2026-10-17T15:24:45.686437+00:00",
+        "http_status": 200,
+        "final_url": "https://papers.nips.cc/paper_files/paper/2024/hash/e15c4afff22f12c4986c1fcb4e941e03-Abstract-Datasets_and_Benchmarks_Track.html",
+        "bytes": 11089,
+        "sha256": "d6618a2b9f3a40acbdf49fa5881865957f28a0cda53ca68f925804411a71965d"
+      },
+      {
+        "url": "https://proceedings.neurips.cc/paper_files/paper/2024/file/e15c4afff22f12c4986c1fcb4e941e03-Paper-Datasets_and_Benchmarks_Track.pdf",
+        "utc": "2026-10-17T15:24:46.705048+00:00",
+        "http_status": 200,
+        "final_url": "https://proceedings.neurips.cc/paper_files/paper/2024/file/e15c4afff22f12c4986c1fcb4e941e03-Paper-Datasets_and_Benchmarks_Track.pdf",
+        "bytes": 1582098,
+        "sha256": "e1ab6d37b20e0c3a851e7ac24a17746f077f871d2334d3a5ebf2399fd873799a"
+      }
+    ],
+    "retrieval_status": "retrieved_fulltext_pdf",
+    "verified_doi": "10.52202/079017-3958",
+    "verified_title": "EHRNoteQA: An LLM Benchmark for Real-World Clinical Practice Using Discharge Summaries",
+    "text_file": "P18.txt",
+    "source_format": "pdf",
+    "sha256": "e1ab6d37b20e0c3a851e7ac24a17746f077f871d2334d3a5ebf2399fd873799a",
+    "text_characters": 112240,
+    "accessed_url": "https://proceedings.neurips.cc/paper_files/paper/2024/file/e15c4afff22f12c4986c1fcb4e941e03-Paper-Datasets_and_Benchmarks_Track.pdf",
+    "pdf_pages": 37,
+    "human_verification": "pending",
+    "personal_reading": "not inferred",
+    "preferred_report_doi": "10.52202/079017-3958"
+  },
+  {
+    "alias": "P19",
+    "note_path": "research/papers/P19-ehrcon.md",
+    "note_heading": "P19 EHRCon reading note",
+    "doi_candidate": "10.52202/079017-2835",
+    "original_url": "https://proceedings.neurips.cc/paper_files/paper/2024/hash/a291dad965af9bc2e39ffeb2ca1c6dc0-Abstract-Datasets_and_Benchmarks_Track.html",
+    "core_pmid": "",
+    "dedup_status": "supplementary_identity_pending",
+    "origin": "Existing exploratory bibliography; original discovery provenance retained in note",
+    "human_reading": "not inferred",
+    "attempts": [
+      {
+        "url": "https://proceedings.neurips.cc/paper_files/paper/2024/hash/a291dad965af9bc2e39ffeb2ca1c6dc0-Abstract-Datasets_and_Benchmarks_Track.html",
+        "utc": "2026-10-17T15:24:46.170771+00:00",
+        "http_status": 200,
+        "final_url": "https://proceedings.neurips.cc/paper_files/paper/2024/hash/a291dad965af9bc2e39ffeb2ca1c6dc0-Abstract-Datasets_and_Benchmarks_Track.html",
+        "bytes": 10544,
+        "sha256": "931748a8e469a6ae9f7ba6917cb817a5669a776602580a52cfabb09882421dfd"
+      },
+      {
+        "url": "https://proceedings.neurips.cc/paper_files/paper/2024/file/a291dad965af9bc2e39ffeb2ca1c6dc0-Paper-Datasets_and_Benchmarks_Track.pdf",
+        "utc": "2026-10-17T15:24:47.148236+00:00",
+        "http_status": 200,
+        "final_url": "https://proceedings.neurips.cc/paper_files/paper/2024/file/a291dad965af9bc2e39ffeb2ca1c6dc0-Paper-Datasets_and_Benchmarks_Track.pdf",
+        "bytes": 1417331,
+        "sha256": "b683e98895105bcdf2f603a2449705ff4f3085cacb9493f6dbcba28de727ef5e"
+      }
+    ],
+    "retrieval_status": "retrieved_fulltext_pdf",
+    "verified_doi": "10.52202/079017-2835",
+    "verified_title": "EHRCon: Dataset for Checking Consistency between Unstructured Notes and Structured Tables in Electronic Health Records",
+    "text_file": "P19.txt",
+    "source_format": "pdf",
+    "sha256": "b683e98895105bcdf2f603a2449705ff4f3085cacb9493f6dbcba28de727ef5e",
+    "text_characters": 49154,
+    "accessed_url": "https://proceedings.neurips.cc/paper_files/paper/2024/file/a291dad965af9bc2e39ffeb2ca1c6dc0-Paper-Datasets_and_Benchmarks_Track.pdf",
+    "pdf_pages": 12,
+    "human_verification": "pending",
+    "personal_reading": "not inferred",
+    "preferred_report_doi": "10.52202/079017-2835"
+  },
+  {
+    "alias": "P20",
+    "note_path": "research/papers/P20-emrqa.md",
+    "note_heading": "P20 emrQA reading note",
+    "doi_candidate": "10.18653/v1/D18-1258",
+    "original_url": "https://aclanthology.org/D18-1258/",
+    "core_pmid": "",
+    "dedup_status": "supplementary_identity_pending",
+    "origin": "Existing exploratory bibliography; original discovery provenance retained in note",
+    "human_reading": "not inferred",
+    "attempts": [
+      {
+        "url": "https://aclanthology.org/D18-1258/",
+        "utc": "2026-10-17T15:24:46.178578+00:00",
+        "http_status": 200,
+        "final_url": "https://aclanthology.org/D18-1258/",
+        "bytes": 40470,
+        "sha256": "9e523ab1b6689f303fdca52f5b8e79734d4429519d3d4df053700206b19719a7"
+      },
+      {
+        "url": "https://aclanthology.org/D18-1258.pdf",
+        "utc": "2026-10-17T15:24:46.619979+00:00",
+        "http_status": 200,
+        "final_url": "https://aclanthology.org/D18-1258.pdf",
+        "bytes": 765778,
+        "sha256": "6499f0d49df165e275e113b5556214860292c3438d2fe59501dd67978de8b030"
+      }
+    ],
+    "retrieval_status": "retrieved_fulltext_pdf",
+    "verified_doi": "10.18653/v1/D18-1258",
+    "verified_title": "emrQA: A Large Corpus for Question Answering on Electronic Medical Records",
+    "text_file": "P20.txt",
+    "source_format": "pdf",
+    "sha256": "6499f0d49df165e275e113b5556214860292c3438d2fe59501dd67978de8b030",
+    "text_characters": 53506,
+    "accessed_url": "https://aclanthology.org/D18-1258.pdf",
+    "pdf_pages": 12,
+    "human_verification": "pending",
+    "personal_reading": "not inferred",
+    "preferred_report_doi": "10.18653/v1/d18-1258"
+  },
+  {
+    "alias": "P21",
+    "note_path": "research/papers/P21-i2b2-temporal-relations.md",
+    "note_heading": "P21 2012 i2b2 temporal relations challenge reading note",
+    "doi_candidate": "10.1136/amiajnl-2013-001628",
+    "original_url": "https://pubmed.ncbi.nlm.nih.gov/23564629/",
+    "core_pmid": "",
+    "dedup_status": "supplementary_identity_pending",
+    "origin": "Existing exploratory bibliography; original discovery provenance retained in note",
+    "human_reading": "not inferred",
+    "attempts": [
+      {
+        "url": "https://pubmed.ncbi.nlm.nih.gov/23564629/",
+        "utc": "2026-10-17T15:24:47.454457+00:00",
+        "http_status": 200,
+        "final_url": "https://pubmed.ncbi.nlm.nih.gov/23564629/",
+        "bytes": 5590,
+        "sha256": "0eb70532f26fd6e23efa436884d949697a3c9998e2265e86b2371b88cc6dab1d"
+      },
+      {
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A%2210.1136%2Famiajnl-2013-001628%22&format=json&resultType=core&pageSize=20",
+        "utc": "2026-10-17T15:29:43.276727+00:00",
+        "sha256": "66d47a69e05abda91ff3a0a19151ebbd253acf2a1b6920893127c6ce941861ec",
+        "error": "HTTPError: HTTP Error 500: "
+      }
+    ],
+    "retrieval_status": "publisher_response_needs_fulltext_check",
+    "verified_doi": "",
+    "verified_title": "",
+    "text_file": "P21.txt",
+    "source_format": "html",
+    "sha256": "0eb70532f26fd6e23efa436884d949697a3c9998e2265e86b2371b88cc6dab1d",
+    "text_characters": 124,
+    "accessed_url": "https://pubmed.ncbi.nlm.nih.gov/23564629/",
+    "human_verification": "pending",
+    "personal_reading": "not inferred",
+    "preferred_report_doi": "10.1136/amiajnl-2013-001628"
+  },
+  {
+    "alias": "P22",
+    "note_path": "research/papers/P22-context.md",
+    "note_heading": "P22 ConText reading note",
+    "doi_candidate": "10.1016/j.jbi.2009.05.002",
+    "original_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2757457/",
+    "core_pmid": "",
+    "dedup_status": "supplementary_identity_pending",
+    "origin": "Existing exploratory bibliography; original discovery provenance retained in note",
+    "human_reading": "not inferred",
+    "attempts": [
+      {
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC2757457/fullTextXML",
+        "utc": "2026-10-17T15:24:47.789892+00:00",
+        "http_status": 500,
+        "error": "HTTP 500"
+      },
+      {
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2757457/",
+        "utc": "2026-10-17T15:24:48.166898+00:00",
+        "http_status": 200,
+        "final_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2757457/",
+        "bytes": 21313,
+        "sha256": "798f7ec920acd16cfee5647cfffb049dd942b5906d73a7e6fd8a6a5cf2ea4e11"
+      },
+      {
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A%2210.1016%2Fj.jbi.2009.05.002%22&format=json&resultType=core&pageSize=20",
+        "utc": "2026-10-17T15:29:43.276778+00:00",
+        "sha256": "7dde1de0fa62682d22626042da2eebeb4f1444d7ded0da6dfecbf4d81496a2e1",
+        "error": "HTTPError: HTTP Error 500: "
+      }
+    ],
+    "retrieval_status": "publisher_response_needs_fulltext_check",
+    "verified_doi": "",
+    "verified_title": "",
+    "text_file": "P22.txt",
+    "source_format": "html",
+    "sha256": "798f7ec920acd16cfee5647cfffb049dd942b5906d73a7e6fd8a6a5cf2ea4e11",
+    "text_characters": 163,
+    "accessed_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2757457/",
+    "human_verification": "pending",
+    "personal_reading": "not inferred",
+    "preferred_report_doi": "10.1016/j.jbi.2009.05.002"
+  },
+  {
+    "alias": "P23",
+    "note_path": "research/papers/P23-malade.md",
+    "note_heading": "P23 MALADE reading note",
+    "doi_candidate": "",
+    "original_url": "https://proceedings.mlr.press/v252/choi24a.html",
+    "core_pmid": "",
+    "dedup_status": "supplementary_identity_pending",
+    "origin": "Existing exploratory bibliography; original discovery provenance retained in note",
+    "human_reading": "not inferred",
+    "attempts": [
+      {
+        "url": "https://proceedings.mlr.press/v252/choi24a.html",
+        "utc": "2026-10-17T15:24:47.908806+00:00",
+        "http_status": 200,
+        "final_url": "https://proceedings.mlr.press/v252/choi24a.html",
+        "bytes": 17790,
+        "sha256": "e02aaa85eeab73d20cbf4fa5c128102936947f05711b9b80446f3831b3d9a031"
+      },
+      {
+        "url": "https://raw.githubusercontent.com/mlresearch/v252/main/assets/choi24a/choi24a.pdf",
+        "utc": "2026-10-17T15:24:48.357443+00:00",
+        "http_status": 200,
+        "final_url": "https://raw.githubusercontent.com/mlresearch/v252/main/assets/choi24a/choi24a.pdf",
+        "bytes": 1423225,
+        "sha256": "6da606cc4a3bc3db7b664fd52d9bdf4be1be6583c7ec8b0549b367ab48092a08"
+      }
+    ],
+    "retrieval_status": "retrieved_fulltext_pdf",
+    "verified_doi": "",
+    "verified_title": "MALADE: Orchestration of LLM-powered Agents with Retrieval Augmented Generation for Pharmacovigilance",
+    "text_file": "P23.txt",
+    "source_format": "pdf",
+    "sha256": "6da606cc4a3bc3db7b664fd52d9bdf4be1be6583c7ec8b0549b367ab48092a08",
+    "text_characters": 173495,
+    "accessed_url": "https://raw.githubusercontent.com/mlresearch/v252/main/assets/choi24a/choi24a.pdf",
+    "pdf_pages": 53,
+    "human_verification": "pending",
+    "personal_reading": "not inferred",
+    "preferred_report_doi": ""
+  },
+  {
+    "alias": "P24",
+    "note_path": "research/papers/P24-druggpt.md",
+    "note_heading": "P24 DrugGPT reading note",
+    "doi_candidate": "10.1038/s41551-025-01471-z",
+    "original_url": "https://www.nature.com/articles/s41551-025-01471-z",
+    "core_pmid": "",
+    "dedup_status": "supplementary_identity_pending",
+    "origin": "Existing exploratory bibliography; original discovery provenance retained in note",
+    "human_reading": "not inferred",
+    "attempts": [
+      {
+        "url": "https://www.nature.com/articles/s41551-025-01471-z",
+        "utc": "2026-10-17T15:24:47.932633+00:00",
+        "http_status": 200,
+        "final_url": "https://www.nature.com/articles/s41551-025-01471-z?error=cookies_not_supported&code=2447fd0a-7801-4bc5-a0db-4911d819fcbc",
+        "bytes": 470797,
+        "sha256": "060697ecbe054e594e97d5300c2440b9acb12d887f11a434a63792646101ebcc"
+      },
+      {
+        "url": "https://www.nature.com/articles/s41551-025-01471-z.pdf",
+        "utc": "2026-10-17T15:24:49.024444+00:00",
+        "http_status": 200,
+        "final_url": "https://www.nature.com/articles/s41551-025-01471-z.pdf?error=cookies_not_supported&code=e1b20e83-b047-4476-9971-b158710bce6f",
+        "bytes": 4898798,
+        "sha256": "00f8b0747d12fcd4c2952d7f2ed98405a62d81b6e43455b44b87c500ff0b4e9d"
+      }
+    ],
+    "retrieval_status": "retrieved_fulltext_pdf",
+    "verified_doi": "10.1038/s41551-025-01471-z",
+    "verified_title": "A collaborative large language model for drug analysis",
+    "text_file": "P24.txt",
+    "source_format": "pdf",
+    "sha256": "00f8b0747d12fcd4c2952d7f2ed98405a62d81b6e43455b44b87c500ff0b4e9d",
+    "text_characters": 78892,
+    "accessed_url": "https://www.nature.com/articles/s41551-025-01471-z.pdf?error=cookies_not_supported&code=e1b20e83-b047-4476-9971-b158710bce6f",
+    "pdf_pages": 21,
+    "human_verification": "pending",
+    "personal_reading": "not inferred",
+    "preferred_report_doi": "10.1038/s41551-025-01471-z"
+  },
+  {
+    "alias": "P25",
+    "note_path": "research/papers/P25-ddi-detection.md",
+    "note_heading": "P25 Clinically significant DDI detection reading note",
+    "doi_candidate": "10.1177/20420986251339358",
+    "original_url": "https://journals.sagepub.com/doi/10.1177/20420986251339358",
+    "core_pmid": "",
+    "dedup_status": "supplementary_identity_pending",
+    "origin": "Existing exploratory bibliography; original discovery provenance retained in note",
+    "human_reading": "not inferred",
+    "attempts": [
+      {
+        "url": "https://journals.sagepub.com/doi/10.1177/20420986251339358",
+        "utc": "2026-10-17T15:24:48.410960+00:00",
+        "http_status": 403,
+        "error": "HTTP 403"
+      },
+      {
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A%2210.1177%2F20420986251339358%22&format=json&resultType=core&pageSize=20",
+        "utc": "2026-10-17T15:29:43.607618+00:00",
+        "sha256": "6a3ede6e3c4cb6d953ee5a15b220299b4a23e72827515fb79296e4950e616755",
+        "fulltext_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC12084699/fullTextXML"
+      }
+    ],
+    "retrieval_status": "retrieved_fulltext_xml",
+    "verified_doi": "10.1177/20420986251339358",
+    "verified_title": "Can large language models detect drug-drug interactions leading to adverse drug reactions?",
+    "text_file": "P25.txt",
+    "source_format": "xml",
+    "sha256": "33d5a8fec7dc449a0e92a7460a51563e8cf959e328de91a0b425a04215e386ec",
+    "human_verification": "pending",
+    "personal_reading": "not inferred",
+    "preferred_report_doi": "10.1177/20420986251339358",
+    "text_characters": 20090,
+    "accessed_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC12084699/fullTextXML"
+  },
+  {
+    "alias": "P26",
+    "note_path": "research/papers/P26-allergy-reconciliation.md",
+    "note_heading": "P26 Allergy-list reconciliation after drug challenge",
+    "doi_candidate": "10.3389/falgy.2022.904923",
+    "original_url": "https://www.frontiersin.org/journals/allergy/articles/10.3389/falgy.2022.904923/full",
+    "core_pmid": "",
+    "dedup_status": "supplementary_identity_pending",
+    "origin": "Existing exploratory bibliography; original discovery provenance retained in note",
+    "human_reading": "not inferred",
+    "attempts": [
+      {
+        "url": "https://www.frontiersin.org/journals/allergy/articles/10.3389/falgy.2022.904923/full",
+        "utc": "2026-10-17T15:24:48.497899+00:00",
+        "http_status": 200,
+        "final_url": "https://www.frontiersin.org/journals/allergy/articles/10.3389/falgy.2022.904923/full",
+        "bytes": 699680,
+        "sha256": "a13fc8eab4dd985f0322df1517e3f0dc21f9dd21cd8531ae8b80339916dfdaa6"
+      },
+      {
+        "url": "https://www.frontiersin.org/journals/allergy/articles/10.3389/falgy.2022.904923/pdf",
+        "utc": "2026-10-17T15:24:50.355003+00:00",
+        "http_status": 200,
+        "final_url": "https://www.frontiersin.org/journals/allergy/articles/10.3389/falgy.2022.904923/pdf",
+        "bytes": 1724885,
+        "sha256": "10665f377ecb68f73c54195941ff8babc4326d677282bb7795fef9a1375c9e53"
+      }
+    ],
+    "retrieval_status": "retrieved_fulltext_pdf",
+    "verified_doi": "10.3389/falgy.2022.904923",
+    "verified_title": "Reconciling Allergy Information in the Electronic Health Record After a Drug Challenge Using Natural Language Processing",
+    "text_file": "P26.txt",
+    "source_format": "pdf",
+    "sha256": "10665f377ecb68f73c54195941ff8babc4326d677282bb7795fef9a1375c9e53",
+    "text_characters": 40714,
+    "accessed_url": "https://www.frontiersin.org/journals/allergy/articles/10.3389/falgy.2022.904923/pdf",
+    "pdf_pages": 10,
+    "human_verification": "pending",
+    "personal_reading": "not inferred",
+    "preferred_report_doi": "10.3389/falgy.2022.904923"
+  },
+  {
+    "alias": "P27",
+    "note_path": "research/papers/P27-drugbank-5.md",
+    "note_heading": "P27 DrugBank 5.0 reading note",
+    "doi_candidate": "10.1093/nar/gkx1037",
+    "original_url": "https://academic.oup.com/nar/article/46/D1/D1074/4602867",
+    "core_pmid": "",
+    "dedup_status": "supplementary_identity_pending",
+    "origin": "Existing exploratory bibliography; original discovery provenance retained in note",
+    "human_reading": "not inferred",
+    "attempts": [
+      {
+        "url": "https://academic.oup.com/nar/article/46/D1/D1074/4602867",
+        "utc": "2026-10-17T15:24:49.025038+00:00",
+        "http_status": 403,
+        "error": "HTTP 403"
+      },
+      {
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A%2210.1093%2Fnar%2Fgkx1037%22&format=json&resultType=core&pageSize=20",
+        "utc": "2026-10-17T15:29:44.114769+00:00",
+        "sha256": "6bc424df001983c284f0567d445927a05ad6cd8817a8d42b1c81c95a97bff3ac",
+        "fulltext_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC5753335/fullTextXML"
+      }
+    ],
+    "retrieval_status": "retrieved_fulltext_xml",
+    "verified_doi": "10.1093/nar/gkx1037",
+    "verified_title": "DrugBank 5.0: a major update to the DrugBank database for 2018.",
+    "text_file": "P27.txt",
+    "source_format": "xml",
+    "sha256": "5196f945bc5c80b12b81ba4991a8d34f741b6ccc57d9c00798597245c91f35ba",
+    "human_verification": "pending",
+    "personal_reading": "not inferred",
+    "preferred_report_doi": "10.1093/nar/gkx1037",
+    "text_characters": 37546,
+    "accessed_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC5753335/fullTextXML"
+  },
+  {
+    "alias": "P28",
+    "note_path": "research/papers/P28-rxnorm.md",
+    "note_heading": "P28 RxNorm clinical drug normalization reading note",
+    "doi_candidate": "10.1136/amiajnl-2011-000116",
+    "original_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3128404/",
+    "core_pmid": "",
+    "dedup_status": "supplementary_identity_pending",
+    "origin": "Existing exploratory bibliography; original discovery provenance retained in note",
+    "human_reading": "not inferred",
+    "attempts": [
+      {
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC3128404/fullTextXML",
+        "utc": "2026-10-17T15:24:49.102827+00:00",
+        "http_status": 500,
+        "error": "HTTP 500"
+      },
+      {
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3128404/",
+        "utc": "2026-10-17T15:24:49.556213+00:00",
+        "http_status": 200,
+        "final_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3128404/",
+        "bytes": 21314,
+        "sha256": "2c749bc5b587a2746caa880af108a1f2af1d9437366a0f4f3d1b2d751c6ed155"
+      },
+      {
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A%2210.1136%2Famiajnl-2011-000116%22&format=json&resultType=core&pageSize=20",
+        "utc": "2026-10-17T15:29:44.479653+00:00",
+        "sha256": "0031d376c984d42504609ba50c5a85d7cf010dc9d7f4928e8a9283f4b2352e4f",
+        "error": "HTTPError: HTTP Error 500: "
+      }
+    ],
+    "retrieval_status": "publisher_response_needs_fulltext_check",
+    "verified_doi": "",
+    "verified_title": "",
+    "text_file": "P28.txt",
+    "source_format": "html",
+    "sha256": "2c749bc5b587a2746caa880af108a1f2af1d9437366a0f4f3d1b2d751c6ed155",
+    "text_characters": 163,
+    "accessed_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3128404/",
+    "human_verification": "pending",
+    "personal_reading": "not inferred",
+    "preferred_report_doi": "10.1136/amiajnl-2011-000116"
+  },
+  {
+    "alias": "P29",
+    "note_path": "research/papers/P29-ddi-corpus.md",
+    "note_heading": "P29 DDI corpus reading note",
+    "doi_candidate": "10.1016/j.jbi.2013.07.011",
+    "original_url": "https://www.sciencedirect.com/science/article/pii/S1532046413001123",
+    "core_pmid": "",
+    "dedup_status": "supplementary_identity_pending",
+    "origin": "Existing exploratory bibliography; original discovery provenance retained in note",
+    "human_reading": "not inferred",
+    "attempts": [
+      {
+        "url": "https://www.sciencedirect.com/science/article/pii/S1532046413001123",
+        "utc": "2026-10-17T15:24:49.348947+00:00",
+        "http_status": 403,
+        "error": "HTTP 403"
+      },
+      {
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A%2210.1016%2Fj.jbi.2013.07.011%22&format=json&resultType=core&pageSize=20",
+        "utc": "2026-10-17T15:29:45.789108+00:00",
+        "sha256": "b1c3b28699adb50d97dae3a547299225120605a130c00d3b5cf5a1a28a0b0592"
+      }
+    ],
+    "retrieval_status": "not_retrieved",
+    "verified_doi": "",
+    "verified_title": "",
+    "text_file": "",
+    "source_format": "",
+    "sha256": "",
+    "human_verification": "pending",
+    "personal_reading": "not inferred",
+    "preferred_report_doi": "10.1016/j.jbi.2013.07.011"
+  },
+  {
+    "alias": "P30",
+    "note_path": "research/papers/P30-alert-overrides.md",
+    "note_heading": "P30 Medication alert overrides reading note",
+    "doi_candidate": "10.1136/amiajnl-2013-001813",
+    "original_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3994856/",
+    "core_pmid": "",
+    "dedup_status": "supplementary_identity_pending",
+    "origin": "Existing exploratory bibliography; original discovery provenance retained in note",
+    "human_reading": "not inferred",
+    "attempts": [
+      {
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC3994856/fullTextXML",
+        "utc": "2026-10-17T15:24:49.555984+00:00",
+        "http_status": 500,
+        "error": "HTTP 500"
+      },
+      {
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3994856/",
+        "utc": "2026-10-17T15:24:50.309663+00:00",
+        "http_status": 200,
+        "final_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3994856/",
+        "bytes": 163881,
+        "sha256": "f8ee82e9f71956136135ddc4a1e65635c097205be265667aeb591952bea04a48"
+      },
+      {
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3994856/pdf/amiajnl-2013-001813.pdf",
+        "utc": "2026-10-17T15:24:51.317117+00:00",
+        "http_status": 200,
+        "final_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3994856/pdf/amiajnl-2013-001813.pdf",
+        "bytes": 1817,
+        "sha256": "19c8e9880fafcd3287f55035bcbf4babe0b85c333e4524abb4ae19304dfb8320",
+        "error": "PdfStreamError: Stream has ended unexpectedly"
+      }
+    ],
+    "retrieval_status": "retrieved_fulltext_html_confirmed",
+    "verified_doi": "10.1136/amiajnl-2013-001813",
+    "verified_title": "Overrides of medication-related clinical decision support alerts in outpatients",
+    "text_file": "P30.txt",
+    "source_format": "html",
+    "sha256": "f8ee82e9f71956136135ddc4a1e65635c097205be265667aeb591952bea04a48",
+    "text_characters": 34198,
+    "accessed_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3994856/",
+    "human_verification": "pending",
+    "personal_reading": "not inferred",
+    "preferred_report_doi": "10.1136/amiajnl-2013-001813",
+    "confirmation_scope": "Assistant checked substantive article sections in original HTML text; no student reading or final eligibility inferred"
+  },
+  {
+    "alias": "P31",
+    "note_path": "research/papers/P31-asclepius.md",
+    "note_heading": "P31 Asclepius synthetic-note model reading note",
+    "doi_candidate": "10.18653/v1/2024.findings-acl.305",
+    "original_url": "https://aclanthology.org/2024.findings-acl.305/",
+    "core_pmid": "",
+    "dedup_status": "supplementary_identity_pending",
+    "origin": "Existing exploratory bibliography; original discovery provenance retained in note",
+    "human_reading": "not inferred",
+    "attempts": [
+      {
+        "url": "https://aclanthology.org/2024.findings-acl.305/",
+        "utc": "2026-10-17T15:24:50.377390+00:00",
+        "http_status": 200,
+        "final_url": "https://aclanthology.org/2024.findings-acl.305/",
+        "bytes": 49294,
+        "sha256": "52d344572ab959b44cd12d19e1376335ade6cc775a8ce6bba8562460ab6e1816"
+      },
+      {
+        "url": "https://aclanthology.org/2024.findings-acl.305.pdf",
+        "utc": "2026-10-17T15:24:51.211690+00:00",
+        "http_status": 200,
+        "final_url": "https://aclanthology.org/2024.findings-acl.305.pdf",
+        "bytes": 734365,
+        "sha256": "69b77335a6e12b33e99d9e62cbacc65f3e7258c8907a2341980a760899f9fd03"
+      }
+    ],
+    "retrieval_status": "retrieved_fulltext_pdf",
+    "verified_doi": "10.18653/v1/2024.findings-acl.305",
+    "verified_title": "Publicly Shareable Clinical Large Language Model Built on Synthetic Clinical Notes",
+    "text_file": "P31.txt",
+    "source_format": "pdf",
+    "sha256": "69b77335a6e12b33e99d9e62cbacc65f3e7258c8907a2341980a760899f9fd03",
+    "text_characters": 77069,
+    "accessed_url": "https://aclanthology.org/2024.findings-acl.305.pdf",
+    "pdf_pages": 21,
+    "human_verification": "pending",
+    "personal_reading": "not inferred",
+    "preferred_report_doi": "10.18653/v1/2024.findings-acl.305"
+  },
+  {
+    "alias": "P32",
+    "note_path": "research/papers/P32-synthea-validity.md",
+    "note_heading": "P32 Synthea validity reading note",
+    "doi_candidate": "10.1186/s12911-019-0793-0",
+    "original_url": "https://link.springer.com/article/10.1186/s12911-019-0793-0",
+    "core_pmid": "",
+    "dedup_status": "supplementary_identity_pending",
+    "origin": "Existing exploratory bibliography; original discovery provenance retained in note",
+    "human_reading": "not inferred",
+    "attempts": [
+      {
+        "url": "https://link.springer.com/article/10.1186/s12911-019-0793-0",
+        "utc": "2026-10-17T15:24:51.299063+00:00",
+        "http_status": 200,
+        "final_url": "https://link.springer.com/article/10.1186/s12911-019-0793-0?error=cookies_not_supported&code=e21cf9ff-d7c8-4b64-a825-106af3b44657",
+        "bytes": 351669,
+        "sha256": "e7e3dafe5759f80f78ac7dcad2a43c41b7d0e6bba2431bf84d128f4e13f94b00"
+      },
+      {
+        "url": "https://link.springer.com/content/pdf/10.1186/s12911-019-0793-0.pdf",
+        "utc": "2026-10-17T15:24:53.018737+00:00",
+        "http_status": 200,
+        "final_url": "https://link.springer.com/content/pdf/10.1186/s12911-019-0793-0.pdf?error=cookies_not_supported&code=b75eb282-afc9-47d8-b84a-8d7de7f869c1",
+        "bytes": 703626,
+        "sha256": "f4816c9bed2e1e90c4fd3200a0b1e77077d286b4da6f552f26b8ce79ea0e952c"
+      }
+    ],
+    "retrieval_status": "retrieved_fulltext_pdf",
+    "verified_doi": "10.1186/s12911-019-0793-0",
+    "verified_title": "The validity of synthetic clinical data: a validation study of a leading synthetic data generator (Synthea) using clinical quality measures",
+    "text_file": "P32.txt",
+    "source_format": "pdf",
+    "sha256": "f4816c9bed2e1e90c4fd3200a0b1e77077d286b4da6f552f26b8ce79ea0e952c",
+    "text_characters": 42026,
+    "accessed_url": "https://link.springer.com/content/pdf/10.1186/s12911-019-0793-0.pdf?error=cookies_not_supported&code=b75eb282-afc9-47d8-b84a-8d7de7f869c1",
+    "pdf_pages": 9,
+    "human_verification": "pending",
+    "personal_reading": "not inferred",
+    "preferred_report_doi": "10.1186/s12911-019-0793-0"
+  },
+  {
+    "alias": "P33",
+    "note_path": "research/papers/P33-trimedprompt.md",
+    "note_heading": "P33 TriMedPrompt reading note",
+    "doi_candidate": "10.1016/j.jbi.2025.104927",
+    "original_url": "https://www.sciencedirect.com/science/article/abs/pii/S153204642500156X",
+    "core_pmid": "41110740",
+    "dedup_status": "exact_DOI_overlap_with_core",
+    "origin": "Existing exploratory bibliography; original discovery provenance retained in note",
+    "human_reading": "not inferred",
+    "attempts": [
+      {
+        "url": "https://www.sciencedirect.com/science/article/abs/pii/S153204642500156X",
+        "utc": "2026-10-17T15:24:51.314350+00:00",
+        "http_status": 403,
+        "error": "HTTP 403"
+      },
+      {
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A%2210.1016%2Fj.jbi.2025.104927%22&format=json&resultType=core&pageSize=20",
+        "utc": "2026-10-17T15:29:46.026848+00:00",
+        "sha256": "9aa588911fb8628fdc73e60923dd61d18db4c69a03d4b74331a007792c78642c"
+      }
+    ],
+    "retrieval_status": "not_retrieved",
+    "verified_doi": "",
+    "verified_title": "",
+    "text_file": "",
+    "source_format": "",
+    "sha256": "",
+    "human_verification": "pending",
+    "personal_reading": "not inferred",
+    "preferred_report_doi": "10.1016/j.jbi.2025.104927"
+  },
+  {
+    "alias": "P34",
+    "note_path": "research/papers/P34-synthetic-ehr-bias.md",
+    "note_heading": "P34 Synthetic EHR quality and bias reading note",
+    "doi_candidate": "10.2196/65317",
+    "original_url": "https://www.jmir.org/2025/1/e65317/",
+    "core_pmid": "40354109",
+    "dedup_status": "exact_DOI_overlap_with_core",
+    "origin": "Existing exploratory bibliography; original discovery provenance retained in note",
+    "human_reading": "not inferred",
+    "attempts": [
+      {
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC12107208/fullTextXML",
+        "utc": "2026-10-17T15:24:51.462015+00:00",
+        "http_status": 200,
+        "final_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC12107208/fullTextXML",
+        "bytes": 231519,
+        "sha256": "c7dc4bfadcca8fa3f2867bc8a396aa8d3b00c15e3131d03b04d94ab346efc14b"
+      }
+    ],
+    "retrieval_status": "retrieved_fulltext_xml",
+    "verified_doi": "10.2196/65317",
+    "verified_title": "Evaluation and Bias Analysis of Large Language Models in Generating Synthetic Electronic Health Records: Comparative Study",
+    "text_file": "P34.txt",
+    "source_format": "xml",
+    "sha256": "c7dc4bfadcca8fa3f2867bc8a396aa8d3b00c15e3131d03b04d94ab346efc14b",
+    "text_characters": 76423,
+    "accessed_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC12107208/fullTextXML",
+    "human_verification": "pending",
+    "personal_reading": "not inferred",
+    "preferred_report_doi": "10.2196/65317"
+  },
+  {
+    "alias": "P35",
+    "note_path": "research/papers/P35-brazilian-portuguese-extraction.md",
+    "note_heading": "P35 Brazilian Portuguese clinical extraction reading note",
+    "doi_candidate": "10.1590/0102-311XEN145025",
+    "original_url": "https://www.scielo.br/j/csp/a/VydZ4nGFdvtG36DXrZ8DBmz/?lang=en",
+    "core_pmid": "42561294",
+    "dedup_status": "exact_DOI_overlap_with_core",
+    "origin": "Existing exploratory bibliography; original discovery provenance retained in note",
+    "human_reading": "not inferred",
+    "attempts": [
+      {
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC13431991/fullTextXML",
+        "utc": "2026-10-17T15:24:51.697449+00:00",
+        "http_status": 200,
+        "final_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC13431991/fullTextXML",
+        "bytes": 91527,
+        "sha256": "d64f997add90b8794c5c63ff47155b86533169d019e087e59c77ad04723e669f"
+      }
+    ],
+    "retrieval_status": "retrieved_fulltext_xml",
+    "verified_doi": "10.1590/0102-311XEN145025",
+    "verified_title": "Benchmarking large language models for clinical data extraction from Portuguese medical notes in a university hospital",
+    "text_file": "P35.txt",
+    "source_format": "xml",
+    "sha256": "d64f997add90b8794c5c63ff47155b86533169d019e087e59c77ad04723e669f",
+    "text_characters": 34288,
+    "accessed_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC13431991/fullTextXML",
+    "human_verification": "pending",
+    "personal_reading": "not inferred",
+    "preferred_report_doi": "10.1590/0102-311xen145025"
+  },
+  {
+    "alias": "P36",
+    "note_path": "research/papers/P36-european-portuguese-benchmark.md",
+    "note_heading": "P36 European Portuguese clinical NER benchmark reading note",
+    "doi_candidate": "10.1038/s41598-026-62884-7",
+    "original_url": "https://www.nature.com/articles/s41598-026-62884-7",
+    "core_pmid": "42581210",
+    "dedup_status": "exact_DOI_overlap_with_core",
+    "origin": "Existing exploratory bibliography; original discovery provenance retained in note",
+    "human_reading": "not inferred",
+    "attempts": [
+      {
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC13462776/fullTextXML",
+        "utc": "2026-10-17T15:24:52.474596+00:00",
+        "http_status": 200,
+        "final_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC13462776/fullTextXML",
+        "bytes": 233070,
+        "sha256": "21a28544c3bfb63583b3dc192084422baf31d7f81211295e7b28167ef7650dc8"
+      }
+    ],
+    "retrieval_status": "retrieved_fulltext_xml",
+    "verified_doi": "10.1038/s41598-026-62884-7",
+    "verified_title": "Domain-specific versus general large language models: a review and empirical benchmark in real medical texts",
+    "text_file": "P36.txt",
+    "source_format": "xml",
+    "sha256": "21a28544c3bfb63583b3dc192084422baf31d7f81211295e7b28167ef7650dc8",
+    "text_characters": 103018,
+    "accessed_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC13462776/fullTextXML",
+    "human_verification": "pending",
+    "personal_reading": "not inferred",
+    "preferred_report_doi": "10.1038/s41598-026-62884-7"
+  },
+  {
+    "alias": "P37",
+    "note_path": "research/papers/P37-factscore.md",
+    "note_heading": "P37 FActScore reading note",
+    "doi_candidate": "10.18653/v1/2023.emnlp-main.741",
+    "original_url": "https://aclanthology.org/2023.emnlp-main.741/",
+    "core_pmid": "",
+    "dedup_status": "supplementary_identity_pending",
+    "origin": "Existing exploratory bibliography; original discovery provenance retained in note",
+    "human_reading": "not inferred",
+    "attempts": [
+      {
+        "url": "https://aclanthology.org/2023.emnlp-main.741/",
+        "utc": "2026-10-17T15:24:53.458228+00:00",
+        "http_status": 200,
+        "final_url": "https://aclanthology.org/2023.emnlp-main.741/",
+        "bytes": 46887,
+        "sha256": "7bf2178810b8f48163d71a321dc52e729803dbf499314c0c3697984ece007cd2"
+      },
+      {
+        "url": "https://aclanthology.org/2023.emnlp-main.741.pdf",
+        "utc": "2026-10-17T15:24:54.182439+00:00",
+        "http_status": 200,
+        "final_url": "https://aclanthology.org/2023.emnlp-main.741.pdf",
+        "bytes": 2409424,
+        "sha256": "8486fe22a15aaf3fe2e1d7043d169000600205dde9c601c9fd31c0dd6f7380e9"
+      }
+    ],
+    "retrieval_status": "retrieved_fulltext_pdf",
+    "verified_doi": "10.18653/v1/2023.emnlp-main.741",
+    "verified_title": "FActScore: Fine-grained Atomic Evaluation of Factual Precision in Long Form Text Generation",
+    "text_file": "P37.txt",
+    "source_format": "pdf",
+    "sha256": "8486fe22a15aaf3fe2e1d7043d169000600205dde9c601c9fd31c0dd6f7380e9",
+    "text_characters": 97315,
+    "accessed_url": "https://aclanthology.org/2023.emnlp-main.741.pdf",
+    "pdf_pages": 25,
+    "human_verification": "pending",
+    "personal_reading": "not inferred",
+    "preferred_report_doi": "10.18653/v1/2023.emnlp-main.741"
+  },
+  {
+    "alias": "P38",
+    "note_path": "research/papers/P38-ragtruth.md",
+    "note_heading": "P38 RAGTruth reading note",
+    "doi_candidate": "10.18653/v1/2024.acl-long.585",
+    "original_url": "https://aclanthology.org/2024.acl-long.585/",
+    "core_pmid": "",
+    "dedup_status": "supplementary_identity_pending",
+    "origin": "Existing exploratory bibliography; original discovery provenance retained in note",
+    "human_reading": "not inferred",
+    "attempts": [
+      {
+        "url": "https://aclanthology.org/2024.acl-long.585/",
+        "utc": "2026-10-17T15:24:53.714029+00:00",
+        "http_status": 200,
+        "final_url": "https://aclanthology.org/2024.acl-long.585/",
+        "bytes": 45788,
+        "sha256": "f6069d79f5d8346c5f6a59567c47c0cc7b46b04d0a1aea484209f75bdc8fe324"
+      },
+      {
+        "url": "https://aclanthology.org/2024.acl-long.585.pdf",
+        "utc": "2026-10-17T15:24:54.425987+00:00",
+        "http_status": 200,
+        "final_url": "https://aclanthology.org/2024.acl-long.585.pdf",
+        "bytes": 1020530,
+        "sha256": "17afb377ca5ea8cf672efa9a95fca5889713e94c6fd0355f89f8e01651ddfd4d"
+      }
+    ],
+    "retrieval_status": "retrieved_fulltext_pdf",
+    "verified_doi": "10.18653/v1/2024.acl-long.585",
+    "verified_title": "RAGTruth: A Hallucination Corpus for Developing Trustworthy Retrieval-Augmented Language Models",
+    "text_file": "P38.txt",
+    "source_format": "pdf",
+    "sha256": "17afb377ca5ea8cf672efa9a95fca5889713e94c6fd0355f89f8e01651ddfd4d",
+    "text_characters": 60860,
+    "accessed_url": "https://aclanthology.org/2024.acl-long.585.pdf",
+    "pdf_pages": 17,
+    "human_verification": "pending",
+    "personal_reading": "not inferred",
+    "preferred_report_doi": "10.18653/v1/2024.acl-long.585"
+  },
+  {
+    "alias": "P39",
+    "note_path": "research/papers/P39-ares.md",
+    "note_heading": "P39 ARES RAG evaluation reading note",
+    "doi_candidate": "10.18653/v1/2024.naacl-long.20",
+    "original_url": "https://aclanthology.org/2024.naacl-long.20/",
+    "core_pmid": "",
+    "dedup_status": "supplementary_identity_pending",
+    "origin": "Existing exploratory bibliography; original discovery provenance retained in note",
+    "human_reading": "not inferred",
+    "attempts": [
+      {
+        "url": "https://aclanthology.org/2024.naacl-long.20/",
+        "utc": "2026-10-17T15:24:53.849544+00:00",
+        "http_status": 200,
+        "final_url": "https://aclanthology.org/2024.naacl-long.20/",
+        "bytes": 42763,
+        "sha256": "1729441e674783cafaeec2f1f84db9ca984cc9e894352099ea15dca1fc36b0e7"
+      },
+      {
+        "url": "https://aclanthology.org/2024.naacl-long.20.pdf",
+        "utc": "2026-10-17T15:24:54.517499+00:00",
+        "http_status": 200,
+        "final_url": "https://aclanthology.org/2024.naacl-long.20.pdf",
+        "bytes": 717417,
+        "sha256": "5a585d88f7b63c06439a4ecb8fd3165615d637e2061f242bff3f6ec3a209bd34"
+      }
+    ],
+    "retrieval_status": "retrieved_fulltext_pdf",
+    "verified_doi": "10.18653/v1/2024.naacl-long.20",
+    "verified_title": "ARES: An Automated Evaluation Framework for Retrieval-Augmented Generation Systems",
+    "text_file": "P39.txt",
+    "source_format": "pdf",
+    "sha256": "5a585d88f7b63c06439a4ecb8fd3165615d637e2061f242bff3f6ec3a209bd34",
+    "text_characters": 62256,
+    "accessed_url": "https://aclanthology.org/2024.naacl-long.20.pdf",
+    "pdf_pages": 17,
+    "human_verification": "pending",
+    "personal_reading": "not inferred",
+    "preferred_report_doi": "10.18653/v1/2024.naacl-long.20"
+  },
+  {
+    "alias": "P40",
+    "note_path": "research/papers/P40-lost-in-the-middle.md",
+    "note_heading": "P40 Lost in the Middle reading note",
+    "doi_candidate": "10.18653/v1/2024.tacl-1.9",
+    "original_url": "https://aclanthology.org/2024.tacl-1.9/",
+    "core_pmid": "",
+    "dedup_status": "supplementary_identity_pending",
+    "origin": "Existing exploratory bibliography; original discovery provenance retained in note",
+    "human_reading": "not inferred",
+    "attempts": [
+      {
+        "url": "https://aclanthology.org/2024.tacl-1.9/",
+        "utc": "2026-10-17T15:24:55.982200+00:00",
+        "http_status": 200,
+        "final_url": "https://aclanthology.org/2024.tacl-1.9/",
+        "bytes": 40867,
+        "sha256": "01ca0fd8348194cf55cdbfa6452b6ce2fa233bceb23fae83e773f2914e101ce7"
+      },
+      {
+        "url": "https://aclanthology.org/2024.tacl-1.9.pdf",
+        "utc": "2026-10-17T15:24:56.576110+00:00",
+        "http_status": 200,
+        "final_url": "https://aclanthology.org/2024.tacl-1.9.pdf",
+        "bytes": 2609413,
+        "sha256": "f37f6fabe0fe0d8c73b67579cd115dbf14e282cfb7b7af655ae8109638402c9b"
+      }
+    ],
+    "retrieval_status": "retrieved_fulltext_pdf",
+    "verified_doi": "10.1162/tacl_a_00638",
+    "verified_title": "Lost in the Middle: How Language Models Use Long Contexts",
+    "text_file": "P40.txt",
+    "source_format": "pdf",
+    "sha256": "f37f6fabe0fe0d8c73b67579cd115dbf14e282cfb7b7af655ae8109638402c9b",
+    "text_characters": 57200,
+    "accessed_url": "https://aclanthology.org/2024.tacl-1.9.pdf",
+    "pdf_pages": 17,
+    "human_verification": "pending",
+    "personal_reading": "not inferred",
+    "preferred_report_doi": "10.1162/tacl_a_00638"
+  },
+  {
+    "alias": "P41",
+    "note_path": "research/papers/P41-attribute-or-abstain.md",
+    "note_heading": "P41 Attribute or Abstain reading note",
+    "doi_candidate": "10.18653/v1/2024.emnlp-main.463",
+    "original_url": "https://aclanthology.org/2024.emnlp-main.463/",
+    "core_pmid": "",
+    "dedup_status": "supplementary_identity_pending",
+    "origin": "Existing exploratory bibliography; original discovery provenance retained in note",
+    "human_reading": "not inferred",
+    "attempts": [
+      {
+        "url": "https://aclanthology.org/2024.emnlp-main.463/",
+        "utc": "2026-10-17T15:24:55.995261+00:00",
+        "http_status": 200,
+        "final_url": "https://aclanthology.org/2024.emnlp-main.463/",
+        "bytes": 43634,
+        "sha256": "a6ae3a143892f585db4690bb22e8c1bb50fec41603433d7b1869bfcce8fd60c6"
+      },
+      {
+        "url": "https://aclanthology.org/2024.emnlp-main.463.pdf",
+        "utc": "2026-10-17T15:24:56.700367+00:00",
+        "http_status": 200,
+        "final_url": "https://aclanthology.org/2024.emnlp-main.463.pdf",
+        "bytes": 1770576,
+        "sha256": "14b69e6caf0af7ee96897cf4a88882bcb822a65bf87a575dd1a09b74ff5e4583"
+      }
+    ],
+    "retrieval_status": "retrieved_fulltext_pdf",
+    "verified_doi": "10.18653/v1/2024.emnlp-main.463",
+    "verified_title": "Attribute or Abstain: Large Language Models as Long Document Assistants",
+    "text_file": "P41.txt",
+    "source_format": "pdf",
+    "sha256": "14b69e6caf0af7ee96897cf4a88882bcb822a65bf87a575dd1a09b74ff5e4583",
+    "text_characters": 92729,
+    "accessed_url": "https://aclanthology.org/2024.emnlp-main.463.pdf",
+    "pdf_pages": 28,
+    "human_verification": "pending",
+    "personal_reading": "not inferred",
+    "preferred_report_doi": "10.18653/v1/2024.emnlp-main.463"
+  },
+  {
+    "alias": "P42",
+    "note_path": "research/papers/P42-clinical-summarization.md",
+    "note_heading": "P42 Clinical summarization reader-study note",
+    "doi_candidate": "10.1038/s41591-024-02855-5",
+    "original_url": "https://www.nature.com/articles/s41591-024-02855-5",
+    "core_pmid": "38413730",
+    "dedup_status": "exact_DOI_overlap_with_core",
+    "origin": "Existing exploratory bibliography; original discovery provenance retained in note",
+    "human_reading": "not inferred",
+    "attempts": [
+      {
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC11479659/fullTextXML",
+        "utc": "2026-10-17T15:24:56.265059+00:00",
+        "http_status": 500,
+        "error": "HTTP 500"
+      },
+      {
+        "url": "https://www.nature.com/articles/s41591-024-02855-5",
+        "utc": "2026-10-17T15:24:56.616398+00:00",
+        "http_status": 200,
+        "final_url": "https://www.nature.com/articles/s41591-024-02855-5?error=cookies_not_supported&code=5b4893c5-c3e9-4880-be6d-10ded68b14ac",
+        "bytes": 436672,
+        "sha256": "ad3228b36c1d881c2b27c47d7deb5f6031f8af5d0128cdd884a5a06f434342cf"
+      },
+      {
+        "url": "https://www.nature.com/articles/s41591-024-02855-5.pdf",
+        "utc": "2026-10-17T15:24:57.959320+00:00",
+        "http_status": 200,
+        "final_url": "https://www.nature.com/articles/s41591-024-02855-5?error=cookies_not_supported&code=004fe52e-a6d2-4e8c-b2c4-34e7914fea2a",
+        "bytes": 436670,
+        "sha256": "015be6a29ef422ba96a3f1a0f953eca9a85529683f728b5c550688dc6b77396f",
+        "error": "PdfStreamError: Stream has ended unexpectedly"
+      },
+      {
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A%2210.1038%2Fs41591-024-02855-5%22&format=json&resultType=core&pageSize=20",
+        "utc": "2026-10-17T15:29:46.258774+00:00",
+        "sha256": "d37318bbef39c878c81abb1b47b672120bfc2c08dcf2f8048a0270fba9d66c8c",
+        "error": "HTTPError: HTTP Error 500: "
+      }
+    ],
+    "retrieval_status": "publisher_response_needs_fulltext_check",
+    "verified_doi": "10.1038/s41591-024-02855-5",
+    "verified_title": "Adapted large language models can outperform medical experts in clinical text summarization",
+    "text_file": "P42.txt",
+    "source_format": "html",
+    "sha256": "ad3228b36c1d881c2b27c47d7deb5f6031f8af5d0128cdd884a5a06f434342cf",
+    "text_characters": 30168,
+    "accessed_url": "https://www.nature.com/articles/s41591-024-02855-5?error=cookies_not_supported&code=5b4893c5-c3e9-4880-be6d-10ded68b14ac",
+    "human_verification": "pending",
+    "personal_reading": "not inferred",
+    "preferred_report_doi": "10.1038/s41591-024-02855-5"
+  },
+  {
+    "alias": "P43",
+    "note_path": "research/papers/P43-clinical-decision-making.md",
+    "note_heading": "P43 Clinical decision-making limitations reading note",
+    "doi_candidate": "10.1038/s41591-024-03097-1",
+    "original_url": "https://www.nature.com/articles/s41591-024-03097-1",
+    "core_pmid": "",
+    "dedup_status": "supplementary_identity_pending",
+    "origin": "Existing exploratory bibliography; original discovery provenance retained in note",
+    "human_reading": "not inferred",
+    "attempts": [
+      {
+        "url": "https://www.nature.com/articles/s41591-024-03097-1",
+        "utc": "2026-10-17T15:24:56.407116+00:00",
+        "http_status": 200,
+        "final_url": "https://www.nature.com/articles/s41591-024-03097-1?error=cookies_not_supported&code=1cc787b9-682f-4142-94d8-c68112198896",
+        "bytes": 481800,
+        "sha256": "2ccef8fd45bf2663347fb665725655fc4b50bcc0ef470177fcde6dbc52f48e6f"
+      },
+      {
+        "url": "https://www.nature.com/articles/s41591-024-03097-1.pdf",
+        "utc": "2026-10-17T15:24:57.436596+00:00",
+        "http_status": 200,
+        "final_url": "https://www.nature.com/articles/s41591-024-03097-1.pdf?error=cookies_not_supported&code=4520836b-42fb-4c06-858c-d94366dc8d8a",
+        "bytes": 2522722,
+        "sha256": "de35909ffa19749c68513e5533e074e0c9196d6768abf37ef0914b144dcef1a0"
+      }
+    ],
+    "retrieval_status": "retrieved_fulltext_pdf",
+    "verified_doi": "10.1038/s41591-024-03097-1",
+    "verified_title": "Evaluation and mitigation of the limitations of large language models in clinical decision-making",
+    "text_file": "P43.txt",
+    "source_format": "pdf",
+    "sha256": "de35909ffa19749c68513e5533e074e0c9196d6768abf37ef0914b144dcef1a0",
+    "text_characters": 104736,
+    "accessed_url": "https://www.nature.com/articles/s41591-024-03097-1.pdf?error=cookies_not_supported&code=4520836b-42fb-4c06-858c-d94366dc8d8a",
+    "pdf_pages": 26,
+    "human_verification": "pending",
+    "personal_reading": "not inferred",
+    "preferred_report_doi": "10.1038/s41591-024-03097-1"
+  },
+  {
+    "alias": "P44",
+    "note_path": "research/papers/P44-archehr-qa-shared-task.md",
+    "note_heading": "P44 — ArchEHR-QA 2025 shared task",
+    "doi_candidate": "10.18653/v1/2025.bionlp-1.34",
+    "original_url": "https://aclanthology.org/2025.bionlp-1.34/",
+    "core_pmid": "",
+    "dedup_status": "supplementary_identity_pending",
+    "origin": "Existing exploratory bibliography; original discovery provenance retained in note",
+    "human_reading": "not inferred",
+    "attempts": [
+      {
+        "url": "https://aclanthology.org/2025.bionlp-1.34/",
+        "utc": "2026-10-17T15:24:56.407348+00:00",
+        "http_status": 200,
+        "final_url": "https://aclanthology.org/2025.bionlp-1.34/",
+        "bytes": 42770,
+        "sha256": "46a489ec3bd627904ed0d7339b401ce356af7d48b6b3b6f68721baa7d0aad4b2"
+      },
+      {
+        "url": "https://aclanthology.org/2025.bionlp-1.34.pdf",
+        "utc": "2026-10-17T15:24:56.909304+00:00",
+        "http_status": 200,
+        "final_url": "https://aclanthology.org/2025.bionlp-1.34.pdf",
+        "bytes": 202736,
+        "sha256": "ef08c57ffcafa0d7490367d1e58dca4f298e3bae75527d934c6ba65b3b352660"
+      }
+    ],
+    "retrieval_status": "retrieved_fulltext_pdf",
+    "verified_doi": "10.18653/v1/2025.bionlp-1.34",
+    "verified_title": "Overview of the ArchEHR-QA 2025 Shared Task on Grounded Question Answering from Electronic Health Records",
+    "text_file": "P44.txt",
+    "source_format": "pdf",
+    "sha256": "ef08c57ffcafa0d7490367d1e58dca4f298e3bae75527d934c6ba65b3b352660",
+    "text_characters": 37836,
+    "accessed_url": "https://aclanthology.org/2025.bionlp-1.34.pdf",
+    "pdf_pages": 10,
+    "human_verification": "pending",
+    "personal_reading": "not inferred",
+    "preferred_report_doi": "10.18653/v1/2025.bionlp-1.34"
+  },
+  {
+    "alias": "P45",
+    "note_path": "research/papers/P45-rgar.md",
+    "note_heading": "P45 — RGAR: patient facts plus conceptual medical retrieval",
+    "doi_candidate": "10.18653/v1/2025.findings-emnlp.214",
+    "original_url": "https://aclanthology.org/2025.findings-emnlp.214/",
+    "core_pmid": "",
+    "dedup_status": "supplementary_identity_pending",
+    "origin": "Existing exploratory bibliography; original discovery provenance retained in note",
+    "human_reading": "not inferred",
+    "attempts": [
+      {
+        "url": "https://aclanthology.org/2025.findings-emnlp.214/",
+        "utc": "2026-10-17T15:24:56.908145+00:00",
+        "http_status": 200,
+        "final_url": "https://aclanthology.org/2025.findings-emnlp.214/",
+        "bytes": 45314,
+        "sha256": "c09ec73bf20771ce88680cb42f03f92ec5ee6ceb727747d501b7a186fc302b90"
+      },
+      {
+        "url": "https://aclanthology.org/2025.findings-emnlp.214.pdf",
+        "utc": "2026-10-17T15:24:57.403292+00:00",
+        "http_status": 200,
+        "final_url": "https://aclanthology.org/2025.findings-emnlp.214.pdf",
+        "bytes": 900570,
+        "sha256": "27ac3e209e6a850efd1d1cbf8c7253dbde4edb9fee2bc7edc620487e8a4a8b86"
+      }
+    ],
+    "retrieval_status": "retrieved_fulltext_pdf",
+    "verified_doi": "10.18653/v1/2025.findings-emnlp.214",
+    "verified_title": "RGAR: Recurrence Generation-augmented Retrieval for Factual-aware Medical Question Answering",
+    "text_file": "P45.txt",
+    "source_format": "pdf",
+    "sha256": "27ac3e209e6a850efd1d1cbf8c7253dbde4edb9fee2bc7edc620487e8a4a8b86",
+    "text_characters": 111970,
+    "accessed_url": "https://aclanthology.org/2025.findings-emnlp.214.pdf",
+    "pdf_pages": 28,
+    "human_verification": "pending",
+    "personal_reading": "not inferred",
+    "preferred_report_doi": "10.18653/v1/2025.findings-emnlp.214"
+  },
+  {
+    "alias": "P46",
+    "note_path": "research/papers/P46-astrid.md",
+    "note_heading": "P46 — ASTRID clinical RAG evaluation",
+    "doi_candidate": "10.18653/v1/2025.findings-acl.857",
+    "original_url": "https://aclanthology.org/2025.findings-acl.857/",
+    "core_pmid": "",
+    "dedup_status": "supplementary_identity_pending",
+    "origin": "Existing exploratory bibliography; original discovery provenance retained in note",
+    "human_reading": "not inferred",
+    "attempts": [
+      {
+        "url": "https://aclanthology.org/2025.findings-acl.857/",
+        "utc": "2026-10-17T15:24:57.758224+00:00",
+        "http_status": 200,
+        "final_url": "https://aclanthology.org/2025.findings-acl.857/",
+        "bytes": 48153,
+        "sha256": "bfe30b3a49c7c8cf04537c16472a01bc0e27322a899e677e2370754523e2214c"
+      },
+      {
+        "url": "https://aclanthology.org/2025.findings-acl.857.pdf",
+        "utc": "2026-10-17T15:24:58.518068+00:00",
+        "http_status": 200,
+        "final_url": "https://aclanthology.org/2025.findings-acl.857.pdf",
+        "bytes": 3412212,
+        "sha256": "ea48360c55c92b0fddaeb96769db9d5ca733f977f8d2380e80ab7ed39d3b1c53"
+      }
+    ],
+    "retrieval_status": "retrieved_fulltext_pdf",
+    "verified_doi": "10.18653/v1/2025.findings-acl.857",
+    "verified_title": "ASTRID - An Automated and Scalable TRIaD for the Evaluation of RAG-based Clinical Question Answering Systems",
+    "text_file": "P46.txt",
+    "source_format": "pdf",
+    "sha256": "ea48360c55c92b0fddaeb96769db9d5ca733f977f8d2380e80ab7ed39d3b1c53",
+    "text_characters": 63918,
+    "accessed_url": "https://aclanthology.org/2025.findings-acl.857.pdf",
+    "pdf_pages": 17,
+    "human_verification": "pending",
+    "personal_reading": "not inferred",
+    "preferred_report_doi": "10.18653/v1/2025.findings-acl.857"
+  },
+  {
+    "alias": "P47",
+    "note_path": "research/papers/P47-heliot.md",
+    "note_heading": "P47 — HELIOT adverse-drug-reaction support",
+    "doi_candidate": "10.1016/j.knosys.2025.114184",
+    "original_url": "https://www.sciencedirect.com/science/article/pii/S0950705125012250",
+    "core_pmid": "",
+    "dedup_status": "supplementary_identity_pending",
+    "origin": "Existing exploratory bibliography; original discovery provenance retained in note",
+    "human_reading": "not inferred",
+    "attempts": [
+      {
+        "url": "https://www.sciencedirect.com/science/article/pii/S0950705125012250",
+        "utc": "2026-10-17T15:25:00.446243+00:00",
+        "http_status": 403,
+        "error": "HTTP 403"
+      },
+      {
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A%2210.1016%2Fj.knosys.2025.114184%22&format=json&resultType=core&pageSize=20",
+        "utc": "2026-10-17T15:29:46.601754+00:00",
+        "sha256": "74e884e7d134fbb72f1dd70654aca23454b135edddfade182009e735a2174235"
+      }
+    ],
+    "retrieval_status": "not_retrieved",
+    "verified_doi": "",
+    "verified_title": "",
+    "text_file": "",
+    "source_format": "",
+    "sha256": "",
+    "human_verification": "pending",
+    "personal_reading": "not inferred",
+    "preferred_report_doi": "10.1016/j.knosys.2025.114184"
+  },
+  {
+    "alias": "P48",
+    "note_path": "research/papers/P48-archehr-qa-dataset.md",
+    "note_heading": "P48 — ArchEHR-QA dataset and baselines",
+    "doi_candidate": "10.1038/s41597-026-06639-z",
+    "original_url": "https://arxiv.org/pdf/2506.04156",
+    "core_pmid": "41741485",
+    "dedup_status": "exact_DOI_overlap_with_core",
+    "origin": "Existing exploratory bibliography; original discovery provenance retained in note",
+    "human_reading": "not inferred",
+    "attempts": [
+      {
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC13046737/fullTextXML",
+        "utc": "2026-10-17T15:25:00.729990+00:00",
+        "http_status": 200,
+        "final_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC13046737/fullTextXML",
+        "bytes": 134391,
+        "sha256": "3f4acd9e5d9425ce6796e944c6f8ebffe3824c778f4e3db5d3a37b0315ee2ffe"
+      }
+    ],
+    "retrieval_status": "retrieved_fulltext_xml",
+    "verified_doi": "10.1038/s41597-026-06639-z",
+    "verified_title": "A Dataset for Addressing Patient’s Information Needs related to Clinical Course of Hospitalization",
+    "text_file": "P48.txt",
+    "source_format": "xml",
+    "sha256": "3f4acd9e5d9425ce6796e944c6f8ebffe3824c778f4e3db5d3a37b0315ee2ffe",
+    "text_characters": 56240,
+    "accessed_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC13046737/fullTextXML",
+    "human_verification": "pending",
+    "personal_reading": "not inferred",
+    "preferred_report_doi": "10.1038/s41597-026-06639-z"
+  },
+  {
+    "alias": "P49",
+    "note_path": "research/papers/P49-archehr-qa-automated-evaluation.md",
+    "note_heading": "P49 — Automated evaluation of ArchEHR-QA answers",
+    "doi_candidate": "10.48550/arXiv.2510.00436",
+    "original_url": "https://www.nature.com/articles/s41746-026-02727-x",
+    "core_pmid": "",
+    "dedup_status": "supplementary_identity_pending",
+    "origin": "Existing exploratory bibliography; original discovery provenance retained in note",
+    "human_reading": "not inferred",
+    "attempts": [
+      {
+        "url": "https://www.nature.com/articles/s41746-026-02727-x",
+        "utc": "2026-10-17T15:25:01.429554+00:00",
+        "http_status": 200,
+        "final_url": "https://www.nature.com/articles/s41746-026-02727-x?error=cookies_not_supported&code=c4932a9e-70ac-46d7-b883-2d3bf4a14bbe",
+        "bytes": 356049,
+        "sha256": "3503b070b9bcea3b27c5674ca7fff7e99c78fa2b50548071a040b574447ef24a"
+      },
+      {
+        "url": "https://www.nature.com/articles/s41746-026-02727-x.pdf",
+        "utc": "2026-10-17T15:25:02.906964+00:00",
+        "http_status": 200,
+        "final_url": "https://www.nature.com/articles/s41746-026-02727-x.pdf?error=cookies_not_supported&code=45bb082e-41e0-4a1b-bb3f-83302c7dc3ef",
+        "bytes": 861801,
+        "sha256": "449f41e9ed0c8364accf1b7e4bbd2f2b20949c99b80500f68050b088fcacb8db"
+      }
+    ],
+    "retrieval_status": "retrieved_fulltext_pdf",
+    "verified_doi": "10.1038/s41746-026-02727-x",
+    "verified_title": "Automated evaluation can distinguish the good and bad AI responses to patient questions about hospitalization",
+    "text_file": "P49.txt",
+    "source_format": "pdf",
+    "sha256": "449f41e9ed0c8364accf1b7e4bbd2f2b20949c99b80500f68050b088fcacb8db",
+    "text_characters": 49240,
+    "accessed_url": "https://www.nature.com/articles/s41746-026-02727-x.pdf?error=cookies_not_supported&code=45bb082e-41e0-4a1b-bb3f-83302c7dc3ef",
+    "pdf_pages": 9,
+    "human_verification": "pending",
+    "personal_reading": "not inferred",
+    "preferred_report_doi": "10.1038/s41746-026-02727-x"
+  },
+  {
+    "alias": "P50",
+    "note_path": "research/papers/P50-medication-safety-copilot.md",
+    "note_heading": "P50 — LLM co-pilot for medication safety",
+    "doi_candidate": "10.1016/j.xcrm.2025.102323",
+    "original_url": "https://www.sciencedirect.com/science/article/pii/S2666379125003969",
+    "core_pmid": "",
+    "dedup_status": "supplementary_identity_pending",
+    "origin": "Existing exploratory bibliography; original discovery provenance retained in note",
+    "human_reading": "not inferred",
+    "attempts": [
+      {
+        "url": "https://www.sciencedirect.com/science/article/pii/S2666379125003969",
+        "utc": "2026-10-17T15:25:01.871473+00:00",
+        "http_status": 403,
+        "error": "HTTP 403"
+      },
+      {
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A%2210.1016%2Fj.xcrm.2025.102323%22&format=json&resultType=core&pageSize=20",
+        "utc": "2026-10-17T15:29:46.819348+00:00",
+        "sha256": "60c52567cc7eac334d07de23192e3adfc1604e07c6079bf1b7c40ee4fed9b89f",
+        "fulltext_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC12629785/fullTextXML"
+      }
+    ],
+    "retrieval_status": "retrieved_fulltext_xml",
+    "verified_doi": "10.1016/j.xcrm.2025.102323",
+    "verified_title": "Large language model as clinical decision support system augments medication safety in 16 clinical specialties.",
+    "text_file": "P50.txt",
+    "source_format": "xml",
+    "sha256": "4553da0529e3e23823e03bc2e4c52f82962c6f8b46838c4c622503d8cf1e0a9c",
+    "human_verification": "pending",
+    "personal_reading": "not inferred",
+    "preferred_report_doi": "10.1016/j.xcrm.2025.102323",
+    "text_characters": 51821,
+    "accessed_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC12629785/fullTextXML"
+  },
+  {
+    "alias": "P51",
+    "note_path": "research/papers/P51-raster.md",
+    "note_heading": "P51 — RASTeR: robust temporal reasoning under noisy retrieval",
+    "doi_candidate": "10.18653/v1/2025.ijcnlp-long.166",
+    "original_url": "https://aclanthology.org/2025.ijcnlp-long.166/",
+    "core_pmid": "",
+    "dedup_status": "supplementary_identity_pending",
+    "origin": "Existing exploratory bibliography; original discovery provenance retained in note",
+    "human_reading": "not inferred",
+    "attempts": [
+      {
+        "url": "https://aclanthology.org/2025.ijcnlp-long.166/",
+        "utc": "2026-10-17T15:25:02.180876+00:00",
+        "http_status": 200,
+        "final_url": "https://aclanthology.org/2025.ijcnlp-long.166/",
+        "bytes": 51292,
+        "sha256": "6b2d3bedc206644d847609c2bc4ef0fa9f8f8cd46ab839f80572a134a7324a44"
+      },
+      {
+        "url": "https://aclanthology.org/2025.ijcnlp-long.166.pdf",
+        "utc": "2026-10-17T15:25:02.738450+00:00",
+        "http_status": 200,
+        "final_url": "https://aclanthology.org/2025.ijcnlp-long.166.pdf",
+        "bytes": 1794130,
+        "sha256": "a87a81233e842612a3401a5d951466a54857ac17c0968875d070b8eae356f859"
+      }
+    ],
+    "retrieval_status": "retrieved_fulltext_pdf",
+    "verified_doi": "10.18653/v1/2025.ijcnlp-long.166",
+    "verified_title": "RASTeR: Robust, Agentic, and Structured Temporal Reasoning",
+    "text_file": "P51.txt",
+    "source_format": "pdf",
+    "sha256": "a87a81233e842612a3401a5d951466a54857ac17c0968875d070b8eae356f859",
+    "text_characters": 95850,
+    "accessed_url": "https://aclanthology.org/2025.ijcnlp-long.166.pdf",
+    "pdf_pages": 26,
+    "human_verification": "pending",
+    "personal_reading": "not inferred",
+    "preferred_report_doi": "10.18653/v1/2025.ijcnlp-long.166"
+  },
+  {
+    "alias": "P52",
+    "note_path": "research/papers/P52-ckd-medication-benchmark.md",
+    "note_heading": "P52 — Synthetic CKD medication-review benchmark",
+    "doi_candidate": "10.64898/2026.05.23.26353939",
+    "original_url": "https://www.medrxiv.org/content/10.64898/2026.05.23.26353939v1",
+    "core_pmid": "",
+    "dedup_status": "supplementary_identity_pending",
+    "origin": "Existing exploratory bibliography; original discovery provenance retained in note",
+    "human_reading": "not inferred",
+    "attempts": [
+      {
+        "url": "https://www.medrxiv.org/content/10.64898/2026.05.23.26353939v1",
+        "utc": "2026-10-17T15:25:02.453310+00:00",
+        "http_status": 200,
+        "final_url": "https://www.medrxiv.org/content/10.64898/2026.05.23.26353939v1",
+        "bytes": 110882,
+        "sha256": "97fa56c9d9529944727293af352bde0d080ce81cfbbb5a93c2ed233a0905c4b3"
+      },
+      {
+        "url": "https://www.medrxiv.org/content/medrxiv/early/2026/05/26/2026.05.23.26353939.full.pdf",
+        "utc": "2026-10-17T15:25:06.505414+00:00",
+        "http_status": 200,
+        "final_url": "https://www.medrxiv.org/content/medrxiv/early/2026/05/26/2026.05.23.26353939.full.pdf",
+        "bytes": 344415,
+        "sha256": "c87e84ace04d2bab5ffbeba6904cc5ec8bbc31174a1b7e9625448afd4da30e23"
+      }
+    ],
+    "retrieval_status": "retrieved_fulltext_pdf",
+    "verified_doi": "10.64898/2026.05.23.26353939",
+    "verified_title": "Frontier Large Language Models for Comprehensive Medication Review in CKD Patients with Polypharmacy: A Trap-Embedded Synthetic Benchmark",
+    "text_file": "P52.txt",
+    "source_format": "pdf",
+    "sha256": "c87e84ace04d2bab5ffbeba6904cc5ec8bbc31174a1b7e9625448afd4da30e23",
+    "text_characters": 57021,
+    "accessed_url": "https://www.medrxiv.org/content/medrxiv/early/2026/05/26/2026.05.23.26353939.full.pdf",
+    "pdf_pages": 28,
+    "human_verification": "pending",
+    "personal_reading": "not inferred",
+    "preferred_report_doi": "10.64898/2026.05.23.26353939"
+  },
+  {
+    "alias": "P53",
+    "note_path": "research/papers/P53-synthetic-hospital.md",
+    "note_heading": "P53 — Synthetic Hospital longitudinal EHR benchmark",
+    "doi_candidate": "10.48550/arXiv.2609.30027",
+    "original_url": "https://arxiv.org/abs/2609.30027",
+    "core_pmid": "",
+    "dedup_status": "supplementary_identity_pending",
+    "origin": "Existing exploratory bibliography; original discovery provenance retained in note",
+    "human_reading": "not inferred",
+    "attempts": [
+      {
+        "url": "https://arxiv.org/abs/2609.30027",
+        "utc": "2026-10-17T15:25:02.592234+00:00",
+        "http_status": 200,
+        "final_url": "https://arxiv.org/abs/2609.30027",
+        "bytes": 42787,
+        "sha256": "fd2310a0bc665f199aba0de235d0f59b5301680c6448f39cf7240b861ab0c0cb"
+      },
+      {
+        "url": "https://arxiv.org/pdf/2609.30027",
+        "utc": "2026-10-17T15:25:02.703778+00:00",
+        "http_status": 200,
+        "final_url": "https://arxiv.org/pdf/2609.30027",
+        "bytes": 1616222,
+        "sha256": "bc381455700de0ae1d039919e96a45dc8595bbd37f9f39d7ae29ffaa3df9c8cc"
+      }
+    ],
+    "retrieval_status": "retrieved_fulltext_pdf",
+    "verified_doi": "",
+    "verified_title": "Synthetic Hospital: An Open, Verifiable, Physician-Validated Longitudinal EHR Benchmark",
+    "text_file": "P53.txt",
+    "source_format": "pdf",
+    "sha256": "bc381455700de0ae1d039919e96a45dc8595bbd37f9f39d7ae29ffaa3df9c8cc",
+    "text_characters": 120832,
+    "accessed_url": "https://arxiv.org/pdf/2609.30027",
+    "pdf_pages": 29,
+    "human_verification": "pending",
+    "personal_reading": "not inferred",
+    "preferred_report_doi": "10.48550/arxiv.2609.30027"
+  },
+  {
+    "alias": "P54",
+    "note_path": "research/papers/P54-longmedbench.md",
+    "note_heading": "P54 — LongMedBench: long-horizon EHR reasoning",
+    "doi_candidate": "10.48550/arXiv.2607.09322",
+    "original_url": "https://arxiv.org/abs/2607.09322",
+    "core_pmid": "",
+    "dedup_status": "supplementary_identity_pending",
+    "origin": "Existing exploratory bibliography; original discovery provenance retained in note",
+    "human_reading": "not inferred",
+    "attempts": [
+      {
+        "url": "https://arxiv.org/abs/2607.09322",
+        "utc": "2026-10-17T15:25:02.610908+00:00",
+        "http_status": 200,
+        "final_url": "https://arxiv.org/abs/2607.09322",
+        "bytes": 42979,
+        "sha256": "8d04aac61419b804f7ae58b623ce06ebef0485952ae84e8e450a0b4b961b2d0c"
+      },
+      {
+        "url": "https://arxiv.org/pdf/2607.09322",
+        "utc": "2026-10-17T15:25:02.790302+00:00",
+        "http_status": 200,
+        "final_url": "https://arxiv.org/pdf/2607.09322",
+        "bytes": 3752985,
+        "sha256": "267f85641d71203b40542ba6db72746171ecf9c6b08ce12de411ff98a67b9155"
+      }
+    ],
+    "retrieval_status": "retrieved_fulltext_pdf",
+    "verified_doi": "",
+    "verified_title": "LongMedBench: Benchmarking Medical Agents for Long-Horizon Clinical Decision-Making",
+    "text_file": "P54.txt",
+    "source_format": "pdf",
+    "sha256": "267f85641d71203b40542ba6db72746171ecf9c6b08ce12de411ff98a67b9155",
+    "text_characters": 30362,
+    "accessed_url": "https://arxiv.org/pdf/2607.09322",
+    "pdf_pages": 10,
+    "human_verification": "pending",
+    "personal_reading": "not inferred",
+    "preferred_report_doi": "10.48550/arxiv.2607.09322"
+  },
+  {
+    "alias": "P55",
+    "note_path": "research/papers/P55-medication-discontinuation.md",
+    "note_heading": "P55 — Medication extraction and discontinuation from EHR notes",
+    "doi_candidate": "10.1016/j.jclinepi.2025.112049",
+    "original_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12714491/",
+    "core_pmid": "41232578",
+    "dedup_status": "exact_DOI_overlap_with_core",
+    "origin": "Existing exploratory bibliography; original discovery provenance retained in note",
+    "human_reading": "not inferred",
+    "attempts": [
+      {
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC12714491/fullTextXML",
+        "utc": "2026-10-17T15:25:03.353739+00:00",
+        "http_status": 500,
+        "error": "HTTP 500"
+      },
+      {
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12714491/",
+        "utc": "2026-10-17T15:25:03.669164+00:00",
+        "http_status": 200,
+        "final_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12714491/",
+        "bytes": 253475,
+        "sha256": "c9fddecf264d32f2b1ef9945c2bfbce573b3b06f2d41a8aaa57561032055b035"
+      },
+      {
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12714491/pdf/nihms-2122382.pdf",
+        "utc": "2026-10-17T15:25:04.690817+00:00",
+        "http_status": 200,
+        "final_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12714491/pdf/nihms-2122382.pdf",
+        "bytes": 1817,
+        "sha256": "a55970343f38a28a03fbdc567b17c05dbc3e61bbcb54d73fd659bed460c40fb2",
+        "error": "PdfStreamError: Stream has ended unexpectedly"
+      }
+    ],
+    "retrieval_status": "retrieved_fulltext_html_confirmed",
+    "verified_doi": "10.1016/j.jclinepi.2025.112049",
+    "verified_title": "Scalable Medication Extraction and Discontinuation Identification from Electronic Health Records Using Large Language Models",
+    "text_file": "P55.txt",
+    "source_format": "html",
+    "sha256": "c9fddecf264d32f2b1ef9945c2bfbce573b3b06f2d41a8aaa57561032055b035",
+    "text_characters": 66344,
+    "accessed_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12714491/",
+    "human_verification": "pending",
+    "personal_reading": "not inferred",
+    "preferred_report_doi": "10.1016/j.jclinepi.2025.112049",
+    "confirmation_scope": "Assistant checked substantive article sections in original HTML text; no student reading or final eligibility inferred"
+  },
+  {
+    "alias": "P56",
+    "note_path": "research/papers/P56-clinical-rag-versus-long-context.md",
+    "note_heading": "P56 — Clinical EHR RAG versus long-context input",
+    "doi_candidate": "10.1093/jamia/ocag139",
+    "original_url": "https://academic.oup.com/jamia/advance-article-abstract/doi/10.1093/jamia/ocag139/8788301",
+    "core_pmid": "42710003",
+    "dedup_status": "exact_DOI_overlap_with_core",
+    "origin": "Existing exploratory bibliography; original discovery provenance retained in note",
+    "human_reading": "not inferred",
+    "attempts": [
+      {
+        "url": "https://academic.oup.com/jamia/advance-article-abstract/doi/10.1093/jamia/ocag139/8788301",
+        "utc": "2026-10-17T15:25:04.225955+00:00",
+        "http_status": 403,
+        "error": "HTTP 403"
+      },
+      {
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A%2210.1093%2Fjamia%2Focag139%22&format=json&resultType=core&pageSize=20",
+        "utc": "2026-10-17T15:29:46.943562+00:00",
+        "sha256": "22bc5a816b6e4fb1df8c057432433e627be2510e7537d61f2b82667a98c0059f"
+      }
+    ],
+    "retrieval_status": "not_retrieved",
+    "verified_doi": "",
+    "verified_title": "",
+    "text_file": "",
+    "source_format": "",
+    "sha256": "",
+    "human_verification": "pending",
+    "personal_reading": "not inferred",
+    "preferred_report_doi": "10.1093/jamia/ocag139"
+  },
+  {
+    "alias": "P57",
+    "note_path": "research/papers/P57-clinical-hindsight-bias.md",
+    "note_heading": "P57 — Hindsight bias from future clinical information",
+    "doi_candidate": "10.48550/arXiv.2609.13454",
+    "original_url": "https://arxiv.org/abs/2609.13454",
+    "core_pmid": "",
+    "dedup_status": "supplementary_identity_pending",
+    "origin": "Existing exploratory bibliography; original discovery provenance retained in note",
+    "human_reading": "not inferred",
+    "attempts": [
+      {
+        "url": "https://arxiv.org/abs/2609.13454",
+        "utc": "2026-10-17T15:25:04.457088+00:00",
+        "http_status": 200,
+        "final_url": "https://arxiv.org/abs/2609.13454",
+        "bytes": 42565,
+        "sha256": "be2446d083d812ef98b880a110557af3daad1b29014a5996a4a43fe98cc373cd"
+      },
+      {
+        "url": "https://arxiv.org/pdf/2609.13454",
+        "utc": "2026-10-17T15:25:05.024415+00:00",
+        "http_status": 200,
+        "final_url": "https://arxiv.org/pdf/2609.13454",
+        "bytes": 2622050,
+        "sha256": "823960257b7e6ee21bdab7146ac77ad986ea09de22e09ab84d1fadee47e87224"
+      }
+    ],
+    "retrieval_status": "retrieved_fulltext_pdf",
+    "verified_doi": "",
+    "verified_title": "Hindsight Bias in Clinical Temporal Reasoning: How Future Data Exposure Affects Large Language Model Judgment",
+    "text_file": "P57.txt",
+    "source_format": "pdf",
+    "sha256": "823960257b7e6ee21bdab7146ac77ad986ea09de22e09ab84d1fadee47e87224",
+    "text_characters": 75605,
+    "accessed_url": "https://arxiv.org/pdf/2609.13454",
+    "pdf_pages": 28,
+    "human_verification": "pending",
+    "personal_reading": "not inferred",
+    "preferred_report_doi": "10.48550/arxiv.2609.13454"
+  },
+  {
+    "alias": "P58",
+    "note_path": "research/papers/P58-chemotimelines.md",
+    "note_heading": "P58 — ChemoTimelines: medication-event timelines from notes",
+    "doi_candidate": "10.18653/v1/2025.clinicalnlp-1.6",
+    "original_url": "https://aclanthology.org/2025.clinicalnlp-1.6/",
+    "core_pmid": "",
+    "dedup_status": "supplementary_identity_pending",
+    "origin": "Existing exploratory bibliography; original discovery provenance retained in note",
+    "human_reading": "not inferred",
+    "attempts": [
+      {
+        "url": "https://aclanthology.org/2025.clinicalnlp-1.6/",
+        "utc": "2026-10-17T15:25:04.457271+00:00",
+        "http_status": 200,
+        "final_url": "https://aclanthology.org/2025.clinicalnlp-1.6/",
+        "bytes": 45783,
+        "sha256": "4c9352489a628d4658cd2e03d39fa92d1179763c8795f4965d3974288265c262"
+      },
+      {
+        "url": "https://aclanthology.org/2025.clinicalnlp-1.6.pdf",
+        "utc": "2026-10-17T15:25:05.213130+00:00",
+        "http_status": 200,
+        "final_url": "https://aclanthology.org/2025.clinicalnlp-1.6.pdf",
+        "bytes": 316246,
+        "sha256": "d768dcc3c3900164ab4386914fb797519b489c4a84f551fabbc2d6904e28043b"
+      }
+    ],
+    "retrieval_status": "retrieved_fulltext_pdf",
+    "verified_doi": "",
+    "verified_title": "UW-BioNLP at ChemoTimelines 2025: Thinking, Fine-Tuning, and Dictionary-Enhanced LLM Systems for Chemotherapy Timeline Extraction",
+    "text_file": "P58.txt",
+    "source_format": "pdf",
+    "sha256": "d768dcc3c3900164ab4386914fb797519b489c4a84f551fabbc2d6904e28043b",
+    "text_characters": 60455,
+    "accessed_url": "https://aclanthology.org/2025.clinicalnlp-1.6.pdf",
+    "pdf_pages": 17,
+    "human_verification": "pending",
+    "personal_reading": "not inferred",
+    "preferred_report_doi": "10.18653/v1/2025.clinicalnlp-1.6"
+  },
+  {
+    "alias": "P59",
+    "note_path": "research/papers/P59-exprag-discharge-qa.md",
+    "note_heading": "P59 — ExpRAG and DischargeQA: retrieval from similar EHR patients",
+    "doi_candidate": "10.18653/v1/2026.acl-long.1073",
+    "original_url": "https://aclanthology.org/2026.acl-long.1073/",
+    "core_pmid": "",
+    "dedup_status": "supplementary_identity_pending",
+    "origin": "Existing exploratory bibliography; original discovery provenance retained in note",
+    "human_reading": "not inferred",
+    "attempts": [
+      {
+        "url": "https://aclanthology.org/2026.acl-long.1073/",
+        "utc": "2026-10-17T15:25:05.213290+00:00",
+        "http_status": 200,
+        "final_url": "https://aclanthology.org/2026.acl-long.1073/",
+        "bytes": 46254,
+        "sha256": "b6da57051b3666015513ab7c5fef59aa6c6796c68c0fa306416e0ca091f63f97"
+      },
+      {
+        "url": "https://aclanthology.org/2026.acl-long.1073.pdf",
+        "utc": "2026-10-17T15:25:06.163994+00:00",
+        "http_status": 200,
+        "final_url": "https://aclanthology.org/2026.acl-long.1073.pdf",
+        "bytes": 1268506,
+        "sha256": "b62c57ca8f29273d0fcd94496ff182274f994d0be317824380e7ade6343aeaea"
+      }
+    ],
+    "retrieval_status": "retrieved_fulltext_pdf",
+    "verified_doi": "10.18653/v1/2026.acl-long.1073",
+    "verified_title": "Experience Retrieval-Augmentation with Electronic Health Records Enables Accurate Discharge QA",
+    "text_file": "P59.txt",
+    "source_format": "pdf",
+    "sha256": "b62c57ca8f29273d0fcd94496ff182274f994d0be317824380e7ade6343aeaea",
+    "text_characters": 96657,
+    "accessed_url": "https://aclanthology.org/2026.acl-long.1073.pdf",
+    "pdf_pages": 25,
+    "human_verification": "pending",
+    "personal_reading": "not inferred",
+    "preferred_report_doi": "10.18653/v1/2026.acl-long.1073"
+  },
+  {
+    "alias": "P60",
+    "note_path": "research/papers/P60-medcache.md",
+    "note_heading": "P60 — MedCache: temporally valid memory for clinical agents",
+    "doi_candidate": "10.48550/arXiv.2608.29528",
+    "original_url": "https://arxiv.org/abs/2608.29528",
+    "core_pmid": "",
+    "dedup_status": "supplementary_identity_pending",
+    "origin": "Existing exploratory bibliography; original discovery provenance retained in note",
+    "human_reading": "not inferred",
+    "attempts": [
+      {
+        "url": "https://arxiv.org/abs/2608.29528",
+        "utc": "2026-10-17T15:25:06.552565+00:00",
+        "http_status": 200,
+        "final_url": "https://arxiv.org/abs/2608.29528",
+        "bytes": 43303,
+        "sha256": "422bc6e20f93e0a5efd319aeb607e76d876edc174112aa2fcbf495ca65869b5c"
+      },
+      {
+        "url": "https://arxiv.org/pdf/2608.29528",
+        "utc": "2026-10-17T15:25:06.873287+00:00",
+        "http_status": 200,
+        "final_url": "https://arxiv.org/pdf/2608.29528",
+        "bytes": 879566,
+        "sha256": "c9061b4f8a91d2ffa5c843f39b87697b6e54a67ca9faae98cb4de4da868a39cf"
+      }
+    ],
+    "retrieval_status": "retrieved_fulltext_pdf",
+    "verified_doi": "",
+    "verified_title": "MedCache: Efficient and Temporally Valid Memory for Longitudinal Clinical Agents",
+    "text_file": "P60.txt",
+    "source_format": "pdf",
+    "sha256": "c9061b4f8a91d2ffa5c843f39b87697b6e54a67ca9faae98cb4de4da868a39cf",
+    "text_characters": 57104,
+    "accessed_url": "https://arxiv.org/pdf/2608.29528",
+    "pdf_pages": 13,
+    "human_verification": "pending",
+    "personal_reading": "not inferred",
+    "preferred_report_doi": "10.48550/arxiv.2608.29528"
+  },
+  {
+    "alias": "P61",
+    "note_path": "research/papers/P61-medagentbench.md",
+    "note_heading": "P61 — MedAgentBench: interactive EHR-agent evaluation",
+    "doi_candidate": "10.1056/AIdbp2500144",
+    "original_url": "https://ai.nejm.org/doi/full/10.1056/AIdbp2500144",
+    "core_pmid": "",
+    "dedup_status": "supplementary_identity_pending",
+    "origin": "Existing exploratory bibliography; original discovery provenance retained in note",
+    "human_reading": "not inferred",
+    "attempts": [
+      {
+        "url": "https://ai.nejm.org/doi/full/10.1056/AIdbp2500144",
+        "utc": "2026-10-17T15:25:06.871088+00:00",
+        "http_status": 403,
+        "error": "HTTP 403"
+      },
+      {
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A%2210.1056%2Faidbp2500144%22&format=json&resultType=core&pageSize=20",
+        "utc": "2026-10-17T15:29:47.143968+00:00",
+        "sha256": "8b2d4db39ab5c50363a22c032199753c4811393bb032d38d8a0f1631575df890"
+      }
+    ],
+    "retrieval_status": "not_retrieved",
+    "verified_doi": "",
+    "verified_title": "",
+    "text_file": "",
+    "source_format": "",
+    "sha256": "",
+    "human_verification": "pending",
+    "personal_reading": "not inferred",
+    "preferred_report_doi": "10.1056/aidbp2500144"
+  },
+  {
+    "alias": "P62",
+    "note_path": "research/papers/P62-fhir-agentbench.md",
+    "note_heading": "P62 — FHIR-AgentBench: retrieval and answer errors on interoperable records",
+    "doi_candidate": "10.48550/arXiv.2509.19319",
+    "original_url": "https://proceedings.mlr.press/v297/lee26a.html",
+    "core_pmid": "",
+    "dedup_status": "supplementary_identity_pending",
+    "origin": "Existing exploratory bibliography; original discovery provenance retained in note",
+    "human_reading": "not inferred",
+    "attempts": [
+      {
+        "url": "https://proceedings.mlr.press/v297/lee26a.html",
+        "utc": "2026-10-17T15:25:06.871781+00:00",
+        "http_status": 200,
+        "final_url": "https://proceedings.mlr.press/v297/lee26a.html",
+        "bytes": 16287,
+        "sha256": "19c1c6a9de261052e0a671d479bd7bcbcc4da61fdeb9aa0b0ee71701859a44ef"
+      },
+      {
+        "url": "https://raw.githubusercontent.com/mlresearch/v297/main/assets/lee26a/lee26a.pdf",
+        "utc": "2026-10-17T15:25:07.611617+00:00",
+        "http_status": 200,
+        "final_url": "https://raw.githubusercontent.com/mlresearch/v297/main/assets/lee26a/lee26a.pdf",
+        "bytes": 1833187,
+        "sha256": "b9e78ede32e0eb442729c8889189f2c3b2a5179cc725bcf0f875372a0702e99e"
+      }
+    ],
+    "retrieval_status": "retrieved_fulltext_pdf",
+    "verified_doi": "",
+    "verified_title": "FHIR-AgentBench: Benchmarking LLM Agents for Realistic Interoperable EHR Question Answering",
+    "text_file": "P62.txt",
+    "source_format": "pdf",
+    "sha256": "b9e78ede32e0eb442729c8889189f2c3b2a5179cc725bcf0f875372a0702e99e",
+    "text_characters": 56584,
+    "accessed_url": "https://raw.githubusercontent.com/mlresearch/v297/main/assets/lee26a/lee26a.pdf",
+    "pdf_pages": 19,
+    "human_verification": "pending",
+    "personal_reading": "not inferred",
+    "preferred_report_doi": "10.48550/arxiv.2509.19319"
+  },
+  {
+    "alias": "P63",
+    "note_path": "research/papers/P63-dual-stream-reconciliation.md",
+    "note_heading": "P63 — Dual-stream clinical discrepancy detection",
+    "doi_candidate": "10.48550/arXiv.2604.27045",
+    "original_url": "https://proceedings.mlr.press/v340/pugh26a.html",
+    "core_pmid": "",
+    "dedup_status": "supplementary_identity_pending",
+    "origin": "Existing exploratory bibliography; original discovery provenance retained in note",
+    "human_reading": "not inferred",
+    "attempts": [
+      {
+        "url": "https://proceedings.mlr.press/v340/pugh26a.html",
+        "utc": "2026-10-17T15:25:07.082112+00:00",
+        "http_status": 200,
+        "final_url": "https://proceedings.mlr.press/v340/pugh26a.html",
+        "bytes": 17896,
+        "sha256": "93bc416f755bdf9ca460d205c7133a6c27cfa8013cbcaee6023a05f10172d83d"
+      },
+      {
+        "url": "https://raw.githubusercontent.com/mlresearch/v340/main/assets/pugh26a/pugh26a.pdf",
+        "utc": "2026-10-17T15:25:07.518822+00:00",
+        "http_status": 200,
+        "final_url": "https://raw.githubusercontent.com/mlresearch/v340/main/assets/pugh26a/pugh26a.pdf",
+        "bytes": 989149,
+        "sha256": "9d2eccd347fbecd7f87af6e4cdb7615c4725d6125313a629499729a171b6c865"
+      }
+    ],
+    "retrieval_status": "retrieved_fulltext_pdf",
+    "verified_doi": "",
+    "verified_title": "Detecting Clinical Discrepancies in Health Coaching Agents: A Dual-Stream Memory and Reconciliation Architecture",
+    "text_file": "P63.txt",
+    "source_format": "pdf",
+    "sha256": "9d2eccd347fbecd7f87af6e4cdb7615c4725d6125313a629499729a171b6c865",
+    "text_characters": 77141,
+    "accessed_url": "https://raw.githubusercontent.com/mlresearch/v340/main/assets/pugh26a/pugh26a.pdf",
+    "pdf_pages": 32,
+    "human_verification": "pending",
+    "personal_reading": "not inferred",
+    "preferred_report_doi": "10.48550/arxiv.2604.27045"
+  },
+  {
+    "alias": "P64",
+    "note_path": "research/papers/P64-amrec.md",
+    "note_heading": "P64 — AMREC: conversational medication reconciliation",
+    "doi_candidate": "10.1101/2025.06.16.25329719",
+    "original_url": "https://www.medrxiv.org/content/10.1101/2025.06.16.25329719v1.full",
+    "core_pmid": "",
+    "dedup_status": "supplementary_identity_pending",
+    "origin": "Existing exploratory bibliography; original discovery provenance retained in note",
+    "human_reading": "not inferred",
+    "attempts": [
+      {
+        "url": "https://www.medrxiv.org/content/10.1101/2025.06.16.25329719v1.full",
+        "utc": "2026-10-17T15:25:07.710518+00:00",
+        "http_status": 403,
+        "error": "HTTP 403"
+      },
+      {
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A%2210.1101%2F2025.06.16.25329719%22&format=json&resultType=core&pageSize=20",
+        "utc": "2026-10-17T15:29:47.190389+00:00",
+        "sha256": "8cd245856eced266e456916173e89e8cd0cbe51e070fb4392ec038a06973947f"
+      }
+    ],
+    "retrieval_status": "not_retrieved",
+    "verified_doi": "",
+    "verified_title": "",
+    "text_file": "",
+    "source_format": "",
+    "sha256": "",
+    "human_verification": "pending",
+    "personal_reading": "not inferred",
+    "preferred_report_doi": "10.1101/2025.06.16.25329719"
+  },
+  {
+    "alias": "S01",
+    "note_path": "research/papers/S01-nhs-synthetic-clinical-notes.md",
+    "note_heading": "S01 — Longitudinal synthetic clinical notes (NHS England)",
+    "doi_candidate": "10.48550/arXiv.2606.26879",
+    "original_url": "https://arxiv.org/abs/2606.26879",
+    "core_pmid": "",
+    "dedup_status": "supplementary_identity_pending",
+    "origin": "Existing exploratory bibliography; original discovery provenance retained in note",
+    "human_reading": "not inferred",
+    "attempts": [
+      {
+        "url": "https://arxiv.org/abs/2606.26879",
+        "utc": "2026-10-17T15:25:07.892218+00:00",
+        "http_status": 200,
+        "final_url": "https://arxiv.org/abs/2606.26879",
+        "bytes": 42943,
+        "sha256": "68284c9ed508c3948e3184e1c9c68a492a38e83e3fa56132e4e74cf424ac0b68"
+      },
+      {
+        "url": "https://arxiv.org/pdf/2606.26879",
+        "utc": "2026-10-17T15:25:08.239973+00:00",
+        "http_status": 200,
+        "final_url": "https://arxiv.org/pdf/2606.26879",
+        "bytes": 949513,
+        "sha256": "c6ee047138a8abd9b464a0a5334e3faa6736d969cdf70613a96ce2186805c068"
+      }
+    ],
+    "retrieval_status": "retrieved_fulltext_pdf",
+    "verified_doi": "",
+    "verified_title": "A Pipeline for Generating Longitudinal Synthetic Clinical Notes Using Large Language Models",
+    "text_file": "S01.txt",
+    "source_format": "pdf",
+    "sha256": "c6ee047138a8abd9b464a0a5334e3faa6736d969cdf70613a96ce2186805c068",
+    "text_characters": 41984,
+    "accessed_url": "https://arxiv.org/pdf/2606.26879",
+    "pdf_pages": 18,
+    "human_verification": "pending",
+    "personal_reading": "not inferred",
+    "preferred_report_doi": "10.48550/arxiv.2606.26879"
+  },
+  {
+    "alias": "S02",
+    "note_path": "research/papers/S02-ragas.md",
+    "note_heading": "S02 — RAGAs evaluation framework",
+    "doi_candidate": "10.18653/v1/2024.eacl-demo.16",
+    "original_url": "https://aclanthology.org/2024.eacl-demo.16/",
+    "core_pmid": "",
+    "dedup_status": "supplementary_identity_pending",
+    "origin": "Existing exploratory bibliography; original discovery provenance retained in note",
+    "human_reading": "not inferred",
+    "attempts": [
+      {
+        "url": "https://aclanthology.org/2024.eacl-demo.16/",
+        "utc": "2026-10-17T15:25:08.012687+00:00",
+        "http_status": 200,
+        "final_url": "https://aclanthology.org/2024.eacl-demo.16/",
+        "bytes": 41949,
+        "sha256": "1c0633750fca1a20276e40b14d54fb54074af606a918e1d0902e9aa316ebec76"
+      },
+      {
+        "url": "https://aclanthology.org/2024.eacl-demo.16.pdf",
+        "utc": "2026-10-17T15:25:08.679111+00:00",
+        "http_status": 200,
+        "final_url": "https://aclanthology.org/2024.eacl-demo.16.pdf",
+        "bytes": 377888,
+        "sha256": "e2038b8cff7574bf5302e1ceb6bfbac6d2471c352073b27f21460910936febce"
+      }
+    ],
+    "retrieval_status": "retrieved_fulltext_pdf",
+    "verified_doi": "10.18653/v1/2024.eacl-demo.16",
+    "verified_title": "RAGAs: Automated Evaluation of Retrieval Augmented Generation",
+    "text_file": "S02.txt",
+    "source_format": "pdf",
+    "sha256": "e2038b8cff7574bf5302e1ceb6bfbac6d2471c352073b27f21460910936febce",
+    "text_characters": 35227,
+    "accessed_url": "https://aclanthology.org/2024.eacl-demo.16.pdf",
+    "pdf_pages": 9,
+    "human_verification": "pending",
+    "personal_reading": "not inferred",
+    "preferred_report_doi": "10.18653/v1/2024.eacl-demo.16"
+  },
+  {
+    "alias": "INV004-SAFE",
+    "note_path": "research/investigations/004-approved-scope-and-comparative-synthesis.md",
+    "note_heading": "A medically grounded LLM agent-based tool to detect patient safety events in medical records.",
+    "doi_candidate": "10.1371/journal.pdig.0001174",
+    "original_url": "https://journals.plos.org/digitalhealth/article?id=10.1371/journal.pdig.0001174",
+    "core_pmid": "42752617",
+    "dedup_status": "exact_DOI_overlap_with_core",
+    "origin": "Existing source-linked comparator matrix, Investigation 004",
+    "human_reading": "not inferred",
+    "attempts": [
+      {
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC13585220/fullTextXML",
+        "utc": "2026-10-17T15:25:08.045422+00:00",
+        "http_status": 200,
+        "final_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC13585220/fullTextXML",
+        "bytes": 136496,
+        "sha256": "60c44f2a2658fa4b08ca2c320c33c4d32f10ab4a5f5b4ccb64ce1db7604e408a"
+      }
+    ],
+    "retrieval_status": "retrieved_fulltext_xml",
+    "verified_doi": "10.1371/journal.pdig.0001174",
+    "verified_title": "A medically grounded LLM agent–based tool to detect patient safety events in medical records",
+    "text_file": "INV004-SAFE.txt",
+    "source_format": "xml",
+    "sha256": "60c44f2a2658fa4b08ca2c320c33c4d32f10ab4a5f5b4ccb64ce1db7604e408a",
+    "text_characters": 27430,
+    "accessed_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC13585220/fullTextXML",
+    "human_verification": "pending",
+    "personal_reading": "not inferred",
+    "preferred_report_doi": "10.1371/journal.pdig.0001174"
+  },
+  {
+    "alias": "INV004-MIRA",
+    "note_path": "research/investigations/004-approved-scope-and-comparative-synthesis.md",
+    "note_heading": "Towards autonomous medical artificial intelligence agents.",
+    "doi_candidate": "10.1038/s41586-026-10675-5",
+    "original_url": "https://www.nature.com/articles/s41586-026-10675-5",
+    "core_pmid": "42310457",
+    "dedup_status": "exact_DOI_overlap_with_core",
+    "origin": "Existing source-linked comparator matrix, Investigation 004",
+    "human_reading": "not inferred",
+    "attempts": [
+      {
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC13421332/fullTextXML",
+        "utc": "2026-10-17T15:25:08.238237+00:00",
+        "http_status": 200,
+        "final_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC13421332/fullTextXML",
+        "bytes": 196703,
+        "sha256": "4c8782776b9cb8f24050a14b0fb1d1986e86d88854a27b10d4f33ac63474a837"
+      }
+    ],
+    "retrieval_status": "retrieved_fulltext_xml",
+    "verified_doi": "10.1038/s41586-026-10675-5",
+    "verified_title": "Towards autonomous medical artificial intelligence agents",
+    "text_file": "INV004-MIRA.txt",
+    "source_format": "xml",
+    "sha256": "4c8782776b9cb8f24050a14b0fb1d1986e86d88854a27b10d4f33ac63474a837",
+    "text_characters": 97704,
+    "accessed_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC13421332/fullTextXML",
+    "human_verification": "pending",
+    "personal_reading": "not inferred",
+    "preferred_report_doi": "10.1038/s41586-026-10675-5"
+  },
+  {
+    "alias": "INV004-PAUSE",
+    "note_path": "research/investigations/004-approved-scope-and-comparative-synthesis.md",
+    "note_heading": "PAUSE-Agents: A Clinician-in-the-Loop Multi-Agent AI Pipeline for ICU-to-Ward Handoff Briefs.",
+    "doi_candidate": "10.64898/2026.07.10.26357759",
+    "original_url": "https://www.medrxiv.org/content/10.64898/2026.07.10.26357759v1.full",
+    "core_pmid": "42528499",
+    "dedup_status": "exact_DOI_overlap_with_core",
+    "origin": "Existing source-linked comparator matrix, Investigation 004",
+    "human_reading": "not inferred",
+    "attempts": [
+      {
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC13409233/fullTextXML",
+        "utc": "2026-10-17T15:25:08.476181+00:00",
+        "http_status": 200,
+        "final_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC13409233/fullTextXML",
+        "bytes": 123025,
+        "sha256": "95ab77a4fc990b62cb7e39b8b5f82fc867714a1ac4aad346389072c93e8964d9"
+      }
+    ],
+    "retrieval_status": "retrieved_fulltext_xml",
+    "verified_doi": "10.64898/2026.07.10.26357759",
+    "verified_title": "PAUSE-Agents: A Clinician-in-the-Loop Multi-Agent AI Pipeline for ICU-to-Ward Handoff Briefs",
+    "text_file": "INV004-PAUSE.txt",
+    "source_format": "xml",
+    "sha256": "95ab77a4fc990b62cb7e39b8b5f82fc867714a1ac4aad346389072c93e8964d9",
+    "text_characters": 64034,
+    "accessed_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC13409233/fullTextXML",
+    "human_verification": "pending",
+    "personal_reading": "not inferred",
+    "preferred_report_doi": "10.64898/2026.07.10.26357759"
+  },
+  {
+    "alias": "INV004-JOURNEYS",
+    "note_path": "research/investigations/004-approved-scope-and-comparative-synthesis.md",
+    "note_heading": "Computable longitudinal patient journeys from structured and unstructured EHR data.",
+    "doi_candidate": "10.1038/s41591-026-04695-x",
+    "original_url": "https://www.nature.com/articles/s41591-026-04695-x",
+    "core_pmid": "42742184",
+    "dedup_status": "exact_DOI_overlap_with_core",
+    "origin": "Existing source-linked comparator matrix, Investigation 004",
+    "human_reading": "not inferred",
+    "attempts": [
+      {
+        "url": "https://www.nature.com/articles/s41591-026-04695-x",
+        "utc": "2026-10-17T15:25:08.720509+00:00",
+        "http_status": 200,
+        "final_url": "https://www.nature.com/articles/s41591-026-04695-x?error=cookies_not_supported&code=c9f3e461-b08a-44df-9412-f29c5b7ab856",
+        "bytes": 494161,
+        "sha256": "1ed80eb0a045ad682fe7324e06052c18ae4e7afc67dec45c5381ca5a5cd181ce"
+      },
+      {
+        "url": "https://www.nature.com/articles/s41591-026-04695-x.pdf",
+        "utc": "2026-10-17T15:25:09.673081+00:00",
+        "http_status": 200,
+        "final_url": "https://www.nature.com/articles/s41591-026-04695-x.pdf?error=cookies_not_supported&code=d1778957-7567-4cc0-9575-b8c07ce9d5d7",
+        "bytes": 12964771,
+        "sha256": "51452fbdfeeb4c6af29ab92dbcb1e9f51ce2668bd113a8f7dca771269bcb4c4b"
+      }
+    ],
+    "retrieval_status": "retrieved_fulltext_pdf",
+    "verified_doi": "10.1038/s41591-026-04695-x",
+    "verified_title": "Computable longitudinal patient journeys from structured and unstructured EHR data",
+    "text_file": "INV004-JOURNEYS.txt",
+    "source_format": "pdf",
+    "sha256": "51452fbdfeeb4c6af29ab92dbcb1e9f51ce2668bd113a8f7dca771269bcb4c4b",
+    "text_characters": 136087,
+    "accessed_url": "https://www.nature.com/articles/s41591-026-04695-x.pdf?error=cookies_not_supported&code=d1778957-7567-4cc0-9575-b8c07ce9d5d7",
+    "pdf_pages": 36,
+    "human_verification": "pending",
+    "personal_reading": "not inferred",
+    "preferred_report_doi": "10.1038/s41591-026-04695-x"
+  },
+  {
+    "alias": "INV004-TEMPORAL",
+    "note_path": "research/investigations/004-approved-scope-and-comparative-synthesis.md",
+    "note_heading": "Text Knows What, Tables Know When: Clinical Timeline Reconstruction via Retrieval-Augmented Multimodal Alignment.",
+    "doi_candidate": "10.48550/arXiv.2605.15168",
+    "original_url": "https://arxiv.org/html/2605.15168v1",
+    "core_pmid": "",
+    "dedup_status": "supplementary_identity_pending",
+    "origin": "Existing source-linked comparator matrix, Investigation 004",
+    "human_reading": "not inferred",
+    "attempts": [
+      {
+        "url": "https://arxiv.org/html/2605.15168v1",
+        "utc": "2026-10-17T15:25:08.721796+00:00",
+        "http_status": 200,
+        "final_url": "https://arxiv.org/html/2605.15168v1",
+        "bytes": 651936,
+        "sha256": "ca96923d7765af9a36948f96643da29e8a4afe5a44465bb0f88e9bfb05cfcc4a"
+      }
+    ],
+    "retrieval_status": "retrieved_fulltext_html_confirmed",
+    "verified_doi": "",
+    "verified_title": "",
+    "text_file": "INV004-TEMPORAL.txt",
+    "source_format": "html",
+    "sha256": "ca96923d7765af9a36948f96643da29e8a4afe5a44465bb0f88e9bfb05cfcc4a",
+    "text_characters": 128179,
+    "accessed_url": "https://arxiv.org/html/2605.15168v1",
+    "human_verification": "pending",
+    "personal_reading": "not inferred",
+    "preferred_report_doi": "10.48550/arxiv.2605.15168",
+    "confirmation_scope": "Assistant checked substantive article sections in original HTML text; no student reading or final eligibility inferred"
+  }
+]

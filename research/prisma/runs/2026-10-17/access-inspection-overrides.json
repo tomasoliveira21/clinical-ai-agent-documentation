@@ -1,0 +1,30 @@
+[
+  {
+    "alias": "P10",
+    "source_sha256": "a1664f82d8865ac8360feef013955f6739c56706b87c6637eef9c8a4d80a04cb",
+    "retrieval_status": "retrieved_fulltext_html_confirmed",
+    "evidence_scope": "Assistant checked substantive article sections in original HTML text; no student reading or final eligibility inferred",
+    "operator": "assistant; no student reading inferred"
+  },
+  {
+    "alias": "P30",
+    "source_sha256": "f8ee82e9f71956136135ddc4a1e65635c097205be265667aeb591952bea04a48",
+    "retrieval_status": "retrieved_fulltext_html_confirmed",
+    "evidence_scope": "Assistant checked substantive article sections in original HTML text; no student reading or final eligibility inferred",
+    "operator": "assistant; no student reading inferred"
+  },
+  {
+    "alias": "P55",
+    "source_sha256": "c9fddecf264d32f2b1ef9945c2bfbce573b3b06f2d41a8aaa57561032055b035",
+    "retrieval_status": "retrieved_fulltext_html_confirmed",
+    "evidence_scope": "Assistant checked substantive article sections in original HTML text; no student reading or final eligibility inferred",
+    "operator": "assistant; no student reading inferred"
+  },
+  {
+    "alias": "INV004-TEMPORAL",
+    "source_sha256": "ca96923d7765af9a36948f96643da29e8a4afe5a44465bb0f88e9bfb05cfcc4a",
+    "retrieval_status": "retrieved_fulltext_html_confirmed",
+    "evidence_scope": "Assistant checked substantive article sections in original HTML text; no student reading or final eligibility inferred",
+    "operator": "assistant; no student reading inferred"
+  }
+]
