@@ -3,7 +3,9 @@
 - Identifier and full reference:
 - DOI or official URL:
 - Year and publication; journal/conference or preprint:
-- Status: unread / abstract read / partially read / fully read.
+- Assisted source-check status: not checked / metadata / abstract / specified full-text sections / complete article; operator/tool, date and source locators. This describes the assisted pass only.
+- Student reading status: not recorded / abstract / specified full-text sections / complete article; confirmed by the student, date and key point personally understood. Never infer this from a note or tool export.
+- Eligibility status and reviewer: pending / included / excluded; criterion and evidence. Keep this separate from reading status.
 - Reading date and Zotero link:
 - Thesis question this work helps answer:
 - Review traceability: protocol version; source/run and record ID; report/study IDs or pending; core/background candidate; eligibility decision/reason, reviewer and date. A reading note does not itself establish inclusion.

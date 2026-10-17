@@ -1,16 +1,22 @@
 # Annotated bibliography and exploratory seed collection
 
-Initial selection checked on 22 September 2026; AI-assisted first-pass reading notes for P01–P64 prepared through 1 October 2026. This selection provides a starting point for reading. “Initial consultation” describes the assisted screening performed; it does not mean the student has read the paper. The bibliography includes methodological studies, benchmarks, resource papers, and work combining reviews with empirical evaluation; these serve different roles in the state of the art. Tool documentation appears in other files and does not replace papers.
+Initial selection checked on 22 September 2026; AI-assisted first-pass reading notes for P01–P64 prepared through 1 October 2026. This selection provides a starting point for reading. “Assisted source consultation” describes the assisted screening performed; it does not mean the student has read the paper. The bibliography includes methodological studies, benchmarks, resource papers, and work combining reviews with empirical evaluation; these serve different roles in the state of the art. Tool documentation appears in other files and does not replace papers.
 
-## Role in the review after the PRISMA migration
+## Role in the active direct-search review
 
-This catalogue preserves **P01-P64 plus S01-S02**, identified during earlier exploratory work. AI-assisted first-pass notes exist for all 66 references, with different depths and stated source-access limits. It is not the list of studies included through PRISMA. The [seed register](prisma/README.md#paper-route-register) gives provisional roles; the [review protocol](prisma/README.md#review-protocol), [queries](prisma/README.md#search-strategy) and [screening log](prisma/README.md#screening-log) govern subsequent selection. P02-P04 are provisional core candidates; P01 and P05-P08 are background-method/data candidates. Existing reading notes do not imply inclusion, verified query retrieval or student approval.
+This catalogue preserves **P01-P64 plus S01-S02**, identified during earlier exploratory work. AI-assisted first-pass notes exist for all 66 references, with different depths and stated source-access limits. It is not the list of studies included through PRISMA. The [seed register](prisma/README.md#paper-route-register) gives provisional roles; the [review protocol](prisma/README.md#review-protocol), [queries](prisma/README.md#search-strategy) and [screening log](prisma/README.md#screening-log) govern subsequent selection. P02-P04 are provisional core candidates; P01 and P05-P08 are background-method/data candidates. Notes alone do not establish inclusion, query retrieval or student approval; the direct pilot separately records its verified retrieval matches.
+
+## Reading and reporting status, 17 October 2026
+
+This is a discovery inventory with assisted support notes, not a record of personal reading. The [active guide and student reading log](prisma/README.md#student-reading-log) require explicit student confirmation of the sections personally read. An “Assisted source consultation”, earlier “Initial consultation” or “partially read” label in an assisted note describes that assisted pass; it must not be reported as the student's own reading. There is no reading quota and no inferred personal completion count.
+
+Use the original sources and corrected direct queries for the next steps. The [historical tool audit](investigations/003-elicit-report-assessment.md) preserves earlier discovery details only; neither its automated decisions nor the full export collection is an active dependency. Prioritise references by the thesis questions and contrary evidence; apply the declared criteria to every candidate admitted to formal selection.
 
 ## Suggested reading sequence
 
 For an introduction to RAG, start with MedRAG; then read Kruse and TIMER to understand the longitudinal problem. EHRAgent informs discussion of structured tools; ALCE helps with citation evaluation. Read Synthea alongside data exploration.
 
-| ID | Reference and publication status | What to look for and limits of applicability | Initial consultation |
+| ID | Reference and publication status | What to look for and limits of applicability | Assisted source consultation |
 | --- | --- | --- | --- |
 | P01 | Xiong, G.; Jin, Q.; Lu, Z.; Zhang, A. (2024). **Benchmarking Retrieval-Augmented Generation for Medicine**. Findings of ACL. [Paper and DOI](https://aclanthology.org/2024.findings-acl.372/) | MIRAGE and MedRAG compare retrievers and corpora. Identify baselines and lexical/dense fusion. Medical knowledge questions are not equivalent to a patient's history. | [AI-assisted first-pass note](papers/P01-medrag.md) prepared; student review pending; appendix and reproduction incomplete |
 | P02 | Kruse, M. et al. (2025). **Large Language Models with Temporal Reasoning for Longitudinal Clinical Summarization and Prediction**. Findings of EMNLP. [Paper and DOI](https://aclanthology.org/2025.findings-emnlp.1128/) | Closely related work comparing strategies using notes and structured information for longitudinal tasks. Examine time representation and coherence evaluation. Data and tasks differ from synthetic medication safety evaluation. | [AI-assisted first-pass note](papers/P02-temporal-clinical-summarization.md) prepared; main methods/results and selected appendices reviewed; student review and reproduction pending |
@@ -29,7 +35,7 @@ Thirty-five additional references (P09–P43) were initially screened on 27 Sept
 
 ### RAG and agents
 
-| ID | Reference and publication status | What to look for and limits of applicability | Initial consultation |
+| ID | Reference and publication status | What to look for and limits of applicability | Assisted source consultation |
 | --- | --- | --- | --- |
 | P09 | Lewis et al. (2020). **[Retrieval-Augmented Generation for Knowledge-Intensive NLP Tasks](https://proceedings.neurips.cc/paper/2020/hash/6b493230-Abstract.html)**. NeurIPS. | Original RAG improves general-domain QA; Wikipedia retrieval does not prove patient-record grounding. | [AI-assisted first-pass note](papers/P09-rag.md) prepared; student review/reproduction pending |
 | P10 ★ | Zakka et al. (2024). **[Almanac — Retrieval-Augmented Language Models for Clinical Medicine](https://pubmed.ncbi.nlm.nih.gov/38343631/)**. NEJM AI. | Published 314-question clinician assessment favors curated clinical retrieval; citation validity and general knowledge QA do not prove patient-history support. | [AI-assisted first-pass note](papers/P10-almanac.md) prepared from final version; student review pending |
@@ -40,7 +46,7 @@ Thirty-five additional references (P09–P43) were initially screened on 27 Sept
 
 ### Longitudinal histories, structured data, and time
 
-| ID | Reference and publication status | What to look for and limits of applicability | Initial consultation |
+| ID | Reference and publication status | What to look for and limits of applicability | Assisted source consultation |
 | --- | --- | --- | --- |
 | P15 ★ | Bardhan et al. (2022). **[DrugEHRQA: A Question Answering Dataset on Structured and Unstructured Electronic Health Records For Medicine Related Queries](https://aclanthology.org/2022.lrec-1.117/)**. LREC. | Medication questions combining notes and tables, closely related to the proposed hybrid approach. Uses real clinical data: a methodological reference rather than an eligible prototype corpus. | [AI-assisted first-pass note](papers/P15-drugehrqa.md) prepared; student review and deeper verification pending |
 | P16 ★ | Lee et al. (2022). **[EHRSQL: A Practical Text-to-SQL Benchmark for Electronic Health Records](https://proceedings.neurips.cc/paper_files/paper/2022/hash/643e347250cf9289e5a2a6c1ed5ee42e-Abstract-Datasets_and_Benchmarks.html)**. NeurIPS. | Structured queries, temporal expressions, and unanswerable questions. Publication year is 2022; the arXiv deposit is from 2023. | [AI-assisted first-pass note](papers/P16-ehrsql.md) prepared; student review and deeper verification pending |
@@ -53,7 +59,7 @@ Thirty-five additional references (P09–P43) were initially screened on 27 Sept
 
 ### Medication, allergies, and pharmacological knowledge
 
-| ID | Reference and publication status | What to look for and limits of applicability | Initial consultation |
+| ID | Reference and publication status | What to look for and limits of applicability | Assisted source consultation |
 | --- | --- | --- | --- |
 | P23 ★ | Choi et al. (2024). **[MALADE: Orchestration of LLM-powered Agents with Retrieval Augmented Generation for Pharmacovigilance](https://proceedings.mlr.press/v252/choi24a.html)**. MLHC / PMLR. | Combines agents, RAG, and pharmacological sources, including FDA information. Extracts drug–adverse-event associations rather than validating individual patient interactions. | [AI-assisted first-pass note](papers/P23-malade.md) prepared; student review and deeper verification pending |
 | P24 | Zhou et al. (2026; online 2025). **[A collaborative large language model for drug analysis](https://www.nature.com/articles/s41551-025-01471-z)**. Nature Biomedical Engineering. | DrugGPT combines pharmacological knowledge and model collaboration for drug tasks. Journal citation is 2026, with online publication in September 2025; does not establish safety of the proposed prototype. | [AI-assisted first-pass note](papers/P24-druggpt.md) prepared; student review and deeper verification pending |
@@ -66,7 +72,7 @@ Thirty-five additional references (P09–P43) were initially screened on 27 Sept
 
 ### Synthetic data and clinical Portuguese
 
-| ID | Reference and publication status | What to look for and limits of applicability | Initial consultation |
+| ID | Reference and publication status | What to look for and limits of applicability | Assisted source consultation |
 | --- | --- | --- | --- |
 | P31 ★ | Kweon et al. (2024). **[Publicly Shareable Clinical Large Language Model Built on Synthetic Clinical Notes](https://aclanthology.org/2024.findings-acl.305/)**. Findings of ACL. | Asclepius uses synthetic notes to develop clinical language models. Notes are derived from published case reports; distinguish them from fully simulated Synthea histories. | [AI-assisted first-pass note](papers/P31-asclepius.md) prepared; student review and deeper verification pending |
 | P32 ★ | Chen et al. (2019). **[The validity of synthetic clinical data: a validation study of a leading synthetic data generator (Synthea) using clinical quality measures](https://pubmed.ncbi.nlm.nih.gov/30871520/)**. BMC Medical Informatics and Decision Making. | Evaluates Synthea realism and limitations using clinical quality measures. Findings concern the studied version and measures, not every generated scenario. | [AI-assisted first-pass note](papers/P32-synthea-validity.md) prepared; student review and deeper verification pending |
@@ -77,7 +83,7 @@ Thirty-five additional references (P09–P43) were initially screened on 27 Sept
 
 ### Evaluation, evidence, and reliability
 
-| ID | Reference and publication status | What to look for and limits of applicability | Initial consultation |
+| ID | Reference and publication status | What to look for and limits of applicability | Assisted source consultation |
 | --- | --- | --- | --- |
 | P37 | Min et al. (2023). **[FActScore: Fine-grained Atomic Evaluation of Factual Precision in Long Form Text Generation](https://aclanthology.org/2023.emnlp-main.741/)**. EMNLP. | Evaluates whether individual factual claims are supported by a source. Original evaluation concerns biographies; adaptation to clinical evidence is required. | [AI-assisted first-pass note](papers/P37-factscore.md) prepared; student review and deeper verification pending |
 | P38 | Niu et al. (2024). **[RAGTruth: A Hallucination Corpus for Developing Trustworthy Retrieval-Augmented Language Models](https://aclanthology.org/2024.acl-long.585/)**. ACL. | Examines unsupported or contradictory claims despite retrieval augmentation. General-domain corpus; does not directly measure pharmacological risk. | [AI-assisted first-pass note](papers/P38-ragtruth.md) prepared; student review and deeper verification pending |
@@ -91,7 +97,7 @@ Thirty-five additional references (P09–P43) were initially screened on 27 Sept
 
 These reports were discovered after the initial collection; P44/P48/P49 belong to the same **ArchEHR-QA dataset family** and must not be counted as three independent datasets. P52–P54, P57, P60 and P64 are preprints. A note count is not a study count or a PRISMA flow count.
 
-| ID | Reference and publication status | What to look for and limits of applicability | Initial consultation |
+| ID | Reference and publication status | What to look for and limits of applicability | Assisted source consultation |
 | --- | --- | --- | --- |
 | P44 ★ | Soni et al. (2025). **[Overview of the ArchEHR-QA 2025 Shared Task](https://aclanthology.org/2025.bionlp-1.34/)**. BioNLP. | Grounded QA over real hospital records with sentence citations; shared-task subset and reconciled labels require care. | [AI-assisted note](papers/P44-archehr-qa-shared-task.md); student review pending |
 | P45 | Liang et al. (2025). **[RGAR: Recurrence Generation-augmented Retrieval for Factual-aware Medical Question Answering](https://aclanthology.org/2025.findings-emnlp.214/)**. Findings of EMNLP. | Retrieves patient facts and conceptual knowledge; its EHRNoteQA slice does not outperform every comparator. | [AI-assisted note](papers/P45-rgar.md); student review pending |
@@ -138,8 +144,8 @@ A candidate experiment is to compare text-only RAG, structured queries or rules,
 
 ## Scope-preserving synthesis updated 13 October 2026
 
-The [accepted formalization](../docs/proposal/accepted-formalization.md) fixes the thesis topic and objectives. The [comparative investigation](investigations/004-approved-scope-and-comparative-synthesis.md) connects existing P02/P03/P04/P15/P17/P36/P53 notes and close Elicit comparators to matched evidence, temporal-state and semantic/tool hypotheses. Portuguese resource applicability and actual synthetic-file observations are documented separately in Investigations 002 and 001.
+The [accepted formalization](../docs/proposal/accepted-formalization.md) fixes the thesis topic and objectives. The [comparative investigation](investigations/004-approved-scope-and-comparative-synthesis.md) connects existing P02/P03/P04/P15/P17/P36/P53 notes and close original-publication comparators to matched evidence, temporal-state and semantic/tool hypotheses. Portuguese resource applicability and actual synthetic-file observations are documented separately in Investigations 002 and 001.
 
-Additional comparators used in that synthesis include MIRA (`10.1038/s41586-026-10675-5`), SAFE-AI (`10.1371/journal.pdig.0001174`), temporal multimodal alignment (`10.48550/arXiv.2605.15168`), HPO/MCP (`10.64898/2026.05.23.26353963`), PAUSE (`10.64898/2026.07.10.26357759`) and computable longitudinal patient journeys (`10.1038/s41591-026-04695-x`). Source and access depth are recorded in Investigations 003/004. The journey article was recovered from an existing Elicit access-limited record; these references do not automatically add independent studies or P-numbered reading notes.
+Additional comparators used in that synthesis include MIRA (`10.1038/s41586-026-10675-5`), SAFE-AI (`10.1371/journal.pdig.0001174`), temporal multimodal alignment (`10.48550/arXiv.2605.15168`), HPO/MCP (`10.64898/2026.05.23.26353963`), PAUSE (`10.64898/2026.07.10.26357759`) and computable longitudinal patient journeys (`10.1038/s41591-026-04695-x`). Source and access depth are recorded in Investigation 004 and, where relevant, the historical audit 003. The journey article retains its actual earlier discovery/retrieval provenance; none of these references automatically establishes independent studies, final eligibility or personal reading.
 
 Current positioning is a bounded, reproducible comparison on checked synthetic Portuguese medication/allergy histories. The combination of agents, structured/narrative evidence, medication knowledge and graphs already has close precedents. Its measurable value in the defined setting remains a question, not established novelty. Final eligibility and student critical appraisal remain in [PRISMA](prisma/README.md).

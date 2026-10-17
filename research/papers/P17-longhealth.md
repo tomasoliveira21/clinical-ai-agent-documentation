@@ -46,6 +46,11 @@ LongHealth is a strong **synthetic benchmark candidate** for patient isolation, 
 - [P16 EHRSQL](P16-ehrsql.md): complementary structured-time and answerability benchmark.
 - [P40 Lost in the Middle](P40-lost-in-the-middle.md): evidence-position sensitivity, which the LongHealth article also discusses.
 
-## Export traceability check on 13 October 2026
+## Historical export traceability check on 13 October 2026
 
 Exact DOI `10.1007/s41666-025-00204-w` matches Elicit Paper ID `ss-267301250` in the committed abstract/full-text/extraction exports. The report is retained/extracted by the automated workflow. This establishes export membership, not final student-confirmed inclusion or validated source-wide PubMed retrieval. The earlier exploratory discovery provenance and reading status remain preserved. See the [offline calibration](../investigations/003-elicit-report-assessment.md#targeted-calibration-register).
+
+
+## Active direct-source traceability, clarified 17 October 2026
+
+The **13 October** direct PubMed v0.2 pilot verified PMID [40726742](https://pubmed.ncbi.nlm.nih.gov/40726742/) and its DOI in corrected Q1; the [exact query and seed check](../prisma/README.md#direct-pubmed-v02-pilot-13-october-2026) preserve the execution evidence. This is retrieval verification, not a new search on 17 October, final inclusion or confirmation that the student read the article. The historical export membership above remains provenance only. Continue through the active guide and record student reading separately; the source analysis and original access limits in this note are unchanged.

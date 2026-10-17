@@ -3,6 +3,7 @@
 - Date: 13 October 2026.
 - Question: which research hypotheses and comparisons operationalise the accepted thesis without changing its topic?
 - Status: accepted-document reconciliation and targeted evidence synthesis completed; student critical reading, final review eligibility and experimental results remain separate work.
+- Workflow clarification, 17 October 2026: this source-linked assisted synthesis remains a starting point. The [direct-search review guide](../prisma/README.md) governs current selection and student reading; no tool-export processing or personal reading count is required/inferred. Discovery provenance and earlier source-access limits remain preserved.
 - Scope authority: [accepted formalization](../../docs/proposal/accepted-formalization.md). The student reported acceptance and explicitly required preservation of the topic.
 
 ## Decision and scope
@@ -34,7 +35,7 @@ Fresh publisher-page inspection does not imply a complete appendix/code audit. P
 | [PAUSE released architecture](https://github.com/amagais/pause-agents) | ICU-to-ward briefs from CLIF and notes | Specialised agents, deterministic checks and a review interface | Preprint/code; no matched fixed-workflow superiority established here | Borrow inspectable checks and provenance, not the entire agent topology |
 | [HPO/MCP](https://pmc.ncbi.nlm.nih.gov/articles/PMC13232345/) | Phenotype extraction with ontology tools | Tools versus internal model knowledge | Four synthetic genetics notes; repeated runs are not independent patients | Isolate terminology/tool access and report patients separately from repetitions |
 | [P36 Portuguese benchmark](../papers/P36-european-portuguese-benchmark.md) | European Portuguese entity extraction | Targeted encoder versus selected local LLMs | Real reports and NER scores differ from synthetic longitudinal QA | Measure Portuguese extraction/status errors separately from answer quality |
-| [Computable longitudinal patient journeys](https://www.nature.com/articles/s41591-026-04695-x) | Newly retrieved article: extraction, change tracking and graph-based longitudinal analysis | Structured/narrative integration under investigator oversight | Cohort/treatment-response analysis does not establish performance on our physician-facing questions | Include as a close comparator; preserve its existing Elicit record rather than count a new discovery |
+| [Computable longitudinal patient journeys](https://www.nature.com/articles/s41591-026-04695-x) | Newly retrieved article: extraction, change tracking and graph-based longitudinal analysis | Structured/narrative integration under investigator oversight | Cohort/treatment-response analysis does not establish performance on our physician-facing questions | Assess as a close comparator using the original publication; retain the historical discovery record and avoid duplicate identification |
 
 The matrix compares capabilities and limitations. Numerical results from different tasks and denominators are not pooled into an architecture ranking. Earlier paper-note verification dates remain in the linked notes.
 
@@ -69,7 +70,7 @@ The accepted article objective should be supported by a reusable experiment desc
 
 - Supervisors: select the bounded medication/clinical scenario coverage and confirm the expected extent of the RDF/OWL/SPARQL investigation within the accepted objectives.
 - Supervisors/domain support: identify who can independently check Portuguese narratives, clinical rule interpretation and expected outputs; access to a clinician is not assumed.
-- Student: confirm eligibility decisions and critically review the comparative evidence; the local exports allow this without an Elicit subscription.
+- Student: critically read the prioritised original publications and record actual reading depth and eligibility in the direct-search guide. The historical tool collection is not a mandatory reading backlog.
 - Before experiments: version the selected sources/mappings, review the scenario answers in [evaluation](../evaluation.md), freeze patient/family splits and define the primary outcome.
 
 Completed in this investigation: scope mapping, comparative synthesis, hypotheses and a writing/evaluation direction. Outstanding: comprehensive literature appraisal, clinical adjudication, final corpus production and measured experiments. These are subsequent research stages rather than results claimed here.

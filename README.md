@@ -1,42 +1,37 @@
 # Evidence-grounded clinical agent thesis research
 
-This repository investigates physician assistance with synthetic longitudinal histories, Portuguese notes and a bounded set of medication/allergy concerns. The [accepted formalization](docs/proposal/accepted-formalization.md) defines the title and objectives. The student reported acceptance on 13 October 2026 and requires preservation of the topic.
+This repository investigates physician assistance with synthetic longitudinal histories, Portuguese notes and bounded medication/allergy concerns. The [accepted formalization](docs/proposal/accepted-formalization.md) defines the unchanged title and objectives.
 
-## Current research findings
+## Active research workflow
 
-The 13 October investigation uses the committed Elicit artefacts offline. No subscription renewal or paid Elicit run is required. Automated screening/extraction, source verification, student appraisal and final review inclusion are distinct statuses.
+Updated **17 October 2026**. The literature review proceeds through direct database queries, original publications and documented supplementary identification. The [review guide](research/prisma/README.md) is the current operating document. No Elicit account, export or generated report is required.
 
-- [Accepted scope and comparative synthesis](research/investigations/004-approved-scope-and-comparative-synthesis.md): closest studies, primary hypotheses, semantic/tool comparisons and the scientific article objective.
-- [Synthetic-data inspection](research/investigations/001-longitudinal-data.md): actual files and three distinct patients per source; primary recommendation is a Synthea backbone with a checked Portuguese scenario layer.
-- [Portuguese sources and candidate rules](research/investigations/002-semantic-medication-sources.md): DGS reconciliation, allergy/CPARA references, SPMS, INFARMED/FNM/CNFT and approved Portuguese-language product evidence.
-- [Elicit audit and offline follow-up](research/investigations/003-elicit-report-assessment.md): retained raw exports, corrected interpretation, a targeted calibration register and successful recovery of a previously unavailable report.
-- [Evaluation protocol](research/evaluation.md): matched comparisons, outcomes, temporal visibility, independent-reference requirements and 14 illustrative Portuguese case specifications.
-
-The corrected direct PubMed pilot recovered four DOI-matched reference papers; the six-query structured/RDF feasibility check returned equivalent facts and provenance. These checks use no paid Elicit service and are not end-to-end clinical/model experiments.
-
-These are research findings and specifications. The final included-study set, independent clinical/language review, final corpus and measured prototype experiments remain subsequent work. The data inspection is a bounded feasibility audit, not comprehensive clinical validation.
+The repository holds exploratory references and AI-assisted research notes. Their existence and search-result counts do not establish personal reading by the student. Only student-confirmed reading and eligibility entries support those claims; no such aggregate reading total is inferred here. The literature review is still being consolidated.
 
 ## Start here
 
-1. Read the [accepted topic and operational question](research/problem-statement.md).
-2. Use the [single review guide](research/prisma/README.md) for query history, source coverage, logs, selection and current progress.
-3. Review the [comparative synthesis](research/investigations/004-approved-scope-and-comparative-synthesis.md) and decisions still requiring student/supervisor input.
-4. Check the [data](research/datasets.md), [medication sources](research/pharmacological-sources.md) and [information model](research/design-considerations.md) before implementation.
-5. Freeze checked case references and the [experimental protocol](research/evaluation.md) before running model comparisons.
+1. Read the [accepted topic and research questions](research/problem-statement.md).
+2. Follow the [direct-search and review guide](research/prisma/README.md): corrected Q0/Q1, actual pilot evidence, selection boundaries and a separate student reading log.
+3. Use the [comparative synthesis](research/investigations/004-approved-scope-and-comparative-synthesis.md) to prioritise critical reading and examine H1–H4. It records assisted source checks, not a final review or a personal reading list.
+4. Check the [synthetic data](research/datasets.md), [Portuguese medication sources](research/pharmacological-sources.md) and [information model](research/design-considerations.md).
+5. Review the [14 illustrative case specifications and evaluation plan](research/evaluation.md); independently check references before final experiments.
+
+The corrected direct PubMed pilot verified specified reference-paper retrieval. A small structured/RDF pilot returned equivalent facts and provenance. Dataset and Portuguese-source investigations support feasibility decisions. These are bounded checks; final literature selection, independent case review, the final corpus and measured model comparisons remain outstanding.
 
 ## Repository guide
 
-| Location | Purpose |
+| Location | Role |
 | --- | --- |
-| `docs/proposal/` | Accepted formalization transcription and preserved initial proposal, with provenance |
-| `elicit_files/` | Immutable committed AI-assisted screening/extraction/report inputs |
-| `research/prisma/README.md` | Search protocol, history, source and screening logs, synthesis links and progress |
-| `research/papers/` | Individual AI-assisted paper notes with source/access and student-review status |
-| `research/investigations/` | Bounded, source-linked investigations answering practical research questions |
-| `research/` | Problem, data/source decisions, information model and evaluation protocol |
+| `docs/proposal/` | Accepted scope and preserved initial proposal |
+| `research/prisma/README.md` | Active direct-search workflow, execution evidence, selection and student reading logs |
+| `research/literature.md` / `research/papers/` | Exploratory inventory and AI-assisted notes with source/access limits |
+| `research/investigations/` | Bounded, source-linked scope, data and Portuguese-resource investigations |
+| `research/` | Problem, representation choices and experimental protocol |
+| `research/prisma/history-2026-10-13.md` / Investigation 003 | Historical search/tool workflow and audit; optional provenance |
+| `elicit_files/` | Preserved exploratory exports; inactive inputs, not confirmed review decisions |
 
-The preserved P01–P64 and S01–S02 inventory contains 66 exploratory notes. It is not a final inclusion count and does not include every additional Elicit reference. The 655 automated extractions and 80 report sources are also separate quantities. Preserve report/study relationships, access outcomes and manual confirmation rather than selecting papers to meet a quota.
+Relevant publications remain candidates regardless of discovery tool. Historical automated totals are not transferred to the active review or described as papers read. No obligation exists to appraise the entire old export collection; every record admitted to a declared formal selection workflow still needs an explicit decision. The [historical-material note](elicit_files/README.md) explains reuse and preservation.
 
-Patient corpora and downloaded source snapshots were not added to Git. No real patient data or model experiments were used in the 13 October research pass. The separate dissertation template remains unchanged.
+The documentation amendment runs no new searches or model experiments and changes no personal reading status. No patient corpora were added. The original formalization, initial proposal, historical export payloads and separate dissertation template remain unchanged.
 
 Author: Tomás Oliveira

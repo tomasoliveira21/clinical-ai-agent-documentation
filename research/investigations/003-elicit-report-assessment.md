@@ -1,9 +1,11 @@
 # Investigation 003: Critical assessment of the Elicit evidence synthesis
 
+> **Historical / inactive workflow — 17 October 2026.** This audit preserves the earlier tool-assisted exploration and targeted primary-source checks. Its source-access qualifications remain valid for those checks. The [active direct-search guide](../prisma/README.md) supersedes recommendations below to process the whole export collection or use the report as the review basis. Counts are automated artefact units, not personal reading or confirmed review inclusion. No payload was changed.
+
 - Status: completed report/export audit; targeted primary-source checks completed; comprehensive paper appraisal remains pending.
 - Assessment date: 10 October 2026.
 - Question: which parts of the Elicit report help justify this thesis, which require correction, and which studies deserve priority reading?
-- Decision: use the report as a thematic research input, supplemented by the existing longitudinal/QA literature; do not adopt its prose, study count or architectural conclusions as a validated final review.
+- Historical decision (10/13 October; superseded as operating plan on 17 October): use the report as a thematic discovery input. Current decision: retain it as provenance and verify relevant publications through original sources and the active direct-search workflow.
 - Raw evidence: [report Markdown](../../elicit_files/report.md), [report PDF](../../elicit_files/report.pdf), [extraction CSV](../../elicit_files/Q1_data_extraction_results.csv), [full-text screening CSV](../../elicit_files/Q1_full_text_screening_results.csv), and [abstract screening CSV](../../elicit_files/Q1_abstract_screening_results.csv).
 - Preservation: all files in `elicit_files/` were inspected read-only. Derived notes and the source register below are outside that folder. No implementation was added.
 

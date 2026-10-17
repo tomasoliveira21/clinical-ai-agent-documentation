@@ -116,6 +116,11 @@ The next documentary deliverable could be a small matrix mapping clinical questi
 - [P03: TIMER](P03-timer.md): combine structured-query evaluation with explicit checks of temporal coverage and information available by T.
 - [P05: Enabling Large Language Models to Generate Text with Citations](https://aclanthology.org/2023.emnlp-main.398/): investigate how to assess whether final claims are supported by the cited records, separately from successful code execution.
 
-## Export traceability check on 13 October 2026
+## Historical export traceability check on 13 October 2026
 
 Exact DOI `10.18653/v1/2024.emnlp-main.1245` matches Elicit Paper ID `ss-266998862` in the committed abstract/full-text/extraction exports. The report is retained/extracted by the automated workflow. This establishes export membership, not final student-confirmed inclusion or validated source-wide PubMed retrieval. The earlier exploratory discovery provenance and reading status remain preserved. See the [offline calibration](../investigations/003-elicit-report-assessment.md#targeted-calibration-register).
+
+
+## Active direct-source traceability, clarified 17 October 2026
+
+The **13 October** direct PubMed v0.2 pilot verified PMID [40018366](https://pubmed.ncbi.nlm.nih.gov/40018366/) and its DOI in corrected Q1; the [exact query and seed check](../prisma/README.md#direct-pubmed-v02-pilot-13-october-2026) preserve the execution evidence. This is retrieval verification, not a new search on 17 October, final inclusion or confirmation that the student read the article. The historical export membership above remains provenance only. Continue through the active guide and record student reading separately; the source analysis and original access limits in this note are unchanged.
