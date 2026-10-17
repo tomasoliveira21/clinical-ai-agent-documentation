@@ -1,9 +1,12 @@
 # P17 LongHealth reading note
 
+- Leitura pessoal: indicada pelo estudante em 17 de outubro de 2026 para esta referência; data efetiva, versão e alcance por secções não especificados. Ver [registo de leitura](reading-register.md). A confirmação de leitura não altera a elegibilidade ou completa as verificações críticas em aberto.
+
+
 - Identifier and full reference: P17. Adams, L., Busch, F., Han, T., et al. (2025). *LongHealth: A Question Answering Benchmark with Long Clinical Documents*. **Journal of Healthcare Informatics Research 9**, 280–296. DOI: [10.1007/s41666-025-00204-w](https://doi.org/10.1007/s41666-025-00204-w).
 - Official sources: [final journal article](https://link.springer.com/article/10.1007/s41666-025-00204-w); [authors' benchmark and code](https://github.com/kbressem/LongHealth). The repository README still cites the 2024 preprint; use the 2025 journal article for reported model comparisons.
 - Year/publication: peer-reviewed article, published 14 June 2025. Earlier arXiv version exists.
-- Status: partially read; AI-assisted first pass, student review pending. Final article's methods, results, limitations and benchmark README consulted; individual case files and supplementary tables not audited.
+- Historical source-check status: partially read; AI-assisted first pass, critical verification pending. Final article's methods, results, limitations and benchmark README consulted; individual case files and supplementary tables not audited.
 - Reading date: 1 October 2026. Zotero: not imported in this task.
 - Thesis question: can an assistant reliably locate and time-order facts in long, fully fictional patient histories, isolate the correct patient, and abstain when the required record is unavailable?
 - Review traceability: exploratory P17, provisional **core benchmark candidate** under [protocol 0.1](../prisma/README.md#review-protocol), particularly for synthetic longitudinal note QA. Source/run, record/report IDs, eligibility decision and student confirmation pending.

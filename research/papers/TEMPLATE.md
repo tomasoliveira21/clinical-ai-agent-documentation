@@ -4,7 +4,7 @@
 - DOI or official URL:
 - Year and publication; journal/conference or preprint:
 - Assisted source-check status: not checked / metadata / abstract / specified full-text sections / complete article; operator/tool, date and source locators. This describes the assisted pass only.
-- Student reading status: not recorded / abstract / specified full-text sections / complete article; confirmed by the student, date and key point personally understood. Never infer this from a note or tool export.
+- Student reading status: not recorded / reading indicated with scope unspecified / abstract / specified full-text sections / complete article; confirmed by the student, date and key point personally understood. Never infer this from a note or tool export.
 - Eligibility status and reviewer: pending / included / excluded; criterion and evidence. Keep this separate from reading status.
 - Reading date and Zotero link:
 - Thesis question this work helps answer:

@@ -1,0 +1,88 @@
+{
+  "checked_original_requests": [
+    {
+      "pmid": "42245796",
+      "doi": "10.21203/rs.3.rs-9719613/v1",
+      "attempts": [
+        {
+          "source": "crossref",
+          "url": "https://api.crossref.org/works/10.21203%2Frs.3.rs-9719613%2Fv1",
+          "status": 200,
+          "sha256": "52f63d58ea83dce17830be8d50203253548400ad333a8fcda3e449222961c22d",
+          "relations": {}
+        },
+        {
+          "source": "original_xml",
+          "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC13232470/fullTextXML",
+          "status": 200,
+          "sha256": "96a3eb43538ec646c98e4825cf4c8f4dd01ce4ee68b108581ee040b24c1b4c81"
+        }
+      ]
+    },
+    {
+      "pmid": "42238406",
+      "doi": "10.64898/2026.05.20.26353690",
+      "attempts": [
+        {
+          "source": "crossref",
+          "url": "https://api.crossref.org/works/10.64898%2F2026.05.20.26353690",
+          "status": 200,
+          "sha256": "86eda5fc6cd844a65b6d561d741d8a5d6cb9f235053d8c98c683b549935acfde",
+          "relations": {}
+        },
+        {
+          "source": "original_xml",
+          "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC13228752/fullTextXML",
+          "status": 200,
+          "sha256": "7bd4db067abe98f720c6db2271d91567c4e54a6d28a5d01b2b3f6e8d56f343b3"
+        }
+      ]
+    }
+  ],
+  "comparison": [
+    {
+      "pmid": "42245796",
+      "authors": [
+        "YanChao",
+        "XinYi",
+        "SuWu-Chen",
+        "GangireddySrushti",
+        "DurbhakulaShravani",
+        "BruehlStephen P",
+        "DicksonAlyson L",
+        "LiLang",
+        "FengQiPing",
+        "MalinBradley A",
+        "DerrTyler",
+        "WeiWei-Qi"
+      ],
+      "abstract": "Abstract Research applications of electronic health record (EHR) phenotypes require translating clinical definitions into executable EHR database queries, a labor-intensive process. We evaluated two frontier large language models across five phenotypes and three documentation modalities. Both models captured high-level logic from structured text but degraded markedly with diagram-only input. Error analysis revealed seven failure categories. Documentation, rather than model capability, was the primary bottleneck, reinforcing the need for standardization and expert oversight.",
+      "table_fingerprints": [
+        "51f8e90d8fb687865eec2d39d89b71451f59cc3c53774d3ed37c4b73ff5b9026"
+      ]
+    },
+    {
+      "pmid": "42238406",
+      "authors": [
+        "YanChao",
+        "XinYi",
+        "SuWu-Chen",
+        "GangireddySrushti",
+        "DurbhakulaShravani",
+        "BruehlStephen P",
+        "DicksonAlyson L",
+        "LiLang",
+        "FengQiPing",
+        "MalinBradley A",
+        "DerrTyler",
+        "WeiWei-Qi"
+      ],
+      "abstract": "Abstract Research applications of electronic health record (EHR) phenotypes require translating clinical definitions into executable EHR database queries, a labor-intensive process. We evaluated two frontier large language models across five phenotypes and three documentation modalities. Both models captured high-level logic from structured text but degraded markedly with diagram-only input. Error analysis revealed seven failure categories. Documentation, rather than model capability, was the primary bottleneck, reinforcing the need for standardization and expert oversight.",
+      "table_fingerprints": [
+        "51f8e90d8fb687865eec2d39d89b71451f59cc3c53774d3ed37c4b73ff5b9026"
+      ]
+    }
+  ],
+  "manual_interpretation": "Both sources report the same authors, five phenotype algorithms, two models, three documentation modalities and same results/error-category table. Link as the same manuscript family; raw text differs in formatting and minor content. Do not infer clinical-study independence.",
+  "crossref_relation_fields": "empty in both responses; manual source comparison, not a claimed Crossref relation"
+}

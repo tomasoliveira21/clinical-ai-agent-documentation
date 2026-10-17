@@ -1,9 +1,12 @@
 # P25 Clinically significant DDI detection reading note
 
+- Leitura pessoal: indicada pelo estudante em 17 de outubro de 2026 para esta referência; data efetiva, versão e alcance por secções não especificados. Ver [registo de leitura](reading-register.md). A confirmação de leitura não altera a elegibilidade ou completa as verificações críticas em aberto.
+
+
 - Identifier and full reference: P25. Sicard, J., Montastruc, F., Achalme, C., et al. (2025). *Can large language models detect drug–drug interactions leading to adverse drug reactions?* **Therapeutic Advances in Drug Safety 16**. DOI: [10.1177/20420986251339358](https://doi.org/10.1177/20420986251339358).
 - Official sources: [publisher full text](https://journals.sagepub.com/doi/10.1177/20420986251339358); [PubMed record](https://pubmed.ncbi.nlm.nih.gov/40385316/).
 - Year/publication: peer-reviewed, published 16 May 2025.
-- Status: partially read; AI-assisted first pass, student review pending. Full article methods, Tables 1–2, results and limitations consulted; case-level restricted data not inspected.
+- Historical source-check status: partially read; AI-assisted first pass, critical verification pending. Full article methods, Tables 1–2, results and limitations consulted; case-level restricted data not inspected.
 - Reading date: 1 October 2026. Zotero: not imported in this task.
 - Thesis question: do general LLMs distinguish a clinically implicated interaction from a plausible-sounding interaction when several drugs and symptoms appear together?
 - Review traceability: exploratory P25, provisional **core safety-evaluation candidate** under [protocol 0.1](../prisma/README.md#review-protocol), subject to the protocol's scope and student decision. Formal run/export, record/report ID and eligibility pending.

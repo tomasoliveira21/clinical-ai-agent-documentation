@@ -6,7 +6,7 @@ This repository investigates physician assistance with synthetic longitudinal hi
 
 Updated **17 October 2026**. The literature review proceeds through direct database queries, original publications and documented supplementary identification. The [review guide](research/prisma/README.md) is the current operating document. No Elicit account, export or generated report is required.
 
-The repository holds exploratory references and AI-assisted research notes. Their existence and search-result counts do not establish personal reading by the student. Only student-confirmed reading and eligibility entries support those claims; no such aggregate reading total is inferred here. The literature review is still being consolidated.
+The repository holds exploratory references and AI-assisted research notes. Their existence and search-result counts do not establish personal reading by the student. Only student-confirmed reading and eligibility entries support those claims; no such aggregate reading total is inferred here. The literature review is still being consolidated. The [current reading/count audit](research/prisma/audits/2026-10-17/README.md) records the student's indication for the 66 reference notes, reconciles the 46-entry source-check table, flags exclusion-rationale problems and links publication versions.
 
 ## Start here
 

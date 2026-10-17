@@ -1,9 +1,12 @@
 # P21 2012 i2b2 temporal relations challenge reading note
 
+- Leitura pessoal: indicada pelo estudante em 17 de outubro de 2026 para esta referência; data efetiva, versão e alcance por secções não especificados. Ver [registo de leitura](reading-register.md). A confirmação de leitura não altera a elegibilidade ou completa as verificações críticas em aberto.
+
+
 - Identifier and full reference: P21. Sun, W., Rumshisky, A., & Uzuner, O. (2013). *Evaluating temporal relations in clinical text: 2012 i2b2 Challenge*. **Journal of the American Medical Informatics Association 20**(5), 806–813. DOI: [10.1136/amiajnl-2013-001628](https://doi.org/10.1136/amiajnl-2013-001628).
 - Official sources: [PubMed record](https://pubmed.ncbi.nlm.nih.gov/23564629/); [author article at PubMed Central](https://pmc.ncbi.nlm.nih.gov/articles/PMC3756273/); [Oxford issue/metadata](https://academic.oup.com/jamia/issue/20/5). The PMC full page was temporarily blocked by a browser challenge in this reading; primary-source indexed text was available for methods and results, but tables/supplement could not be fully audited.
 - Year/publication: peer-reviewed JAMIA 2013 challenge overview.
-- Status: partially read; AI-assisted first pass, student review pending. Official metadata plus available indexed full-text excerpts reviewed; complete table verification and data access pending.
+- Historical source-check status: partially read; AI-assisted first pass, critical verification pending. Official metadata plus available indexed full-text excerpts reviewed; complete table verification and data access pending.
 - Reading date: 1 October 2026. Zotero: not imported in this task.
 - Thesis question: which temporal, polarity and certainty distinctions must be explicit before an assistant can call a medication or diagnosis 'current'?
 - Review traceability: exploratory P21, provisional **background methodological candidate** under [protocol 0.1](../prisma/README.md#review-protocol). It is an annotation/evaluation task, not a full physician-facing agent. Source/run, record/report ID, formal eligibility and student confirmation pending.

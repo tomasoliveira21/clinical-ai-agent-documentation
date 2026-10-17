@@ -1,9 +1,12 @@
 # P30 Medication alert overrides reading note
 
+- Leitura pessoal: indicada pelo estudante em 17 de outubro de 2026 para esta referência; data efetiva, versão e alcance por secções não especificados. Ver [registo de leitura](reading-register.md). A confirmação de leitura não altera a elegibilidade ou completa as verificações críticas em aberto.
+
+
 - Identifier and full reference: P30. Nanji, K. C., Slight, S. P., Seger, D. L., et al. (2014). *Overrides of medication-related clinical decision support alerts in outpatients*. **Journal of the American Medical Informatics Association 21(3)**, 487–491. [DOI: 10.1136/amiajnl-2013-001813](https://doi.org/10.1136/amiajnl-2013-001813).
 - Official sources: [full text](https://pmc.ncbi.nlm.nih.gov/articles/PMC3994856/); [PubMed](https://pubmed.ncbi.nlm.nih.gov/24166725/).
 - Year/publication: online 2013, 2014 journal issue, peer-reviewed observational study.
-- Status: partially read; AI-assisted first pass, student review pending. Abstract, Methods, Results/Table 3 and stated limitations consulted.
+- Historical source-check status: partially read; AI-assisted first pass, critical verification pending. Abstract, Methods, Results/Table 3 and stated limitations consulted.
 - Reading date: 1 October 2026. Zotero: not imported in this task.
 - Thesis question: how should the usefulness and safety of medication alerts be evaluated in a physician workflow?
 - Review traceability: exploratory P30, provisional core human-factors/safety candidate under [protocol 0.1](../prisma/README.md#review-protocol); formal run/export hit and eligibility pending.

@@ -1,9 +1,12 @@
 # P06 Synthea reading note
 
+- Leitura pessoal: indicada pelo estudante em 17 de outubro de 2026 para esta referência; data efetiva, versão e alcance por secções não especificados. Ver [registo de leitura](reading-register.md). A confirmação de leitura não altera a elegibilidade ou completa as verificações críticas em aberto.
+
+
 - Identifier and full reference: P06. Jason Walonoski, Mark Kramer, Joseph Nichols, Andre Quina, Chris Moesel, Dylan Hall, Carlton Duffett, Kudakwashe Dube, Thomas Gallagher, and Scott McLachlan (2018). *Synthea: An approach, method, and software mechanism for generating synthetic patients and the synthetic electronic health care record*.
 - DOI: `10.1093/jamia/ocx079`. [Full text](https://pmc.ncbi.nlm.nih.gov/articles/PMC7651916/) and [PubMed record](https://pubmed.ncbi.nlm.nih.gov/29025144/).
 - Year and publication: 2018, *Journal of the American Medical Informatics Association* 25(3), pp. 230–238; journal article (accepted in 2017, issue dated March 2018).
-- Status: partially read; AI-assisted first pass, student review pending. Full article's method, validation, discussion and future-work sections reviewed; software, generated records and newer releases not inspected or reproduced.
+- Historical source-check status: partially read; AI-assisted first pass, critical verification pending. Full article's method, validation, discussion and future-work sections reviewed; software, generated records and newer releases not inspected or reproduced.
 - Reading date: 1 October 2026. Zotero: not imported in this task.
 - Thesis question: can a publicly described simulation provide **fully synthetic, dated patient trajectories** suitable as a starting point for testing an agent that assists physicians?
 - Review traceability: previously identified exploratory reference P06; **background synthetic-data candidate (BG-D)**, not an evaluation of a clinical AI assistant. Formal query retrieval, source/run and record IDs, eligibility decision and student confirmation remain pending under [protocol 0.1](../prisma/README.md#review-protocol) and the [seed register](../prisma/README.md#paper-route-register). This note does not add a study to the PRISMA count.

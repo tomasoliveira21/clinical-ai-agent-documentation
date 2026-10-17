@@ -1,9 +1,12 @@
 # P36 European Portuguese clinical NER benchmark reading note
 
+- Leitura pessoal: indicada pelo estudante em 17 de outubro de 2026 para esta referência; data efetiva, versão e alcance por secções não especificados. Ver [registo de leitura](reading-register.md). A confirmação de leitura não altera a elegibilidade ou completa as verificações críticas em aberto.
+
+
 - Identifier and full reference: P36. Elvas, L. B. and Carvalho, C. (2026). *Domain-specific versus general large language models: a review and empirical benchmark in real medical texts*. **Scientific Reports 16**, article 24933. [DOI: 10.1038/s41598-026-62884-7](https://doi.org/10.1038/s41598-026-62884-7).
 - Official source: [publisher full text](https://www.nature.com/articles/s41598-026-62884-7).
 - Year/publication: 28 July 2026, peer-reviewed review plus proof-of-concept experiment.
-- Status: partially read; AI-assisted first pass, student review pending. Abstract, search-method/flow paragraphs, empirical methods, results and discussion inspected; underlying 20 reports not accessed.
+- Historical source-check status: partially read; AI-assisted first pass, critical verification pending. Abstract, search-method/flow paragraphs, empirical methods, results and discussion inspected; underlying 20 reports not accessed.
 - Reading date: 1 October 2026. Zotero: not imported in this task.
 - Thesis question: should European Portuguese clinical entity extraction use a domain-adapted encoder or a general local LLM, and how should this be measured?
 - Review traceability: exploratory P36, provisional core language/method candidate under [protocol 0.1](../prisma/README.md#review-protocol); formal search hit and eligibility pending. **Its PRISMA counts belong only to this different review and must never populate this thesis's flow.**

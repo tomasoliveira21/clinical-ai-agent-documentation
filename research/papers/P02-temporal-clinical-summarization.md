@@ -1,9 +1,12 @@
 # P02 Longitudinal clinical summarization and prediction reading note
 
+- Leitura pessoal: indicada pelo estudante em 17 de outubro de 2026 para esta referência; data efetiva, versão e alcance por secções não especificados. Ver [registo de leitura](reading-register.md). A confirmação de leitura não altera a elegibilidade ou completa as verificações críticas em aberto.
+
+
 - Identifier and full reference: P02. Maya Kruse, Shiyue Hu, Nicholas Derby, Yifu Wu, Samantha Stonbraker, Bingsheng Yao, Dakuo Wang, Elizabeth M. Goldberg, and Yanjun Gao (2025). *Large Language Models with Temporal Reasoning for Longitudinal Clinical Summarization and Prediction*.
 - DOI: `10.18653/v1/2025.findings-emnlp.1128`. [Publication](https://aclanthology.org/2025.findings-emnlp.1128/) and [full text](https://aclanthology.org/2025.findings-emnlp.1128.pdf).
 - Year and publication: 2025, *Findings of EMNLP*, pp. 20715-20735; conference publication, not a preprint.
-- Status: partially read; AI-assisted first pass, student review pending. Main methods, results, discussion and limitations reviewed, with relevant appendix material on preprocessing, tuning, prompts, prior-note sources and human evaluation. Main result tables were checked visually. A full appendix and code audit, and experimental reproduction, remain open.
+- Historical source-check status: partially read; AI-assisted first pass, critical verification pending. Main methods, results, discussion and limitations reviewed, with relevant appendix material on preprocessing, tuning, prompts, prior-note sources and human evaluation. Main result tables were checked visually. A full appendix and code audit, and experimental reproduction, remain open.
 - Reading date: 23 September 2026. Zotero: not imported in this task; use the publication link to add the reference.
 - Thesis question: how should a physician-assistance agent combine dated notes and structured records, and how can we detect failures to update its account when the evidence changes?
 

@@ -1,9 +1,12 @@
 # P07 ACI-BENCH reading note
 
+- Leitura pessoal: indicada pelo estudante em 17 de outubro de 2026 para esta referência; data efetiva, versão e alcance por secções não especificados. Ver [registo de leitura](reading-register.md). A confirmação de leitura não altera a elegibilidade ou completa as verificações críticas em aberto.
+
+
 - Identifier and full reference: P07. Wen-wai Yim, Yujuan Fu, Asma Ben Abacha, Neal Snider, Thomas Lin, and Meliha Yetisgen (2023). *Aci-bench: a Novel Ambient Clinical Intelligence Dataset for Benchmarking Automatic Visit Note Generation*.
 - DOI: `10.1038/s41597-023-02487-3`. [Full text](https://pmc.ncbi.nlm.nih.gov/articles/PMC10482860/) and [publisher page](https://www.nature.com/articles/s41597-023-02487-3).
 - Year and publication: 2023, *Scientific Data* 10, article 586; peer-reviewed data descriptor.
-- Status: partially read; AI-assisted first pass, student review pending. Dataset creation, cleaning, validation, baselines, main results and limitations reviewed. Supplementary information, released examples and model code not audited or reproduced.
+- Historical source-check status: partially read; AI-assisted first pass, critical verification pending. Dataset creation, cleaning, validation, baselines, main results and limitations reviewed. Supplementary information, released examples and model code not audited or reproduced.
 - Reading date: 1 October 2026. Zotero: not imported in this task.
 - Thesis question: can publicly available fictitious clinical dialogues and notes help design **faithful synthetic narrative evidence**, and what do they fail to provide for longitudinal patient-history QA?
 - Review traceability: previously identified exploratory reference P07; **background synthetic-data/note-generation candidate (BG-D)**. Formal query retrieval, source/run and record IDs, eligibility decision and student confirmation remain pending under [protocol 0.1](../prisma/README.md#review-protocol) and the [seed register](../prisma/README.md#paper-route-register). A prepared note is not a PRISMA inclusion.

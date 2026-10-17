@@ -1,9 +1,12 @@
 # P33 TriMedPrompt reading note
 
+- Leitura pessoal: indicada pelo estudante em 17 de outubro de 2026 para esta referência; data efetiva, versão e alcance por secções não especificados. Ver [registo de leitura](reading-register.md). A confirmação de leitura não altera a elegibilidade ou completa as verificações críticas em aberto.
+
+
 - Identifier and full reference: P33. Keerthana, G. and Gupta, M. (2025). *TriMedPrompt: A unified prompting framework for realistic and layout-conformant clinical progress note synthesis*. **Journal of Biomedical Informatics 171**, 104927. [DOI: 10.1016/j.jbi.2025.104927](https://doi.org/10.1016/j.jbi.2025.104927).
 - Official sources: [publisher abstract and section snippets](https://www.sciencedirect.com/science/article/abs/pii/S153204642500156X); [PubMed](https://pubmed.ncbi.nlm.nih.gov/41110740/).
 - Year/publication: online October 2025, peer-reviewed journal article.
-- Status: **abstract and publisher section snippets read**; full text unavailable in the accessible source, so all detailed methods and numerical claims beyond the abstract remain unverified. AI-assisted first pass; student review pending.
+- Historical source-check status: **abstract and publisher section snippets read**; full text unavailable in the accessible source, so all detailed methods and numerical claims beyond the abstract remain unverified. AI-assisted first pass; critical verification pending.
 - Reading date: 1 October 2026. Zotero: not imported in this task.
 - Thesis question: how can synthetic clinical progress notes retain recognizable layout and biomedical consistency, and does the data-generation pipeline meet a synthetic-only rule?
 - Review traceability: exploratory P33, provisional background/method candidate under [protocol 0.1](../prisma/README.md#review-protocol); formal query hit and eligibility pending.

@@ -1,9 +1,12 @@
 # S02 — RAGAs evaluation framework
 
+- Leitura pessoal: indicada pelo estudante em 17 de outubro de 2026 para esta referência; data efetiva, versão e alcance por secções não especificados. Ver [registo de leitura](reading-register.md). A confirmação de leitura não altera a elegibilidade ou completa as verificações críticas em aberto.
+
+
 - **Identifier and full reference:** S02. Es, S., James, J., Espinosa Anke, L., and Schockaert, S. (2024). *RAGAs: Automated Evaluation of Retrieval Augmented Generation*. EACL System Demonstrations, pp. 150–158.
 - **DOI or official URL:** [ACL Anthology / DOI 10.18653/v1/2024.eacl-demo.16](https://aclanthology.org/2024.eacl-demo.16/); [official PDF](https://aclanthology.org/2024.eacl-demo.16.pdf).
 - **Year and publication:** 2024 peer-reviewed conference system demonstration.
-- **Status:** AI-assisted first-pass reading of the full official PDF on 1 October 2026; implementation and current-library metrics not reproduced. Student review pending. Zotero link: pending.
+- **Historical source-check status:** AI-assisted first-pass reading of the full official PDF on 1 October 2026; implementation and current-library metrics not reproduced. Student review pending. Zotero link: pending.
 - **Thesis question:** How should retrieval quality, answer support and answer relevance be separated when evaluating a clinical-history RAG agent?
 - **Review traceability:** Supplementary exploratory seed under draft protocol v0.1; formal source/run, record/report/study IDs and eligibility decision pending. Provisional **background/evaluation-method candidate**.
 - **Query retrieval:** No verified bibliographic-export hit; earlier exploratory reference.

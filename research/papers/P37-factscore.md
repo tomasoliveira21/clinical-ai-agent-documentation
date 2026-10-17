@@ -1,9 +1,12 @@
 # P37 FActScore reading note
 
+- Leitura pessoal: indicada pelo estudante em 17 de outubro de 2026 para esta referência; data efetiva, versão e alcance por secções não especificados. Ver [registo de leitura](reading-register.md). A confirmação de leitura não altera a elegibilidade ou completa as verificações críticas em aberto.
+
+
 - Identifier and full reference: P37. Min, S., Krishna, K., Lyu, X., et al. (2023). *FActScore: Fine-grained Atomic Evaluation of Factual Precision in Long Form Text Generation*. **EMNLP 2023**, 12076–12100. [DOI: 10.18653/v1/2023.emnlp-main.741](https://doi.org/10.18653/v1/2023.emnlp-main.741).
 - Official sources: [ACL Anthology](https://aclanthology.org/2023.emnlp-main.741/); [PDF](https://aclanthology.org/2023.emnlp-main.741.pdf).
 - Year/publication: 2023, peer-reviewed conference paper.
-- Status: partially read; AI-assisted first pass, student review pending. Definition, evaluation summary and Limitations inspected.
+- Historical source-check status: partially read; AI-assisted first pass, critical verification pending. Definition, evaluation summary and Limitations inspected.
 - Reading date: 1 October 2026. Zotero: not imported in this task.
 - Thesis question: how should a longitudinal clinical summary be checked when some sentences are supported and others are invented?
 - Review traceability: exploratory P37, provisional background evaluation-method candidate under [protocol 0.1](../prisma/README.md#review-protocol); formal hit and eligibility pending.

@@ -1,9 +1,12 @@
 # P05 ALCE reading note
 
+- Leitura pessoal: indicada pelo estudante em 17 de outubro de 2026 para esta referência; data efetiva, versão e alcance por secções não especificados. Ver [registo de leitura](reading-register.md). A confirmação de leitura não altera a elegibilidade ou completa as verificações críticas em aberto.
+
+
 - Identifier and full reference: P05. Tianyu Gao, Howard Yen, Jiatong Yu, and Danqi Chen (2023). *Enabling Large Language Models to Generate Text with Citations*.
 - DOI: `10.18653/v1/2023.emnlp-main.398`. [Publication](https://aclanthology.org/2023.emnlp-main.398/) and [full text](https://aclanthology.org/2023.emnlp-main.398.pdf).
 - Year and publication: 2023, *Proceedings of EMNLP*, pp. 6465–6488; conference paper.
-- Status: partially read; AI-assisted first pass, student review pending. Main task, methods, evaluation, results and limitations read with selected appendices on metric validity and repeated runs. Code execution, full appendix audit and experimental reproduction remain open.
+- Historical source-check status: partially read; AI-assisted first pass, critical verification pending. Main task, methods, evaluation, results and limitations read with selected appendices on metric validity and repeated runs. Code execution, full appendix audit and experimental reproduction remain open.
 - Reading date: 30 September 2026. Zotero: not imported in this task.
 - Thesis question: how can we distinguish a correct answer from one whose individual claims are actually supported by identifiable patient records and pharmacological sources?
 - Review traceability: previously identified exploratory reference P05; **background evaluation-method candidate (BG-E)**, not evidence of performance on patient histories. Formal query retrieval, source/run and record IDs, eligibility decision and student confirmation are pending under [protocol 0.1](../prisma/README.md#review-protocol) and the [seed register](../prisma/README.md#paper-route-register). This reading note does not add a study to the PRISMA flow.

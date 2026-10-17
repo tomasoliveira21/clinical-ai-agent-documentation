@@ -1,9 +1,12 @@
 # P15 DrugEHRQA reading note
 
+- Leitura pessoal: indicada pelo estudante em 17 de outubro de 2026 para esta referência; data efetiva, versão e alcance por secções não especificados. Ver [registo de leitura](reading-register.md). A confirmação de leitura não altera a elegibilidade ou completa as verificações críticas em aberto.
+
+
 - Identifier and full reference: P15. Bardhan, J., Colas, A., Roberts, K., & Wang, D. Z. (2022). *DrugEHRQA: A Question Answering Dataset on Structured and Unstructured Electronic Health Records For Medicine Related Queries*. **LREC 2022**, 1083–1097.
 - Official sources: [ACL Anthology record](https://aclanthology.org/2022.lrec-1.117/); [paper PDF](https://aclanthology.org/2022.lrec-1.117.pdf). Conference DOI: not listed on ACL Anthology. The dataset citation in the paper gives [PhysioNet DOI 10.13026/a849-cd06](https://doi.org/10.13026/a849-cd06), which is a **dataset DOI**, not the paper's DOI.
 - Year/publication: peer-reviewed LREC 2022 resource paper.
-- Status: partially read; AI-assisted first pass, student review pending. Main text and relevant appendix tables/validation reviewed; dataset files and code not reproduced.
+- Historical source-check status: partially read; AI-assisted first pass, critical verification pending. Main text and relevant appendix tables/validation reviewed; dataset files and code not reproduced.
 - Reading date: 1 October 2026. Zotero: not imported in this task.
 - Thesis question: how should medication QA combine structured prescriptions and narrative evidence when they overlap, disagree or each omit a relation?
 - Review traceability: exploratory P15, provisional **core benchmark candidate** under [protocol 0.1](../prisma/README.md#review-protocol) C1–C3: patient-admission-specific medication QA using tables and notes. Benchmark paper, not evidence of a deployable LLM assistant. Formal source/run, record/report IDs, full eligibility assessment and student confirmation pending.

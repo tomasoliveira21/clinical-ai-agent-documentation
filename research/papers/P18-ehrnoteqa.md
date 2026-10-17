@@ -1,9 +1,12 @@
 # P18 EHRNoteQA reading note
 
+- Leitura pessoal: indicada pelo estudante em 17 de outubro de 2026 para esta referência; data efetiva, versão e alcance por secções não especificados. Ver [registo de leitura](reading-register.md). A confirmação de leitura não altera a elegibilidade ou completa as verificações críticas em aberto.
+
+
 - Identifier and full reference: P18. Kweon, S., Kim, J., Kwak, H., et al. (2024). *EHRNoteQA: An LLM Benchmark for Real-World Clinical Practice Using Discharge Summaries*. **NeurIPS 37, Datasets and Benchmarks Track**. DOI: [10.52202/079017-3958](https://doi.org/10.52202/079017-3958).
 - Official sources: [proceedings record](https://papers.nips.cc/paper_files/paper/2024/hash/e15c4afff22f12c4986c1fcb4e941e03-Abstract-Datasets_and_Benchmarks_Track.html); [37-page proceedings PDF](https://papers.nips.cc/paper_files/paper/2024/file/e15c4afff22f12c4986c1fcb4e941e03-Paper-Datasets_and_Benchmarks_Track.pdf); [credentialed PhysioNet release](https://doi.org/10.13026/acga-ht95); [authors' code](https://github.com/ji-youn-kim/EHRNoteQA).
 - Year/publication: peer-reviewed 2024 conference benchmark. The proceedings webpage's abstract says **eight** topics; the downloadable paper's abstract and Section 3.4 specify **ten**. This note follows the full PDF.
-- Status: partially read; AI-assisted first pass, student review pending. Main text and selected appendices consulted; restricted data and code not reproduced.
+- Historical source-check status: partially read; AI-assisted first pass, critical verification pending. Main text and selected appendices consulted; restricted data and code not reproduced.
 - Reading date: 1 October 2026. Zotero: not imported in this task.
 - Thesis question: how should patient-specific, cross-admission clinical questions and answer quality be evaluated, beyond general medical-exam QA?
 - Review traceability: exploratory P18, provisional **core benchmark candidate** under [protocol 0.1](../prisma/README.md#review-protocol). Formal run/export, record/report ID, eligibility and student confirmation pending.

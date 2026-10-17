@@ -1,5 +1,8 @@
 # Pesquisa direta e seleção assistida — 17 de outubro de 2026
 
+> Atualização posterior: a [auditoria e reconciliação](../../audits/2026-10-17/README.md) regista a leitura indicada para 66 referências com ficha, identifica motivos de exclusão a reapreciar e resolve relações de versões. As contagens abaixo preservam o passe original; não são decisões finais revistas.
+
+
 Este registo documenta **operações automáticas e verificações dirigidas pelo assistente**. Não atribui ao estudante leitura, análise pessoal ou aprovação de qualquer quantidade de artigos. A formalização aceite mantém-se.
 
 ## Resultado verificável

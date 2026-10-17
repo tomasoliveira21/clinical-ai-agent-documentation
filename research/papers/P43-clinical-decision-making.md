@@ -1,9 +1,12 @@
 # P43 Clinical decision-making limitations reading note
 
+- Leitura pessoal: indicada pelo estudante em 17 de outubro de 2026 para esta referência; data efetiva, versão e alcance por secções não especificados. Ver [registo de leitura](reading-register.md). A confirmação de leitura não altera a elegibilidade ou completa as verificações críticas em aberto.
+
+
 - Identifier and full reference: P43. Hager, P., Jungmann, F., Holland, R., et al. (2024). *Evaluation and mitigation of the limitations of large language models in clinical decision-making*. **Nature Medicine 30**, 2613–2622. [DOI: 10.1038/s41591-024-03097-1](https://doi.org/10.1038/s41591-024-03097-1).
 - Official/author sources: [publisher record](https://www.nature.com/articles/s41591-024-03097-1); [institutional copy of publisher PDF](https://push-zb.helmholtz-munich.de/deliver.php?id=35883); [PubMed](https://pubmed.ncbi.nlm.nih.gov/38965432/); [author analysis code](https://github.com/paulhager/MIMIC-Clinical-Decision-Making-Analysis).
 - Year/publication: 2024, peer-reviewed journal article.
-- Status: partially read; AI-assisted first pass, student review pending. Publisher PDF abstract, dataset/methods, performance discussion and stated limitations inspected.
+- Historical source-check status: partially read; AI-assisted first pass, critical verification pending. Publisher PDF abstract, dataset/methods, performance discussion and stated limitations inspected.
 - Reading date: 1 October 2026. Zotero: not imported in this task.
 - Thesis question: why are medical exam or summary scores insufficient to justify autonomous clinical decisions, and which robustness tests should a physician-support agent face?
 - Review traceability: exploratory P43, provisional core safety/evaluation candidate under [protocol 0.1](../prisma/README.md#review-protocol); formal run hit and eligibility pending.

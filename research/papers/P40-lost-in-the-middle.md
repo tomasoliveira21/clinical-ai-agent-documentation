@@ -1,9 +1,12 @@
 # P40 Lost in the Middle reading note
 
+- Leitura pessoal: indicada pelo estudante em 17 de outubro de 2026 para esta referência; data efetiva, versão e alcance por secções não especificados. Ver [registo de leitura](reading-register.md). A confirmação de leitura não altera a elegibilidade ou completa as verificações críticas em aberto.
+
+
 - Identifier and full reference: P40. Liu, N. F., Lin, K., Hewitt, J., et al. (2024). *Lost in the Middle: How Language Models Use Long Contexts*. **Transactions of the Association for Computational Linguistics 12**, 157–173. [DOI: 10.1162/tacl_a_00638](https://doi.org/10.1162/tacl_a_00638).
 - Official sources: [ACL Anthology](https://aclanthology.org/2024.tacl-1.9/); [PDF](https://aclanthology.org/2024.tacl-1.9.pdf).
 - Year/publication: 2024, peer-reviewed journal paper.
-- Status: partially read; AI-assisted first pass, student review pending. Abstract, QA setup, Figure 5 results and later model analysis consulted.
+- Historical source-check status: partially read; AI-assisted first pass, critical verification pending. Abstract, QA setup, Figure 5 results and later model analysis consulted.
 - Reading date: 1 October 2026. Zotero: not imported in this task.
 - Thesis question: does a model actually use a relevant historical event when that event appears in the middle of a long chart or retrieval context?
 - Review traceability: exploratory P40, provisional background long-context-evaluation candidate under [protocol 0.1](../prisma/README.md#review-protocol); formal run hit and eligibility pending.

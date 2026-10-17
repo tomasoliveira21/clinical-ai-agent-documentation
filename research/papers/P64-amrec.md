@@ -1,9 +1,12 @@
 # P64 — AMREC: conversational medication reconciliation
 
+- Leitura pessoal: indicada pelo estudante em 17 de outubro de 2026 para esta referência; data efetiva, versão e alcance por secções não especificados. Ver [registo de leitura](reading-register.md). A confirmação de leitura não altera a elegibilidade ou completa as verificações críticas em aberto.
+
+
 - **Identifier and full reference:** P64. Deo, R. C., Goto, S., Jain, T., Meier, S., & Patel, R. (2025). *A conversational artificial intelligence agent for medication reconciliation and review*. **medRxiv** preprint. DOI: [10.1101/2025.06.16.25329719](https://doi.org/10.1101/2025.06.16.25329719).
 - **Official source:** [medRxiv full-text page](https://www.medrxiv.org/content/10.1101/2025.06.16.25329719v1.full).
 - **Year and publication:** 2025 preprint; peer review/final publication not established.
-- **Status:** **Partial AI-assisted first-pass note** from the medRxiv page's search-indexed methods/results excerpts on 1 October 2026. Direct full-page/PDF access returned 403 in this session. Verify complete source, tables, data provenance and any later version before substantive thesis use.
+- **Historical source-check status:** **Partial AI-assisted first-pass note** from the medRxiv page's search-indexed methods/results excerpts on 1 October 2026. Direct full-page/PDF access returned 403 in this session. Verify complete source, tables, data provenance and any later version before substantive thesis use.
 - **Thesis question:** How should an assistant distinguish the imported prescription list from what a patient actually reports taking, including corrected strength, schedule, as-needed use and stopped drugs?
 - **Review traceability:** Exploratory P64 under draft protocol v0.1. Provisional **core medication-reconciliation comparator**, conditional on full-text appraisal; formal search retrieval and eligibility pending.
 - **Query retrieval:** Targeted web discovery, not a verified Scopus export hit.

@@ -2,6 +2,10 @@
 
 Updated **17 October 2026**. The active review uses direct database queries, original publications and documented supplementary identification. No Elicit account, export-processing step, screening decision or generated report is required to continue. The accepted thesis topic remains unchanged.
 
+## Current reconciliation and audit
+
+See the [reading/count reconciliation and source audit](audits/2026-10-17/README.md): 66 reference notes, 46 directed checks with different membership, exclusion-rationale alerts and linked publication versions. Historical execution counts below remain unchanged.
+
 ## Direct execution on 17 October 2026
 
 A new [direct-source run and operational flow](runs/2026-10-17/README.md) exported **2509 PubMed records** in full, checked identities, generated **2509 automated title/abstract proposals**, and attempted original-source retrieval for every retained/uncertain candidate. These are machine/assistant actions, not papers read by the student or confirmed final exclusions/inclusions. The execution is a PubMed-based technical-review pass with a separately logged supplementary candidate set; it is not an exhaustive multi-database systematic review.
@@ -18,11 +22,11 @@ The repository contains an exploratory reference collection, AI-assisted notes, 
 | Student-confirmed reading entry | The student reports the recorded reading scope and date | Final review inclusion unless separately decided |
 | Recorded eligibility decision | A report was assessed against stated criteria by the named reviewer | Clinical validity of all its findings |
 
-Do not write “I analysed 200/250 papers”, “we reviewed hundreds of papers”, or any other reading total inferred from query hits, automated exports, note counts or a generated report. There is **no inferred student reading count**. Existing note labels such as “partially read; AI-assisted first pass” describe the assisted pass, not personal reading.
+Do not write “I analysed 200/250 papers”, “we reviewed hundreds of papers”, or any other reading total inferred from query hits, automated exports, note counts or a generated report. There is **no student reading count inferred from search outputs**. The separate current reading register records 66 references according to the student's indication. Existing note labels such as “partially read; AI-assisted first pass” describe the assisted pass, not personal reading.
 
 Suggested meeting wording, adjusted to what the student can actually substantiate:
 
-> O repositório reúne uma base exploratória de referências e notas preparadas com apoio de IA. Está documentada uma pesquisa direta no PubMed com exportação completa de metadados, propostas automáticas de triagem e verificações dirigidas de algumas fontes. A seleção final e a leitura crítica pessoal precisam de ser consolidadas; os resultados das pesquisas não representam artigos que eu tenha lido.
+> Li e organizei 66 referências com fichas de leitura, distinguindo-as dos resultados da pesquisa. A pesquisa direta tem metadados exportados e propostas de triagem rastreáveis; a seleção final, as exclusões e as relações entre relatórios ainda estão a ser validadas.
 
 When describing a particular paper, name the sections personally read, the finding the student can explain, and the remaining uncertainty. Only claim a completed reading after the student confirms it. Report progress through documented work and remaining tasks, rather than an unmeasured completion percentage.
 
@@ -472,7 +476,7 @@ Existing source/query dates and results have not been relabelled as 17 October e
 | --- | --- |
 | Direct identification | 17 October Q1 complete metadata export; 13 October pilot retained separately |
 | Source roster, queries and exports | PubMed Q1 executed/exported; Scopus/IEEE not executed; supplementary origins recorded separately |
-| Identity checks | Unique PMID and nonempty DOI checks completed; 49 equal-title/version groups preserved; final study mapping pending |
+| Identity checks | Unique PMID/DOI checks completed; the current audit resolves 49 equal-title groups and links 75 version families/151 reports; independent-study mapping remains pending |
 | Title/abstract and full text | Versioned automatic proposals and public retrieval attempts recorded for the full core export; final eligibility/human verification pending |
 | Included reports/studies | Not established; never fill from historical tool totals or note inventory |
 
@@ -559,12 +563,11 @@ Only confirmed inclusions enter this register. Generate PRISMA totals from secti
 
 ## Student reading log
 
-No personal reading entries have been confirmed by the student in this register. Do not infer that the student has read nothing; ask for actual status when recording it. AI/source-check dates in old notes are not student reading dates. Add rows only from the student's confirmation and keep partial reading explicit.
+Atualizado após a indicação do estudante: **leitura registada para 66 referências com ficha — P01–P64 e S01–S02**. Datas efetivas, alcance por secções e versões não foram especificados. O [registo por referência](../papers/reading-register.md) e o [CSV de reconciliação](audits/2026-10-17/paper-reading-and-analysis.csv) documentam esse âmbito sem presumir leitura integral, reprodução ou avaliação crítica uniforme.
 
-| Reference / DOI | Student reading scope | Sections personally read / key point the student can explain | Unresolved check | Confirmed by / date | Eligibility status |
-| --- | --- | --- | --- | --- | --- |
+Esta informação foi acrescentada depois do passe de pesquisa; o `null` de leitura pessoal no seu JSON histórico descreve o estado antes desta indicação, não zero leituras. O registo de leitura é separado das propostas de seleção e da inclusão final.
 
-Suggested scope values: metadata only; abstract; specified full-text sections; complete article. Complete article reading does not imply appendix/code inspection or experimental reproduction. Keep the assisted-source-check status separately in each paper note. Count only entries meeting the declared personal-reading definition when reporting any such total; this is not a target or quota.
+A [auditoria atual](audits/2026-10-17/README.md) reconcilia 66 fichas com 46 verificações dirigidas, audita as propostas de exclusão e liga versões de publicação. Ler uma referência não confirma automaticamente a sua elegibilidade.
 
 ## Evidence synthesis
 

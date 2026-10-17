@@ -1,9 +1,12 @@
 # P44 — ArchEHR-QA 2025 shared task
 
+- Leitura pessoal: indicada pelo estudante em 17 de outubro de 2026 para esta referência; data efetiva, versão e alcance por secções não especificados. Ver [registo de leitura](reading-register.md). A confirmação de leitura não altera a elegibilidade ou completa as verificações críticas em aberto.
+
+
 - **Identifier and full reference:** P44. Soni, S., Gayen, S., and Demner-Fushman, D. (2025). *Overview of the ArchEHR-QA 2025 Shared Task on Grounded Question Answering from Electronic Health Records*. BioNLP 2025, pp. 396–405.
 - **DOI or official URL:** [ACL Anthology](https://aclanthology.org/2025.bionlp-1.34/); [official PDF](https://aclanthology.org/2025.bionlp-1.34.pdf).
 - **Year and publication:** 2025 peer-reviewed workshop shared-task overview.
-- **Status:** AI-assisted first-pass reading of the official PDF on 1 October 2026; competition data, scoring code and submissions not reproduced; student review pending. Zotero link: pending.
+- **Historical source-check status:** AI-assisted first-pass reading of the official PDF on 1 October 2026; competition data, scoring code and submissions not reproduced; critical verification pending. Zotero link: pending.
 - **Thesis question:** How can a record-grounded answer be evaluated separately for correct content and cited patient evidence?
 - **Review traceability:** Newly identified exploratory P44 under draft protocol v0.1. Provisional **core benchmark candidate**; not yet formally retrieved or screened. Source/run, record/report/study IDs, eligibility reviewer and decision pending.
 - **Query retrieval:** Official publisher discovery, not a verified Scopus Q1 hit.

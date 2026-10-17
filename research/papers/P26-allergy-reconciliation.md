@@ -1,9 +1,12 @@
 # P26 Allergy-list reconciliation after drug challenge
 
+- Leitura pessoal: indicada pelo estudante em 17 de outubro de 2026 para esta referência; data efetiva, versão e alcance por secções não especificados. Ver [registo de leitura](reading-register.md). A confirmação de leitura não altera a elegibilidade ou completa as verificações críticas em aberto.
+
+
 - Identifier and full reference: P26. Lo, Y.-C., Varghese, S., Blackley, S. V., et al. (2022). *Reconciling Allergy Information in the Electronic Health Record After a Drug Challenge Using Natural Language Processing*. **Frontiers in Allergy 3**, 904923. [DOI: 10.3389/falgy.2022.904923](https://doi.org/10.3389/falgy.2022.904923).
 - Official sources: [publisher full text](https://www.frontiersin.org/journals/allergy/articles/10.3389/falgy.2022.904923/full); [PubMed](https://pubmed.ncbi.nlm.nih.gov/35769562/).
 - Year/publication: 2022, peer-reviewed journal article.
-- Status: partially read; AI-assisted first pass, student review pending. Methods, Results and Discussion checked; no underlying encounter-level data inspected.
+- Historical source-check status: partially read; AI-assisted first pass, critical verification pending. Methods, Results and Discussion checked; no underlying encounter-level data inspected.
 - Reading date: 1 October 2026. Zotero: not imported in this task.
 - Thesis question: can an assistant detect a stale allergy label by comparing longitudinal evidence, while leaving the correction to a clinician?
 - Review traceability: exploratory P26, provisional core candidate under [protocol 0.1](../prisma/README.md#review-protocol); formal search-run hit, report ID, eligibility and reviewer decision pending.

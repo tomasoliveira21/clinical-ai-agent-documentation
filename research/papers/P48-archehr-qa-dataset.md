@@ -1,9 +1,12 @@
 # P48 — ArchEHR-QA dataset and baselines
 
+- Leitura pessoal: indicada pelo estudante em 17 de outubro de 2026 para esta referência; data efetiva, versão e alcance por secções não especificados. Ver [registo de leitura](reading-register.md). A confirmação de leitura não altera a elegibilidade ou completa as verificações críticas em aberto.
+
+
 - **Identifier and full reference:** P48. Soni, S. and Demner-Fushman, D. (2026). *A Dataset for Addressing Patient’s Information Needs related to Clinical Course of Hospitalization*. **Scientific Data**. DOI 10.1038/s41597-026-06639-z. An earlier author manuscript was posted in 2025.
 - **DOI or official URL:** [Journal DOI](https://doi.org/10.1038/s41597-026-06639-z); [full author manuscript PDF](https://arxiv.org/pdf/2506.04156); [PhysioNet dataset v1.3](https://www.physionet.org/content/archehr-qa-bionlp-task-2025/1.3/).
 - **Year and publication:** 2026 peer-reviewed data paper; the full text consulted was the June 2025 author preprint and may differ from the journal version.
-- **Status:** AI-assisted first-pass reading of the full author PDF and final publication metadata on 1 October 2026. Journal page/PDF was not accessible through the research tool; final-version methods and tables need checking. No dataset download, reproduction or student review. Zotero link: pending.
+- **Historical source-check status:** AI-assisted first-pass reading of the full author PDF and final publication metadata on 1 October 2026. Journal page/PDF was not accessible through the research tool; final-version methods and tables need checking. No dataset download, reproduction or student review. Zotero link: pending.
 - **Thesis question:** How should a patient-record QA benchmark link questions, clinical evidence, citations and human reference answers?
 - **Review traceability:** Newly identified exploratory P48 under draft protocol v0.1. Provisional **core benchmark candidate**, separate report on the ArchEHR-QA dataset also used by [P44](P44-archehr-qa-shared-task.md). Formal source/run IDs, de-duplication, report/study linkage and eligibility pending. Do not count P44 and P48 automatically as two independent studies.
 - **Query retrieval:** Official journal, author manuscript and PhysioNet pages identified outside a logged bibliographic search.

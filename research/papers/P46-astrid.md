@@ -1,9 +1,12 @@
 # P46 — ASTRID clinical RAG evaluation
 
+- Leitura pessoal: indicada pelo estudante em 17 de outubro de 2026 para esta referência; data efetiva, versão e alcance por secções não especificados. Ver [registo de leitura](reading-register.md). A confirmação de leitura não altera a elegibilidade ou completa as verificações críticas em aberto.
+
+
 - **Identifier and full reference:** P46. He, Y. V., Chowdhury, M., Joselowitz, J., Higham, A., and Lim, E. (2025). *ASTRID — An Automated and Scalable TRIaD for the Evaluation of RAG-based Clinical Question Answering Systems*. Findings of ACL 2025, pp. 16700–16716.
 - **DOI or official URL:** [ACL Anthology](https://aclanthology.org/2025.findings-acl.857/); [official PDF](https://aclanthology.org/2025.findings-acl.857.pdf).
 - **Year and publication:** 2025 peer-reviewed conference findings paper.
-- **Status:** AI-assisted first-pass reading of the official PDF on 1 October 2026; no metric/code reproduction or student review. Zotero link: pending.
+- **Historical source-check status:** AI-assisted first-pass reading of the official PDF on 1 October 2026; no metric/code reproduction or student review. Zotero link: pending.
 - **Thesis question:** How can evaluation distinguish grounded answers, appropriate refusal and clinical relevance in a physician-assistance agent?
 - **Review traceability:** New exploratory P46 under draft protocol v0.1. Provisional **background/evaluation candidate**; formal source/run, record/report/study IDs and eligibility decision pending.
 - **Query retrieval:** Official paper discovery, not verified Q1/Scopus export retrieval.

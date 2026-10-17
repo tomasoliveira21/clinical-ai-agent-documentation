@@ -1,9 +1,12 @@
 # P62 — FHIR-AgentBench: retrieval and answer errors on interoperable records
 
+- Leitura pessoal: indicada pelo estudante em 17 de outubro de 2026 para esta referência; data efetiva, versão e alcance por secções não especificados. Ver [registo de leitura](reading-register.md). A confirmação de leitura não altera a elegibilidade ou completa as verificações críticas em aberto.
+
+
 - **Identifier and full reference:** P62. Lee, G., Bach, E., Yang, E., Pollard, T., Johnson, A., Choi, E., Jia, Y., & Lee, J. H. (2026). *FHIR-AgentBench: Benchmarking LLM Agents for Realistic Interoperable EHR Question Answering*. Proceedings of the Fifth Machine Learning for Health Symposium, **PMLR 297**, 1297–1315.
 - **Official sources:** [PMLR publication](https://proceedings.mlr.press/v297/lee26a.html); [full author PDF](https://arxiv.org/pdf/2509.19319); [code/data repository](https://github.com/glee4810/FHIR-AgentBench).
 - **Year and publication:** ML4H 2025 meeting, proceedings published 2026; peer-reviewed conference paper. The consulted PDF is arXiv v2, so final PMLR figures should be compared before thesis citation.
-- **Status:** AI-assisted reading of author PDF construction, Tables 1–4, results and error analysis on 1 October 2026; student/final-version verification pending.
+- **Historical source-check status:** AI-assisted reading of author PDF construction, Tables 1–4, results and error analysis on 1 October 2026; student/final-version verification pending.
 - **Thesis question:** How can a synthetic EHR agent be evaluated separately for retrieving the right patient facts and interpreting them correctly, including no-answer cases?
 - **Review traceability:** Exploratory P62 under draft protocol v0.1. Provisional **core agent-evaluation candidate**; formal search, record/report/study IDs, eligibility decision and reviewer pending.
 - **Query retrieval:** Targeted web discovery, not a verified Scopus export hit.

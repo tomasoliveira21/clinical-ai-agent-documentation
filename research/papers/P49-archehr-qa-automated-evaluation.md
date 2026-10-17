@@ -1,9 +1,12 @@
 # P49 — Automated evaluation of ArchEHR-QA answers
 
+- Leitura pessoal: indicada pelo estudante em 17 de outubro de 2026 para esta referência; data efetiva, versão e alcance por secções não especificados. Ver [registo de leitura](reading-register.md). A confirmação de leitura não altera a elegibilidade ou completa as verificações críticas em aberto.
+
+
 - **Identifier and full reference:** P49. Soni, S. and Demner-Fushman, D. (2026). *Automated evaluation can distinguish the good and bad AI responses to patient questions about hospitalization*. **npj Digital Medicine 9, 656**.
 - **DOI or official URL:** [Journal article](https://www.nature.com/articles/s41746-026-02727-x); [author preprint v2 full PDF](https://arxiv.org/pdf/2510.00436); [arXiv record](https://arxiv.org/abs/2510.00436).
 - **Year and publication:** 2026 peer-reviewed journal article; author preprint v2 dated May 2026.
-- **Status:** AI-assisted first-pass reading of author preprint v2 and final journal metadata/search excerpts on 1 October 2026. Journal full text was not accessible through the research tool; verify any version-specific differences. No metric reproduction or student review. Zotero link: pending.
+- **Historical source-check status:** AI-assisted first-pass reading of author preprint v2 and final journal metadata/search excerpts on 1 October 2026. Journal full text was not accessible through the research tool; verify any version-specific differences. No metric reproduction or student review. Zotero link: pending.
 - **Thesis question:** Which automated metrics meaningfully track human judgements of answer completeness, patient-evidence use and external-knowledge use?
 - **Review traceability:** New exploratory P49 under draft protocol v0.1. Provisional **background/evaluation candidate**; uses the ArchEHR-QA dataset family also described in [P44](P44-archehr-qa-shared-task.md) and [P48](P48-archehr-qa-dataset.md). Formal record/report/study linkage and eligibility pending; do not count all three as independent patient datasets.
 - **Query retrieval:** Found via official journal/preprint discovery, not a logged Q1 search result.

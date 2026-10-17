@@ -1,9 +1,12 @@
 # P28 RxNorm clinical drug normalization reading note
 
+- Leitura pessoal: indicada pelo estudante em 17 de outubro de 2026 para esta referência; data efetiva, versão e alcance por secções não especificados. Ver [registo de leitura](reading-register.md). A confirmação de leitura não altera a elegibilidade ou completa as verificações críticas em aberto.
+
+
 - Identifier and full reference: P28. Nelson, S. J., Zeng, K., Kilbourne, J., Powell, T. and Moore, R. (2011). *Normalized names for clinical drugs: RxNorm at 6 years*. **Journal of the American Medical Informatics Association 18(4)**, 441–448. [DOI: 10.1136/amiajnl-2011-000116](https://doi.org/10.1136/amiajnl-2011-000116).
 - Official sources: [article full text](https://pmc.ncbi.nlm.nih.gov/articles/PMC3128404/); [NLM publication listing](https://www.nlm.nih.gov/research/umls/rxnorm/history_and_pubs.html).
 - Year/publication: 2011, peer-reviewed resource/method paper.
-- Status: partially read; AI-assisted first pass, student review pending. Abstract, Introduction, content model, use cases and distribution discussion consulted.
+- Historical source-check status: partially read; AI-assisted first pass, critical verification pending. Abstract, Introduction, content model, use cases and distribution discussion consulted.
 - Reading date: 1 October 2026. Zotero: not imported in this task.
 - Thesis question: how can different names for the same medication be mapped before checking allergies or interactions?
 - Review traceability: exploratory P28, likely background terminology candidate under [protocol 0.1](../prisma/README.md#review-protocol); formal query hit and eligibility pending.

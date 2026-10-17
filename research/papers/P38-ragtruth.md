@@ -1,9 +1,12 @@
 # P38 RAGTruth reading note
 
+- Leitura pessoal: indicada pelo estudante em 17 de outubro de 2026 para esta referência; data efetiva, versão e alcance por secções não especificados. Ver [registo de leitura](reading-register.md). A confirmação de leitura não altera a elegibilidade ou completa as verificações críticas em aberto.
+
+
 - Identifier and full reference: P38. Niu, C., Wu, Y., Zhu, J., et al. (2024). *RAGTruth: A Hallucination Corpus for Developing Trustworthy Retrieval-Augmented Language Models*. **ACL 2024 Long Papers**, 10862–10878. [DOI: 10.18653/v1/2024.acl-long.585](https://doi.org/10.18653/v1/2024.acl-long.585).
 - Official sources: [ACL Anthology](https://aclanthology.org/2024.acl-long.585/); [PDF](https://aclanthology.org/2024.acl-long.585.pdf).
 - Year/publication: 2024, peer-reviewed conference paper.
-- Status: partially read; AI-assisted first pass, student review pending. Dataset/task description, Table 5, taxonomy, limitations inspected.
+- Historical source-check status: partially read; AI-assisted first pass, critical verification pending. Dataset/task description, Table 5, taxonomy, limitations inspected.
 - Reading date: 1 October 2026. Zotero: not imported in this task.
 - Thesis question: what unsupported claims remain when generation is supplied with retrieved evidence, and how can they be labeled?
 - Review traceability: exploratory P38, provisional background RAG-evaluation candidate under [protocol 0.1](../prisma/README.md#review-protocol); formal run hit and eligibility pending.

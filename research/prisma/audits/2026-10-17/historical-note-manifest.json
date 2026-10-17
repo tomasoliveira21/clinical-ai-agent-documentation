@@ -1,0 +1,332 @@
+[
+  {
+    "path": "research/papers/P40-lost-in-the-middle.md",
+    "sha256_before_reading_register_update": "8d087bffd7458c6eddfda5ea27700720727f2d90f14670d605f84e00eb0a9f28",
+    "source_git_revision": "9211c0afb3bbe48e02e9afbbd33a374b0b4887c1"
+  },
+  {
+    "path": "research/papers/P19-ehrcon.md",
+    "sha256_before_reading_register_update": "9c632c438a2ba123a09f5476568c8651c815c3a18bce0884098a45051d3e884c",
+    "source_git_revision": "9211c0afb3bbe48e02e9afbbd33a374b0b4887c1"
+  },
+  {
+    "path": "research/papers/P58-chemotimelines.md",
+    "sha256_before_reading_register_update": "71de74cdace00cddd19cd0fe659295729b16b34ecfc11aba5494303ae06e72e0",
+    "source_git_revision": "9211c0afb3bbe48e02e9afbbd33a374b0b4887c1"
+  },
+  {
+    "path": "research/papers/P62-fhir-agentbench.md",
+    "sha256_before_reading_register_update": "fcbf60a5592fe23373b60840492b36822bebf2f620fd98e3b478d53aa2e6a5d5",
+    "source_git_revision": "9211c0afb3bbe48e02e9afbbd33a374b0b4887c1"
+  },
+  {
+    "path": "research/papers/P26-allergy-reconciliation.md",
+    "sha256_before_reading_register_update": "3cf4e8331eb398251c6cc84cf56c1c286ea58bbcdefd35f7e391659c46a7fa1f",
+    "source_git_revision": "9211c0afb3bbe48e02e9afbbd33a374b0b4887c1"
+  },
+  {
+    "path": "research/papers/P38-ragtruth.md",
+    "sha256_before_reading_register_update": "1c5a7ea7ed8edd807120ddb9595e932ca5860343bc7504eeafb95d2c36fe41b8",
+    "source_git_revision": "9211c0afb3bbe48e02e9afbbd33a374b0b4887c1"
+  },
+  {
+    "path": "research/papers/P07-aci-bench.md",
+    "sha256_before_reading_register_update": "12254e01cd014ed5773da196fd6a2f0f87b8ff44b08f61971a177a0a404fa280",
+    "source_git_revision": "9211c0afb3bbe48e02e9afbbd33a374b0b4887c1"
+  },
+  {
+    "path": "research/papers/S02-ragas.md",
+    "sha256_before_reading_register_update": "4adc0fc4902dbc0d391d1ce0aac6231ebad6e213de402a266039c7f408a6dcc5",
+    "source_git_revision": "9211c0afb3bbe48e02e9afbbd33a374b0b4887c1"
+  },
+  {
+    "path": "research/papers/P46-astrid.md",
+    "sha256_before_reading_register_update": "01c20f97d19ec34e78116c4f1d3a7a5f977578a87c0ef3ba00c37f457a156b5b",
+    "source_git_revision": "9211c0afb3bbe48e02e9afbbd33a374b0b4887c1"
+  },
+  {
+    "path": "research/papers/P52-ckd-medication-benchmark.md",
+    "sha256_before_reading_register_update": "34627e94d93f8acc96a7d098bd1b905e14c412e3b82f80299cde0c0bbb2a62e0",
+    "source_git_revision": "9211c0afb3bbe48e02e9afbbd33a374b0b4887c1"
+  },
+  {
+    "path": "research/papers/P34-synthetic-ehr-bias.md",
+    "sha256_before_reading_register_update": "2702ea94fca1b7519617f8f85efbb3de7aed9235cd8b4f267b7569e05296736d",
+    "source_git_revision": "9211c0afb3bbe48e02e9afbbd33a374b0b4887c1"
+  },
+  {
+    "path": "research/papers/P17-longhealth.md",
+    "sha256_before_reading_register_update": "6f1266bb1c0a45ba10d02e45f77dff918553df054a47dc38f98a7c22a650fc7b",
+    "source_git_revision": "9211c0afb3bbe48e02e9afbbd33a374b0b4887c1"
+  },
+  {
+    "path": "research/papers/P03-timer.md",
+    "sha256_before_reading_register_update": "aa1f3445d64fb680d36046540d0d58ee4402d919902090e4e154ff6b47e4a0b5",
+    "source_git_revision": "9211c0afb3bbe48e02e9afbbd33a374b0b4887c1"
+  },
+  {
+    "path": "research/papers/P64-amrec.md",
+    "sha256_before_reading_register_update": "d87d1f117bd0126a3e65a0ea8394476cdb0d43b63f9e610610dd8075e1a5a788",
+    "source_git_revision": "9211c0afb3bbe48e02e9afbbd33a374b0b4887c1"
+  },
+  {
+    "path": "research/papers/P44-archehr-qa-shared-task.md",
+    "sha256_before_reading_register_update": "cd76482e1c6350b4b6bff8cd35bbd296304b76f191659c0ee990b4a7809426a1",
+    "source_git_revision": "9211c0afb3bbe48e02e9afbbd33a374b0b4887c1"
+  },
+  {
+    "path": "research/papers/P18-ehrnoteqa.md",
+    "sha256_before_reading_register_update": "64b9dd9173777738d3551e19fceb95d0858b33a268a3943bdee50245ba96a95f",
+    "source_git_revision": "9211c0afb3bbe48e02e9afbbd33a374b0b4887c1"
+  },
+  {
+    "path": "research/papers/P32-synthea-validity.md",
+    "sha256_before_reading_register_update": "6c76afeb43a4ff11c2f3711ba569c3d25e42a972c45fc85cc06893829df6149f",
+    "source_git_revision": "9211c0afb3bbe48e02e9afbbd33a374b0b4887c1"
+  },
+  {
+    "path": "research/papers/P16-ehrsql.md",
+    "sha256_before_reading_register_update": "b0f417d1205e00c11905da7e31f77fa1a5554be2a0131e9f022a2a898b65cfa5",
+    "source_git_revision": "9211c0afb3bbe48e02e9afbbd33a374b0b4887c1"
+  },
+  {
+    "path": "research/papers/P35-brazilian-portuguese-extraction.md",
+    "sha256_before_reading_register_update": "640aa598ee8ff9aa20e2c5ac7f7c35f913162c728110290b1fda0905f653c801",
+    "source_git_revision": "9211c0afb3bbe48e02e9afbbd33a374b0b4887c1"
+  },
+  {
+    "path": "research/papers/P06-synthea.md",
+    "sha256_before_reading_register_update": "6305a06afc854a080b7fd22f5290420e616eb99b2daaade7b19c64df45d736bc",
+    "source_git_revision": "9211c0afb3bbe48e02e9afbbd33a374b0b4887c1"
+  },
+  {
+    "path": "research/papers/P59-exprag-discharge-qa.md",
+    "sha256_before_reading_register_update": "117d797ea2eb6f77555d929657e4546dbfbc2e34459d8f937b2d213b569bb7a4",
+    "source_git_revision": "9211c0afb3bbe48e02e9afbbd33a374b0b4887c1"
+  },
+  {
+    "path": "research/papers/P25-ddi-detection.md",
+    "sha256_before_reading_register_update": "b1e88628916af0931c7fa3f856791b936c6693c60c1e5e7277d4a41e1fcc508d",
+    "source_git_revision": "9211c0afb3bbe48e02e9afbbd33a374b0b4887c1"
+  },
+  {
+    "path": "research/papers/P55-medication-discontinuation.md",
+    "sha256_before_reading_register_update": "ac25ba6c6d9690d6fa866b20db3e2ba84c8b6d770ec892b18d732f7405ab81b0",
+    "source_git_revision": "9211c0afb3bbe48e02e9afbbd33a374b0b4887c1"
+  },
+  {
+    "path": "research/papers/P49-archehr-qa-automated-evaluation.md",
+    "sha256_before_reading_register_update": "528c52d7c761765e74e0e7c5e057616c9d60456aaa5337dd520fcd2f627c6ad2",
+    "source_git_revision": "9211c0afb3bbe48e02e9afbbd33a374b0b4887c1"
+  },
+  {
+    "path": "research/papers/S01-nhs-synthetic-clinical-notes.md",
+    "sha256_before_reading_register_update": "0e3476e9ca3ef9d28dfb9f19fb26971e7d397dfc954c2761bd27cd3447a023b9",
+    "source_git_revision": "9211c0afb3bbe48e02e9afbbd33a374b0b4887c1"
+  },
+  {
+    "path": "research/papers/P48-archehr-qa-dataset.md",
+    "sha256_before_reading_register_update": "173955bc7f8b55592e5632c6a83fb44798f1c1ad33985af5c62cf3f08251a8ae",
+    "source_git_revision": "9211c0afb3bbe48e02e9afbbd33a374b0b4887c1"
+  },
+  {
+    "path": "research/papers/P56-clinical-rag-versus-long-context.md",
+    "sha256_before_reading_register_update": "6067c769cdb9bc0ea81dd6e7eb92385023667b27e3f6a0e200802c9c6fa57736",
+    "source_git_revision": "9211c0afb3bbe48e02e9afbbd33a374b0b4887c1"
+  },
+  {
+    "path": "research/papers/P23-malade.md",
+    "sha256_before_reading_register_update": "d860a06ad86ffb4f3dbf562ffddab5c6a759e02d1de3c32b547d699188e9e8e8",
+    "source_git_revision": "9211c0afb3bbe48e02e9afbbd33a374b0b4887c1"
+  },
+  {
+    "path": "research/papers/P36-european-portuguese-benchmark.md",
+    "sha256_before_reading_register_update": "bb9c9e1463ebd3f4d3a554aa03dc6c669438ae1dd68918b094340ab434f5867e",
+    "source_git_revision": "9211c0afb3bbe48e02e9afbbd33a374b0b4887c1"
+  },
+  {
+    "path": "research/papers/P14-react.md",
+    "sha256_before_reading_register_update": "f77918ab0328adc8edcf75858baebfcc94eb27a57beff3b599f737c5fd80a29e",
+    "source_git_revision": "9211c0afb3bbe48e02e9afbbd33a374b0b4887c1"
+  },
+  {
+    "path": "research/papers/P47-heliot.md",
+    "sha256_before_reading_register_update": "23d192e2765a6632db5d3137db9b319805261add6adc1de9761853501fa867e1",
+    "source_git_revision": "9211c0afb3bbe48e02e9afbbd33a374b0b4887c1"
+  },
+  {
+    "path": "research/papers/P09-rag.md",
+    "sha256_before_reading_register_update": "2693edf7492365e74317ef7c32961c98847f0c490211076f4f927c409295eb0d",
+    "source_git_revision": "9211c0afb3bbe48e02e9afbbd33a374b0b4887c1"
+  },
+  {
+    "path": "research/papers/P54-longmedbench.md",
+    "sha256_before_reading_register_update": "212d61dd57c27110bc8a3d5fd48ed36cb10a71bd454fd9082082f0a86c91da36",
+    "source_git_revision": "9211c0afb3bbe48e02e9afbbd33a374b0b4887c1"
+  },
+  {
+    "path": "research/papers/P33-trimedprompt.md",
+    "sha256_before_reading_register_update": "09a587224eb3de7ebaf2c77c14dec4a5b1564af47b98304b2ad343b41143ec57",
+    "source_git_revision": "9211c0afb3bbe48e02e9afbbd33a374b0b4887c1"
+  },
+  {
+    "path": "research/papers/P60-medcache.md",
+    "sha256_before_reading_register_update": "2efd4e0a6316e8d2ffdc9ecc4bc8453b4a3c0041b4ccba229f2ef2c840c32e5f",
+    "source_git_revision": "9211c0afb3bbe48e02e9afbbd33a374b0b4887c1"
+  },
+  {
+    "path": "research/papers/P24-druggpt.md",
+    "sha256_before_reading_register_update": "a9ebd5c8d7319ca6f4ac89f04fbb9de90b9ab79aaf682d9e1893fa434ec83417",
+    "source_git_revision": "9211c0afb3bbe48e02e9afbbd33a374b0b4887c1"
+  },
+  {
+    "path": "research/papers/P57-clinical-hindsight-bias.md",
+    "sha256_before_reading_register_update": "2b0c4dcc2ba5882d07276d2d268f2403c297fcb4ed8e88d1deeda16a45965520",
+    "source_git_revision": "9211c0afb3bbe48e02e9afbbd33a374b0b4887c1"
+  },
+  {
+    "path": "research/papers/P30-alert-overrides.md",
+    "sha256_before_reading_register_update": "bfc772ae2f5ce8af62c5e204a46d1b041e3f1feeb75b0baa78e05fda9a12eb14",
+    "source_git_revision": "9211c0afb3bbe48e02e9afbbd33a374b0b4887c1"
+  },
+  {
+    "path": "research/papers/P13-self-rag.md",
+    "sha256_before_reading_register_update": "b31e358a932badea40812f4784f94d70add3cb6f3da348ad9b8af3f87dffa0f3",
+    "source_git_revision": "9211c0afb3bbe48e02e9afbbd33a374b0b4887c1"
+  },
+  {
+    "path": "research/papers/P29-ddi-corpus.md",
+    "sha256_before_reading_register_update": "a3fb8441f3ba9d1f90a64c9eb7d1e0219bc691cc1820c9142908867a5546dd67",
+    "source_git_revision": "9211c0afb3bbe48e02e9afbbd33a374b0b4887c1"
+  },
+  {
+    "path": "research/papers/P01-medrag.md",
+    "sha256_before_reading_register_update": "516998dd8b15c2d597090b7b6fdbe4a998b92b7036eb3501e3d7671be6bc888c",
+    "source_git_revision": "9211c0afb3bbe48e02e9afbbd33a374b0b4887c1"
+  },
+  {
+    "path": "research/papers/P22-context.md",
+    "sha256_before_reading_register_update": "ee7bef17501a8d365bcfd5ff6400e70f8509d0cd05d5a3472f24403119f54be9",
+    "source_git_revision": "9211c0afb3bbe48e02e9afbbd33a374b0b4887c1"
+  },
+  {
+    "path": "research/papers/P31-asclepius.md",
+    "sha256_before_reading_register_update": "3e08f4e4dd243aa1393a32f3954f38542de75e0618057e20e7b6d4d4e665b28d",
+    "source_git_revision": "9211c0afb3bbe48e02e9afbbd33a374b0b4887c1"
+  },
+  {
+    "path": "research/papers/P61-medagentbench.md",
+    "sha256_before_reading_register_update": "67fc14d4d817e5661a3cd81ac33ac1000bc571d812a0622cfb4d793b617790a8",
+    "source_git_revision": "9211c0afb3bbe48e02e9afbbd33a374b0b4887c1"
+  },
+  {
+    "path": "research/papers/P53-synthetic-hospital.md",
+    "sha256_before_reading_register_update": "7f58037e915e65214e827b3afb6518615ca2ac1303e469003439cd45f0a7880b",
+    "source_git_revision": "9211c0afb3bbe48e02e9afbbd33a374b0b4887c1"
+  },
+  {
+    "path": "research/papers/P37-factscore.md",
+    "sha256_before_reading_register_update": "86c1f5a62125b55bee82ef537f4219aea8aca1e38638f011423f19825683e40e",
+    "source_git_revision": "9211c0afb3bbe48e02e9afbbd33a374b0b4887c1"
+  },
+  {
+    "path": "research/papers/P51-raster.md",
+    "sha256_before_reading_register_update": "6afefc91d1af3329ebe502eaaec1cee3732f5de2df59662fa11adcead08cefc0",
+    "source_git_revision": "9211c0afb3bbe48e02e9afbbd33a374b0b4887c1"
+  },
+  {
+    "path": "research/papers/P27-drugbank-5.md",
+    "sha256_before_reading_register_update": "608ade611c65b15c63ad1875dd663105845439b5dcc9ed6ec074c7783e698c50",
+    "source_git_revision": "9211c0afb3bbe48e02e9afbbd33a374b0b4887c1"
+  },
+  {
+    "path": "research/papers/P05-alce.md",
+    "sha256_before_reading_register_update": "d37c95702b679a984deec31611120f326353045f40312e70adbe87c101fc0b16",
+    "source_git_revision": "9211c0afb3bbe48e02e9afbbd33a374b0b4887c1"
+  },
+  {
+    "path": "research/papers/P45-rgar.md",
+    "sha256_before_reading_register_update": "ef889486dd832c246349119b9cbfda19a75e65a9a269f580beeef2e3c2638b89",
+    "source_git_revision": "9211c0afb3bbe48e02e9afbbd33a374b0b4887c1"
+  },
+  {
+    "path": "research/papers/P42-clinical-summarization.md",
+    "sha256_before_reading_register_update": "0619e9ca75a95a136d4740573b18ba65763bba62133cd9a8173f6b58c95f4607",
+    "source_git_revision": "9211c0afb3bbe48e02e9afbbd33a374b0b4887c1"
+  },
+  {
+    "path": "research/papers/P63-dual-stream-reconciliation.md",
+    "sha256_before_reading_register_update": "1ca2e6cf787c890b6ed4cb9d19d33b305e92e8a7f8e21d9a2b29b7b033c0971e",
+    "source_git_revision": "9211c0afb3bbe48e02e9afbbd33a374b0b4887c1"
+  },
+  {
+    "path": "research/papers/P08-ehr-rag.md",
+    "sha256_before_reading_register_update": "c8e5f425146c60a6f41f369052fbc12cd7231e7950bfe6c734e2f8976e9749d7",
+    "source_git_revision": "9211c0afb3bbe48e02e9afbbd33a374b0b4887c1"
+  },
+  {
+    "path": "research/papers/P21-i2b2-temporal-relations.md",
+    "sha256_before_reading_register_update": "3bdc876c75ff0007c9df57268bcc4bb96618a6b73dd9973412e783ed588149ef",
+    "source_git_revision": "9211c0afb3bbe48e02e9afbbd33a374b0b4887c1"
+  },
+  {
+    "path": "research/papers/P04-ehragent.md",
+    "sha256_before_reading_register_update": "cfb110cdcd7e80eae04b277ad8fd13f7015741729f5b00132e15bfcba9c05e51",
+    "source_git_revision": "9211c0afb3bbe48e02e9afbbd33a374b0b4887c1"
+  },
+  {
+    "path": "research/papers/P43-clinical-decision-making.md",
+    "sha256_before_reading_register_update": "32bb685a73fd16cc9fe2c5726169c0b55398b762e135cf9f7bab0f948fd2a85a",
+    "source_git_revision": "9211c0afb3bbe48e02e9afbbd33a374b0b4887c1"
+  },
+  {
+    "path": "research/papers/P50-medication-safety-copilot.md",
+    "sha256_before_reading_register_update": "d5cf43445a6999a752d92fb04efa5af13ff7e39368cfd7dade405b92bb1f19b1",
+    "source_git_revision": "9211c0afb3bbe48e02e9afbbd33a374b0b4887c1"
+  },
+  {
+    "path": "research/papers/P12-medical-graph-rag.md",
+    "sha256_before_reading_register_update": "9354d79490fe6ce19fb94d087b592c338ad4d7cf2bea2f74a7690e788d4a334c",
+    "source_git_revision": "9211c0afb3bbe48e02e9afbbd33a374b0b4887c1"
+  },
+  {
+    "path": "research/papers/P41-attribute-or-abstain.md",
+    "sha256_before_reading_register_update": "d327f1ab51b6acbe77c9921aa492701c30d7fe51b585a0d07caac97829c96c49",
+    "source_git_revision": "9211c0afb3bbe48e02e9afbbd33a374b0b4887c1"
+  },
+  {
+    "path": "research/papers/P15-drugehrqa.md",
+    "sha256_before_reading_register_update": "cccdfd518c0cd21889dea67a7c2b610ee00842fcfc5745c1f86b1f272c478e19",
+    "source_git_revision": "9211c0afb3bbe48e02e9afbbd33a374b0b4887c1"
+  },
+  {
+    "path": "research/papers/P28-rxnorm.md",
+    "sha256_before_reading_register_update": "1e289ad1b990eb2245ab942fdba6917d4277502ce52a4aa0a05ac54651cf7863",
+    "source_git_revision": "9211c0afb3bbe48e02e9afbbd33a374b0b4887c1"
+  },
+  {
+    "path": "research/papers/P10-almanac.md",
+    "sha256_before_reading_register_update": "f2692572ba00cabf5e4b9c40aaa3faff96225c976ac6691e1f14bee9c7b8b71d",
+    "source_git_revision": "9211c0afb3bbe48e02e9afbbd33a374b0b4887c1"
+  },
+  {
+    "path": "research/papers/P02-temporal-clinical-summarization.md",
+    "sha256_before_reading_register_update": "5a17d8d85cd9da2cf6087ad4e9061a15cc89be7d10ea040aec9ad398096112eb",
+    "source_git_revision": "9211c0afb3bbe48e02e9afbbd33a374b0b4887c1"
+  },
+  {
+    "path": "research/papers/P20-emrqa.md",
+    "sha256_before_reading_register_update": "ffce947eb3f4fb5c6fe768f9850af64ccc176595e765039431377508bab1f821",
+    "source_git_revision": "9211c0afb3bbe48e02e9afbbd33a374b0b4887c1"
+  },
+  {
+    "path": "research/papers/P39-ares.md",
+    "sha256_before_reading_register_update": "470630e0f7a5ec1b84597a9648b19bb0decea9a9c095ae35441132844caaf97a",
+    "source_git_revision": "9211c0afb3bbe48e02e9afbbd33a374b0b4887c1"
+  },
+  {
+    "path": "research/papers/P11-medcpt.md",
+    "sha256_before_reading_register_update": "ee8b619e77845c0bab89541964ddc3934b4e79ad04cc0cd43367496ac2357c82",
+    "source_git_revision": "9211c0afb3bbe48e02e9afbbd33a374b0b4887c1"
+  }
+]

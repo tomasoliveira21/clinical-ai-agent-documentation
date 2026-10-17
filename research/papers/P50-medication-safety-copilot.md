@@ -1,9 +1,12 @@
 # P50 — LLM co-pilot for medication safety
 
+- Leitura pessoal: indicada pelo estudante em 17 de outubro de 2026 para esta referência; data efetiva, versão e alcance por secções não especificados. Ver [registo de leitura](reading-register.md). A confirmação de leitura não altera a elegibilidade ou completa as verificações críticas em aberto.
+
+
 - **Identifier and full reference:** P50. Ong, J. C. L. et al. (2025). *Large language model as clinical decision support system augments medication safety in 16 clinical specialties*. **Cell Reports Medicine 6(10), 102323**.
 - **DOI or official URL:** [Publisher article / DOI 10.1016/j.xcrm.2025.102323](https://www.sciencedirect.com/science/article/pii/S2666379125003969); [PubMed Central full-text record](https://pmc.ncbi.nlm.nih.gov/articles/PMC12629785/); [author sample code/data](https://github.com/Liyuan1Y/CDSS-LLM-Cookbook).
 - **Year and publication:** 2025 peer-reviewed journal article. A 2024 arXiv predecessor uses **12 specialties/23 vignettes** and should not be conflated with this final 16-specialty study.
-- **Status:** AI-assisted **partial reading** on 1 October 2026 from publisher abstract and indexed official PubMed Central full-text excerpts; the live journal/PMC page did not render through the research tool. Full final tables/supplement and student review pending. Zotero link: pending.
+- **Historical source-check status:** AI-assisted **partial reading** on 1 October 2026 from publisher abstract and indexed official PubMed Central full-text excerpts; the live journal/PMC page did not render through the research tool. Full final tables/supplement and critical verification pending. Zotero link: pending.
 - **Thesis question:** Does an LLM-based medication review tool improve a healthcare professional's detection of drug-related problems compared with professional-alone and model-alone use?
 - **Review traceability:** New exploratory P50 under draft protocol v0.1. Provisional **high-priority core comparator candidate**, subject to formal search, full-text verification and task boundary. Run/record/report/study IDs and final decision pending.
 - **Query retrieval:** Publisher/PMC discovery, not a verified Scopus export hit.

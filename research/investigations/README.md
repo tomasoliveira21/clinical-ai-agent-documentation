@@ -12,3 +12,6 @@ Updated 17 October 2026. Investigations combine sources and actual resource chec
 The [bounded primary-source checks, Investigation 003](003-primary-source-checks.md), preserve source depth and access limitations. The [new direct execution, Investigation 005](005-direct-search-and-selection.md), records searches, metadata checks, automated proposals and retrieval separately from personal reading.
 
 Use [the template](TEMPLATE.md) only when another distinct question merits a new investigation. Connect decisions to [PRISMA](../prisma/README.md), [the information model](../design-considerations.md) and [evaluation](../evaluation.md). Completed resource checks do not imply an implemented system or final student/clinical approval.
+
+
+The [reading and count audit](../prisma/audits/2026-10-17/README.md) reconciles the 66 reference notes with the directed-check table and investigates exclusion/version issues. Reading indication, source-check depth and final eligibility remain separate records.

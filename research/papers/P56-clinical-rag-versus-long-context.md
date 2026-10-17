@@ -1,9 +1,12 @@
 # P56 — Clinical EHR RAG versus long-context input
 
+- Leitura pessoal: indicada pelo estudante em 17 de outubro de 2026 para esta referência; data efetiva, versão e alcance por secções não especificados. Ver [registo de leitura](reading-register.md). A confirmação de leitura não altera a elegibilidade ou completa as verificações críticas em aberto.
+
+
 - **Identifier and full reference:** P56. Myers, S. et al. (2026). *Evaluating retrieval-augmented generation versus long-context input for clinical reasoning over electronic health records*. **Journal of the American Medical Informatics Association**, advance article ocag139, published 8 September 2026.
 - **DOI or official URL:** [Final journal abstract and DOI 10.1093/jamia/ocag139](https://academic.oup.com/jamia/advance-article-abstract/doi/10.1093/jamia/ocag139/8788301); [PubMed](https://pubmed.ncbi.nlm.nih.gov/42710003/); [author manuscript arXiv:2508.14817v2](https://arxiv.org/pdf/2508.14817).
 - **Year and publication:** 2026 peer-reviewed journal corrected proof; author preprint originally submitted in 2025 and revised July 2026.
-- **Status:** AI-assisted reading on 1 October 2026 of the full author manuscript and final publisher/PubMed abstract. Paywalled final tables could not be checked; student final-version verification and Zotero link pending.
+- **Historical source-check status:** AI-assisted reading on 1 October 2026 of the full author manuscript and final publisher/PubMed abstract. Paywalled final tables could not be checked; student final-version verification and Zotero link pending.
 - **Thesis question:** Does targeted retrieval offer better or cheaper access to longitudinal patient evidence than simply supplying recent or very long note context, especially for medication timelines?
 - **Review traceability:** Exploratory P56 under draft protocol v0.1. Provisional **high-priority core method comparator**; formal search, record/report/study IDs, eligibility decision and reviewer pending.
 - **Query retrieval:** Web discovery, not a verified Scopus export hit.

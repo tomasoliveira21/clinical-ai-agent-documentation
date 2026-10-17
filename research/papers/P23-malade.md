@@ -1,9 +1,12 @@
 # P23 MALADE reading note
 
+- Leitura pessoal: indicada pelo estudante em 17 de outubro de 2026 para esta referência; data efetiva, versão e alcance por secções não especificados. Ver [registo de leitura](reading-register.md). A confirmação de leitura não altera a elegibilidade ou completa as verificações críticas em aberto.
+
+
 - Identifier and full reference: P23. Choi, J., Palumbo, N., Chalasani, P., Engelhard, M. M., Jha, S., Kumar, A., & Page, D. (2024). *MALADE: Orchestration of LLM-powered Agents with Retrieval Augmented Generation for Pharmacovigilance*. **Proceedings of the 9th Machine Learning for Healthcare Conference, PMLR 252**. [Official proceedings](https://proceedings.mlr.press/v252/choi24a.html).
 - Official sources: [paper PDF](https://raw.githubusercontent.com/mlresearch/v252/main/assets/choi24a/choi24a.pdf); [authors' implementation](https://github.com/jihyechoi77/malade). PMLR publishes a stable article URL but the PDF is served from its official `mlresearch` repository.
 - Year/publication: peer-reviewed MLHC 2024 paper.
-- Status: partially read; AI-assisted first pass, student review pending. Main paper and selected appendix passages reviewed; code and FDA queries not reproduced.
+- Historical source-check status: partially read; AI-assisted first pass, critical verification pending. Main paper and selected appendix passages reviewed; code and FDA queries not reproduced.
 - Reading date: 1 October 2026. Zotero: not imported in this task.
 - Thesis question: can tool-using RAG agents ground pharmacological risk statements in drug-label evidence, and what does that imply for a patient-specific assistant?
 - Review traceability: exploratory P23, provisional **background pharmacovigilance/method candidate** under [protocol 0.1](../prisma/README.md#review-protocol), since evaluation is drug-class/outcome association, not an individual patient's current regimen. Formal run/export, record/report ID, eligibility and student confirmation pending.

@@ -1,9 +1,12 @@
 # P20 emrQA reading note
 
+- Leitura pessoal: indicada pelo estudante em 17 de outubro de 2026 para esta referência; data efetiva, versão e alcance por secções não especificados. Ver [registo de leitura](reading-register.md). A confirmação de leitura não altera a elegibilidade ou completa as verificações críticas em aberto.
+
+
 - Identifier and full reference: P20. Pampari, A., Raghavan, P., Liang, J., & Peng, J. (2018). *emrQA: A Large Corpus for Question Answering on Electronic Medical Records*. **EMNLP 2018**, 2357–2368. DOI: [10.18653/v1/D18-1258](https://doi.org/10.18653/v1/D18-1258).
 - Official sources: [ACL Anthology record](https://aclanthology.org/D18-1258/); [paper PDF](https://aclanthology.org/D18-1258.pdf); [authors' generation scripts](https://github.com/panushri25/emrQA).
 - Year/publication: peer-reviewed EMNLP 2018 paper.
-- Status: partially read; AI-assisted first pass, student review pending. Main paper reviewed; restricted i2b2 data and generation scripts not reproduced.
+- Historical source-check status: partially read; AI-assisted first pass, critical verification pending. Main paper reviewed; restricted i2b2 data and generation scripts not reproduced.
 - Reading date: 1 October 2026. Zotero: not imported in this task.
 - Thesis question: how can patient-specific clinical QA questions, symbolic forms and answer evidence be generated and evaluated without confusing large template-derived datasets with diverse clinician questions?
 - Review traceability: exploratory P20, provisional **core benchmark/method candidate** under [protocol 0.1](../prisma/README.md#review-protocol); source/run, record/report IDs, formal eligibility and student confirmation pending.

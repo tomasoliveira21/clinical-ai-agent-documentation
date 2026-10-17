@@ -1,9 +1,12 @@
 # P58 — ChemoTimelines: medication-event timelines from notes
 
+- Leitura pessoal: indicada pelo estudante em 17 de outubro de 2026 para esta referência; data efetiva, versão e alcance por secções não especificados. Ver [registo de leitura](reading-register.md). A confirmação de leitura não altera a elegibilidade ou completa as verificações críticas em aberto.
+
+
 - **Identifier and full reference:** P58. Zhang, T. M. et al. (2025). *UW-BioNLP at ChemoTimelines 2025: Thinking, Fine-Tuning, and Dictionary-Enhanced LLM Systems for Chemotherapy Timeline Extraction*. Proceedings of the 7th Clinical NLP Workshop, 40–56.
 - **DOI or official URL:** [ACL Anthology paper](https://aclanthology.org/2025.clinicalnlp-1.6/); [official PDF](https://aclanthology.org/2025.clinicalnlp-1.6.pdf).
 - **Year and publication:** 2025 peer-reviewed workshop/system paper.
-- **Status:** AI-assisted reading of official PDF methods, results and error analysis on 1 October 2026; student verification of full paper/task rules and Zotero link pending.
+- **Historical source-check status:** AI-assisted reading of official PDF methods, results and error analysis on 1 October 2026; student verification of full paper/task rules and Zotero link pending.
 - **Thesis question:** How can dated treatment mentions from multiple notes be normalized into a patient-level medication timeline, and where do extraction/aggregation errors arise?
 - **Review traceability:** Exploratory P58 under draft protocol v0.1. Provisional **core temporal-medication method candidate**; formal search, record/report/study IDs, eligibility decision and reviewer pending.
 - **Query retrieval:** Targeted web discovery, not a verified Scopus export hit.

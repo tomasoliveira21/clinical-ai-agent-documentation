@@ -1,9 +1,12 @@
 # P55 — Medication extraction and discontinuation from EHR notes
 
+- Leitura pessoal: indicada pelo estudante em 17 de outubro de 2026 para esta referência; data efetiva, versão e alcance por secções não especificados. Ver [registo de leitura](reading-register.md). A confirmação de leitura não altera a elegibilidade ou completa as verificações críticas em aberto.
+
+
 - **Identifier and full reference:** P55. Shao, C. et al. (2025/2026). *Scalable medication extraction and discontinuation identification from electronic health records using large language models*. **Journal of Clinical Epidemiology 189**, 112049; online 11 November 2025, volume indexed as 2026.
 - **DOI or official URL:** [DOI 10.1016/j.jclinepi.2025.112049 / publisher](https://doi.org/10.1016/j.jclinepi.2025.112049); [PMC author manuscript](https://pmc.ncbi.nlm.nih.gov/articles/PMC12714491/); [author preprint PDF](https://arxiv.org/pdf/2506.11137).
 - **Year and publication:** Final peer-reviewed journal article, 2025 online / 2026 volume. The full-text numbers below were checked in the **author preprint** and official PMC indexed excerpts; any final-table changes require confirmation in the journal version.
-- **Status:** AI-assisted reading of preprint methods, Tables 1–5, discussion and limitations on 1 October 2026; official final abstract/metadata checked. Student final-version verification and Zotero link pending.
+- **Historical source-check status:** AI-assisted reading of preprint methods, Tables 1–5, discussion and limitations on 1 October 2026; official final abstract/metadata checked. Student final-version verification and Zotero link pending.
 - **Thesis question:** Can a system distinguish active, discontinued and merely mentioned medicines from clinical text, and how much does error propagate from extraction to status classification?
 - **Review traceability:** Exploratory P55 under draft protocol v0.1. Provisional **core task/evaluation candidate**; real-data study can inform a synthetic-only implementation. Formal search, record/report/study IDs and eligibility review pending.
 - **Query retrieval:** Discovered through targeted literature search, not a verified Scopus export hit.

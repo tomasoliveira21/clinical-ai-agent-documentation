@@ -1,9 +1,12 @@
 # P22 ConText reading note
 
+- Leitura pessoal: indicada pelo estudante em 17 de outubro de 2026 para esta referência; data efetiva, versão e alcance por secções não especificados. Ver [registo de leitura](reading-register.md). A confirmação de leitura não altera a elegibilidade ou completa as verificações críticas em aberto.
+
+
 - Identifier and full reference: P22. Harkema, H., Dowling, J. N., Thornblade, T., & Chapman, W. W. (2009). *ConText: An algorithm for determining negation, experiencer, and temporal status from clinical reports*. **Journal of Biomedical Informatics 42**(5), 839–851. DOI: [10.1016/j.jbi.2009.05.002](https://doi.org/10.1016/j.jbi.2009.05.002).
 - Official sources: [author manuscript at PubMed Central](https://pmc.ncbi.nlm.nih.gov/articles/PMC2757457/); [publisher record](https://www.sciencedirect.com/science/article/pii/S1532046409000744).
 - Year/publication: peer-reviewed 2009 article; NIH manuscript available later.
-- Status: partially read; AI-assisted first pass, student review pending. Primary author manuscript methods, results, error analysis and discussion consulted through indexed full-text excerpts; source code/reimplementation not audited.
+- Historical source-check status: partially read; AI-assisted first pass, critical verification pending. Primary author manuscript methods, results, error analysis and discussion consulted through indexed full-text excerpts; source code/reimplementation not audited.
 - Reading date: 1 October 2026. Zotero: not imported in this task.
 - Thesis question: how can the assistant avoid turning negated, hypothetical, historical or family-member mentions into current patient facts?
 - Review traceability: exploratory P22, provisional **background method candidate** under [protocol 0.1](../prisma/README.md#review-protocol). Formal search-run/export, record/report ID, eligibility and student confirmation pending.

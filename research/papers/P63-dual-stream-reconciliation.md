@@ -1,9 +1,12 @@
 # P63 — Dual-stream clinical discrepancy detection
 
+- Leitura pessoal: indicada pelo estudante em 17 de outubro de 2026 para esta referência; data efetiva, versão e alcance por secções não especificados. Ver [registo de leitura](reading-register.md). A confirmação de leitura não altera a elegibilidade ou completa as verificações críticas em aberto.
+
+
 - **Identifier and full reference:** P63. Pugh, S. L., Yang, E., Sutherland, A. M., & Breschi, A. (2026). *Detecting Clinical Discrepancies in Health Coaching Agents: A Dual-Stream Memory and Reconciliation Architecture*. Proceedings of the 11th Machine Learning for Healthcare Conference, **PMLR 340**, 1581–1612.
 - **Official sources:** [PMLR publication](https://proceedings.mlr.press/v340/pugh26a.html); [full author PDF](https://arxiv.org/pdf/2604.27045).
 - **Year and publication:** 2026 peer-reviewed conference paper. Numerical detail below is from the accessible arXiv author PDF; compare with the final PDF before thesis citation.
-- **Status:** AI-assisted reading of full author paper, methods, Tables 2–4, discussion and limitations on 1 October 2026; student/final-version verification pending.
+- **Historical source-check status:** AI-assisted reading of full author paper, methods, Tables 2–4, discussion and limitations on 1 October 2026; student/final-version verification pending.
 - **Thesis question:** How should a clinical assistant reconcile a newly reported medication change with a possibly stale EHR entry without silently overwriting either source?
 - **Review traceability:** Exploratory P63 under draft protocol v0.1. Provisional **core medication-reconciliation method candidate**; formal retrieval, eligibility and reviewer decision pending.
 - **Query retrieval:** Targeted web discovery, not a verified Scopus export hit.

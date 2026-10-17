@@ -1,9 +1,12 @@
 # P52 — Synthetic CKD medication-review benchmark
 
+- Leitura pessoal: indicada pelo estudante em 17 de outubro de 2026 para esta referência; data efetiva, versão e alcance por secções não especificados. Ver [registo de leitura](reading-register.md). A confirmação de leitura não altera a elegibilidade ou completa as verificações críticas em aberto.
+
+
 - **Identifier and full reference:** P52. Chuang, K.-C., Lin, H.-J., and Lin, H.-M. (2026). *Frontier Large Language Models for Comprehensive Medication Review in CKD Patients with Polypharmacy: A Trap-Embedded Synthetic Benchmark*. medRxiv preprint, version 1, posted 26 May 2026.
 - **DOI or official URL:** [medRxiv record and DOI 10.64898/2026.05.23.26353939](https://www.medrxiv.org/content/10.64898/2026.05.23.26353939v1); [full-text route](https://www.medrxiv.org/content/10.64898/2026.05.23.26353939v1.full).
 - **Year and publication:** 2026 preprint; **not peer reviewed** as of this reading.
-- **Status:** AI-assisted **partial reading** on 1 October 2026: official medRxiv abstract and indexed full-text excerpts (Introduction, Methods, Results, Discussion, Data Availability). The live full-text/PDF returned 403, so unindexed sections, tables and supplement remain unchecked. Student full-text verification and Zotero link pending.
+- **Historical source-check status:** AI-assisted **partial reading** on 1 October 2026: official medRxiv abstract and indexed full-text excerpts (Introduction, Methods, Results, Discussion, Data Availability). The live full-text/PDF returned 403, so unindexed sections, tables and supplement remain unchecked. Student full-text verification and Zotero link pending.
 - **Thesis question:** What failure modes should a synthetic, open-ended medication-review benchmark expose, and how should safety-critical omissions and unsupported recommendations be scored?
 - **Review traceability:** Exploratory P52 under draft protocol v0.1. Provisional **core evaluation-design candidate**; formal search, record/report/study IDs, eligibility decision and reviewer pending.
 - **Query retrieval:** Discovered via web literature search, not a verified Scopus search/export hit.

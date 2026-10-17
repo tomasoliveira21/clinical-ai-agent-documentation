@@ -1,9 +1,12 @@
 # P60 — MedCache: temporally valid memory for clinical agents
 
+- Leitura pessoal: indicada pelo estudante em 17 de outubro de 2026 para esta referência; data efetiva, versão e alcance por secções não especificados. Ver [registo de leitura](reading-register.md). A confirmação de leitura não altera a elegibilidade ou completa as verificações críticas em aberto.
+
+
 - **Identifier and full reference:** P60. Chan, H. T. (U.), Wu, C., Liu, X., Zheng, B., Shen, L., Chen, J., & Mao, Z. M. (2026). *MedCache: Efficient and Temporally Valid Memory for Longitudinal Clinical Agents*. arXiv:2608.29528v1.
 - **Official source:** [arXiv record](https://arxiv.org/abs/2608.29528) and [author PDF](https://arxiv.org/pdf/2608.29528).
 - **Year and publication:** 2026 preprint; peer review not established by the consulted version.
-- **Status:** AI-assisted reading of full author PDF, including methods, Tables 1–7, ablations, external data and limitations, on 1 October 2026; student and code/data availability verification pending.
+- **Historical source-check status:** AI-assisted reading of full author PDF, including methods, Tables 1–7, ablations, external data and limitations, on 1 October 2026; student and code/data availability verification pending.
 - **Thesis question:** What patient-memory design keeps medication and other clinical facts valid at a given consultation time, and when does a specialist-agent team help more than one reader?
 - **Review traceability:** Exploratory P60 under draft protocol v0.1. Provisional **high-priority core temporal-agent comparator**; formal search, record/report/study IDs, eligibility decision and reviewer pending.
 - **Query retrieval:** Targeted web discovery, not a verified Scopus export hit.

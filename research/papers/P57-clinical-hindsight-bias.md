@@ -1,9 +1,12 @@
 # P57 — Hindsight bias from future clinical information
 
+- Leitura pessoal: indicada pelo estudante em 17 de outubro de 2026 para esta referência; data efetiva, versão e alcance por secções não especificados. Ver [registo de leitura](reading-register.md). A confirmação de leitura não altera a elegibilidade ou completa as verificações críticas em aberto.
+
+
 - **Identifier and full reference:** P57. Matsuura, M., Kumar, S., Kadam, O., and Weiss, J. C. (2026). *Hindsight Bias in Clinical Temporal Reasoning: How Future Data Exposure Affects Large Language Model Judgment*. arXiv:2609.13454v1; manuscript labelled submitted to ML4H 2026.
 - **DOI or official URL:** [arXiv record](https://arxiv.org/abs/2609.13454); [official author PDF](https://arxiv.org/pdf/2609.13454).
 - **Year and publication:** 2026 preprint; conference acceptance/peer review not established by the consulted version.
-- **Status:** AI-assisted reading of methods, results, discussion and limitations in the full PDF on 1 October 2026; appendices selectively checked, student verification and Zotero link pending.
+- **Historical source-check status:** AI-assisted reading of methods, results, discussion and limitations in the full PDF on 1 October 2026; appendices selectively checked, student verification and Zotero link pending.
 - **Thesis question:** Does revealing post-decision events change a model's judgment about what was supportable at an earlier clinical time?
 - **Review traceability:** Exploratory P57 under draft protocol v0.1. Provisional **core temporal-evaluation candidate**; formal search, record/report/study IDs, eligibility decision and reviewer pending.
 - **Query retrieval:** Web discovery, not a verified Scopus export hit.

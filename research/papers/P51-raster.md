@@ -1,9 +1,12 @@
 # P51 — RASTeR: robust temporal reasoning under noisy retrieval
 
+- Leitura pessoal: indicada pelo estudante em 17 de outubro de 2026 para esta referência; data efetiva, versão e alcance por secções não especificados. Ver [registo de leitura](reading-register.md). A confirmação de leitura não altera a elegibilidade ou completa as verificações críticas em aberto.
+
+
 - **Identifier and full reference:** P51. Schumacher, D. et al. (2025). *RASTeR: Robust, Agentic, and Structured Temporal Reasoning*. Proceedings of IJCNLP–AACL 2025, 3098–3123.
 - **DOI or official URL:** [ACL Anthology paper](https://aclanthology.org/2025.ijcnlp-long.166/); [official PDF](https://aclanthology.org/2025.ijcnlp-long.166.pdf); [author code](https://github.com/danschumac1/RASTeR).
 - **Year and publication:** 2025 peer-reviewed conference paper.
-- **Status:** AI-assisted reading of the official PDF on 1 October 2026, covering method (pp. 3100–3102), datasets/results (pp. 3102–3105), and limitations (p. 3106). Student verification of the full paper and code pending; Zotero link pending.
+- **Historical source-check status:** AI-assisted reading of the official PDF on 1 October 2026, covering method (pp. 3100–3102), datasets/results (pp. 3102–3105), and limitations (p. 3106). Student verification of the full paper and code pending; Zotero link pending.
 - **Thesis question:** How should a retrieval-based assistant handle outdated, temporally contradictory or irrelevant passages before answering a time-specific question?
 - **Review traceability:** New exploratory P51 under draft protocol v0.1. Provisional **background-method candidate**, not a clinical evaluation; formal search, record/report/study IDs, eligibility decision and reviewer pending.
 - **Query retrieval:** Discovered from related temporal-RAG literature; no verified Scopus export hit.

@@ -1,9 +1,12 @@
 # P53 — Synthetic Hospital longitudinal EHR benchmark
 
+- Leitura pessoal: indicada pelo estudante em 17 de outubro de 2026 para esta referência; data efetiva, versão e alcance por secções não especificados. Ver [registo de leitura](reading-register.md). A confirmação de leitura não altera a elegibilidade ou completa as verificações críticas em aberto.
+
+
 - **Identifier and full reference:** P53. Park, C., Chen, V., and Dettmers, T. (2026). *Synthetic Hospital: An Open, Verifiable, Physician-Validated Longitudinal EHR Benchmark*. arXiv:2609.30027v1, submitted 24 September 2026.
 - **DOI or official URL:** [arXiv record](https://arxiv.org/abs/2609.30027); [paper PDF](https://arxiv.org/pdf/2609.30027); [released code/data](https://github.com/sparkcpark/synthetic_hospital); [data card](https://github.com/sparkcpark/synthetic_hospital/blob/main/DATA_CARD.md).
 - **Year and publication:** 2026 preprint; peer review not verified.
-- **Status:** AI-assisted reading of the full paper's construction, evaluation and limitations sections and current author repository on 1 October 2026. Data files were **not downloaded or run**; independent licence, schema and student review pending. Zotero link pending.
+- **Historical source-check status:** AI-assisted reading of the full paper's construction, evaluation and limitations sections and current author repository on 1 October 2026. Data files were **not downloaded or run**; independent licence, schema and critical verification pending. Zotero link pending.
 - **Thesis question:** Can an openly released synthetic longitudinal EHR support evidence retrieval, clinical summarization and physician-assistance evaluation with traceable ground truth?
 - **Review traceability:** Exploratory P53 under draft protocol v0.1. Provisional **high-priority dataset and core comparator candidate**; formal search, record/report/study IDs, eligibility decision and reviewer pending.
 - **Query retrieval:** Web discovery following synthetic-EHR literature, not a verified Scopus export hit.

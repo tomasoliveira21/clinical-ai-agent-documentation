@@ -1,0 +1,4 @@
+pmid,notice_pmid,type,title,action,source
+35607461,37476265,RetractionIn,Recognition of Unknown Entities in Specific Financial Field Based on ERNIE-Doc-BiLSTM-CRF.,verify notice before using as valid evidence; no silent publication-validity assumption,research/prisma/runs/2026-10-17/raw/q1-efetch-02200.xml.gz
+33424118,36466776,RetractionIn,Accurate computation: COVID-19 rRT-PCR positive test dataset using stages classification through textual big data mining with machine learning.,verify notice before using as valid evidence; no silent publication-validity assumption,research/prisma/runs/2026-10-17/raw/q1-efetch-02200.xml.gz
+42088811,42719872,RetractionIn,Small Language Models for Developing Agentic AI in Healthcare: A Comprehensive Systematic Review and Critical Analysis.,verify notice before using as valid evidence; no silent publication-validity assumption,research/prisma/runs/2026-10-17/raw/q1-efetch-00400.xml.gz

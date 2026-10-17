@@ -1,10 +1,13 @@
 # P01 MedRAG reading note
 
+- Leitura pessoal: indicada pelo estudante em 17 de outubro de 2026 para esta referência; data efetiva, versão e alcance por secções não especificados. Ver [registo de leitura](reading-register.md). A confirmação de leitura não altera a elegibilidade ou completa as verificações críticas em aberto.
+
+
 - Reference: Guangzhi Xiong, Qiao Jin, Zhiyong Lu, and Aidong Zhang (2024). *Benchmarking Retrieval-Augmented Generation for Medicine*. Findings of ACL, pp. 6233–6251.
 - DOI: `10.18653/v1/2024.findings-acl.372`.
 - [Publication](https://aclanthology.org/2024.findings-acl.372/) and [full text](https://aclanthology.org/2024.findings-acl.372.pdf).
 - Reading date: 22 September 2026.
-- Status: AI-assisted first pass; student review pending. Abstract, introduction, methods (Sections 3–4), results (Section 5), discussion (Sections 6.1–6.4), figure captions, and limitations examined. Appendix A dataset definitions checked during follow-up review; the remaining appendix material and reproduction remain open.
+- Historical source-check status: AI-assisted first pass; critical verification pending. Abstract, introduction, methods (Sections 3–4), results (Section 5), discussion (Sections 6.1–6.4), figure captions, and limitations examined. Appendix A dataset definitions checked during follow-up review; the remaining appendix material and reproduction remain open.
 - Zotero: not imported in this task; use the publication link to add the reference.
 - Thesis question: how should retrieval and evidence use be evaluated for an assistant working with synthetic patient histories?
 

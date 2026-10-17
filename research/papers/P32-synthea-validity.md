@@ -1,9 +1,12 @@
 # P32 Synthea validity reading note
 
+- Leitura pessoal: indicada pelo estudante em 17 de outubro de 2026 para esta referência; data efetiva, versão e alcance por secções não especificados. Ver [registo de leitura](reading-register.md). A confirmação de leitura não altera a elegibilidade ou completa as verificações críticas em aberto.
+
+
 - Identifier and full reference: P32. Chen, J., Chun, D., Patel, M., Chiang, E. and James, J. (2019). *The validity of synthetic clinical data: a validation study of a leading synthetic data generator (Synthea) using clinical quality measures*. **BMC Medical Informatics and Decision Making 19**, 44. [DOI: 10.1186/s12911-019-0793-0](https://doi.org/10.1186/s12911-019-0793-0).
 - Official source: [publisher full text](https://link.springer.com/article/10.1186/s12911-019-0793-0).
 - Year/publication: 2019, peer-reviewed validation study.
-- Status: partially read; AI-assisted first pass, student review pending. Abstract, Methods, Results/Table 3, Discussion and limitations consulted.
+- Historical source-check status: partially read; AI-assisted first pass, critical verification pending. Abstract, Methods, Results/Table 3, Discussion and limitations consulted.
 - Reading date: 1 October 2026. Zotero: not imported in this task.
 - Thesis question: which aspects of a generated EHR are realistic enough for a physician-assistance evaluation, and which require targeted construction?
 - Review traceability: exploratory P32, provisional core synthetic-data validity candidate under [protocol 0.1](../prisma/README.md#review-protocol); formal search hit and eligibility pending.

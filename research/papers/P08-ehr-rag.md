@@ -1,9 +1,12 @@
 # P08 EHR-RAG reading note
 
+- Leitura pessoal: indicada pelo estudante em 17 de outubro de 2026 para esta referência; data efetiva, versão e alcance por secções não especificados. Ver [registo de leitura](reading-register.md). A confirmação de leitura não altera a elegibilidade ou completa as verificações críticas em aberto.
+
+
 - Identifier and full reference: P08. Lang Cao, Qingyu Chen, and Yue Guo (2026). *EHR-RAG: Bridging Long-Horizon Structured Electronic Health Records and Large Language Models via Enhanced Retrieval-Augmented Generation*.
 - Official URL: [arXiv:2601.21340v1](https://arxiv.org/abs/2601.21340); [full text](https://arxiv.org/pdf/2601.21340). The arXiv DOI is `10.48550/arXiv.2601.21340`, not a journal or conference DOI.
 - Year and publication: submitted 29 January 2026; **preprint in the consulted source**. Peer review/publication beyond that version was not established in this reading.
-- Status: partially read; AI-assisted first pass, student review pending. Main method, results, ablations and Appendices A–C reviewed. Dataset instances, implementation, repeated runs and reported numbers have not been reproduced.
+- Historical source-check status: partially read; AI-assisted first pass, critical verification pending. Main method, results, ablations and Appendices A–C reviewed. Dataset instances, implementation, repeated runs and reported numbers have not been reproduced.
 - Reading date: 1 October 2026. Zotero: not imported in this task.
 - Thesis question: how should a physician-assistance system retrieve relevant **early, recent and numeric evidence** from a long dated patient history without assuming that generic text similarity is sufficient?
 - Review traceability: previously identified exploratory reference P08. After full-text task inspection, **provisional background retrieval-method candidate**: the evaluated tasks are predictions, outside [protocol 0.1](../prisma/README.md#review-protocol)'s C1 core patient-information-task boundary. Formal query retrieval, record/report IDs, eligibility decision and student confirmation remain pending; see the [seed register](../prisma/README.md#paper-route-register). This is not a completed PRISMA exclusion.

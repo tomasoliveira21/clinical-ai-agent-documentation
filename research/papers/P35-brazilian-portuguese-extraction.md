@@ -1,9 +1,12 @@
 # P35 Brazilian Portuguese clinical extraction reading note
 
+- Leitura pessoal: indicada pelo estudante em 17 de outubro de 2026 para esta referência; data efetiva, versão e alcance por secções não especificados. Ver [registo de leitura](reading-register.md). A confirmação de leitura não altera a elegibilidade ou completa as verificações críticas em aberto.
+
+
 - Identifier and full reference: P35. de Jesus, B. G. A. S., Figueiredo, T. C., Pereira, C. A., et al. (2026). *Benchmarking large language models for clinical data extraction from Portuguese medical notes in a university hospital*. **Cadernos de Saúde Pública 42**, e00145025. [DOI: 10.1590/0102-311XEN145025](https://doi.org/10.1590/0102-311XEN145025).
 - Official sources: [SciELO full text](https://www.scielo.br/j/csp/a/VydZ4nGFdvtG36DXrZ8DBmz/?lang=en); [PubMed](https://pubmed.ncbi.nlm.nih.gov/42561294/).
 - Year/publication: 31 July 2026, peer-reviewed journal article.
-- Status: partially read; AI-assisted first pass, student review pending. Full-text Methods, Results/Tables 1–2, Discussion and Limitations consulted.
+- Historical source-check status: partially read; AI-assisted first pass, critical verification pending. Full-text Methods, Results/Tables 1–2, Discussion and Limitations consulted.
 - Reading date: 1 October 2026. Zotero: not imported in this task.
 - Thesis question: how well do LLMs extract clinical variables from Portuguese notes, and what is lost when multiple encounters are collapsed?
 - Review traceability: exploratory P35, provisional background/Portuguese-language candidate under [protocol 0.1](../prisma/README.md#review-protocol); formal search run and eligibility pending.

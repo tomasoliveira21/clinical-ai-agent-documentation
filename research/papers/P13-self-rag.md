@@ -1,9 +1,12 @@
 # P13 Self-RAG reading note
 
+- Leitura pessoal: indicada pelo estudante em 17 de outubro de 2026 para esta referência; data efetiva, versão e alcance por secções não especificados. Ver [registo de leitura](reading-register.md). A confirmação de leitura não altera a elegibilidade ou completa as verificações críticas em aberto.
+
+
 - Identifier and full reference: P13. Asai, A., Wu, Z., Wang, Y., Sil, A., & Hajishirzi, H. (2024). *Self-RAG: Learning to Retrieve, Generate, and Critique through Self-Reflection*. **ICLR 2024**.
 - Official sources: [ICLR proceedings](https://proceedings.iclr.cc/paper_files/paper/2024/hash/25f7be9694d7b32d5cc670927b8091e1-Abstract-Conference.html); [conference PDF](https://proceedings.iclr.cc/paper_files/paper/2024/file/25f7be9694d7b32d5cc670927b8091e1-Paper-Conference.pdf). DOI: not shown on the checked ICLR proceedings page.
 - Year/publication: peer-reviewed ICLR 2024 conference paper.
-- Status: partially read; AI-assisted first pass, student review pending. Training/inference, main comparisons, ablations and ethical concerns reviewed; not reproduced.
+- Historical source-check status: partially read; AI-assisted first pass, critical verification pending. Training/inference, main comparisons, ablations and ethical concerns reviewed; not reproduced.
 - Reading date: 1 October 2026. Zotero: not imported in this task.
 - Thesis question: should an assistant retrieve evidence only when needed, and can automatic self-assessment substitute for independent source-support checks?
 - Review traceability: exploratory P13, provisional **background method** under [protocol 0.1](../prisma/README.md#review-protocol); no clinical-record task in original evaluation. Formal search/run and student eligibility decision pending.

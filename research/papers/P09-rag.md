@@ -1,9 +1,12 @@
 # P09 RAG reading note
 
+- Leitura pessoal: indicada pelo estudante em 17 de outubro de 2026 para esta referência; data efetiva, versão e alcance por secções não especificados. Ver [registo de leitura](reading-register.md). A confirmação de leitura não altera a elegibilidade ou completa as verificações críticas em aberto.
+
+
 - Identifier and full reference: P09. Lewis, P., Perez, E., Piktus, A., et al. (2020). *Retrieval-Augmented Generation for Knowledge-Intensive NLP Tasks*. Advances in Neural Information Processing Systems 33.
 - Official URL: [NeurIPS proceedings](https://proceedings.neurips.cc/paper/2020/hash/6b493230-Abstract.html); [paper PDF](https://proceedings.neurips.cc/paper_files/paper/2020/file/6b493230205f780e1bc26945df7481e5-Paper.pdf). DOI: not reported on the proceedings page checked.
 - Year and publication: NeurIPS 2020 conference paper.
-- Status: partially read; AI-assisted first pass, student review pending. Main method, experiments, results and ablations reviewed; not reproduced.
+- Historical source-check status: partially read; AI-assisted first pass, critical verification pending. Main method, experiments, results and ablations reviewed; not reproduced.
 - Reading date: 1 October 2026. Zotero: not imported in this task.
 - Thesis question: what does the original RAG method actually establish about retrieving evidence for generation, and which claims need separate clinical validation?
 - Review traceability: exploratory P09, provisional **background method** under [protocol 0.1](../prisma/README.md#review-protocol) because all evaluated tasks use general-domain information, not patient records. Formal search/run match, record/report IDs and student eligibility decision pending. A reading note is not PRISMA inclusion.

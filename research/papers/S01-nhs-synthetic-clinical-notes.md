@@ -1,9 +1,12 @@
 # S01 — Longitudinal synthetic clinical notes (NHS England)
 
+- Leitura pessoal: indicada pelo estudante em 17 de outubro de 2026 para esta referência; data efetiva, versão e alcance por secções não especificados. Ver [registo de leitura](reading-register.md). A confirmação de leitura não altera a elegibilidade ou completa as verificações críticas em aberto.
+
+
 - **Identifier and full reference:** S01. Poulett, W., Waterhouse, A., Wallace, B., Kynoch, S., Imaz Blanco, A., Spence, M., and Pearson, J. (2026). *A Pipeline for Generating Longitudinal Synthetic Clinical Notes Using Large Language Models*. arXiv:2606.26879v2.
 - **DOI or official URL:** [arXiv paper](https://arxiv.org/abs/2606.26879); [full HTML](https://arxiv.org/html/2606.26879v2); [project repository](https://github.com/nhsengland/synthetic_clinical_notes); [dataset card](https://huggingface.co/datasets/NHSEDataScience/synthetic_clinical_notes).
 - **Year and publication:** 2026 preprint (v2 dated 26 June 2026); peer-review status not established.
-- **Status:** AI-assisted first-pass reading of the full HTML paper and public resource pages on 1 October 2026. No raw data downloaded, code executed, patient sample independently inspected, or student review completed. Zotero link: pending.
+- **Historical source-check status:** AI-assisted first-pass reading of the full HTML paper and public resource pages on 1 October 2026. No raw data downloaded, code executed, patient sample independently inspected, or student review completed. Zotero link: pending.
 - **Thesis question:** Can one obtain entirely synthetic, linked narrative and structured patient histories suitable for evaluating a physician-assistance agent?
 - **Review traceability:** Supplementary exploratory seed under draft protocol v0.1; source/run record, report/study IDs and formal eligibility decision pending. Provisional **background/data candidate**. This reading note is not a PRISMA inclusion decision.
 - **Query retrieval:** No verified Scopus or other bibliographic export match; earlier exploratory reference.

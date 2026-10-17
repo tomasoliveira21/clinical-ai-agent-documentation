@@ -1,8 +1,11 @@
 # P24 DrugGPT reading note
 
+- Leitura pessoal: indicada pelo estudante em 17 de outubro de 2026 para esta referência; data efetiva, versão e alcance por secções não especificados. Ver [registo de leitura](reading-register.md). A confirmação de leitura não altera a elegibilidade ou completa as verificações críticas em aberto.
+
+
 - Identifier and full reference: P24. Zhou, H., Liu, F., Wu, J., et al. (2026). *A collaborative large language model for drug analysis*. **Nature Biomedical Engineering 10**, 870–881; published online **23 September 2025**. DOI: [10.1038/s41551-025-01471-z](https://doi.org/10.1038/s41551-025-01471-z).
 - Official source: [open-access final journal article](https://www.nature.com/articles/s41551-025-01471-z), including links to supplement/source data. Use online date for discovery and 2026 volume for bibliography.
-- Status: partially read; AI-assisted first pass, student review pending. Main article methods, data descriptions and result narrative reviewed; numerical table image/supplement and released data not independently audited.
+- Historical source-check status: partially read; AI-assisted first pass, critical verification pending. Main article methods, data descriptions and result narrative reviewed; numerical table image/supplement and released data not independently audited.
 - Reading date: 1 October 2026. Zotero: not imported in this task.
 - Thesis question: what drug-related tasks have collaborative, knowledge-grounded LLM systems been tested on, and which tests genuinely cover a patient's medication/allergy context?
 - Review traceability: exploratory P24, provisional **core-adjacent drug-analysis candidate** under [protocol 0.1](../prisma/README.md#review-protocol). DDI and MIMIC-DrugQA tasks are close, but the paper is not a longitudinal synthetic EHR assistant evaluation. Formal source/run, record/report ID, eligibility and student confirmation pending.

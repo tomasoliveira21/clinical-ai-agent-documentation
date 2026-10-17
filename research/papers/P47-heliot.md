@@ -1,9 +1,12 @@
 # P47 — HELIOT adverse-drug-reaction support
 
+- Leitura pessoal: indicada pelo estudante em 17 de outubro de 2026 para esta referência; data efetiva, versão e alcance por secções não especificados. Ver [registo de leitura](reading-register.md). A confirmação de leitura não altera a elegibilidade ou completa as verificações críticas em aberto.
+
+
 - **Identifier and full reference:** P47. de Vito, G., Ferrucci, F., and Angelakis, A. (2025). *HELIOT: LLM-Based CDSS for adverse drug reaction management*. **Knowledge-Based Systems 328, 114184**.
 - **DOI or official URL:** [Publisher article / DOI 10.1016/j.knosys.2025.114184](https://www.sciencedirect.com/science/article/pii/S0950705125012250); [institutional final-version record](https://pure.amsterdamumc.nl/en/publications/heliot-llm-based-cdss-for-adverse-drug-reaction-management/); [earlier arXiv v2 full text](https://arxiv.org/html/2409.16395v2).
 - **Year and publication:** 2025 peer-reviewed journal article. Earlier preprint v2 dated April 2025 is **not identical** to the final article's described experiments.
-- **Status:** AI-assisted **partial reading** on 1 October 2026: final publisher/institutional abstract and full earlier v2 preprint consulted. The final published PDF was not accessible through the research tool; its detailed methods, tables and limitations require direct verification. No reproduction or student review. Zotero link: pending.
+- **Historical source-check status:** AI-assisted **partial reading** on 1 October 2026: final publisher/institutional abstract and full earlier v2 preprint consulted. The final published PDF was not accessible through the research tool; its detailed methods, tables and limitations require direct verification. No reproduction or student review. Zotero link: pending.
 - **Thesis question:** How should a physician-assistance agent use narrative allergy/reaction history, pharmaceutical data and documented tolerance to avoid both missed risk and excessive alerts?
 - **Review traceability:** New exploratory P47 under draft protocol v0.1. Provisional **high-priority core comparator candidate**, subject to formal criteria and final-report appraisal. No verified query hit, run/record/report/study IDs or inclusion decision.
 - **Query retrieval:** Publisher and institutional discovery, not a verified Scopus Q1 export hit even though the institutional record links a Scopus publication page.

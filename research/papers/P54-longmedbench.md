@@ -1,9 +1,12 @@
 # P54 — LongMedBench: long-horizon EHR reasoning
 
+- Leitura pessoal: indicada pelo estudante em 17 de outubro de 2026 para esta referência; data efetiva, versão e alcance por secções não especificados. Ver [registo de leitura](reading-register.md). A confirmação de leitura não altera a elegibilidade ou completa as verificações críticas em aberto.
+
+
 - **Identifier and full reference:** P54. Xu, Z. et al. (2026). *LongMedBench: Benchmarking Medical Agents for Long-Horizon Clinical Decision-Making*. arXiv:2607.09322v2, submitted manuscript prior to peer review.
 - **DOI or official URL:** [arXiv record](https://arxiv.org/abs/2607.09322); [full PDF](https://arxiv.org/pdf/2607.09322).
 - **Year and publication:** 2026 preprint; peer-reviewed acceptance not verified.
-- **Status:** AI-assisted full-paper reading on 1 October 2026; student verification and Zotero link pending.
+- **Historical source-check status:** AI-assisted full-paper reading on 1 October 2026; student verification and Zotero link pending.
 - **Thesis question:** How should a longitudinal clinical assistant be tested for retrieval, implicit temporal order and decisions that depend on prior visits?
 - **Review traceability:** Exploratory P54 under draft protocol v0.1. Provisional **background evaluation candidate** because its underlying MIMIC-IV records are real, whereas the planned thesis implementation uses only synthetic data. Formal search/eligibility and record/report/study IDs pending.
 - **Query retrieval:** Web discovery, not a verified Scopus export hit.

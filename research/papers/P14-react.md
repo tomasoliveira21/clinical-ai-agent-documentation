@@ -1,9 +1,12 @@
 # P14 ReAct reading note
 
+- Leitura pessoal: indicada pelo estudante em 17 de outubro de 2026 para esta referência; data efetiva, versão e alcance por secções não especificados. Ver [registo de leitura](reading-register.md). A confirmação de leitura não altera a elegibilidade ou completa as verificações críticas em aberto.
+
+
 - Identifier and full reference: P14. Yao, S., Zhao, J., Yu, D., Du, N., Shafran, I., Narasimhan, K., & Cao, Y. (2023). *ReAct: Synergizing Reasoning and Acting in Language Models*. **ICLR 2023**.
 - Official sources: [ICLR camera-ready arXiv v3](https://arxiv.org/abs/2210.03629); [full text HTML](https://arxiv.org/html/2210.03629v3). DOI `10.48550/arXiv.2210.03629` identifies the arXiv record, not a separate journal DOI.
 - Year/publication: ICLR 2023 conference paper; the camera-ready preprint was revised March 2023.
-- Status: partially read; AI-assisted first pass, student review pending. Method, QA/fact-verification evaluation and failure analysis reviewed; interactive-game results only partly checked.
+- Historical source-check status: partially read; AI-assisted first pass, critical verification pending. Method, QA/fact-verification evaluation and failure analysis reviewed; interactive-game results only partly checked.
 - Reading date: 1 October 2026. Zotero: not imported in this task.
 - Thesis question: when might alternating retrieval/tool actions and evidence assessment help a physician assistant, and what failure modes must be controlled?
 - Review traceability: exploratory P14, provisional **background agent method** under [protocol 0.1](../prisma/README.md#review-protocol). Original experiments are general-domain Wikipedia QA/fact checking and simulated game/web shopping, not patient records. Formal search/run and student eligibility decision pending.

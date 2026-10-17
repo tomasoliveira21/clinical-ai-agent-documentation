@@ -1,9 +1,12 @@
 # P31 Asclepius synthetic-note model reading note
 
+- Leitura pessoal: indicada pelo estudante em 17 de outubro de 2026 para esta referência; data efetiva, versão e alcance por secções não especificados. Ver [registo de leitura](reading-register.md). A confirmação de leitura não altera a elegibilidade ou completa as verificações críticas em aberto.
+
+
 - Identifier and full reference: P31. Kweon, S., Kim, J., Kim, J., et al. (2024). *Publicly Shareable Clinical Large Language Model Built on Synthetic Clinical Notes*. **Findings of ACL 2024**, 5148–5168. [DOI: 10.18653/v1/2024.findings-acl.305](https://doi.org/10.18653/v1/2024.findings-acl.305).
 - Official sources: [ACL Anthology record](https://aclanthology.org/2024.findings-acl.305/); [21-page PDF](https://aclanthology.org/2024.findings-acl.305.pdf).
 - Year/publication: 2024, peer-reviewed conference findings.
-- Status: partially read; AI-assisted first pass, student review pending. PDF Introduction, Sections 3–4, Figure 4, limitations and appendix result table inspected.
+- Historical source-check status: partially read; AI-assisted first pass, critical verification pending. PDF Introduction, Sections 3–4, Figure 4, limitations and appendix result table inspected.
 - Reading date: 1 October 2026. Zotero: not imported in this task.
 - Thesis question: can publicly shareable synthetic note data support evaluation or development without directly using private EHR records?
 - Review traceability: exploratory P31, provisional core synthetic-data feasibility candidate under [protocol 0.1](../prisma/README.md#review-protocol); formal run hit and eligibility pending.

@@ -1,9 +1,12 @@
 # P19 EHRCon reading note
 
+- Leitura pessoal: indicada pelo estudante em 17 de outubro de 2026 para esta referência; data efetiva, versão e alcance por secções não especificados. Ver [registo de leitura](reading-register.md). A confirmação de leitura não altera a elegibilidade ou completa as verificações críticas em aberto.
+
+
 - Identifier and full reference: P19. Kwon, Y., Kim, J., Lee, G., et al. (2024). *EHRCon: Dataset for Checking Consistency between Unstructured Notes and Structured Tables in Electronic Health Records*. **NeurIPS 37, Datasets and Benchmarks Track**. DOI: [10.52202/079017-2835](https://doi.org/10.52202/079017-2835).
 - Official sources: [proceedings record](https://proceedings.neurips.cc/paper_files/paper/2024/hash/a291dad965af9bc2e39ffeb2ca1c6dc0-Abstract-Datasets_and_Benchmarks_Track.html); [final paper PDF](https://proceedings.neurips.cc/paper_files/paper/2024/file/a291dad965af9bc2e39ffeb2ca1c6dc0-Paper-Datasets_and_Benchmarks_Track.pdf); [authors' repository](https://github.com/dustn1259/EHRCon). The webpage abstract says **3,943 entities**, whereas the PDF's abstract, Section 3 and Table 1 say **4,101**; the table's rows sum to 4,101. This note uses the PDF count.
 - Year/publication: peer-reviewed NeurIPS 2024 benchmark paper.
-- Status: partially read; AI-assisted first pass, student review pending. Main paper consulted, supplement and released annotations not exhaustively checked.
+- Historical source-check status: partially read; AI-assisted first pass, critical verification pending. Main paper consulted, supplement and released annotations not exhaustively checked.
 - Reading date: 1 October 2026. Zotero: not imported in this task.
 - Thesis question: when a patient's narrative note and structured record disagree, can the system detect and *localize* the disagreement without declaring one source automatically true?
 - Review traceability: exploratory P19, provisional **core method/benchmark candidate** under [protocol 0.1](../prisma/README.md#review-protocol). Formal source/run, record/report IDs, eligibility and student confirmation pending.

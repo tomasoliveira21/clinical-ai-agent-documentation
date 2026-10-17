@@ -1,9 +1,12 @@
 # P34 Synthetic EHR quality and bias reading note
 
+- Leitura pessoal: indicada pelo estudante em 17 de outubro de 2026 para esta referência; data efetiva, versão e alcance por secções não especificados. Ver [registo de leitura](reading-register.md). A confirmação de leitura não altera a elegibilidade ou completa as verificações críticas em aberto.
+
+
 - Identifier and full reference: P34. Huang, R., Wu, H., Yuan, Y., et al. (2025). *Evaluation and Bias Analysis of Large Language Models in Generating Synthetic Electronic Health Records: Comparative Study*. **Journal of Medical Internet Research 27**, e65317. [DOI: 10.2196/65317](https://doi.org/10.2196/65317).
 - Official source: [JMIR article](https://www.jmir.org/2025/1/e65317/).
 - Year/publication: May 2025, peer-reviewed journal article.
-- Status: partially read through publisher-indexed abstract, Methods/Results/Discussion excerpts; direct article rendering was blocked by the publisher's browser check. AI-assisted first pass; student review pending.
+- Historical source-check status: partially read through publisher-indexed abstract, Methods/Results/Discussion excerpts; direct article rendering was blocked by the publisher's browser check. AI-assisted first pass; critical verification pending.
 - Reading date: 1 October 2026. Zotero: not imported in this task.
 - Thesis question: can synthetic EHR generation create systematic demographic distortion even when records look complete?
 - Review traceability: exploratory P34, provisional core synthetic-data appraisal candidate under [protocol 0.1](../prisma/README.md#review-protocol); formal run hit and eligibility pending.

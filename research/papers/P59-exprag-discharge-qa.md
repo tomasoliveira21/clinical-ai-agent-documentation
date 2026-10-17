@@ -1,9 +1,12 @@
 # P59 — ExpRAG and DischargeQA: retrieval from similar EHR patients
 
+- Leitura pessoal: indicada pelo estudante em 17 de outubro de 2026 para esta referência; data efetiva, versão e alcance por secções não especificados. Ver [registo de leitura](reading-register.md). A confirmação de leitura não altera a elegibilidade ou completa as verificações críticas em aberto.
+
+
 - **Identifier and full reference:** P59. Ou, J., Huang, T., Zhao, Y., Yu, Z., Lu, P., Shen, Y., & Ying, R. (2026). *Experience Retrieval-Augmentation with Electronic Health Records Enables Accurate Discharge QA*. Proceedings of the 64th Annual Meeting of the Association for Computational Linguistics, 23406–23430. DOI: [10.18653/v1/2026.acl-long.1073](https://doi.org/10.18653/v1/2026.acl-long.1073).
 - **Official source:** [ACL Anthology record](https://aclanthology.org/2026.acl-long.1073/) and [full paper](https://aclanthology.org/2026.acl-long.1073.pdf).
 - **Year and publication:** 2026, peer-reviewed ACL long paper.
-- **Status:** AI-assisted reading of the official paper, including methods, Tables 1–6, limitations and appendix, on 1 October 2026; student and dataset-access verification pending.
+- **Historical source-check status:** AI-assisted reading of the official paper, including methods, Tables 1–6, limitations and appendix, on 1 October 2026; student and dataset-access verification pending.
 - **Thesis question:** Does retrieval from similar *other patients* offer a useful comparator to retrieval from the *target patient's own dated record* when supporting a discharge medication decision?
 - **Review traceability:** Exploratory P59 under draft protocol v0.1. Provisional **core retrieval/decision benchmark candidate**; formal query retrieval, eligibility and reviewer decision pending.
 - **Query retrieval:** Targeted web discovery, not a verified Scopus export hit.

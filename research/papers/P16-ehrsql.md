@@ -1,9 +1,12 @@
 # P16 EHRSQL reading note
 
+- Leitura pessoal: indicada pelo estudante em 17 de outubro de 2026 para esta referência; data efetiva, versão e alcance por secções não especificados. Ver [registo de leitura](reading-register.md). A confirmação de leitura não altera a elegibilidade ou completa as verificações críticas em aberto.
+
+
 - Identifier and full reference: P16. Lee, G., Hwang, H., Bae, S., Kwon, Y., Shin, W., Yang, S., Seo, M., Kim, J.-Y., & Choi, E. (2022). *EHRSQL: A Practical Text-to-SQL Benchmark for Electronic Health Records*. **NeurIPS 35, Datasets and Benchmarks Track**. DOI: [10.52202/068431-1134](https://doi.org/10.52202/068431-1134).
 - Official sources: [NeurIPS proceedings](https://proceedings.neurips.cc/paper_files/paper/2022/hash/643e347250cf9289e5a2a6c1ed5ee42e-Abstract-Datasets_and_Benchmarks.html); [paper PDF](https://proceedings.neurips.cc/paper_files/paper/2022/file/643e347250cf9289e5a2a6c1ed5ee42e-Paper-Datasets_and_Benchmarks.pdf); [authors' dataset/code](https://github.com/glee4810/EHRSQL).
 - Year/publication: peer-reviewed NeurIPS 2022 benchmark paper; later arXiv deposit is not the publication date used here.
-- Status: partially read; AI-assisted first pass, student review pending. Main paper methods, benchmark design, results and limitations reviewed; supplement/code not reproduced.
+- Historical source-check status: partially read; AI-assisted first pass, critical verification pending. Main paper methods, benchmark design, results and limitations reviewed; supplement/code not reproduced.
 - Reading date: 1 October 2026. Zotero: not imported in this task.
 - Thesis question: how can a clinical assistant query structured, time-indexed records and identify questions that its available evidence cannot answer?
 - Review traceability: exploratory P16, provisional **core benchmark candidate** under [protocol 0.1](../prisma/README.md#review-protocol). It includes patient-specific structured-EHR questions and temporal QA, though also population-level and no-patient queries; evaluate relevant subset separately. Formal source/run, record/report ID, full eligibility and student confirmation pending.

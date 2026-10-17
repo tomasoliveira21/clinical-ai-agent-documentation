@@ -1,9 +1,12 @@
 # P61 — MedAgentBench: interactive EHR-agent evaluation
 
+- Leitura pessoal: indicada pelo estudante em 17 de outubro de 2026 para esta referência; data efetiva, versão e alcance por secções não especificados. Ver [registo de leitura](reading-register.md). A confirmação de leitura não altera a elegibilidade ou completa as verificações críticas em aberto.
+
+
 - **Identifier and full reference:** P61. Jiang, Y., Black, K. C., Geng, G., Park, D., Zou, J., Ng, A. Y., & Chen, J. H. (2025). *MedAgentBench: A Virtual EHR Environment to Benchmark Medical LLM Agents*. **NEJM AI**. DOI: [10.1056/AIdbp2500144](https://doi.org/10.1056/AIdbp2500144). An earlier author version is titled *A Realistic Virtual EHR Environment to Benchmark Medical LLM Agents* (arXiv:2501.14654v2).
 - **Official sources:** [Final journal landing page](https://ai.nejm.org/doi/full/10.1056/AIdbp2500144), [author manuscript](https://arxiv.org/pdf/2501.14654), [project repository](https://github.com/stanfordmlgroup/MedAgentBench).
 - **Year and publication:** 2025 peer-reviewed journal; numeric details below derive from the accessible author manuscript and require a final-version comparison.
-- **Status:** AI-assisted reading of author PDF methods, results and task table on 1 October 2026; final full text was not accessible in this session. Student/final-version verification pending.
+- **Historical source-check status:** AI-assisted reading of author PDF methods, results and task table on 1 October 2026; final full text was not accessible in this session. Student/final-version verification pending.
 - **Thesis question:** Which parts of an interactive EHR-agent benchmark can inform testing of a **read-only physician assistant** over synthetic longitudinal records?
 - **Review traceability:** Exploratory P61 under draft protocol v0.1. Provisional **background or borderline core agent-evaluation candidate**; formal retrieval, eligibility and reviewer decision pending.
 - **Query retrieval:** Targeted web discovery, not a verified Scopus export hit.

@@ -1,9 +1,12 @@
 # P12 Medical Graph RAG reading note
 
+- Leitura pessoal: indicada pelo estudante em 17 de outubro de 2026 para esta referência; data efetiva, versão e alcance por secções não especificados. Ver [registo de leitura](reading-register.md). A confirmação de leitura não altera a elegibilidade ou completa as verificações críticas em aberto.
+
+
 - Identifier and full reference: P12. Wu, J., Zhu, J., Qi, Y., Chen, J., Xu, M., Menolascina, F., Jin, Y., & Grau, V. (2025). *Medical Graph RAG: Evidence-based Medical Large Language Model via Graph Retrieval-Augmented Generation*. **ACL 2025**, 28443–28467. DOI: [10.18653/v1/2025.acl-long.1381](https://doi.org/10.18653/v1/2025.acl-long.1381).
 - Official sources: [ACL Anthology record](https://aclanthology.org/2025.acl-long.1381/); [ACL final PDF](https://aclanthology.org/2025.acl-long.1381.pdf). The earlier [arXiv v2](https://arxiv.org/abs/2408.04187) has a different title/authorship and is not the cited final version.
 - Year/publication: July 2025 peer-reviewed ACL long paper.
-- Status: partially read; AI-assisted first pass, student review pending. Final ACL PDF method, experiments, results, ablations and limitations reviewed; graph construction/evaluation not reproduced.
+- Historical source-check status: partially read; AI-assisted first pass, critical verification pending. Final ACL PDF method, experiments, results, ablations and limitations reviewed; graph construction/evaluation not reproduced.
 - Reading date: 1 October 2026. Zotero: not imported in this task.
 - Thesis question: can linking patient documents to literature and terminology provide auditable answers, and is its complexity justified for this project's physician assistant?
 - Review traceability: exploratory P12; **provisional background method pending student protocol decision**. The system indexes MIMIC-IV EHR data, but its reported test questions are general medical MCQ, public-health fact checks and long-form clinical scenarios, not a benchmark of extracting facts from a named patient's dated longitudinal history. Under [protocol 0.1](../prisma/README.md#review-protocol) C1, do not classify it as a demonstrated core patient-history QA study without further evidence. Formal source/run, record/report ID and eligibility decision remain pending.

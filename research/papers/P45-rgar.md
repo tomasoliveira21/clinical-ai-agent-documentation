@@ -1,9 +1,12 @@
 # P45 — RGAR: patient facts plus conceptual medical retrieval
 
+- Leitura pessoal: indicada pelo estudante em 17 de outubro de 2026 para esta referência; data efetiva, versão e alcance por secções não especificados. Ver [registo de leitura](reading-register.md). A confirmação de leitura não altera a elegibilidade ou completa as verificações críticas em aberto.
+
+
 - **Identifier and full reference:** P45. Liang, S., Zhang, L., Zhu, H., Wang, W., He, Y., and Zhou, D. (2025). *RGAR: Recurrence Generation-augmented Retrieval for Factual-aware Medical Question Answering*. Findings of EMNLP 2025.
 - **DOI or official URL:** [ACL Anthology](https://aclanthology.org/2025.findings-emnlp.214/); [official PDF](https://aclanthology.org/2025.findings-emnlp.214.pdf).
 - **Year and publication:** 2025 peer-reviewed conference findings paper.
-- **Status:** AI-assisted first-pass reading of official PDF main text and selected appendix lines on 1 October 2026; no code/data reproduction; student review pending. Zotero link: pending.
+- **Historical source-check status:** AI-assisted first-pass reading of official PDF main text and selected appendix lines on 1 October 2026; no code/data reproduction; critical verification pending. Zotero link: pending.
 - **Thesis question:** Does separating patient-specific facts from external medical knowledge improve EHR-question answering, and under which task conditions?
 - **Review traceability:** Newly identified exploratory P45 under draft protocol v0.1. Provisional **core/adjacent RAG-method candidate**, subject to C1/C2 task screening. No verified formal retrieval, run/record/report/study IDs or inclusion decision.
 - **Query retrieval:** Official paper discovered through exploratory search; Scopus Q1 retrieval unverified.

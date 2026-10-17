@@ -1,9 +1,12 @@
 # P11 MedCPT reading note
 
+- Leitura pessoal: indicada pelo estudante em 17 de outubro de 2026 para esta referência; data efetiva, versão e alcance por secções não especificados. Ver [registo de leitura](reading-register.md). A confirmação de leitura não altera a elegibilidade ou completa as verificações críticas em aberto.
+
+
 - Identifier and full reference: P11. Jin, Q., Kim, W., Chen, Q., Comeau, D. C., Yeganova, L., Wilbur, W. J., & Lu, Z. (2023). *MedCPT: Contrastive Pre-trained Transformers with large-scale PubMed search logs for zero-shot biomedical information retrieval*. **Bioinformatics**, 39(11), btad651. DOI: [10.1093/bioinformatics/btad651](https://doi.org/10.1093/bioinformatics/btad651).
 - Official full text: [Oxford Academic](https://academic.oup.com/bioinformatics/article/39/11/btad651/7335842); [author code/model](https://github.com/ncbi/MedCPT).
 - Year/publication: November 2023 peer-reviewed journal article.
-- Status: partially read; AI-assisted first pass, student review pending. Main method, results and discussion checked; supplementary BEIR configuration and independent runtime not reproduced.
+- Historical source-check status: partially read; AI-assisted first pass, critical verification pending. Main method, results and discussion checked; supplementary BEIR configuration and independent runtime not reproduced.
 - Reading date: 1 October 2026. Zotero: not imported in this task.
 - Thesis question: when is a biomedical dense retriever and re-ranker preferable to lexical retrieval for *patient evidence* rather than literature search?
 - Review traceability: exploratory P11, provisional **background retrieval method** under [protocol 0.1](../prisma/README.md#review-protocol). Literature-query/article retrieval and semantic similarity do not themselves meet the patient-record C1 task. Formal search record/run and student eligibility decision pending.

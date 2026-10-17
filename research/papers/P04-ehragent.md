@@ -1,9 +1,12 @@
 # P04 EHRAgent reading note
 
+- Leitura pessoal: indicada pelo estudante em 17 de outubro de 2026 para esta referência; data efetiva, versão e alcance por secções não especificados. Ver [registo de leitura](reading-register.md). A confirmação de leitura não altera a elegibilidade ou completa as verificações críticas em aberto.
+
+
 - Identifier and full reference: P04. Wenqi Shi, Ran Xu, Yuchen Zhuang, Yue Yu, Jieyu Zhang, Hang Wu, Yuanda Zhu, Joyce C. Ho, Carl Yang, and May Dongmei Wang (2024). *EHRAgent: Code Empowers Large Language Models for Few-shot Complex Tabular Reasoning on Electronic Health Records*.
 - DOI: `10.18653/v1/2024.emnlp-main.1245`. [Publication](https://aclanthology.org/2024.emnlp-main.1245/) and [full text](https://aclanthology.org/2024.emnlp-main.1245.pdf).
 - Year and publication: 2024, *Proceedings of EMNLP*, pp. 22315-22339; conference publication, not a preprint.
-- Status: partially read; AI-assisted first pass, student review pending. Main methods, results and limitations reviewed, together with appendices on datasets, tools, prompts, memory, ablations, cost and errors. Principal result tables checked visually; selected public implementation files inspected. Full code audit and experimental reproduction remain open.
+- Historical source-check status: partially read; AI-assisted first pass, critical verification pending. Main methods, results and limitations reviewed, together with appendices on datasets, tools, prompts, memory, ablations, cost and errors. Principal result tables checked visually; selected public implementation files inspected. Full code audit and experimental reproduction remain open.
 - Reading date: 27 September 2026. Zotero: not imported in this task.
 - Thesis question: when does answering a physician's question require structured operations across records, and how should we evaluate an agent that generates and executes those operations?
 

@@ -1,9 +1,12 @@
 # P10 Almanac reading note
 
+- Leitura pessoal: indicada pelo estudante em 17 de outubro de 2026 para esta referência; data efetiva, versão e alcance por secções não especificados. Ver [registo de leitura](reading-register.md). A confirmação de leitura não altera a elegibilidade ou completa as verificações críticas em aberto.
+
+
 - Identifier and full reference: P10. Zakka, C., Shad, R., Chaurasia, A., et al. (2024). *Almanac — Retrieval-Augmented Language Models for Clinical Medicine*. **NEJM AI**, 1(2). DOI: [10.1056/AIoa2300068](https://doi.org/10.1056/AIoa2300068).
 - Official full text: [final journal author manuscript in PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC10857783/). **Use this 2024 version for results**; the 2023 preprint used 130 cases and five evaluators and is not the same evaluation.
 - Year/publication: final journal publication January/February 2024; peer-reviewed journal article.
-- Status: partially read; AI-assisted first pass, student review pending. Methods, main results and discussion reviewed; supplementary appendix and individual assessments not exhaustively checked.
+- Historical source-check status: partially read; AI-assisted first pass, critical verification pending. Methods, main results and discussion reviewed; supplementary appendix and individual assessments not exhaustively checked.
 - Reading date: 1 October 2026. Zotero: not imported in this task.
 - Thesis question: how does medically curated retrieval affect clinician-rated answer quality and citation quality, and what does it leave untested about an individual patient's record?
 - Review traceability: exploratory P10, provisional **background clinical RAG** under [protocol 0.1](../prisma/README.md#review-protocol), because ClinicalQA is medical knowledge/guideline QA rather than answering from a longitudinal patient record. Formal source/run and record/report IDs, eligibility decision and student confirmation pending.

@@ -1,9 +1,12 @@
 # P29 DDI corpus reading note
 
+- Leitura pessoal: indicada pelo estudante em 17 de outubro de 2026 para esta referência; data efetiva, versão e alcance por secções não especificados. Ver [registo de leitura](reading-register.md). A confirmação de leitura não altera a elegibilidade ou completa as verificações críticas em aberto.
+
+
 - Identifier and full reference: P29. Herrero-Zazo, M., Segura-Bedmar, I., Martínez, P. and Declerck, T. (2013). *The DDI corpus: An annotated corpus with pharmacological substances and drug–drug interactions*. **Journal of Biomedical Informatics 46(5)**, 914–920. [DOI: 10.1016/j.jbi.2013.07.011](https://doi.org/10.1016/j.jbi.2013.07.011).
 - Official sources: [publisher article](https://www.sciencedirect.com/science/article/pii/S1532046413001123); [authors' corpus page](https://hulat.inf.uc3m.es/drugddi/DrugDDI.html).
 - Year/publication: 2013, peer-reviewed corpus paper.
-- Status: partially read; AI-assisted first pass, student review pending. Official abstract, highlights and corpus description checked; complete annotation manual and data not downloaded.
+- Historical source-check status: partially read; AI-assisted first pass, critical verification pending. Official abstract, highlights and corpus description checked; complete annotation manual and data not downloaded.
 - Reading date: 1 October 2026. Zotero: not imported in this task.
 - Thesis question: what annotated text is available for extracting drug entities and interaction statements from literature?
 - Review traceability: exploratory P29, provisional background/data-resource candidate under [protocol 0.1](../prisma/README.md#review-protocol); formal run hit and eligibility pending.

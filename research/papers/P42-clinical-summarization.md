@@ -1,9 +1,12 @@
 # P42 Clinical summarization reader-study note
 
+- Leitura pessoal: indicada pelo estudante em 17 de outubro de 2026 para esta referência; data efetiva, versão e alcance por secções não especificados. Ver [registo de leitura](reading-register.md). A confirmação de leitura não altera a elegibilidade ou completa as verificações críticas em aberto.
+
+
 - Identifier and full reference: P42. Van Veen, D., Van Uden, C., Blankemeier, L., et al. (2024). *Adapted large language models can outperform medical experts in clinical text summarization*. **Nature Medicine 30**, 1134–1142. [DOI: 10.1038/s41591-024-02855-5](https://doi.org/10.1038/s41591-024-02855-5).
 - Official/author sources: [published record](https://www.nature.com/articles/s41591-024-02855-5); [author manuscript](https://arxiv.org/pdf/2309.07430); [code repository](https://github.com/StanfordMIMI/clin-summ).
 - Year/publication: 2024, peer-reviewed journal article.
-- Status: partially read; AI-assisted first pass, student review pending. Publisher page was inaccessible in the browser; claims below were checked against the author preprint (abstract, reader-study results, safety analysis and limitations), so verify against the final journal version before thesis quotation.
+- Historical source-check status: partially read; AI-assisted first pass, critical verification pending. Publisher page was inaccessible in the browser; claims below were checked against the author preprint (abstract, reader-study results, safety analysis and limitations), so verify against the final journal version before thesis quotation.
 - Reading date: 1 October 2026. Zotero: not imported in this task.
 - Thesis question: how should clinical summaries be judged for completeness, factual correctness, concision and potential harm?
 - Review traceability: exploratory P42, provisional core clinical-summary evaluation candidate under [protocol 0.1](../prisma/README.md#review-protocol); formal search hit, report ID and eligibility pending.

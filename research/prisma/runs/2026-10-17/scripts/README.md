@@ -1,5 +1,7 @@
 # Execution and validation scripts
 
+> Later audit: [exclusion and version findings](../../../audits/2026-10-17/README.md) identify substring collisions and mixed empirical reviews. The preserved AUTO-TA-3 script is historical/replay logic, not a validated final exclusion classifier. Reassess the flagged cases before reusing it for selection.
+
 These scripts preserve the collection/triage/retrieval logic used for the assistant pass. They do not perform a complete critical appraisal or certify inclusion. Use a **new** output directory and retain the actual execution date, query cutoff and provider responses; future API responses can differ.
 
 `collect.py`, `triage.py`, `retrieve.py` and `validate.py` use Python's standard library. Supplementary publication/PDF inspection additionally uses `lxml` and `pypdf`. Full-publication caches belong outside the repository.

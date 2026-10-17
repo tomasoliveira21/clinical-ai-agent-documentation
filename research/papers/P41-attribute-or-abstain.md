@@ -1,9 +1,12 @@
 # P41 Attribute or Abstain reading note
 
+- Leitura pessoal: indicada pelo estudante em 17 de outubro de 2026 para esta referência; data efetiva, versão e alcance por secções não especificados. Ver [registo de leitura](reading-register.md). A confirmação de leitura não altera a elegibilidade ou completa as verificações críticas em aberto.
+
+
 - Identifier and full reference: P41. Buchmann, J., Liu, X. and Gurevych, I. (2024). *Attribute or Abstain: Large Language Models as Long Document Assistants*. **EMNLP 2024**, 8113–8140. [DOI: 10.18653/v1/2024.emnlp-main.463](https://doi.org/10.18653/v1/2024.emnlp-main.463).
 - Official sources: [ACL Anthology](https://aclanthology.org/2024.emnlp-main.463/); [PDF](https://aclanthology.org/2024.emnlp-main.463.pdf).
 - Year/publication: 2024, peer-reviewed conference paper.
-- Status: partially read; AI-assisted first pass, student review pending. Method framing, evaluation definitions, Conclusion and Limitations inspected.
+- Historical source-check status: partially read; AI-assisted first pass, critical verification pending. Method framing, evaluation definitions, Conclusion and Limitations inspected.
 - Reading date: 1 October 2026. Zotero: not imported in this task.
 - Thesis question: should a long-chart assistant provide evidence for each answer, and when should it decline to answer?
 - Review traceability: exploratory P41, provisional background attribution/abstention candidate under [protocol 0.1](../prisma/README.md#review-protocol); formal hit and eligibility pending.

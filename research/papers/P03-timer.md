@@ -1,9 +1,12 @@
 # P03 TIMER reading note
 
+- Leitura pessoal: indicada pelo estudante em 17 de outubro de 2026 para esta referência; data efetiva, versão e alcance por secções não especificados. Ver [registo de leitura](reading-register.md). A confirmação de leitura não altera a elegibilidade ou completa as verificações críticas em aberto.
+
+
 - Identifier and full reference: P03. Hejie Cui, Alyssa Unell, Bowen Chen, Jason Alan Fries, Emily Alsentzer, Sanmi Koyejo, and Nigam H. Shah (2025). *TIMER: temporal instruction modeling and evaluation for longitudinal clinical records*.
 - DOI: `10.1038/s41746-025-01965-9`. [Publication](https://www.nature.com/articles/s41746-025-01965-9), [main PDF](https://www.nature.com/articles/s41746-025-01965-9.pdf), and [supplement](https://media.springernature.com/original/springer-static/esm/art%3A10.1038%2Fs41746-025-01965-9/MediaObjects/41746_2025_1965_MOESM1_ESM.pdf).
 - Year and publication: 2025, *npj Digital Medicine* 8, Article 577; journal article.
-- Status: fully read in an AI-assisted first pass; student review pending. Main text and supplement reviewed, with visual checks of the principal result tables and targeted inspection of public code/documentation. This is not a full code audit or an experimental reproduction.
+- Historical source-check status: fully read in an AI-assisted first pass; critical verification pending. Main text and supplement reviewed, with visual checks of the principal result tables and targeted inspection of public code/documentation. This is not a full code audit or an experimental reproduction.
 - Reading date: 27 September 2026. Zotero: not imported in this task.
 - Thesis question: how can we assess whether an assistant connects evidence across a patient's history, including older events that change the interpretation of current information?
 
