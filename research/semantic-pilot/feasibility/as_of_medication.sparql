@@ -1,0 +1,9 @@
+PREFIX ex: <urn:thesis:feasibility:>
+SELECT ?identifier ?ingredient ?state ?effective ?available ?source
+WHERE {
+  ?event a ex:MedicationAssertion ; ex:identifier ?identifier ;
+    ex:patient ?patient ; ex:ingredient ?ingredient ; ex:state ?state ;
+    ex:effectiveAt ?effective ; ex:availableAt ?available ; ex:source ?source .
+  FILTER (?available <= ?cutoff && ?effective <= ?cutoff)
+}
+ORDER BY ?effective ?identifier

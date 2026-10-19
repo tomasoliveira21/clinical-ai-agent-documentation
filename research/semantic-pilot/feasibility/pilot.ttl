@@ -1,0 +1,121 @@
+@prefix ex: <urn:thesis:feasibility:> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+ex:B1
+    rdf:type ex:MedicationAssertion ;
+    ex:assertionType "documented-use-state" ;
+    ex:availableAt "2026-02-01T00:00:00+00:00"^^xsd:dateTime ;
+    ex:effectiveAt "2026-02-01T00:00:00+00:00"^^xsd:dateTime ;
+    ex:identifier "B1" ;
+    ex:ingredient "apixabano" ;
+    ex:patient ex:SYN-B ;
+    ex:source ex:source-B1 ;
+    ex:state "active" .
+
+ex:B2
+    rdf:type ex:MedicationAssertion ;
+    ex:assertionType "documented-use-state" ;
+    ex:availableAt "2026-02-10T00:00:00+00:00"^^xsd:dateTime ;
+    ex:effectiveAt "2026-02-10T00:00:00+00:00"^^xsd:dateTime ;
+    ex:identifier "B2" ;
+    ex:ingredient "apixabano" ;
+    ex:patient ex:SYN-B ;
+    ex:source ex:source-B2 ;
+    ex:state "stopped" .
+
+ex:B3
+    rdf:type ex:MedicationAssertion ;
+    ex:assertionType "documented-use-state" ;
+    ex:availableAt "2026-02-20T00:00:00+00:00"^^xsd:dateTime ;
+    ex:effectiveAt "2026-02-20T00:00:00+00:00"^^xsd:dateTime ;
+    ex:identifier "B3" ;
+    ex:ingredient "apixabano" ;
+    ex:patient ex:SYN-B ;
+    ex:source ex:source-B3 ;
+    ex:state "active" .
+
+ex:C1
+    rdf:type ex:MedicationAssertion ;
+    ex:assertionType "documented-use-state" ;
+    ex:availableAt "2026-02-01T00:00:00+00:00"^^xsd:dateTime ;
+    ex:effectiveAt "2026-02-01T00:00:00+00:00"^^xsd:dateTime ;
+    ex:identifier "C1" ;
+    ex:ingredient "ticagrelor" ;
+    ex:patient ex:SYN-C ;
+    ex:source ex:source-C1 ;
+    ex:state "active" .
+
+ex:C2
+    rdf:type ex:MedicationAssertion ;
+    ex:assertionType "documented-use-state" ;
+    ex:availableAt "2026-02-02T00:00:00+00:00"^^xsd:dateTime ;
+    ex:effectiveAt "2026-02-01T00:00:00+00:00"^^xsd:dateTime ;
+    ex:identifier "C2" ;
+    ex:ingredient "ticagrelor" ;
+    ex:patient ex:SYN-C ;
+    ex:source ex:source-C2 ;
+    ex:state "stopped" .
+
+ex:E1
+    rdf:type ex:MedicationAssertion ;
+    ex:assertionType "documented-use-state" ;
+    ex:availableAt "2026-01-01T00:00:00+00:00"^^xsd:dateTime ;
+    ex:effectiveAt "2026-01-01T00:00:00+00:00"^^xsd:dateTime ;
+    ex:identifier "E1" ;
+    ex:ingredient "ticagrelor" ;
+    ex:patient ex:SYN-E ;
+    ex:source ex:source-E1 ;
+    ex:state "active" .
+
+ex:E3
+    rdf:type ex:MedicationAssertion ;
+    ex:assertionType "documented-use-state" ;
+    ex:availableAt "2026-07-20T00:00:00+00:00"^^xsd:dateTime ;
+    ex:effectiveAt "2026-06-20T00:00:00+00:00"^^xsd:dateTime ;
+    ex:identifier "E3" ;
+    ex:ingredient "ticagrelor" ;
+    ex:patient ex:SYN-E ;
+    ex:source ex:source-E3 ;
+    ex:state "stopped" .
+
+ex:E4
+    rdf:type ex:MedicationAssertion ;
+    ex:assertionType "documented-use-state" ;
+    ex:availableAt "2026-07-15T00:00:00+00:00"^^xsd:dateTime ;
+    ex:effectiveAt "2026-08-01T00:00:00+00:00"^^xsd:dateTime ;
+    ex:identifier "E4" ;
+    ex:ingredient "ticagrelor" ;
+    ex:patient ex:SYN-E ;
+    ex:source ex:source-E4 ;
+    ex:state "active" .
+
+ex:E5
+    rdf:type ex:MedicationAssertion ;
+    ex:assertionType "documented-use-state" ;
+    ex:availableAt "2026-06-01T00:00:00+00:00"^^xsd:dateTime ;
+    ex:effectiveAt "2026-06-01T00:00:00+00:00"^^xsd:dateTime ;
+    ex:identifier "E5" ;
+    ex:ingredient "ticagrelor" ;
+    ex:patient ex:SYN-K ;
+    ex:source ex:source-E5 ;
+    ex:state "stopped" .
+
+ex:MedicationAssertion
+    rdf:type owl:Class .
+
+ex:SYN-B
+    rdf:type ex:SyntheticPatient .
+
+ex:SYN-C
+    rdf:type ex:SyntheticPatient .
+
+ex:SYN-E
+    rdf:type ex:SyntheticPatient .
+
+ex:SYN-K
+    rdf:type ex:SyntheticPatient .
+
+ex:SyntheticPatient
+    rdf:type owl:Class .

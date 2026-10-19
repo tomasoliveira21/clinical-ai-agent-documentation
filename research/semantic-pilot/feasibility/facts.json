@@ -1,0 +1,92 @@
+[
+  {
+    "identifier": "E1",
+    "patient": "SYN-E",
+    "ingredient": "ticagrelor",
+    "state": "active",
+    "effective": "2026-01-01T00:00:00Z",
+    "available": "2026-01-01T00:00:00Z",
+    "source": "urn:thesis:feasibility:source-E1",
+    "assertionType": "documented-use-state"
+  },
+  {
+    "identifier": "E3",
+    "patient": "SYN-E",
+    "ingredient": "ticagrelor",
+    "state": "stopped",
+    "effective": "2026-06-20T00:00:00Z",
+    "available": "2026-07-20T00:00:00Z",
+    "source": "urn:thesis:feasibility:source-E3",
+    "assertionType": "documented-use-state"
+  },
+  {
+    "identifier": "E4",
+    "patient": "SYN-E",
+    "ingredient": "ticagrelor",
+    "state": "active",
+    "effective": "2026-08-01T00:00:00Z",
+    "available": "2026-07-15T00:00:00Z",
+    "source": "urn:thesis:feasibility:source-E4",
+    "assertionType": "documented-use-state"
+  },
+  {
+    "identifier": "E5",
+    "patient": "SYN-K",
+    "ingredient": "ticagrelor",
+    "state": "stopped",
+    "effective": "2026-06-01T00:00:00Z",
+    "available": "2026-06-01T00:00:00Z",
+    "source": "urn:thesis:feasibility:source-E5",
+    "assertionType": "documented-use-state"
+  },
+  {
+    "identifier": "B1",
+    "patient": "SYN-B",
+    "ingredient": "apixabano",
+    "state": "active",
+    "effective": "2026-02-01T00:00:00Z",
+    "available": "2026-02-01T00:00:00Z",
+    "source": "urn:thesis:feasibility:source-B1",
+    "assertionType": "documented-use-state"
+  },
+  {
+    "identifier": "B2",
+    "patient": "SYN-B",
+    "ingredient": "apixabano",
+    "state": "stopped",
+    "effective": "2026-02-10T00:00:00Z",
+    "available": "2026-02-10T00:00:00Z",
+    "source": "urn:thesis:feasibility:source-B2",
+    "assertionType": "documented-use-state"
+  },
+  {
+    "identifier": "B3",
+    "patient": "SYN-B",
+    "ingredient": "apixabano",
+    "state": "active",
+    "effective": "2026-02-20T00:00:00Z",
+    "available": "2026-02-20T00:00:00Z",
+    "source": "urn:thesis:feasibility:source-B3",
+    "assertionType": "documented-use-state"
+  },
+  {
+    "identifier": "C1",
+    "patient": "SYN-C",
+    "ingredient": "ticagrelor",
+    "state": "active",
+    "effective": "2026-02-01T00:00:00Z",
+    "available": "2026-02-01T00:00:00Z",
+    "source": "urn:thesis:feasibility:source-C1",
+    "assertionType": "documented-use-state"
+  },
+  {
+    "identifier": "C2",
+    "patient": "SYN-C",
+    "ingredient": "ticagrelor",
+    "state": "stopped",
+    "effective": "2026-02-01T00:00:00Z",
+    "available": "2026-02-02T00:00:00Z",
+    "source": "urn:thesis:feasibility:source-C2",
+    "assertionType": "documented-use-state"
+  }
+]

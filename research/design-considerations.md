@@ -52,6 +52,8 @@ The paper design is supplemented by the executed query feasibility check below. 
 
 Ran the same nine newly authored synthetic assertions as plain Python records and as 87 RDF triples using RDFLib 7.2.1 with pyparsing 3.3.3 in an isolated temporary package directory. No dependency, script, RDF data file or patient corpus was added to the thesis repository. The graph includes explicit OWL class declarations, but **no OWL reasoner or clinical-rule execution was tested**.
 
+**Reproducible reconstruction:** on 20 October 2026, the documented facts, query and expected outcomes were materialised as [versioned pilot artefacts](semantic-pilot/feasibility/README.md), including Turtle, input facts, executable comparison, six checked cases and a graph visualisation. These are a reconstruction of the preserved specification, not the recovered original temporary files. The six equivalence checks passed again.
+
 Every date below denotes 00:00 UTC. Every assertion has its own `urn:thesis:feasibility:source-<ID>` provenance link and `documented-use-state` assertion type. Identifiers are local illustrative IDs, not validated clinical terminology codes.
 
 | Assertion | Patient | Ingredient | Documented state | Effective date | Available date |

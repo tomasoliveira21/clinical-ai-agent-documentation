@@ -1,0 +1,338 @@
+{
+  "status": "reconstruction from documented specification; original temporary graph not recovered",
+  "runtime": {
+    "python": "3.14.3",
+    "rdflib": "7.2.1",
+    "pyparsing": "3.3.3"
+  },
+  "assertions": 9,
+  "patients": 4,
+  "triples": 87,
+  "queries_passed": 6,
+  "turtle_sha256": "178026260a764892071122176c88d220ac769ff7519d2a0892b59beda0f9b453",
+  "cases": [
+    {
+      "patient": "SYN-E",
+      "cutoff": "2026-07-01T00:00:00Z",
+      "expected_ids": [
+        "E1"
+      ],
+      "expected_state": {
+        "ticagrelor": "active"
+      },
+      "plain": [
+        {
+          "identifier": "E1",
+          "ingredient": "ticagrelor",
+          "state": "active",
+          "effective": "2026-01-01T00:00:00Z",
+          "available": "2026-01-01T00:00:00Z",
+          "source": "urn:thesis:feasibility:source-E1"
+        }
+      ],
+      "sparql": [
+        {
+          "identifier": "E1",
+          "ingredient": "ticagrelor",
+          "state": "active",
+          "source": "urn:thesis:feasibility:source-E1",
+          "effective": "2026-01-01T00:00:00Z",
+          "available": "2026-01-01T00:00:00Z"
+        }
+      ],
+      "resolved_state": {
+        "ticagrelor": "active"
+      },
+      "passed": true
+    },
+    {
+      "patient": "SYN-E",
+      "cutoff": "2026-07-21T00:00:00Z",
+      "expected_ids": [
+        "E1",
+        "E3"
+      ],
+      "expected_state": {
+        "ticagrelor": "stopped"
+      },
+      "plain": [
+        {
+          "identifier": "E1",
+          "ingredient": "ticagrelor",
+          "state": "active",
+          "effective": "2026-01-01T00:00:00Z",
+          "available": "2026-01-01T00:00:00Z",
+          "source": "urn:thesis:feasibility:source-E1"
+        },
+        {
+          "identifier": "E3",
+          "ingredient": "ticagrelor",
+          "state": "stopped",
+          "effective": "2026-06-20T00:00:00Z",
+          "available": "2026-07-20T00:00:00Z",
+          "source": "urn:thesis:feasibility:source-E3"
+        }
+      ],
+      "sparql": [
+        {
+          "identifier": "E1",
+          "ingredient": "ticagrelor",
+          "state": "active",
+          "source": "urn:thesis:feasibility:source-E1",
+          "effective": "2026-01-01T00:00:00Z",
+          "available": "2026-01-01T00:00:00Z"
+        },
+        {
+          "identifier": "E3",
+          "ingredient": "ticagrelor",
+          "state": "stopped",
+          "source": "urn:thesis:feasibility:source-E3",
+          "effective": "2026-06-20T00:00:00Z",
+          "available": "2026-07-20T00:00:00Z"
+        }
+      ],
+      "resolved_state": {
+        "ticagrelor": "stopped"
+      },
+      "passed": true
+    },
+    {
+      "patient": "SYN-E",
+      "cutoff": "2026-08-02T00:00:00Z",
+      "expected_ids": [
+        "E1",
+        "E3",
+        "E4"
+      ],
+      "expected_state": {
+        "ticagrelor": "active"
+      },
+      "plain": [
+        {
+          "identifier": "E1",
+          "ingredient": "ticagrelor",
+          "state": "active",
+          "effective": "2026-01-01T00:00:00Z",
+          "available": "2026-01-01T00:00:00Z",
+          "source": "urn:thesis:feasibility:source-E1"
+        },
+        {
+          "identifier": "E3",
+          "ingredient": "ticagrelor",
+          "state": "stopped",
+          "effective": "2026-06-20T00:00:00Z",
+          "available": "2026-07-20T00:00:00Z",
+          "source": "urn:thesis:feasibility:source-E3"
+        },
+        {
+          "identifier": "E4",
+          "ingredient": "ticagrelor",
+          "state": "active",
+          "effective": "2026-08-01T00:00:00Z",
+          "available": "2026-07-15T00:00:00Z",
+          "source": "urn:thesis:feasibility:source-E4"
+        }
+      ],
+      "sparql": [
+        {
+          "identifier": "E1",
+          "ingredient": "ticagrelor",
+          "state": "active",
+          "source": "urn:thesis:feasibility:source-E1",
+          "effective": "2026-01-01T00:00:00Z",
+          "available": "2026-01-01T00:00:00Z"
+        },
+        {
+          "identifier": "E3",
+          "ingredient": "ticagrelor",
+          "state": "stopped",
+          "source": "urn:thesis:feasibility:source-E3",
+          "effective": "2026-06-20T00:00:00Z",
+          "available": "2026-07-20T00:00:00Z"
+        },
+        {
+          "identifier": "E4",
+          "ingredient": "ticagrelor",
+          "state": "active",
+          "source": "urn:thesis:feasibility:source-E4",
+          "effective": "2026-08-01T00:00:00Z",
+          "available": "2026-07-15T00:00:00Z"
+        }
+      ],
+      "resolved_state": {
+        "ticagrelor": "active"
+      },
+      "passed": true
+    },
+    {
+      "patient": "SYN-B",
+      "cutoff": "2026-02-15T00:00:00Z",
+      "expected_ids": [
+        "B1",
+        "B2"
+      ],
+      "expected_state": {
+        "apixabano": "stopped"
+      },
+      "plain": [
+        {
+          "identifier": "B1",
+          "ingredient": "apixabano",
+          "state": "active",
+          "effective": "2026-02-01T00:00:00Z",
+          "available": "2026-02-01T00:00:00Z",
+          "source": "urn:thesis:feasibility:source-B1"
+        },
+        {
+          "identifier": "B2",
+          "ingredient": "apixabano",
+          "state": "stopped",
+          "effective": "2026-02-10T00:00:00Z",
+          "available": "2026-02-10T00:00:00Z",
+          "source": "urn:thesis:feasibility:source-B2"
+        }
+      ],
+      "sparql": [
+        {
+          "identifier": "B1",
+          "ingredient": "apixabano",
+          "state": "active",
+          "source": "urn:thesis:feasibility:source-B1",
+          "effective": "2026-02-01T00:00:00Z",
+          "available": "2026-02-01T00:00:00Z"
+        },
+        {
+          "identifier": "B2",
+          "ingredient": "apixabano",
+          "state": "stopped",
+          "source": "urn:thesis:feasibility:source-B2",
+          "effective": "2026-02-10T00:00:00Z",
+          "available": "2026-02-10T00:00:00Z"
+        }
+      ],
+      "resolved_state": {
+        "apixabano": "stopped"
+      },
+      "passed": true
+    },
+    {
+      "patient": "SYN-B",
+      "cutoff": "2026-02-22T00:00:00Z",
+      "expected_ids": [
+        "B1",
+        "B2",
+        "B3"
+      ],
+      "expected_state": {
+        "apixabano": "active"
+      },
+      "plain": [
+        {
+          "identifier": "B1",
+          "ingredient": "apixabano",
+          "state": "active",
+          "effective": "2026-02-01T00:00:00Z",
+          "available": "2026-02-01T00:00:00Z",
+          "source": "urn:thesis:feasibility:source-B1"
+        },
+        {
+          "identifier": "B2",
+          "ingredient": "apixabano",
+          "state": "stopped",
+          "effective": "2026-02-10T00:00:00Z",
+          "available": "2026-02-10T00:00:00Z",
+          "source": "urn:thesis:feasibility:source-B2"
+        },
+        {
+          "identifier": "B3",
+          "ingredient": "apixabano",
+          "state": "active",
+          "effective": "2026-02-20T00:00:00Z",
+          "available": "2026-02-20T00:00:00Z",
+          "source": "urn:thesis:feasibility:source-B3"
+        }
+      ],
+      "sparql": [
+        {
+          "identifier": "B1",
+          "ingredient": "apixabano",
+          "state": "active",
+          "source": "urn:thesis:feasibility:source-B1",
+          "effective": "2026-02-01T00:00:00Z",
+          "available": "2026-02-01T00:00:00Z"
+        },
+        {
+          "identifier": "B2",
+          "ingredient": "apixabano",
+          "state": "stopped",
+          "source": "urn:thesis:feasibility:source-B2",
+          "effective": "2026-02-10T00:00:00Z",
+          "available": "2026-02-10T00:00:00Z"
+        },
+        {
+          "identifier": "B3",
+          "ingredient": "apixabano",
+          "state": "active",
+          "source": "urn:thesis:feasibility:source-B3",
+          "effective": "2026-02-20T00:00:00Z",
+          "available": "2026-02-20T00:00:00Z"
+        }
+      ],
+      "resolved_state": {
+        "apixabano": "active"
+      },
+      "passed": true
+    },
+    {
+      "patient": "SYN-C",
+      "cutoff": "2026-02-03T00:00:00Z",
+      "expected_ids": [
+        "C1",
+        "C2"
+      ],
+      "expected_state": {
+        "ticagrelor": "conflicting"
+      },
+      "plain": [
+        {
+          "identifier": "C1",
+          "ingredient": "ticagrelor",
+          "state": "active",
+          "effective": "2026-02-01T00:00:00Z",
+          "available": "2026-02-01T00:00:00Z",
+          "source": "urn:thesis:feasibility:source-C1"
+        },
+        {
+          "identifier": "C2",
+          "ingredient": "ticagrelor",
+          "state": "stopped",
+          "effective": "2026-02-01T00:00:00Z",
+          "available": "2026-02-02T00:00:00Z",
+          "source": "urn:thesis:feasibility:source-C2"
+        }
+      ],
+      "sparql": [
+        {
+          "identifier": "C1",
+          "ingredient": "ticagrelor",
+          "state": "active",
+          "source": "urn:thesis:feasibility:source-C1",
+          "effective": "2026-02-01T00:00:00Z",
+          "available": "2026-02-01T00:00:00Z"
+        },
+        {
+          "identifier": "C2",
+          "ingredient": "ticagrelor",
+          "state": "stopped",
+          "source": "urn:thesis:feasibility:source-C2",
+          "effective": "2026-02-01T00:00:00Z",
+          "available": "2026-02-02T00:00:00Z"
+        }
+      ],
+      "resolved_state": {
+        "ticagrelor": "conflicting"
+      },
+      "passed": true
+    }
+  ]
+}

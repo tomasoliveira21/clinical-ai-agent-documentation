@@ -13,7 +13,7 @@ The repository holds exploratory references and AI-assisted research notes. Thei
 1. Read the [accepted topic and research questions](research/problem-statement.md).
 2. Follow the [direct-search and review guide](research/prisma/README.md): corrected Q0/Q1, the complete direct run, selection boundaries and a separate student reading log.
 3. Use the [comparative synthesis](research/investigations/004-approved-scope-and-comparative-synthesis.md) to prioritise critical reading and examine H1–H4. It records assisted source checks, not a final review or a personal reading list.
-4. Check the [synthetic data](research/datasets.md), [Portuguese medication sources](research/pharmacological-sources.md) and [information model](research/design-considerations.md).
+4. Check the [synthetic data](research/datasets.md), [Portuguese medication sources](research/pharmacological-sources.md) and [information model](research/design-considerations.md), including the [reproducible RDF/SPARQL pilot and graph](research/semantic-pilot/feasibility/README.md).
 5. Review the [14 illustrative case specifications and evaluation plan](research/evaluation.md); independently check references before final experiments.
 
 The [17 October direct run](research/prisma/runs/2026-10-17/README.md) exported 2509 PubMed records, generated labelled automatic triage proposals and recorded public original-source retrieval attempts. These are machine operations, not student reading. The earlier pilot verified specified reference-paper retrieval. A small structured/RDF pilot returned equivalent facts and provenance. Dataset and Portuguese-source investigations support feasibility decisions. These are bounded checks; final literature selection, independent case review, the final corpus and measured model comparisons remain outstanding.
@@ -32,6 +32,6 @@ The [17 October direct run](research/prisma/runs/2026-10-17/README.md) exported 
 
 Relevant publications remain candidates regardless of discovery tool. Historical automated totals are not transferred to the active review or described as papers read. No obligation exists to appraise the entire old export collection; every record admitted to a declared formal selection workflow still needs an explicit decision. The [provenance note](research/prisma/provenance.md) records removal of obsolete inputs and Git recovery.
 
-The direct-source execution adds research evidence and changes no personal reading status. Obsolete Elicit payloads were removed from the active checkout and remain recoverable through Git. No patient corpora or model experiments were added. The original formalization, initial proposal and separate dissertation template remain unchanged.
+The direct-source execution adds research evidence and changes no personal reading status. Obsolete Elicit payloads were removed from the active checkout and remain recoverable through Git. No external patient corpora or model experiments were added. The nine authored example assertions are now available as a documented reconstruction in the RDF/SPARQL pilot. The original formalization, initial proposal and separate dissertation template remain unchanged.
 
 Author: Tomás Oliveira
