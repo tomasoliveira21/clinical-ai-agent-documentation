@@ -1,0 +1,25 @@
+{
+  "status": "proposed bounded technical-review candidate set; not a new completed PRISMA flow",
+  "recommended_query": "FOCUSED_E",
+  "pubmed_records": 219,
+  "existing_supplementary_candidate_entries": 71,
+  "entries_before_exact_identity_merging": 290,
+  "supplementary_entries_matched_to_query_records": 10,
+  "candidate_records_after_exact_identity_merging": 280,
+  "remaining_publication_version_links": "pending; not independent-study counts",
+  "entries_with_verified_or_previously_linked_pmids": 33,
+  "known_entries_retrieved_by_query": {
+    "BASELINE_CURRENT": 16,
+    "QA_STRAND": 2,
+    "FOCUSED_A": 4,
+    "FOCUSED_B": 4,
+    "FOCUSED_C": 8,
+    "FOCUSED_D": 9,
+    "FOCUSED_E": 10,
+    "FOCUSED_F": 13,
+    "FOCUSED_G": 13
+  },
+  "all_existing_candidates_preserved": true,
+  "screening_and_final_eligibility": "not performed in this development pilot; prior reading indications unchanged",
+  "not_a_formal_recall_estimate": true
+}

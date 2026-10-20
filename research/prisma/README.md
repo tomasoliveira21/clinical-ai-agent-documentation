@@ -2,6 +2,10 @@
 
 Updated **17 October 2026**. The active review uses direct database queries, original publications and documented supplementary identification. No Elicit account, export-processing step, screening decision or generated report is required to continue. The accepted thesis topic remains unchanged.
 
+## Focused-query development — 20 October 2026
+
+A [documented development comparison](query-development/2026-10-20/README.md) tested task-focused queries against the existing candidate register. For the student-requested total workload limit across sources, the proposed query returns **219 PubMed records**. A subsequent [repository reconciliation](query-development/2026-10-20/repository-reconciliation.md) expands the earlier 71-reference control register to **84 curated candidates**, giving **303 source entries and 289 candidates after 14 exact identity overlaps**. The original 280 total is preserved as the narrower calculation. The raw identification total is slightly above 300; it has not been truncated. All 84 curated candidates remain represented. The exact query, alternative counts, missed known papers and source limitations are preserved. This is a bounded technical-review proposal, not a complete new selection run or a retrospective replacement of the 17 October search/PRISMA counts. Screening, version linking and final eligibility for the proposed set remain to be performed.
+
 ## Current reconciliation and audit
 
 See the [reading/count reconciliation and source audit](audits/2026-10-17/README.md): 66 reference notes, 46 directed checks with different membership, exclusion-rationale alerts and linked publication versions. Historical execution counts below remain unchanged.

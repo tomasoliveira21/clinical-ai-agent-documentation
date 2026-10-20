@@ -1,0 +1,25 @@
+flowchart TB
+    identified["Records identified from:<br/>PubMed · focused query (n = 219)<br/>Previous literature register (n = 84)<br/>Total source entries (n = 303)"]
+    duplicates["Duplicate entries removed<br/>(n = 14)<br/>Exact DOI / PMID overlaps<br/>between the two routes"]
+    screening["Records awaiting screening<br/>(n = 289)<br/>Title / abstract decisions pending"]
+    excluded["Records excluded<br/>To be determined"]
+    retrieval["Reports sought for retrieval<br/>To be determined"]
+    not_retrieved["Reports not retrieved<br/>To be determined"]
+    eligibility["Reports assessed for eligibility<br/>To be determined"]
+    fulltext_excluded["Reports excluded after<br/>full-text assessment, with reasons<br/>To be determined"]
+    included["Studies and reports included<br/>in the review<br/>To be determined"]
+    identified --> duplicates
+    identified --> screening
+    screening -.-> excluded
+    screening -.-> retrieval
+    retrieval -.-> not_retrieved
+    retrieval -.-> eligibility
+    eligibility -.-> fulltext_excluded
+    eligibility -.-> included
+    classDef complete fill:#ffffff,stroke:#171717,color:#171717;
+    classDef pending fill:#ffffff,stroke:#6d6d6d,stroke-dasharray:7 5,color:#171717;
+    class identified,duplicates,screening complete;
+    class excluded,retrieval,not_retrieved,eligibility,fulltext_excluded,included pending;
+%% Awaiting screening does not establish completed screening or final eligibility.
+%% Earlier broad search preserved separately; no historical counts transferred.
+%% Adapted from PRISMA 2020, PRISMA Executive, CC BY 4.0.
