@@ -136,7 +136,7 @@ O próximo trabalho científico está agora explicitado por linha: resolver os c
 - [supplementary-source-checks.json](supplementary-source-checks.json): proveniência, versão, DOI e tentativas dos candidatos suplementares.
 - [targeted-assessment.csv](targeted-assessment.csv): verificações dirigidas com âmbito de leitura da fonte.
 - [scripts/](scripts/): recolha, triagem, recuperação e validação; usar uma nova pasta de execução, nunca sobrescrever esta fotografia histórica.
-- [Diagrama editável](../../diagrams/direct-flow-2026-10-17.drawio) e [Mermaid](../../diagrams/direct-flow-2026-10-17.mmd): fluxo operacional assistido, com o estado provisório visível.
+- [Diagrama em inglês](../../diagrams/README.md), disponível em [PNG](../../diagrams/direct-flow-2026-10-17.png), [SVG](../../diagrams/direct-flow-2026-10-17.svg), [draw.io](../../diagrams/direct-flow-2026-10-17.drawio) e [Mermaid](../../diagrams/direct-flow-2026-10-17.mmd): novo formato visual, com as mesmas contagens e decisões pendentes.
 
 Referências metodológicas: [PRISMA 2020](https://www.prisma-statement.org/prisma-2020-flow-diagram), [NCBI E-utilities](https://www.ncbi.nlm.nih.gov/books/NBK25501/) e [Europe PMC REST](https://europepmc.org/RestfulWebService). O uso destas fontes não certifica que a revisão esteja concluída.
 

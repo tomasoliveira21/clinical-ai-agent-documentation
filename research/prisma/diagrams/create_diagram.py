@@ -1,193 +1,123 @@
 from pathlib import Path
-from xml.etree import ElementTree as ET
 from html import escape
-
-OUT = Path(__file__).parent
+import subprocess
 import json
-c = json.loads((OUT.parent / "runs/2026-10-17/flow-counts.json").read_text())
-W, H = 1120, 1400
-nodes = []
-arrows = []
+import xml.etree.ElementTree as ET
 
+out = Path(__file__).parent
+counts = json.loads((out.parent / 'runs/2026-10-17/flow-counts.json').read_text())
+audit = json.loads((out.parent / 'audits/2026-10-17/audit-summary.json').read_text())
+assert counts['q1_identified'] == counts['proposed_exclusions'] + counts['retained_or_uncertain']
+assert counts['retained_or_uncertain'] == counts['confirmed_fulltexts_retrieved'] + counts['fulltext_not_confirmed_via_attempted_routes']
+assert counts['proposed_exclusions'] == sum(counts['proposed_exclusions_by_code'].values())
+svg = ['''<svg xmlns="http://www.w3.org/2000/svg" width="1240" height="1450" viewBox="0 0 1240 1450">
+<defs><marker id="arrow" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto"><path d="M0,0 L9,4.5 L0,9" fill="#171717"/></marker></defs>
+<rect width="1240" height="1450" fill="white"/>
+<style>text{font-family:Arial,sans-serif;fill:#171717;font-size:23px}.title{font-size:28px;font-weight:bold}.phase{font-size:24px;font-weight:bold}.small{font-size:21px}.bold{font-weight:bold}.foot{font-size:19px;fill:#454545}.edge{fill:none;stroke:#171717;stroke-width:1.8;marker-end:url(#arrow)}</style>
+<text x="130" y="62" class="title">PRISMA 2020 flow diagram · current review status</text>
+<text x="130" y="99" class="small">Direct PubMed search · recorded counts from 17 October 2026</text>''']
 
-def box(key, x, y, w, h, lines, fill="#ffffff", size=19, bold=False, rounded=False, vertical=False, align="left"):
-    nodes.append(dict(key=key, x=x, y=y, w=w, h=h, lines=lines, fill=fill, size=size,
-                      bold=bold, rounded=rounded, vertical=vertical, align=align))
+# Layout follows the reference: central vertical pathway and side exclusions.
+left, lw, right, rw = 130, 490, 750, 450
+boxes = []
+edges = []
 
+def box(key,x,y,w,h,lines,pending=False):
+    stroke='#6d6d6d' if pending else '#171717'
+    dash=' stroke-dasharray="7 5"' if pending else ''
+    svg.append(f'<rect x="{x}" y="{y}" width="{w}" height="{h}" fill="white" stroke="{stroke}" stroke-width="1.8"{dash}/>')
+    for i,(label,cls) in enumerate(lines):
+        svg.append(f'<text x="{x+20}" y="{y+36+i*32}" class="{cls}">{escape(label)}</text>')
+    boxes.append((key,x,y,w,h,lines,pending))
 
-def edge(key, source, target, points):
-    arrows.append(dict(key=key, source=source, target=target, points=points))
+def phase(label,y,h):
+    svg.append(f'<rect x="45" y="{y}" width="55" height="{h}" fill="#a9cce8" stroke="#171717" stroke-width="1.8"/>')
+    svg.append(f'<text transform="translate(80 {y+h/2}) rotate(-90)" text-anchor="middle" class="phase">{label}</text>')
 
+def arrow(x1,y1,x2,y2,pending=False):
+    dash=' stroke-dasharray="7 5"' if pending else ''
+    svg.append(f'<path class="edge" d="M{x1} {y1} L{x2} {y2}"{dash}/>')
+    edges.append((x1,y1,x2,y2,pending))
 
-box("header", 110, 85, 960, 50, ["Identificação de estudos através de bases de dados e registos"],
-    fill="#f6c640", size=20, bold=True, rounded=True, align="center")
-box("phase-id", 35, 160, 44, 225, ["Identificação"], fill="#a8c7e4", size=20, bold=True, rounded=True, vertical=True)
-box("phase-screen", 35, 445, 44, 620, ["Seleção"], fill="#a8c7e4", size=20, bold=True, rounded=True, vertical=True)
-box("phase-included", 35, 1125, 44, 130, ["Inclusão"], fill="#a8c7e4", size=20, bold=True, rounded=True, vertical=True)
-box("identified", 110, 160, 445, 225, [
-    "Registos identificados em:", "Bases de dados (n = pendente)", "Registos de estudos (n = pendente)",
-    "", "Conjunto formal por consolidar"])
-box("removed", 600, 160, 470, 225, [
-    "Registos removidos antes da seleção:", "Duplicados (n = pendente)",
-    "Marcados como inelegíveis por", "ferramentas automáticas (n = pendente)",
-    "Removidos por outros motivos", "(n = pendente)"])
-box("screened", 110, 445, 445, 98, ["Registos sujeitos a triagem", "de título/resumo (n = pendente)"])
-box("excluded-records", 600, 445, 470, 98, ["Registos excluídos", "(n = pendente)"])
-box("sought", 110, 610, 445, 98, ["Publicações procuradas", "para recuperação (n = pendente)"])
-box("not-retrieved", 600, 610, 470, 98, ["Publicações não recuperadas", "(n = pendente)"])
-box("assessed", 110, 775, 445, 98, ["Publicações avaliadas em texto", "completo para elegibilidade", "(n = pendente)"])
-box("excluded-reports", 600, 775, 470, 290, [
-    "Publicações excluídas por motivo:", "E1 — Fora do período (n = pendente)",
-    "E2 — Idioma não elegível (n = pendente)", "E3 — Tipo não elegível (n = pendente)",
-    "E4 — Sem tarefa sobre registos de", "doentes elegível (n = pendente)",
-    "E5 — Sem método/benchmark elegível", "(n = pendente)",
-    "E6 — Informação insuficiente", "para avaliação (n = pendente)"], size=18)
-box("included", 110, 1125, 445, 130, [
-    "Estudos incluídos na revisão", "(n = pendente)",
-    "Publicações dos estudos incluídos", "(n = pendente)"])
+phase('Identification',150,185)
+box('identified',left,150,lw,185,[('Records identified from:',''),('PubMed · query Q1',''),(f"(n = {counts['q1_identified']:,})",'bold')])
+box('removed',right,150,rw,185,[('Duplicate records removed',''),(f"(n = {counts['duplicate_records_removed']:,} in this run)",'bold'),('Publication versions not','small'),('removed automatically','small')])
+arrow(left+lw,242,right-8,242)
+arrow(left+lw/2,335,left+lw/2,420)
 
-edge("id-removed", "identified", "removed", [(555, 272.5), (600, 272.5)])
-edge("id-screen", "identified", "screened", [(332.5, 385), (332.5, 445)])
-edge("screen-excluded", "screened", "excluded-records", [(555, 494), (600, 494)])
-edge("screen-sought", "screened", "sought", [(332.5, 543), (332.5, 610)])
-edge("sought-missing", "sought", "not-retrieved", [(555, 659), (600, 659)])
-edge("sought-assessed", "sought", "assessed", [(332.5, 708), (332.5, 775)])
-edge("assessed-excluded", "assessed", "excluded-reports", [(555, 824), (600, 824)])
-edge("assessed-included", "assessed", "included", [(332.5, 873), (332.5, 1125)])
+phase('Screening',420,610)
+box('screened',left,420,lw,140,[('Records screened automatically',''),(f"(n = {counts['q1_identified']:,})",'bold'),('Titles / abstracts','small')])
+box('proposed',right,420,rw,190,[('Proposed record exclusions',''),(f"(n = {counts['proposed_exclusions']:,})",'bold'),(f"E3 · non-primary publication: {counts['proposed_exclusions_by_code']['E3']:,}",'small'),(f"E4 · outside target task: {counts['proposed_exclusions_by_code']['E4']:,}",'small'),('Subject to validation','small')])
+arrow(left+lw,490,right-8,490)
+arrow(left+lw/2,560,left+lw/2,680)
 
+box('retrieval',left,680,lw,140,[('Reports sought for retrieval',''),('Retained / uncertain records',''),(f"(n = {counts['retained_or_uncertain']:,})",'bold')])
+box('unconfirmed',right,680,rw,140,[('Full text not confirmed','small'),('through attempted access routes','small'),(f"(n = {counts['fulltext_not_confirmed_via_attempted_routes']:,})",'bold')])
+arrow(left+lw,750,right-8,750)
+arrow(left+lw/2,820,left+lw/2,890)
 
-changes = {
- "identified": ["Registos identificados no PubMed Q1", f"(n = {c['q1_identified']})", "Metadados exportados integralmente", "Outras bases/registos: não executados"],
- "removed": ["Remoções por PMID/DOI exato (n = 0)", "49 grupos de títulos iguais preservados", "Relação entre versões por confirmar", "", "Sem remoção automática antes da triagem"],
- "screened": ["Registos com proposta automática", f"de triagem (n = {c['q1_identified']})"],
- "excluded-records": [f"Propostas automáticas de exclusão (n = {c['proposed_exclusions']})", "E3: 215 · E4: 817", "Por validar; não são exclusões finais"],
- "sought": ["Publicações com tentativa de recuperação", f"(n = {c['retained_or_uncertain']})"],
- "not-retrieved": ["Texto completo não confirmado", f"nas rotas tentadas (n = {c['fulltext_not_confirmed_via_attempted_routes']})", "Acesso ou inspeção ainda pendentes"],
- "assessed": [f"Textos completos recuperados (n = {c['confirmed_fulltexts_retrieved']})", "Avaliação integral de elegibilidade", "ainda por concluir"],
- "excluded-reports": ["Exclusões finais em texto completo:", "Contagens ainda por estabelecer", "", "E1 — Fora do período", "E2 — Idioma não elegível", "E3 — Tipo não elegível", "E4 — Sem tarefa elegível", "E5 — Sem método/benchmark elegível", "E6 — Informação insuficiente", "", "Propostas dirigidas disponíveis no CSV"],
- "included": ["Estudos e publicações incluídos", "na revisão final: por estabelecer", "", "Sem contagem de leituras pessoais"]
-}
-for node in nodes:
- if node["key"] in changes: node["lines"] = changes[node["key"]]
- if node["key"] in ["excluded-records", "assessed", "not-retrieved"]: node["size"] = 17
- if node["key"] == "excluded-reports": node["size"] = 17
+box('recovered',left,890,lw,140,[('Full texts retrieved',''),(f"(n = {counts['confirmed_fulltexts_retrieved']:,})",'bold'),('Eligibility assessment pending','small')])
+box('full_exclusions',right,890,rw,140,[('Reports excluded after',''),('full-text assessment',''),('To be determined','bold')],True)
+arrow(left+lw,960,right-8,960,True)
+arrow(left+lw/2,1030,left+lw/2,1140,True)
 
-mx = ET.Element("mxfile", host="app.diagrams.net", version="24.7.17")
-diagram = ET.SubElement(mx, "diagram", id="prisma-current-state", name="PRISMA — estado atual")
-model = ET.SubElement(diagram, "mxGraphModel", dx="1120", dy="1400", grid="1", gridSize="10", guides="1",
-                      tooltips="1", connect="1", arrows="1", fold="1", page="1", pageScale="1",
-                      pageWidth=str(W), pageHeight=str(H), math="0", shadow="0")
-root = ET.SubElement(model, "root")
-ET.SubElement(root, "mxCell", id="0")
-ET.SubElement(root, "mxCell", id="1", parent="0")
+phase('Included',1140,150)
+box('included',left,1140,lw,150,[('Studies and reports included',''),('in the review',''),('To be determined','bold')],True)
 
-
-def text_cell(key, x, y, w, h, lines, size, color="#333333", bold=False, align="left"):
-    style = f"text;html=1;strokeColor=none;fillColor=none;align={align};verticalAlign=middle;whiteSpace=wrap;rounded=0;fontFamily=Arial;fontSize={size};fontColor={color};fontStyle={int(bold)};"
-    cell = ET.SubElement(root, "mxCell", id=key, value="<br>".join(map(escape, lines)), style=style, vertex="1", parent="1")
-    ET.SubElement(cell, "mxGeometry", x=str(x), y=str(y), width=str(w), height=str(h), **{"as": "geometry"})
-
-
-text_cell("title", 35, 16, 1040, 32, ["PRISMA — fluxo operacional assistido"], 25, bold=True)
-text_cell("subtitle", 35, 49, 1040, 25, ["17 de outubro de 2026 · Propostas automáticas e confirmação humana separadas"], 17, color="#666666")
-for n in nodes:
-    style = (f"rounded={int(n['rounded'])};arcSize=12;whiteSpace=wrap;html=1;fillColor={n['fill']};"
-             f"strokeColor=#111111;strokeWidth=1.6;fontColor=#111111;fontFamily=Arial;fontSize={n['size']};"
-             f"fontStyle={int(n['bold'])};align={n['align']};verticalAlign=middle;spacing=16;shadow=0;")
-    if n["vertical"]:
-        style += "horizontal=0;"
-    cell = ET.SubElement(root, "mxCell", id=n["key"], value="<br>".join(map(escape, n["lines"])), style=style, vertex="1", parent="1")
-    ET.SubElement(cell, "mxGeometry", x=str(n["x"]), y=str(n["y"]), width=str(n["w"]), height=str(n["h"]), **{"as": "geometry"})
-for a in arrows:
-    horizontal = a["points"][0][1] == a["points"][1][1]
-    terminal = "exitX=1;exitY=0.5;entryX=0;entryY=0.5;" if horizontal else "exitX=0.5;exitY=1;entryX=0.5;entryY=0;"
-    style = "edgeStyle=none;rounded=0;html=1;endArrow=block;endFill=1;strokeColor=#111111;strokeWidth=1.3;" + terminal
-    cell = ET.SubElement(root, "mxCell", id=a["key"], edge="1", parent="1", source=a["source"], target=a["target"], style=style)
-    ET.SubElement(cell, "mxGeometry", relative="1", **{"as": "geometry"})
-footer = [
- ("pilot", 1280, "Q0 exploratória: 14 955 correspondências; não é triagem nem se soma a Q1.", 18, "#333333"),
- ("sample", 1307, "Rota suplementar: 71 candidatos; 59 textos recuperados; há sobreposições com PubMed.", 18, "#333333"),
- ("legend", 1334, "Contagens de operações assistidas. Recuperação não significa leitura ou inclusão final.", 17, "#333333"),
- ("source", 1370, "Adaptado de PRISMA 2020 · PRISMA Executive · prisma-statement.org/prisma-2020-flow-diagram · CC BY 4.0", 13, "#666666"),
-]
-for key, y, txt, size, color in footer:
-    text_cell(key, 35, y - 15, 1040, 28, [txt], size, color=color)
-ET.indent(mx)
-ET.ElementTree(mx).write(OUT / "direct-flow-2026-10-17.drawio", encoding="utf-8", xml_declaration=True)
-
-svg = [f'<svg xmlns="http://www.w3.org/2000/svg" width="{W}" height="{H}" viewBox="0 0 {W} {H}" role="img" aria-labelledby="title desc">',
-       '<title id="title">PRISMA 2020 — estado atual da revisão</title>',
-       '<desc id="desc">Fluxo com identificação, seleção e inclusão. Contagens de operações assistidas; exclusões e inclusões finais por estabelecer. A pesquisa exploratória e a rota suplementar estão em notas separadas.</desc>',
-       '<rect width="100%" height="100%" fill="white"/>',
-       '<defs><marker id="arrow" markerWidth="10" markerHeight="8" refX="9" refY="4" orient="auto"><path d="M0,0 L9,4 L0,8 Z" fill="#111111"/></marker></defs>']
-
-
-def svg_text(x, y, lines, size=19, bold=False, align="left", color="#111111"):
-    anchor = "middle" if align == "center" else "start"
-    weight = "700" if bold else "400"
-    result = [f'<text x="{x}" y="{y}" font-family="Arial, Helvetica, sans-serif" font-size="{size}" font-weight="{weight}" text-anchor="{anchor}" fill="{color}">']
-    for i, line in enumerate(lines):
-        result.append(f'<tspan x="{x}" dy="{0 if i == 0 else size * 1.32}">{escape(line) if line else "&#160;"}</tspan>')
-    result.append('</text>')
-    return "".join(result)
-
-
-svg.append(svg_text(35, 39, ["PRISMA — fluxo operacional assistido"], size=25, bold=True, color="#333333"))
-svg.append(svg_text(35, 66, ["17 de outubro de 2026 · Propostas automáticas e confirmação humana separadas"], size=17, color="#666666"))
-for n in nodes:
-    svg.append(f'<rect x="{n["x"]}" y="{n["y"]}" width="{n["w"]}" height="{n["h"]}" rx="{8 if n["rounded"] else 0}" fill="{n["fill"]}" stroke="#111111" stroke-width="1.6"/>')
-    if n["vertical"]:
-        x, y = n["x"] + n["w"] / 2, n["y"] + n["h"] / 2
-        svg.append(f'<g transform="translate({x},{y}) rotate(-90)">' + svg_text(0, 7, n["lines"], size=n["size"], bold=True, align="center") + '</g>')
-    else:
-        lineheight = n["size"] * 1.32
-        y = n["y"] + n["h"] / 2 - (len(n["lines"]) - 1) * lineheight / 2 + n["size"] * 0.34
-        x = n["x"] + n["w"] / 2 if n["align"] == "center" else n["x"] + 17
-        svg.append(svg_text(x, y, n["lines"], size=n["size"], bold=n["bold"], align=n["align"]))
-for a in arrows:
-    points = " ".join(f'{x},{y}' for x, y in a["points"])
-    svg.append(f'<polyline points="{points}" fill="none" stroke="#111111" stroke-width="1.3" marker-end="url(#arrow)"/>')
-for key, y, txt, size, color in footer:
-    svg.append(svg_text(35, y, [txt], size=size, color=color))
+svg.append('<text x="130" y="1340" class="foot">Proposed exclusions, not final decisions. Retrieval does not establish critical appraisal.</text>')
+svg.append(f'<text x="130" y="1370" class="foot">Audit: {audit["proposals_with_diagnostic_risk_flags"]} proposals flagged for reassessment; independent studies not yet counted.</text>')
+svg.append('<text x="130" y="1400" class="foot">Exploratory Q0 results and supplementary candidates are not added to this flow.</text>')
 svg.append('</svg>')
-(OUT / "direct-flow-2026-10-17.svg").write_text("\n".join(svg))
+(out/'direct-flow-2026-10-17.svg').write_text('\n'.join(svg))
+subprocess.run(['rsvg-convert',str(out/'direct-flow-2026-10-17.svg'),'-o',str(out/'direct-flow-2026-10-17.png')],check=True)
 
-(OUT / "direct-flow-2026-10-17.mmd").write_text(f'''flowchart TB
-    H["Identificação por pesquisa direta · passe assistido de 17/10/2026"]
-    subgraph ID["Identificação"]
-      A["PubMed Q1: {c['q1_identified']} registos<br/>Metadados completos exportados"]
-      R["Remoções por PMID/DOI exato: 0<br/>49 grupos de títulos iguais preservados<br/>Versões por relacionar"]
-      A --> R
-    end
-    subgraph SC["Seleção assistida em curso"]
-      B["Registos com proposta automática de triagem<br/>n = {c['q1_identified']}"]
-      X["Propostas automáticas de exclusão<br/>n = {c['proposed_exclusions']} · E3: 215 / E4: 817<br/>Por validar; não são exclusões finais"]
-      C["Publicações com tentativa de recuperação<br/>n = {c['retained_or_uncertain']}"]
-      N["Texto completo não confirmado nas rotas tentadas<br/>n = {c['fulltext_not_confirmed_via_attempted_routes']}<br/>Acesso/inspeção pendentes"]
-      D["Textos completos recuperados<br/>n = {c['confirmed_fulltexts_retrieved']}<br/>Avaliação integral de elegibilidade por concluir"]
-      E["Exclusões finais em texto completo<br/>Contagens E1–E6 ainda por estabelecer"]
-      B --> X
-      B --> C
-      C --> N
-      C --> D
-      D -.-> E
-    end
-    subgraph IN["Inclusão final por estabelecer"]
-      I["Estudos/publicações incluídos: por estabelecer<br/>Sem contagem de leitura pessoal inferida"]
-    end
-    H ~~~ A
-    A --> B
-    D -.-> I
-    classDef heading fill:#f6c640,stroke:#111111,color:#111111,font-weight:bold;
-    classDef box fill:#ffffff,stroke:#111111,color:#111111;
-    class H heading;
-    class A,R,B,X,C,N,D,E,I box;
-    style ID fill:#f0f6fb,stroke:#a8c7e4,color:#111111
-    style SC fill:#f0f6fb,stroke:#a8c7e4,color:#111111
-    style IN fill:#f0f6fb,stroke:#a8c7e4,color:#111111
-%% Q0 14955: exploração separada, não exclusões após leitura.
-%% Rota suplementar: 71 candidatos e 59 textos; não somar aos core devido a sobreposição.
-%% Fluxo operacional assistido, não PRISMA final validado.
-%% Adaptado de PRISMA 2020, PRISMA Executive, CC BY 4.0.
-''')
-print("Generated updated editable diagram")
+# Editable shapes and connectors in diagrams.net, alongside the vector figure.
+mx=ET.Element('mxfile',host='app.diagrams.net')
+d=ET.SubElement(mx,'diagram',name='PRISMA',id='prisma')
+m=ET.SubElement(d,'mxGraphModel',dx='1240',dy='1450',grid='1',gridSize='10',page='1',pageWidth='1240',pageHeight='1450')
+r=ET.SubElement(m,'root')
+ET.SubElement(r,'mxCell',id='0');ET.SubElement(r,'mxCell',id='1',parent='0')
+def cell(key,value,x,y,w,h,style):
+ c=ET.SubElement(r,'mxCell',id=key,value=value,style=style,vertex='1',parent='1')
+ ET.SubElement(c,'mxGeometry',x=str(x),y=str(y),width=str(w),height=str(h),attrib={'as':'geometry'})
+cell('title','PRISMA 2020 flow diagram · current review status',130,25,1000,60,'text;html=1;fontSize=28;fontStyle=1;align=left;')
+cell('sub','Direct PubMed search · recorded counts from 17 October 2026',130,75,1000,40,'text;html=1;fontSize=21;align=left;')
+for key,x,y,w,h,lines,pending in boxes:
+ value='<br>'.join('<b>'+escape(t)+'</b>' if cls=='bold' else escape(t) for t,cls in lines)
+ style='rounded=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#171717;strokeWidth=1.8;align=left;verticalAlign=top;spacing=20;fontFamily=Arial;fontSize=23;'
+ if pending:style+='dashed=1;'
+ cell(key,value,x,y,w,h,style)
+for i,(label,y,h) in enumerate([('Identification',150,185),('Screening',420,610),('Included',1140,150)]):
+ cell('phase'+str(i),label,45,y,55,h,'rounded=0;html=1;fillColor=#a9cce8;strokeColor=#171717;horizontal=0;fontFamily=Arial;fontSize=24;fontStyle=1;')
+connections = [('identified', 'removed'), ('identified', 'screened'),
+               ('screened', 'proposed'), ('screened', 'retrieval'),
+               ('retrieval', 'unconfirmed'), ('retrieval', 'recovered'),
+               ('recovered', 'full_exclusions'), ('recovered', 'included')]
+for i,(x1,y1,x2,y2,pending) in enumerate(edges):
+ c=ET.SubElement(r,'mxCell',id='edge'+str(i),style='edgeStyle=none;endArrow=block;endFill=1;strokeColor=#171717;strokeWidth=1.8;'+('exitX=1;exitY=0.5;entryX=0;entryY=0.5;' if y1==y2 else 'exitX=0.5;exitY=1;entryX=0.5;entryY=0;')+('dashed=1;' if pending else ''),edge='1',parent='1',source=connections[i][0],target=connections[i][1])
+ g=ET.SubElement(c,'mxGeometry',relative='1',attrib={'as':'geometry'})
+ ET.SubElement(g,'mxPoint',x=str(x1),y=str(y1),attrib={'as':'sourcePoint'})
+ ET.SubElement(g,'mxPoint',x=str(x2),y=str(y2),attrib={'as':'targetPoint'})
+for i,(y,t) in enumerate([(1320,'Proposed exclusions, not final decisions. Retrieval does not establish critical appraisal.'),(1350,f'Audit: {audit["proposals_with_diagnostic_risk_flags"]} proposals flagged for reassessment; independent studies not yet counted.'),(1380,'Exploratory Q0 results and supplementary candidates are not added to this flow.')]):
+ cell('foot'+str(i),t,130,y,1080,40,'text;html=1;align=left;fontFamily=Arial;fontSize=19;')
+ET.ElementTree(mx).write(out/'direct-flow-2026-10-17.drawio',encoding='utf-8',xml_declaration=True)
+print('Created PNG, SVG and draw.io diagram.')
+
+# The Mermaid fallback uses exactly the same box text and workflow connections.
+mermaid = ['flowchart TB']
+for key, x, y, w, h, lines, pending in boxes:
+    label = '<br/>'.join(t for t, _ in lines).replace('"', '&quot;')
+    mermaid.append(f'    {key}["{label}"]')
+for (source, target), (_, _, _, _, pending) in zip(connections, edges):
+    link = '-.->' if pending else '-->'
+    mermaid.append(f'    {source} {link} {target}')
+mermaid.extend([
+    '    classDef box fill:#ffffff,stroke:#171717,color:#171717;',
+    '    classDef pending fill:#ffffff,stroke:#6d6d6d,stroke-dasharray:7 5,color:#171717;',
+    '    class identified,removed,screened,proposed,retrieval,unconfirmed,recovered box;',
+    '    class full_exclusions,included pending;',
+    '%% Proposed exclusions are not final decisions; retrieval does not establish appraisal.',
+    '%% Exploratory Q0 and supplementary routes are not added to the PubMed flow.',
+    '%% Adapted from PRISMA 2020, PRISMA Executive, CC BY 4.0.',
+])
+(out / 'direct-flow-2026-10-17.mmd').write_text('\n'.join(mermaid) + '\n')

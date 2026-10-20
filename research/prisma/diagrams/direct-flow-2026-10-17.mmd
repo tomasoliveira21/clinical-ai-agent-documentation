@@ -1,37 +1,25 @@
 flowchart TB
-    H["Identificação por pesquisa direta · passe assistido de 17/10/2026"]
-    subgraph ID["Identificação"]
-      A["PubMed Q1: 2509 registos<br/>Metadados completos exportados"]
-      R["Remoções por PMID/DOI exato: 0<br/>49 grupos de títulos iguais preservados<br/>Versões por relacionar"]
-      A --> R
-    end
-    subgraph SC["Seleção assistida em curso"]
-      B["Registos com proposta automática de triagem<br/>n = 2509"]
-      X["Propostas automáticas de exclusão<br/>n = 1032 · E3: 215 / E4: 817<br/>Por validar; não são exclusões finais"]
-      C["Publicações com tentativa de recuperação<br/>n = 1477"]
-      N["Texto completo não confirmado nas rotas tentadas<br/>n = 690<br/>Acesso/inspeção pendentes"]
-      D["Textos completos recuperados<br/>n = 787<br/>Avaliação integral de elegibilidade por concluir"]
-      E["Exclusões finais em texto completo<br/>Contagens E1–E6 ainda por estabelecer"]
-      B --> X
-      B --> C
-      C --> N
-      C --> D
-      D -.-> E
-    end
-    subgraph IN["Inclusão final por estabelecer"]
-      I["Estudos/publicações incluídos: por estabelecer<br/>Sem contagem de leitura pessoal inferida"]
-    end
-    H ~~~ A
-    A --> B
-    D -.-> I
-    classDef heading fill:#f6c640,stroke:#111111,color:#111111,font-weight:bold;
-    classDef box fill:#ffffff,stroke:#111111,color:#111111;
-    class H heading;
-    class A,R,B,X,C,N,D,E,I box;
-    style ID fill:#f0f6fb,stroke:#a8c7e4,color:#111111
-    style SC fill:#f0f6fb,stroke:#a8c7e4,color:#111111
-    style IN fill:#f0f6fb,stroke:#a8c7e4,color:#111111
-%% Q0 14955: exploração separada, não exclusões após leitura.
-%% Rota suplementar: 71 candidatos e 59 textos; não somar aos core devido a sobreposição.
-%% Fluxo operacional assistido, não PRISMA final validado.
-%% Adaptado de PRISMA 2020, PRISMA Executive, CC BY 4.0.
+    identified["Records identified from:<br/>PubMed · query Q1<br/>(n = 2,509)"]
+    removed["Duplicate records removed<br/>(n = 0 in this run)<br/>Publication versions not<br/>removed automatically"]
+    screened["Records screened automatically<br/>(n = 2,509)<br/>Titles / abstracts"]
+    proposed["Proposed record exclusions<br/>(n = 1,032)<br/>E3 · non-primary publication: 215<br/>E4 · outside target task: 817<br/>Subject to validation"]
+    retrieval["Reports sought for retrieval<br/>Retained / uncertain records<br/>(n = 1,477)"]
+    unconfirmed["Full text not confirmed<br/>through attempted access routes<br/>(n = 690)"]
+    recovered["Full texts retrieved<br/>(n = 787)<br/>Eligibility assessment pending"]
+    full_exclusions["Reports excluded after<br/>full-text assessment<br/>To be determined"]
+    included["Studies and reports included<br/>in the review<br/>To be determined"]
+    identified --> removed
+    identified --> screened
+    screened --> proposed
+    screened --> retrieval
+    retrieval --> unconfirmed
+    retrieval --> recovered
+    recovered -.-> full_exclusions
+    recovered -.-> included
+    classDef box fill:#ffffff,stroke:#171717,color:#171717;
+    classDef pending fill:#ffffff,stroke:#6d6d6d,stroke-dasharray:7 5,color:#171717;
+    class identified,removed,screened,proposed,retrieval,unconfirmed,recovered box;
+    class full_exclusions,included pending;
+%% Proposed exclusions are not final decisions; retrieval does not establish appraisal.
+%% Exploratory Q0 and supplementary routes are not added to the PubMed flow.
+%% Adapted from PRISMA 2020, PRISMA Executive, CC BY 4.0.
