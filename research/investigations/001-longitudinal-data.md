@@ -5,6 +5,10 @@
 - Status: documentary comparison and actual file/schema inspection completed for three candidates; final corpus creation and clinical/language validation remain subsequent work.
 - Decision: prioritise Synthea as a structured event backbone plus explicitly authored availability/state annotations and checked Portuguese notes. Use Synthetic Hospital as a secondary narrative/retrieval comparator and NHS Silver for short episode documentation. None is a ready-made validated Portuguese medication-safety benchmark.
 
+## Decision update — 30 October 2026
+
+The student [reports supervisor acceptance](../../docs/meetings/2026-10-30-status.md) of Synthea as the event backbone, NHS synthetic notes as a documentation-organisation reference, and independently checked Portuguese cases. [V01–V03](../clinical-scenarios/README.md) are authored drafts for medical review, not generated Synthea histories. Synthetic Hospital remains a secondary optional comparator. Corpus construction, clinical review and snapshot/terms selection remain outstanding; the 13 October observations below are preserved.
+
 ## Acquisition and reproducible inspection
 
 Retrieved public synthetic files on 13 October 2026. Parsed CSV with the Python standard library and JSONL as JSON. Counted rows and distinct identifiers, inspected relevant field names, checked NHS note-to-patient/admission references, and examined three distinct patients per source. Selection was deterministic: first three lexicographically sorted Synthea IDs with a medication-category allergy, first three sorted distinct NHS person IDs, and first three numeric Synthetic Hospital patient IDs. This purposive feasibility sample is not a random clinical-quality estimate.

@@ -2,6 +2,12 @@
 
 This repository investigates physician assistance with synthetic longitudinal histories, Portuguese notes and bounded medication/allergy concerns. The [accepted formalization](docs/proposal/accepted-formalization.md) defines the unchanged title and objectives.
 
+## Latest supervisor decisions
+
+Updated **30 October 2026**. The student reports acceptance of Synthea as the event backbone, NHS synthetic notes as a documentation-style reference, and independently checked Portuguese notes/cases. The proposed interface now has an optional pre-consultation summary/Q&A module and a main live-consultation module with parallel consultation/history agents, temporal reconciliation, bounded checks, physician review and HL7 export.
+
+Start with the [meeting status and next decisions](docs/meetings/2026-10-30-status.md), [two-module architecture and diagram](research/architecture.md) and [three referenced clinical scenarios for review](research/clinical-scenarios/README.md). These are documented proposals, not implemented modules or clinically validated cases. HL7 FHIR R4 is an export proposal; the receiving format/profile remains to be agreed. The accepted formalization is unchanged.
+
 ## Active research workflow
 
 Updated **17 October 2026**. The literature review proceeds through direct database queries, original publications and documented supplementary identification. The [review guide](research/prisma/README.md) is the current operating document. No Elicit account, export or generated report is required.
@@ -14,7 +20,7 @@ The repository holds exploratory references and AI-assisted research notes. Thei
 2. Follow the [direct-search and review guide](research/prisma/README.md): corrected Q0/Q1, the complete direct run, selection boundaries and a separate student reading log.
 3. Use the [comparative synthesis](research/investigations/004-approved-scope-and-comparative-synthesis.md) to prioritise critical reading and examine H1–H4. It records assisted source checks, not a final review or a personal reading list.
 4. Check the [synthetic data](research/datasets.md), [Portuguese medication sources](research/pharmacological-sources.md) and [information model](research/design-considerations.md), including the [reproducible RDF/SPARQL pilot and graph](research/semantic-pilot/feasibility/README.md).
-5. Review the [14 illustrative case specifications and evaluation plan](research/evaluation.md); independently check references before final experiments.
+5. Review the [three new clinician-review scenarios](research/clinical-scenarios/README.md), alongside the [14 earlier illustrative cards and evaluation plan](research/evaluation.md); obtain independent checking before final experiments.
 
 The [17 October direct run](research/prisma/runs/2026-10-17/README.md) exported 2509 PubMed records, generated labelled automatic triage proposals and recorded public original-source retrieval attempts. These are machine operations, not student reading. The earlier pilot verified specified reference-paper retrieval. A small structured/RDF pilot returned equivalent facts and provenance. Dataset and Portuguese-source investigations support feasibility decisions. These are bounded checks; final literature selection, independent case review, the final corpus and measured model comparisons remain outstanding.
 
@@ -23,6 +29,8 @@ The [17 October direct run](research/prisma/runs/2026-10-17/README.md) exported 
 | Location | Role |
 | --- | --- |
 | `docs/proposal/` | Accepted scope and preserved initial proposal |
+| `docs/meetings/` | Reported supervisor decisions, partial-transcript boundaries and validation priorities |
+| `research/architecture.md` / `research/clinical-scenarios/` | Two-module proposal, diagrams and referenced cases awaiting clinical review |
 | `research/prisma/README.md` | Active direct-search workflow, execution evidence, selection and student reading logs |
 | `research/literature.md` / `research/papers/` | Exploratory inventory and AI-assisted notes with source/access limits |
 | `research/investigations/` | Bounded, source-linked scope, data and Portuguese-resource investigations |

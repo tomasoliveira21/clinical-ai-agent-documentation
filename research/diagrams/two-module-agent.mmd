@@ -1,0 +1,29 @@
+flowchart LR
+    subgraph M1["Antes da consulta · opcional"]
+        direction LR
+        Q["Pedido do médico"] --> H["Consultar histórico<br/>Notas + eventos + datas"]
+        H --> S["Resumo e perguntas<br/>Com fontes e incertezas"]
+    end
+    subgraph M2["Durante a consulta · módulo principal"]
+        direction LR
+        C["Consulta<br/>Conversa e perguntas"] --> A["Agente da consulta<br/>Extrair informação clínica"]
+        C --> B["Agente do histórico<br/>RAG + dados estruturados"]
+        A --> T["Juntar e interpretar<br/>no tempo"]
+        B --> T
+        T --> R["Verificar regras PT<br/>Medicação e alergias"]
+        R --> O["Mostrar ao médico<br/>Fontes e incertezas"]
+        O --> V["Médico revê e decide"]
+        V -->|"Versão final validada"| E["Exportar HL7<br/>Formato por confirmar"]
+        V -.->|"Correções ou novo plano"| T
+        R -.->|"Falta contexto"| B
+    end
+    classDef blue fill:#e3f0ff,stroke:#4f7eab,color:#18334c,stroke-width:1.5px;
+    classDef green fill:#e5f4eb,stroke:#64957a,color:#234b37,stroke-width:1.5px;
+    classDef yellow fill:#fff2cc,stroke:#bc9b42,color:#5b4716,stroke-width:1.5px;
+    classDef purple fill:#eeeafa,stroke:#8a79ad,color:#463564,stroke-width:1.5px;
+    class Q,C,V blue;
+    class H,A,B,T,R green;
+    class S,O yellow;
+    class E purple;
+    style M1 fill:#f7f9fc,stroke:#d6dfe9,color:#465a70
+    style M2 fill:#fbfcfd,stroke:#d6dfe9,color:#465a70

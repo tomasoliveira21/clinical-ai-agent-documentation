@@ -6,6 +6,10 @@
 - Workflow clarification, 17 October 2026: this source-linked assisted synthesis remains a starting point. The [direct-search review guide](../prisma/README.md) governs current selection and student reading; no tool-export processing or personal reading count is required/inferred. Discovery provenance and earlier source-access limits remain preserved.
 - Scope authority: [accepted formalization](../../docs/proposal/accepted-formalization.md). The student reported acceptance and explicitly required preservation of the topic.
 
+## Operational update — 30 October 2026
+
+The student's [meeting report](../../docs/meetings/2026-10-30-status.md) accepts the Synthea/NHS/PT direction and specifies optional pre-consultation use plus main live-consultation support, physician review and HL7 export. The [architecture](../architecture.md) and [three scenarios for medical review](../clinical-scenarios/README.md) concretise that workflow. This does not change the accepted title or constitute a new literature synthesis, executed model comparison or clinical validation.
+
 ## Decision and scope
 
 Retain the accepted title: **An Evidence-Grounded Clinical Agent for Longitudinal Record Review and Medication Safety Using Synthetic Data**. Retain physician assistance, fully synthetic longitudinal patient histories, Portuguese notes, medication/allergy concerns, inspectable evidence, semantic-technology investigation, controlled comparisons, a demonstration interface and a scientific article. Selecting a bounded case set makes these objectives testable; it does not replace medication safety with a general summarisation project.

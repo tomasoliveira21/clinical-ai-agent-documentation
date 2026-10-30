@@ -1,6 +1,6 @@
 # Investigation 002: Portuguese medication sources and semantic modelling
 
-- Updated: 13 October 2026; preserves the supervisors' leads recorded on 10 October.
+- Updated: 30 October 2026; retains the original 13 October checks and preserves the supervisors' leads recorded on 10 October.
 - Question: which Portuguese/SNS sources can support a bounded medication/allergy review and the accepted semantic investigation?
 - Status: targeted official-source verification and small rule-evidence assessment completed. Comprehensive machine-readable rule coverage, exact national product mappings and independent clinical adjudication remain unestablished.
 - Decision: use Portuguese workflow/terminology requirements and a small versioned set of approved Portuguese-language product evidence. Keep RDF/OWL/SPARQL as an explicit comparison, not an assumed interaction database.
@@ -23,6 +23,7 @@ Distinguish SNS care-process requirements, Portuguese terminology/recording conv
 | PT06 | [INFARMED Medicines with AIM](https://www.infarmed.pt/web/infarmed/profissionais-de-saude/prescricao-e-dispensa/medicamentos_com_aim) | The RCM describes approved product conditions; changes require regulatory approval; INFOMED is the official route to RCMs | Approval/product evidence, not a single ready-to-execute SNS knowledge base. Selected national registration/commercialisation and bulk reuse remain to be checked |
 | PT07 | [EMA Brilique Portuguese product information](https://www.ema.europa.eu/pt/documents/product-information/brilique-epar-product-information_pt.pdf), retrieved 13/10/2026; adult SmPC pp. 3 and 6 | Ingredient ticagrelor, hypersensitivity contraindication and named concomitant interaction evidence; see bounded rule register below | EU-authorised product evidence in Portuguese. Portuguese commercialisation/CNP was not independently checked. [EPAR](https://www.ema.europa.eu/en/medicines/human/EPAR/brilique) identifies AstraZeneca AB as AIM holder |
 | PT08 | [EMA Eliquis Portuguese product information](https://www.ema.europa.eu/pt/documents/product-information/eliquis-epar-product-information_pt.pdf), retrieved 13/10/2026; adult SmPC pp. 8 and 12–13 | Apixabano interactions distinguish precautions, not-recommended combinations and indication-dependent conditions | Portuguese-language EU regulatory evidence is applicable context, but does not replace SNS protocols or verified national product availability |
+| PT09 | [INFARMED-hosted Amoxil/amoxicillin harmonisation annexes, file version 1.1](https://www.infarmed.pt/documents/15786/2906021/Amoxicilina_anexo_132585_pt.pdf/9f9bb9d8-05fd-4867-9c05-2b43a8c64fe5?version=1.1), consulted/downloaded 30/10/2026; Annex III, RCM §4.3, PDF p. 38 | Hypersensitivity to the active substance is a contraindication; supports the narrow same-ingredient R04 candidate | Harmonisation text hosted by the national regulator, not a newly verified current RCM for every Portuguese presentation. Product/version selection and clinical review remain pending |
 
 PT01 supports modelling discrepancies for physician review; it does not authorise the assistant to change prescriptions. Local experiments should distinguish prescribed medication, reported use and non-prescribed products, while retaining source and change dates. This is an operational requirement derived for the thesis, not an assertion that the prototype implements the entire reconciliation norm.
 
@@ -35,6 +36,7 @@ The following are source-supported **candidate benchmark rules**, not a deployed
 | R01 | Proposed claritromicina and established contemporaneous ticagrelor exposure | PT07, §§4.3/4.5, pp. 3/6: concomitant use is contraindicated | Show the documented contraindication concern with patient-state evidence and source | Ingredient mapping; relevant exposure interval; clinical interpretation of start/stop/last-dose timing |
 | R02 | Proposed ticagrelor and independently confirmed hypersensitivity to that ingredient | PT07, §4.3, p. 3: hypersensitivity is a contraindication | Show the source-backed concern and confirmation evidence | Distinguish confirmed, suspected, refuted and unknown allergy; no automatic class-wide cross-reactivity |
 | R03 | Established apixabano exposure and documented NSAID use, initially the explicitly discussed naproxeno example | PT08, §§4.4/4.5, pp. 8/12–13: concomitant NSAIDs require precaution owing to bleeding concerns | Report a precaution with its source wording category | Preserve precaution versus absolute contraindication, co-use evidence, scope and missing context |
+| R04, new candidate 30/10 | Proposed amoxicilina with independently confirmed hypersensitivity to that same ingredient, without a supported refutation | PT09, Annex III, RCM §4.3, PDF p. 38 | Show the documented contraindication concern and any contradictory allergy note; review through V02 | Confirm the current selected product RCM, clinical interpretation, verification chronology and source conflict; no automatic class-wide cross-reactivity |
 
 The same evidence can support bounded non-trigger controls, such as an explicitly established lack of contemporary exposure for R01. Such a control means that this particular rule is not applicable; it is not a statement that the proposed medication is globally safe. Unknown ingredients, unresolved exposure and absent rules produce an incomplete assessment.
 
@@ -43,7 +45,12 @@ Source snapshot hashes:
 - PT07 PDF: `866e73f59dcb4a4f8fede6c24b7a22b00d9f1b1df52c7131740df71062d1ec33`.
 - PT08 PDF: `e67ec210edb6f238444653d0998ba8fc824b35fe283e1c7d191ba9b3bc7872a9`.
 
-These are exact downloaded-file identifiers. Retrieval date is not assumed to be the document's revision date. Before experiments, capture the regulator's procedure/revision metadata as well as these hashes.
+The PT07/PT08 hashes above remain the **13 October** downloads. On 30 October the relevant sections were reconsulted through the Web tool; direct EMA downloads were unavailable, so no new file identity is claimed. The additional downloads on 30 October were:
+
+- PT01 PDF: `82c475e666d621f9b834f781124a0fd729034d30209edf7493b79eb8812e3b20`.
+- PT09 PDF: `36c5306dfdd517d59ec16af514d8ca78729a22865c7fbe00559bf30c03f9ea7f`.
+
+The [scenario dossier](../clinical-scenarios/README.md) records the targeted source recheck and proposed applications. PT09 is an extension candidate, not a clinical approval or an already executed rule. These are exact downloaded-file identifiers. Retrieval date is not assumed to be the document's revision date. Before experiments, capture the regulator's procedure/revision metadata as well as these hashes.
 
 ## Portugal, the pharmaceutical industry and other products
 
@@ -70,4 +77,4 @@ The [information-model comparison](../design-considerations.md) specifies assert
 
 **Yes: concrete Portuguese/SNS workflow rules, allergy-recording references and approved Portuguese-language product evidence were found.** This pass did not establish a comprehensive openly exportable, executable SNS interaction/allergy database. A small curated, versioned rule set is feasible for the accepted research; coverage is bounded by its documented sources.
 
-Remaining work is now specific: obtain the current CPARA distribution/terms; verify selected national product identifiers and commercialisation; obtain independent checking of R01–R03 and reference cases; choose any relevant FNM therapeutic module; and clarify the exact “SNS Guião” lead. Broader foreign resources remain optional supplementary coverage, subject to mapping and applicability checks. The completed source investigation uses official documents and public resources; it requires no SNS patient access or clinical integration.
+Remaining work is now specific: obtain the current CPARA distribution/terms; verify selected national product identifiers and commercialisation; obtain independent checking of R01–R03, the R04 extension candidate and reference cases; choose any relevant FNM therapeutic module; and clarify the exact “SNS Guião” lead. Broader foreign resources remain optional supplementary coverage, subject to mapping and applicability checks. The completed source investigation uses official documents and public resources; it requires no SNS patient access or clinical integration.

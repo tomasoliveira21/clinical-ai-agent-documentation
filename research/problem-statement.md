@@ -1,12 +1,18 @@
 # Problem statement within the accepted thesis
 
-Updated 13 October 2026 against the [accepted formalization](../docs/proposal/accepted-formalization.md). The student explicitly requires preservation of the accepted topic. The initial proposal remains a historical baseline in [docs/proposal](../docs/proposal/README.md).
+Updated 30 October 2026 against the [accepted formalization](../docs/proposal/accepted-formalization.md). The student explicitly requires preservation of the accepted topic. The initial proposal remains a historical baseline in [docs/proposal](../docs/proposal/README.md).
 
 ## Accepted topic and contribution to investigate
 
 **An Evidence-Grounded Clinical Agent for Longitudinal Record Review and Medication Safety Using Synthetic Data** investigates physician assistance using complementary clinical evidence. A medication-related question may require narrative notes, structured prescriptions or reported use, dates, allergy verification and external medication knowledge. The system must show the evidence behind answers and bounded concerns while identifying missing or conflicting information.
 
 Development and evaluation use fully synthetic patient histories, including Portuguese narrative notes. Real-record studies remain eligible literature; their patient data do not become prototype inputs. Clinical interpretation and decisions remain with the physician. Experimental performance concerns the tested synthetic setting.
+
+## Operational workflow after the meeting
+
+The student reports supervisor agreement on two modules: **optional pre-consultation history summary/Q&A** and **main live-consultation support**. In the latter, consultation extraction and history retrieval run in parallel, followed by temporal reconciliation, bounded medication/allergy checks, progressive physician-facing output, physician review and HL7 export. The [architecture](architecture.md) specifies this proposal; the [meeting record](../docs/meetings/2026-10-30-status.md) separates reported decisions from technical choices.
+
+The Synthea/NHS/PT data direction was accepted, conditional on preparing cases for medical review. [V01–V03](clinical-scenarios/README.md) are three new review stories, not a validated corpus. Live input adds stream/extraction/latency evaluation, while retaining the medication/allergy research question below. Autonomous diagnosis, disease probabilities and online reinforcement learning are outside the first prototype.
 
 ## Operational research question
 

@@ -1,0 +1,76 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1920" height="650" viewBox="0 0 1920 650" role="img" aria-labelledby="title desc">
+<title id="title">Dois módulos de apoio ao médico</title>
+<desc id="desc">Antes da consulta, resumo e perguntas opcionais. Durante a consulta, um agente extrai a conversa e outro recupera o histórico em paralelo. Juntam-se no tempo, verificam regras, mostram evidência e passam pela revisão do médico antes da exportação HL7. Correções do médico voltam à interpretação.</desc>
+<defs><marker id="arrow" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto"><path d="M0 0 L9 4.5 L0 9" fill="none" stroke="#66788c" stroke-width="1.4"/></marker></defs>
+<rect width="1920" height="650" fill="#ffffff"/>
+<style>text{font-family:Arial,Helvetica,sans-serif;fill:#243b50}.label{font-size:22px;font-weight:700}.body{font-size:18px;fill:#4b6072}.section{font-size:22px;font-weight:700;fill:#526b82}.arrow{fill:none;stroke:#66788c;stroke-width:2;marker-end:url(#arrow)}.loop{fill:none;stroke:#8b79ad;stroke-width:2;stroke-dasharray:7 6;marker-end:url(#arrow)}</style>
+<rect x="20" y="18" width="1880" height="197" rx="22" fill="#f6f9fd" stroke="#dbe5ee"/>
+<rect x="20" y="240" width="1880" height="390" rx="22" fill="#fbfcfd" stroke="#dbe5ee"/>
+<text x="45" y="54" class="section">Antes da consulta · opcional</text>
+<text x="45" y="277" class="section">Durante a consulta · módulo principal</text>
+
+<rect x="46" y="81" width="235" height="108" rx="18" fill="#23374a" opacity=".035"/>
+<rect x="46" y="78" width="235" height="108" rx="18" fill="#e1efff" stroke="#7b9ec1" stroke-width="1.5"/>
+<text x="163.5" y="128.5" class="label" text-anchor="middle">Pedido do médico</text>
+<text x="163.5" y="163.5" class="body" text-anchor="middle">Resumo ou pergunta</text>
+<rect x="334" y="81" width="287" height="108" rx="18" fill="#23374a" opacity=".035"/>
+<rect x="334" y="78" width="287" height="108" rx="18" fill="#e3f3e9" stroke="#8bb49b" stroke-width="1.5"/>
+<text x="477.5" y="128.5" class="label" text-anchor="middle">Consultar histórico</text>
+<text x="477.5" y="163.5" class="body" text-anchor="middle">Notas, eventos e datas</text>
+<rect x="674" y="81" width="305" height="108" rx="18" fill="#23374a" opacity=".035"/>
+<rect x="674" y="78" width="305" height="108" rx="18" fill="#fff1c8" stroke="#c4ad64" stroke-width="1.5"/>
+<text x="826.5" y="128.5" class="label" text-anchor="middle">Resumo e perguntas</text>
+<text x="826.5" y="163.5" class="body" text-anchor="middle">Fontes e incertezas</text>
+<path d="M289 132 H323" class="arrow"/>
+<path d="M629 132 H663" class="arrow"/>
+<text x="1030" y="119" class="body">Serviços partilhados: RAG, estado temporal e regras.</text>
+<text x="1030" y="149" class="body">Este módulo não é obrigatório para iniciar a consulta.</text>
+<rect x="45" y="377" width="184" height="128" rx="18" fill="#23374a" opacity=".035"/>
+<rect x="45" y="374" width="184" height="128" rx="18" fill="#e1efff" stroke="#7b9ec1" stroke-width="1.5"/>
+<text x="137.0" y="422.0" class="label" text-anchor="middle">Consulta</text>
+<text x="137.0" y="457.0" class="body" text-anchor="middle">Conversa e</text>
+<text x="137.0" y="482.0" class="body" text-anchor="middle">perguntas</text>
+<rect x="274" y="321" width="244" height="104" rx="18" fill="#23374a" opacity=".035"/>
+<rect x="274" y="318" width="244" height="104" rx="18" fill="#e3f3e9" stroke="#8bb49b" stroke-width="1.5"/>
+<text x="396.0" y="366.5" class="label" text-anchor="middle">Agente da consulta</text>
+<text x="396.0" y="401.5" class="body" text-anchor="middle">Extrair informação clínica</text>
+<rect x="274" y="455" width="244" height="104" rx="18" fill="#23374a" opacity=".035"/>
+<rect x="274" y="452" width="244" height="104" rx="18" fill="#e3f3e9" stroke="#8bb49b" stroke-width="1.5"/>
+<text x="396.0" y="500.5" class="label" text-anchor="middle">Agente do histórico</text>
+<text x="396.0" y="535.5" class="body" text-anchor="middle">RAG + dados estruturados</text>
+<rect x="566" y="377" width="208" height="128" rx="18" fill="#23374a" opacity=".035"/>
+<rect x="566" y="374" width="208" height="128" rx="18" fill="#e3f3e9" stroke="#8bb49b" stroke-width="1.5"/>
+<text x="670.0" y="434.5" class="label" text-anchor="middle">Juntar evidência</text>
+<text x="670.0" y="469.5" class="body" text-anchor="middle">Interpretar no tempo</text>
+<rect x="819" y="377" width="200" height="128" rx="18" fill="#23374a" opacity=".035"/>
+<rect x="819" y="374" width="200" height="128" rx="18" fill="#e3f3e9" stroke="#8bb49b" stroke-width="1.5"/>
+<text x="919.0" y="422.0" class="label" text-anchor="middle">Verificar regras</text>
+<text x="919.0" y="457.0" class="body" text-anchor="middle">Medicação e alergias</text>
+<text x="919.0" y="482.0" class="body" text-anchor="middle">Fontes PT</text>
+<rect x="1064" y="377" width="226" height="128" rx="18" fill="#23374a" opacity=".035"/>
+<rect x="1064" y="374" width="226" height="128" rx="18" fill="#fff1c8" stroke="#c4ad64" stroke-width="1.5"/>
+<text x="1177.0" y="422.0" class="label" text-anchor="middle">Mostrar ao médico</text>
+<text x="1177.0" y="457.0" class="body" text-anchor="middle">Fontes e incertezas</text>
+<text x="1177.0" y="482.0" class="body" text-anchor="middle">Atualização progressiva</text>
+<rect x="1335" y="377" width="220" height="128" rx="18" fill="#23374a" opacity=".035"/>
+<rect x="1335" y="374" width="220" height="128" rx="18" fill="#e1efff" stroke="#7b9ec1" stroke-width="1.5"/>
+<text x="1445.0" y="434.5" class="label" text-anchor="middle">Médico revê</text>
+<text x="1445.0" y="469.5" class="body" text-anchor="middle">Corrige e decide</text>
+<rect x="1600" y="377" width="270" height="128" rx="18" fill="#23374a" opacity=".035"/>
+<rect x="1600" y="374" width="270" height="128" rx="18" fill="#eee9fa" stroke="#a496c1" stroke-width="1.5"/>
+<text x="1735.0" y="422.0" class="label" text-anchor="middle">Exportar HL7</text>
+<text x="1735.0" y="457.0" class="body" text-anchor="middle">Versão final validada</text>
+<text x="1735.0" y="482.0" class="body" text-anchor="middle">Formato por confirmar</text>
+<path d="M237 438 H250 V370 H263" class="arrow"/>
+<path d="M250 438 V504 H263" class="arrow"/>
+<path d="M526 370 H543 V504 H526" fill="none" stroke="#66788c" stroke-width="2"/>
+<path d="M543 438 H555" class="arrow"/>
+<path d="M782 438 H808" class="arrow"/>
+<path d="M1027 438 H1053" class="arrow"/>
+<path d="M1298 438 H1324" class="arrow"/>
+<path d="M1563 438 H1589" class="arrow"/>
+<text x="396" y="441" class="body" text-anchor="middle">em paralelo</text>
+<path d="M1445 512 V596 H670 V512" class="loop"/>
+<rect x="884" y="576" width="358" height="28" fill="#fbfcfd"/>
+<text x="1063" y="596" class="body" text-anchor="middle">Correções ou novo plano → nova verificação</text>
+</svg>

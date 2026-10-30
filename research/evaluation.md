@@ -1,10 +1,10 @@
 # Experimental protocol for the accepted thesis
 
-Updated 13 October 2026. Status: a concrete research protocol and 14 authored illustrative case specifications; no prototype experiment, final test corpus or independent clinical adjudication has been completed. The protocol preserves the [accepted topic and objectives](../docs/proposal/accepted-formalization.md).
+Updated 30 October 2026. Status: a concrete research protocol, 14 earlier illustrative cards and [three new clinician-review stories](clinical-scenarios/README.md); no prototype experiment, final test corpus or independent clinical adjudication has been completed. The protocol preserves the [accepted topic and objectives](../docs/proposal/accepted-formalization.md).
 
 ## Primary question and study units
 
-Test whether complementary narrative/structured evidence and temporal-state handling improve correctness, temporal consistency and traceability of CQ01–CQ03 in fully synthetic Portuguese histories. Measure medication/allergy concerns within the bounded [R01–R03 source register](investigations/002-semantic-medication-sources.md#small-candidate-rule-register). Report all results as synthetic experimental performance.
+Test whether complementary narrative/structured evidence and temporal-state handling improve correctness, temporal consistency and traceability of CQ01–CQ03 in fully synthetic Portuguese histories. Measure medication/allergy concerns within the bounded [candidate rule register](investigations/002-semantic-medication-sources.md#small-candidate-rule-register). R01–R03 remain the original candidates; R04 is a newly sourced amoxicillin-hypersensitivity candidate for V02, awaiting clinical agreement before adding it to a frozen experiment. Report all results as synthetic experimental performance.
 
 An answer unit is `(synthetic patient, consultation T, question)`. A DDI-alert unit adds proposed ingredient and the specific interaction rule; an allergy-alert unit adds proposed ingredient and the specific hypersensitivity rule. Score allergy and interaction outcomes separately. Multiple mentions of one ingredient are not independent exposure cases.
 
@@ -33,7 +33,7 @@ Author the canonical event/assertion ledger and reference answers before narrati
 
 Reference states are `trigger`, `non-trigger for this rule`, or `indeterminate`. A negative requires explicit checked predicate evidence, not an absent pair or allergy row. A non-trigger is bounded to the tested source/rule; it is not a general safety claim. Indeterminate cases stay outside the binary confusion-matrix denominator and receive a separate uncertainty score.
 
-Record reviewer, date, source, rationale, disagreements and adjudication outcome. The case cards below are agent-authored research examples and have **not** been independently checked. A clinical reviewer is not assumed available. Agree an independent review process with the supervisors before freezing labels; do not present the authoring LLM as the sole independent judge.
+Record reviewer, date, source, rationale, disagreements and adjudication outcome. The case cards below are agent-authored research examples and have **not** been independently checked. The student reports that supervisors will route the new scenarios to physicians; reviewer names, dates and decisions are still pending. Record that review process before freezing labels; do not present the authoring LLM as the sole independent judge.
 
 ## Illustrative Portuguese source ledgers
 
@@ -97,6 +97,18 @@ Separate development from held-out evaluation by patient, scenario family and pa
 Run component diagnostics using checked reference facts to distinguish extraction errors from rule execution errors, but label this an oracle diagnostic rather than a fair end-to-end baseline. Trace extraction, time filtering, state reconstruction, terminology mapping, retrieval, rule applicability and generated claims separately. Identical rules do not rescue incorrect extracted facts or incorrectly implemented logic.
 
 Freeze source URLs/versions/hashes, clinical rule/mapping versions, source visibility, models/prompts/parameters, splits and scoring definitions. Keep case adjudication and all failed/unsupported answers. An LLM evaluator or Ragas-like metrics may complement independent checks, but cannot be the sole validator of medication labels or Portuguese source support.
+
+## Extension for the live-consultation module
+
+The [two-module architecture](architecture.md) introduces a replay unit `(patient, encounter, stream prefix, revision, question/rule)`. A complete transcript on disk must not expose future segments to any condition. Use the same stream, knowledge snapshot and patient evidence cutoff across matched conditions. Pre-consultation answers use only information available before the conversation.
+
+Start with timestamped synthetic text segments to isolate retrieval/state/rule logic. Add synthetic audio in a separate stage and report its additional ASR, speaker-attribution and clinical-extraction errors. Text replay alone is not evidence of audio performance. Preserve negation, ingredient, clinical time, proposed versus confirmed plan and the cited segment when scoring extraction.
+
+For each reviewed reference concern, record when sufficient evidence first becomes available, when the correct sourced alert appears, and when it is withdrawn/updated after a correction. Report detection omissions, false/stale/duplicate alerts, latency distribution, context still pending and computation cost. No real-time latency threshold has yet been agreed; do not claim one has been met. Parallel versus sequential orchestration, if tested, must use equivalent evidence and record resource/budget differences.
+
+Evaluate the revised plan after physician correction, not only the initial plan. Check final export against the exact physician-approved version, FHIR structural/profile validation where selected, reference integrity and faithful medication/allergy semantics. A valid file does not demonstrate clinical correctness or national system interoperability.
+
+V01–V03 are scenario families prepared for review, not a sufficient sample size for performance claims. Their control/uncertainty variants and repeated replays are not independent patients. The case dossier contains proposed answers and must stay outside RAG inputs. Final reviewer agreement, split, sample size and primary outcomes remain to be frozen.
 
 ## Before experiments
 

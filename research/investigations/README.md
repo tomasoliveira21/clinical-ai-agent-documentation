@@ -1,6 +1,8 @@
 # Focused research investigations
 
-Updated 17 October 2026. Investigations combine sources and actual resource checks to answer bounded research questions; individual study notes remain in [papers](../papers/TEMPLATE.md). The [accepted formalization](../../docs/proposal/accepted-formalization.md) governs the topic.
+Updated 30 October 2026; earlier investigations retain their source-check dates. Investigations combine sources and actual resource checks to answer bounded research questions; individual study notes remain in [papers](../papers/TEMPLATE.md). The [accepted formalization](../../docs/proposal/accepted-formalization.md) governs the topic.
+
+The [latest meeting record](../../docs/meetings/2026-10-30-status.md), [architecture](../architecture.md) and [three referenced scenarios](../clinical-scenarios/README.md) turn the accepted data direction into reviewable next work. The scenarios and live modules are not yet clinically validated or implemented.
 
 | Investigation | Current result | Remaining boundary |
 | --- | --- | --- |

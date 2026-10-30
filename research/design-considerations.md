@@ -1,6 +1,8 @@
 # Information model and semantic comparison
 
-Updated 13 October 2026 within the [accepted formalization](../docs/proposal/accepted-formalization.md). This is a research specification with a limited executed RDF/SPARQL feasibility pilot, not an implemented or clinically validated clinical architecture.
+Updated 30 October 2026 within the [accepted formalization](../docs/proposal/accepted-formalization.md). This is a research specification with a limited executed RDF/SPARQL feasibility pilot, not an implemented or clinically validated clinical architecture.
+
+The current [two-module architecture](architecture.md) adds optional pre-consultation use and parallel live consultation/history processing. The [three clinical scenarios](clinical-scenarios/README.md) await independent review. Existing RDF pilot results below are unchanged.
 
 ## Model decision
 
@@ -18,6 +20,9 @@ Represent patient assertions, external knowledge and reference answers separatel
 | KnowledgeRule | Rule ID, typed predicates, source section/version/hash, category and review status | An executable rule requires provenance beyond an ontology term |
 | AnswerClaim | Requested fact/concern, evidence IDs, time, uncertainty and knowledge-rule link where needed | Score support at claim level |
 | ReferenceAnswer | Checked facts, permissible uncertainty and evidence/rule IDs | Evaluation-only; never exposed to retrieval or patient tools |
+| ConsultationSegment | Patient/encounter, speaker, text/audio locator, capture/availability time, sequence and revision | Prevent future-dialogue leakage and distinguish physician proposals from patient reports |
+| ClinicalUpdate | Extracted assertion, originating segment, clinical time, negation/uncertainty, revision and superseded event | Reconcile concurrent branches and remove alerts unsupported after a correction |
+| ReviewedEpisode | Approved note/data version, reviewer, decision time and source/update links | Export only the selected reviewed version; maintain provenance |
 
 Use local concept IDs until exact terminology mappings are checked. No SNOMED, RxNorm or CNP code is invented merely to populate the model. Preserve the original name and mapping status.
 
@@ -96,6 +101,10 @@ The plain-record comparator applies the same patient/effective/availability pred
 All six query outputs matched exactly after canonicalisation, including provenance. E5 never entered SYN-E's results. Canonical JSON fact snapshot SHA-256: `570e13121ef5f9ad8153e504c395d320e107cc61a774959eb61d555f386f0e27`. The table, predicates, query and resolver description preserve the reproducible specification; temporary outputs are research support files.
 
 **Interpretation:** RDF/SPARQL can express the tested typed, sourced temporal queries without changing the facts returned by a simple structured lookup. This is a small technical feasibility result. It establishes neither greater clinical correctness, an OWL reasoning benefit, a speed advantage, nor better LLM answers. Those require the controlled comparisons and checked cases in the evaluation protocol.
+
+## Live revisions and export boundary
+
+Use a per-patient/encounter revision sequence when merging consultation and history events. An incomplete history retrieval remains visibly pending. On an ASR or physician correction, supersede the prior assertion, recompute dependent concerns and preserve their trace rather than accumulating stale alerts. Feedback is review material, not an automatic training label. The proposed FHIR export maps the reviewed information; it does not replace the canonical event ledger or the RDF comparison.
 
 ## Components and experimental responsibility
 
