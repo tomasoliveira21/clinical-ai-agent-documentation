@@ -1,0 +1,162 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="2740" height="1450" viewBox="0 0 2740 1450" role="img" aria-labelledby="title desc">
+<title id="title">Module 1 | Pre-consultation summary &amp; questions</title>
+<desc id="desc">Optional physician workflow · shared retrieval, temporal interpretation and bounded checks · modules not yet implemented Planned logical architecture; implemented RDF/SPARQL PoC shown separately. Arrows show information flow, not deployed network protocols.</desc>
+<defs><marker id="arrow" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 0 9 4.5 0 9Z" fill="#526171"/></marker><marker id="feedback" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 0 9 4.5 0 9Z" fill="#D96908"/></marker></defs>
+<style>text{font-family:Arial,Helvetica,sans-serif} .edge-label{font-size:17px;fill:#526171;paint-order:stroke;stroke:white;stroke-width:7;stroke-linejoin:round} .small{font-size:18px;fill:#526171}</style>
+<rect width="2740" height="1450" fill="white"/>
+<rect width="2740" height="9" fill="#232F3E"/>
+<text x="40" y="58" font-size="18" fill="#147EA3" font-weight="700">CLINICAL AI AGENT  /  01</text>
+<text x="40" y="105" font-size="34" fill="#232F3E" font-weight="700">Module 1 | Pre-consultation summary &amp; questions</text>
+<text x="40" y="141" font-size="20" fill="#526171" font-weight="400">Optional physician workflow · shared retrieval, temporal interpretation and bounded checks · modules not yet implemented</text>
+<rect x="350" y="185" width="2000" height="810" fill="#FFFFFF" stroke="#147EA3" stroke-width="1.8" stroke-dasharray="8 5"/>
+<rect x="350" y="185" width="7" height="40" fill="#147EA3"/>
+<text x="370" y="213" font-size="20" fill="#147EA3" font-weight="700">PLANNED PROTOTYPE  /  logical application boundary</text>
+<text x="40" y="280" font-size="16" fill="#526171" font-weight="700">PHYSICIAN INPUT</text>
+<text x="390" y="280" font-size="16" fill="#526171" font-weight="700">SESSION</text>
+<text x="800" y="280" font-size="16" fill="#526171" font-weight="700">RETRIEVAL</text>
+<text x="1200" y="280" font-size="16" fill="#526171" font-weight="700">TEMPORAL STATE</text>
+<text x="1600" y="280" font-size="16" fill="#526171" font-weight="700">CHECKS</text>
+<text x="2000" y="280" font-size="16" fill="#526171" font-weight="700">RESPONSE</text>
+<text x="2400" y="280" font-size="16" fill="#526171" font-weight="700">PHYSICIAN OUTPUT</text>
+<g id="request"><rect x="40" y="330" width="270" height="170" fill="white" stroke="#232F3E" stroke-width="1.6" stroke-dasharray="6 4"/>
+<rect x="56" y="346" width="54" height="54" fill="#232F3E"/>
+<g transform="translate(61,351)" fill="none" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="22" cy="12" r="7"/><path d="M9 39v-7a13 13 0 0 1 26 0v7M16 39V29m12 10V29"/></g>
+<text x="122" y="368" font-size="21" fill="#232F3E" font-weight="700">Physician</text>
+<text x="122" y="393" font-size="13" fill="#232F3E" font-weight="700">PLANNED</text>
+<text x="58" y="428" font-size="18" fill="#526171" font-weight="400">Select synthetic patient</text>
+<text x="58" y="453" font-size="18" fill="#526171" font-weight="400">Request summary or ask</text>
+<text x="58" y="478" font-size="18" fill="#526171" font-weight="400">a history question</text>
+</g>
+<g id="session"><rect x="390" y="330" width="300" height="170" fill="white" stroke="#D96908" stroke-width="1.6" stroke-dasharray="6 4"/>
+<rect x="406" y="346" width="54" height="54" fill="#D96908"/>
+<g transform="translate(411,351)" fill="none" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="5" width="36" height="31" rx="2"/><path d="M4 14h36M11 9h1m5 0h1M13 23h18m-18 7h12"/></g>
+<text x="472" y="368" font-size="21" fill="#232F3E" font-weight="700">Request context</text>
+<text x="472" y="393" font-size="13" fill="#D96908" font-weight="700">PLANNED</text>
+<text x="408" y="428" font-size="18" fill="#526171" font-weight="400">Patient + evidence cutoff</text>
+<text x="408" y="453" font-size="18" fill="#526171" font-weight="400">Summary / Q&amp;A context</text>
+<text x="408" y="478" font-size="18" fill="#526171" font-weight="400">No consultation required</text>
+</g>
+<g id="retrieval"><rect x="800" y="330" width="300" height="170" fill="white" stroke="#7552BC" stroke-width="1.6" stroke-dasharray="6 4"/>
+<rect x="816" y="346" width="54" height="54" fill="#7552BC"/>
+<g transform="translate(821,351)" fill="none" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="18" cy="18" r="12"/><path d="m27 27 12 12M11 16h14m-14 6h10"/></g>
+<text x="882" y="368" font-size="21" fill="#232F3E" font-weight="700">Hybrid retrieval</text>
+<text x="882" y="393" font-size="13" fill="#7552BC" font-weight="700">PLANNED</text>
+<text x="818" y="428" font-size="18" fill="#526171" font-weight="400">Narrative passages + facts</text>
+<text x="818" y="453" font-size="18" fill="#526171" font-weight="400">Patient / availability filter</text>
+<text x="818" y="478" font-size="18" fill="#526171" font-weight="400">Retrieval engine: TBD</text>
+</g>
+<g id="temporal"><rect x="1200" y="330" width="300" height="170" fill="white" stroke="#D96908" stroke-width="1.6" stroke-dasharray="6 4"/>
+<rect x="1216" y="346" width="54" height="54" fill="#D96908"/>
+<g transform="translate(1221,351)" fill="none" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="22" cy="22" r="17"/><path d="M22 10v13l10 6M5 7v10h10"/></g>
+<text x="1282" y="368" font-size="21" fill="#232F3E" font-weight="700">Temporal state</text>
+<text x="1282" y="393" font-size="13" fill="#D96908" font-weight="700">PLANNED</text>
+<text x="1218" y="428" font-size="18" fill="#526171" font-weight="400">Effective + available time</text>
+<text x="1218" y="453" font-size="18" fill="#526171" font-weight="400">Medication / allergy state</text>
+<text x="1218" y="478" font-size="18" fill="#526171" font-weight="400">Preserve conflicts &amp; gaps</text>
+</g>
+<g id="checks"><rect x="1600" y="330" width="300" height="170" fill="white" stroke="#BA3475" stroke-width="1.6" stroke-dasharray="6 4"/>
+<rect x="1616" y="346" width="54" height="54" fill="#BA3475"/>
+<g transform="translate(1621,351)" fill="none" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m22 3 16 7v12c0 9-8 15-16 20C14 37 6 31 6 22V10Z"/><path d="m13 22 6 6 12-14"/></g>
+<text x="1682" y="368" font-size="21" fill="#232F3E" font-weight="700">Bounded checks</text>
+<text x="1682" y="393" font-size="13" fill="#BA3475" font-weight="700">PLANNED</text>
+<text x="1618" y="428" font-size="18" fill="#526171" font-weight="400">Medication / allergy rules</text>
+<text x="1618" y="453" font-size="18" fill="#526171" font-weight="400">Review before execution</text>
+<text x="1618" y="478" font-size="18" fill="#526171" font-weight="400">Mark missing evidence</text>
+</g>
+<g id="response"><rect x="2000" y="330" width="300" height="170" fill="white" stroke="#D96908" stroke-width="1.6" stroke-dasharray="6 4"/>
+<rect x="2016" y="346" width="54" height="54" fill="#D96908"/>
+<g transform="translate(2021,351)" fill="none" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="5" y="11" width="34" height="27" rx="5"/><path d="M22 4v7M13 23h2m14 0h2M14 31h16M1 20v9m42-9v9"/></g>
+<text x="2082" y="368" font-size="21" fill="#232F3E" font-weight="700">Grounded response</text>
+<text x="2082" y="393" font-size="13" fill="#D96908" font-weight="700">PLANNED</text>
+<text x="2018" y="428" font-size="18" fill="#526171" font-weight="400">Summary or Q&amp;A answer</text>
+<text x="2018" y="453" font-size="18" fill="#526171" font-weight="400">Dates + source references</text>
+<text x="2018" y="478" font-size="18" fill="#526171" font-weight="400">Uncertainty / to confirm</text>
+</g>
+<g id="view"><rect x="2400" y="330" width="300" height="170" fill="white" stroke="#232F3E" stroke-width="1.6" stroke-dasharray="6 4"/>
+<rect x="2416" y="346" width="54" height="54" fill="#232F3E"/>
+<g transform="translate(2421,351)" fill="none" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="5" width="36" height="31" rx="2"/><path d="M4 14h36M11 9h1m5 0h1M13 23h18m-18 7h12"/></g>
+<text x="2482" y="368" font-size="21" fill="#232F3E" font-weight="700">Physician view</text>
+<text x="2482" y="393" font-size="13" fill="#232F3E" font-weight="700">PLANNED</text>
+<text x="2418" y="428" font-size="18" fill="#526171" font-weight="400">Inspect evidence</text>
+<text x="2418" y="453" font-size="18" fill="#526171" font-weight="400">Confirm uncertain facts</text>
+<text x="2418" y="478" font-size="18" fill="#526171" font-weight="400">Continue Q&amp;A if needed</text>
+</g>
+<rect x="710" y="650" width="760" height="300" fill="#FFFFFF" stroke="#7552BC" stroke-width="1.8" stroke-dasharray="8 5"/>
+<rect x="710" y="650" width="7" height="40" fill="#7552BC"/>
+<text x="730" y="678" font-size="20" fill="#7552BC" font-weight="700">PLANNED PATIENT EVIDENCE</text>
+<g id="notes"><rect x="750" y="720" width="300" height="170" fill="white" stroke="#278348" stroke-width="1.6" stroke-dasharray="6 4"/>
+<rect x="766" y="736" width="54" height="54" fill="#278348"/>
+<g transform="translate(771,741)" fill="none" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 3h18l9 10v28H9ZM27 3v11h9M15 21h15m-15 7h15m-15 7h10"/></g>
+<text x="832" y="758" font-size="21" fill="#232F3E" font-weight="700">Clinical notes</text>
+<text x="832" y="783" font-size="13" fill="#278348" font-weight="700">PLANNED</text>
+<text x="768" y="818" font-size="18" fill="#526171" font-weight="400">PT-PT narrative passages</text>
+<text x="768" y="843" font-size="18" fill="#526171" font-weight="400">NHS-inspired organisation</text>
+<text x="768" y="868" font-size="18" fill="#526171" font-weight="400">Corpus to be prepared</text>
+</g>
+<g id="events"><rect x="1110" y="720" width="300" height="170" fill="white" stroke="#7552BC" stroke-width="1.6" stroke-dasharray="6 4"/>
+<rect x="1126" y="736" width="54" height="54" fill="#7552BC"/>
+<g transform="translate(1131,741)" fill="none" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><ellipse cx="22" cy="9" rx="17" ry="6"/><path d="M5 9v25c0 8 34 8 34 0V9M5 21c0 8 34 8 34 0"/></g>
+<text x="1192" y="758" font-size="21" fill="#232F3E" font-weight="700">Structured events</text>
+<text x="1192" y="783" font-size="13" fill="#7552BC" font-weight="700">PLANNED</text>
+<text x="1128" y="818" font-size="18" fill="#526171" font-weight="400">Synthea-based ledger</text>
+<text x="1128" y="843" font-size="18" fill="#526171" font-weight="400">Python / SQL OR SPARQL</text>
+<text x="1128" y="868" font-size="18" fill="#526171" font-weight="400">Backend choice pending</text>
+</g>
+<rect x="1560" y="650" width="500" height="300" fill="#FFFFFF" stroke="#278348" stroke-width="1.8" stroke-dasharray="8 5"/>
+<rect x="1560" y="650" width="7" height="40" fill="#278348"/>
+<text x="1580" y="678" font-size="20" fill="#278348" font-weight="700">PLANNED KNOWLEDGE PREPARATION</text>
+<g id="knowledge"><rect x="1600" y="720" width="420" height="170" fill="white" stroke="#278348" stroke-width="1.6" stroke-dasharray="6 4"/>
+<rect x="1616" y="736" width="54" height="54" fill="#278348"/>
+<g transform="translate(1621,741)" fill="none" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 3h18l9 10v28H9ZM27 3v11h9M15 21h15m-15 7h15m-15 7h10"/></g>
+<text x="1682" y="758" font-size="21" fill="#232F3E" font-weight="700">PT evidence &amp; rules</text>
+<text x="1682" y="783" font-size="13" fill="#278348" font-weight="700">PLANNED</text>
+<text x="1618" y="818" font-size="18" fill="#526171" font-weight="400">Versioned RCM / SmPC</text>
+<text x="1618" y="843" font-size="18" fill="#526171" font-weight="400">DGS guidance + rule IDs</text>
+<text x="1618" y="868" font-size="18" fill="#526171" font-weight="400">Independent review pending</text>
+</g>
+<path d="M310,415 L390,415" fill="none" stroke="#526171" stroke-width="2.2" marker-end="url(#arrow)"/>
+<text x="317" y="399" class="edge-label">Request</text>
+<path d="M690,415 L800,415" fill="none" stroke="#526171" stroke-width="2.2" marker-end="url(#arrow)"/>
+<text x="703" y="399" class="edge-label">Context</text>
+<path d="M1100,415 L1200,415" fill="none" stroke="#526171" stroke-width="2.2" marker-end="url(#arrow)"/>
+<text x="1107" y="399" class="edge-label">Evidence</text>
+<path d="M1500,415 L1600,415" fill="none" stroke="#526171" stroke-width="2.2" marker-end="url(#arrow)"/>
+<text x="1521" y="399" class="edge-label">State</text>
+<path d="M1900,415 L2000,415" fill="none" stroke="#526171" stroke-width="2.2" marker-end="url(#arrow)"/>
+<text x="1910" y="399" class="edge-label">Findings</text>
+<path d="M2300,415 L2400,415" fill="none" stroke="#526171" stroke-width="2.2" marker-end="url(#arrow)"/>
+<text x="2314" y="399" class="edge-label">Answer</text>
+<path d="M750,805 L690,805 L690,590 L900,590 L900,500" fill="none" stroke="#526171" stroke-width="2.2" marker-end="url(#arrow)"/>
+<text x="710" y="578" class="edge-label">Passages + source IDs</text>
+<path d="M1260,720 L1260,570 L1030,570 L1030,500" fill="none" stroke="#526171" stroke-width="2.2" marker-end="url(#arrow)"/>
+<text x="1060" y="551" class="edge-label">Facts + dates</text>
+<path d="M2020,805 L2100,805 L2100,560 L1850,560 L1850,500" fill="none" stroke="#526171" stroke-width="2.2" marker-end="url(#arrow)"/>
+<text x="1855" y="546" class="edge-label">Reviewed rules + cited sections</text>
+<path d="M1670,330 L1670,305 L830,305 L830,330" fill="none" stroke="#D96908" stroke-width="2.2" marker-end="url(#feedback)"/>
+<text x="1140" y="300" class="edge-label">Missing context → retrieve again</text>
+<text x="390" y="250" font-size="18" fill="#526171" font-weight="400">Functional components, not separate deployed services. All module components are planned.</text>
+<rect x="40" y="1060" width="1370" height="190" fill="#F6FBF7" stroke="#278348" stroke-width="1.8"/>
+<rect x="40" y="1060" width="7" height="40" fill="#278348"/>
+<text x="60" y="1088" font-size="20" fill="#278348" font-weight="700">EXISTING BASELINE  /  standalone RDF–SPARQL feasibility PoC</text>
+<text x="65" y="1130" font-size="21" fill="#232F3E" font-weight="700">Python + RDFLib 7.2.1 · facts.json → RDF graph → pilot.ttl → SPARQL</text>
+<text x="65" y="1167" font-size="19" fill="#526171" font-weight="400">Same facts queried in Python; shared documented-state resolver; provenance retained.</text>
+<text x="65" y="1201" font-size="19" fill="#526171" font-weight="400">9 authored assertions · 4 fictional patients · 87 triples · 6/6 checks in results.json.</text>
+<text x="65" y="1232" font-size="18" fill="#526171" font-weight="400">Feasibility evidence only. No implemented module, LLM, clinical rules or live integration.</text>
+<rect x="1460" y="1060" width="1240" height="190" fill="#F7F9FB" stroke="#232F3E" stroke-width="1.8"/>
+<rect x="1460" y="1060" width="7" height="40" fill="#232F3E"/>
+<text x="1480" y="1088" font-size="20" fill="#232F3E" font-weight="700">DATA &amp; DEPLOYMENT STATUS</text>
+<text x="1485" y="1120" font-size="20" fill="#526171" font-weight="400">Synthea data preparation + authored PT-PT notes: planned.</text>
+<text x="1485" y="1154" font-size="20" fill="#526171" font-weight="400">NHS material is a style reference, not a live patient-data integration.</text>
+<text x="1485" y="1188" font-size="20" fill="#526171" font-weight="400">No chosen cloud, API, vector database, message broker or model provider.</text>
+<text x="1485" y="1222" font-size="20" fill="#526171" font-weight="400">Module 2 can start independently; this summary is not a prerequisite.</text>
+<path d="M40 1300H2700" stroke="#DCE1E7"/>
+<text x="40" y="1336" font-size="15" fill="#232F3E" font-weight="700">LEGEND</text>
+<rect x="140" y="1319" width="35" height="22" fill="white" stroke="#147EA3" stroke-dasharray="6 4"/>
+<text x="187" y="1336" font-size="17" fill="#526171" font-weight="400">Planned component / logical boundary</text>
+<rect x="570" y="1319" width="35" height="22" fill="white" stroke="#278348"/>
+<text x="618" y="1336" font-size="17" fill="#526171" font-weight="400">Implemented standalone PoC</text>
+<text x="960" y="1336" font-size="17" fill="#526171" font-weight="400">→  Evidence / information flow</text>
+<text x="1290" y="1336" font-size="17" fill="#D96908" font-weight="400">→  Correction / recheck</text>
+<text x="40" y="1372" font-size="18" fill="#526171" font-weight="400">Logical roles may share one process and one model. Hosting, network protocols, authentication and deployment are not specified.</text>
+<text x="40" y="1403" font-size="16" fill="#526171" font-weight="400">Repository evidence: research/architecture.md · docs/meetings/2026-10-30-status.md · poc/rdf-sparql/  |  Baseline: 30 Oct 2026</text>
+</svg>

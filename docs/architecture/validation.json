@@ -1,0 +1,597 @@
+{
+  "renderer": "rsvg-convert version 2.58.4",
+  "png_scale": 1.5,
+  "checks": [
+    "SVG XML parsed",
+    "orthogonal routes",
+    "edge endpoints on source/target boundaries",
+    "routes avoid unrelated component bodies"
+  ],
+  "diagrams": {
+    "module-1-pre-consultation": {
+      "nodes": 10,
+      "edges": 10,
+      "width": 2740,
+      "height": 1450,
+      "flows": [
+        {
+          "source": "request",
+          "target": "session",
+          "label": "Request",
+          "points": [
+            [
+              310,
+              415
+            ],
+            [
+              390,
+              415
+            ]
+          ]
+        },
+        {
+          "source": "session",
+          "target": "retrieval",
+          "label": "Context",
+          "points": [
+            [
+              690,
+              415
+            ],
+            [
+              800,
+              415
+            ]
+          ]
+        },
+        {
+          "source": "retrieval",
+          "target": "temporal",
+          "label": "Evidence",
+          "points": [
+            [
+              1100,
+              415
+            ],
+            [
+              1200,
+              415
+            ]
+          ]
+        },
+        {
+          "source": "temporal",
+          "target": "checks",
+          "label": "State",
+          "points": [
+            [
+              1500,
+              415
+            ],
+            [
+              1600,
+              415
+            ]
+          ]
+        },
+        {
+          "source": "checks",
+          "target": "response",
+          "label": "Findings",
+          "points": [
+            [
+              1900,
+              415
+            ],
+            [
+              2000,
+              415
+            ]
+          ]
+        },
+        {
+          "source": "response",
+          "target": "view",
+          "label": "Answer",
+          "points": [
+            [
+              2300,
+              415
+            ],
+            [
+              2400,
+              415
+            ]
+          ]
+        },
+        {
+          "source": "notes",
+          "target": "retrieval",
+          "label": "Passages + source IDs",
+          "points": [
+            [
+              750,
+              805
+            ],
+            [
+              690,
+              805
+            ],
+            [
+              690,
+              590
+            ],
+            [
+              900,
+              590
+            ],
+            [
+              900,
+              500
+            ]
+          ]
+        },
+        {
+          "source": "events",
+          "target": "retrieval",
+          "label": "Facts + dates",
+          "points": [
+            [
+              1260,
+              720
+            ],
+            [
+              1260,
+              570
+            ],
+            [
+              1030,
+              570
+            ],
+            [
+              1030,
+              500
+            ]
+          ]
+        },
+        {
+          "source": "knowledge",
+          "target": "checks",
+          "label": "Reviewed rules + cited sections",
+          "points": [
+            [
+              2020,
+              805
+            ],
+            [
+              2100,
+              805
+            ],
+            [
+              2100,
+              560
+            ],
+            [
+              1850,
+              560
+            ],
+            [
+              1850,
+              500
+            ]
+          ]
+        },
+        {
+          "source": "checks",
+          "target": "retrieval",
+          "label": "Missing context \u2192 retrieve again",
+          "points": [
+            [
+              1670,
+              330
+            ],
+            [
+              1670,
+              305
+            ],
+            [
+              830,
+              305
+            ],
+            [
+              830,
+              330
+            ]
+          ]
+        }
+      ],
+      "svg_sha256": "3e7c9a190a83409f829708015e8bca31d64aa592e7dc012f95e1d097ea47dd78"
+    },
+    "module-2-live-consultation": {
+      "nodes": 16,
+      "edges": 19,
+      "width": 3000,
+      "height": 1890,
+      "flows": [
+        {
+          "source": "physician",
+          "target": "coord",
+          "label": "Context",
+          "points": [
+            [
+              320,
+              430
+            ],
+            [
+              420,
+              430
+            ]
+          ]
+        },
+        {
+          "source": "dialogue",
+          "target": "coord",
+          "label": "Segments",
+          "points": [
+            [
+              320,
+              735
+            ],
+            [
+              355,
+              735
+            ],
+            [
+              355,
+              480
+            ],
+            [
+              420,
+              480
+            ]
+          ]
+        },
+        {
+          "source": "audio",
+          "target": "dialogue",
+          "label": "Text + speaker",
+          "points": [
+            [
+              180,
+              970
+            ],
+            [
+              180,
+              820
+            ]
+          ]
+        },
+        {
+          "source": "coord",
+          "target": "a",
+          "label": "Task update",
+          "points": [
+            [
+              720,
+              410
+            ],
+            [
+              860,
+              410
+            ]
+          ]
+        },
+        {
+          "source": "coord",
+          "target": "b",
+          "label": "Preload",
+          "points": [
+            [
+              720,
+              475
+            ],
+            [
+              770,
+              475
+            ],
+            [
+              770,
+              690
+            ],
+            [
+              860,
+              690
+            ]
+          ]
+        },
+        {
+          "source": "a",
+          "target": "b",
+          "label": "New topics",
+          "points": [
+            [
+              1010,
+              520
+            ],
+            [
+              1010,
+              650
+            ]
+          ]
+        },
+        {
+          "source": "a",
+          "target": "merge",
+          "label": "Assertions",
+          "points": [
+            [
+              1160,
+              430
+            ],
+            [
+              1225,
+              430
+            ],
+            [
+              1225,
+              550
+            ],
+            [
+              1280,
+              550
+            ]
+          ]
+        },
+        {
+          "source": "b",
+          "target": "merge",
+          "label": "Evidence",
+          "points": [
+            [
+              1160,
+              730
+            ],
+            [
+              1230,
+              730
+            ],
+            [
+              1230,
+              615
+            ],
+            [
+              1280,
+              615
+            ]
+          ]
+        },
+        {
+          "source": "merge",
+          "target": "check",
+          "label": "State",
+          "points": [
+            [
+              1580,
+              585
+            ],
+            [
+              1670,
+              585
+            ]
+          ]
+        },
+        {
+          "source": "check",
+          "target": "panel",
+          "label": "Findings",
+          "points": [
+            [
+              1970,
+              585
+            ],
+            [
+              2060,
+              585
+            ]
+          ]
+        },
+        {
+          "source": "panel",
+          "target": "review",
+          "label": "Review",
+          "points": [
+            [
+              2360,
+              585
+            ],
+            [
+              2460,
+              585
+            ]
+          ]
+        },
+        {
+          "source": "review",
+          "target": "merge",
+          "label": "Corrections / new plan \u2192 new revision \u2192 recompute and withdraw stale concerns",
+          "points": [
+            [
+              2610,
+              500
+            ],
+            [
+              2610,
+              290
+            ],
+            [
+              1430,
+              290
+            ],
+            [
+              1430,
+              500
+            ]
+          ]
+        },
+        {
+          "source": "check",
+          "target": "b",
+          "label": "Missing predicate \u2192 retrieve more context",
+          "points": [
+            [
+              1710,
+              670
+            ],
+            [
+              1710,
+              870
+            ],
+            [
+              1060,
+              870
+            ],
+            [
+              1060,
+              820
+            ]
+          ]
+        },
+        {
+          "source": "notes",
+          "target": "b",
+          "label": "Passages",
+          "points": [
+            [
+              820,
+              1145
+            ],
+            [
+              765,
+              1145
+            ],
+            [
+              765,
+              785
+            ],
+            [
+              860,
+              785
+            ]
+          ]
+        },
+        {
+          "source": "events",
+          "target": "b",
+          "label": "Facts / dates",
+          "points": [
+            [
+              820,
+              1345
+            ],
+            [
+              745,
+              1345
+            ],
+            [
+              745,
+              750
+            ],
+            [
+              860,
+              750
+            ]
+          ]
+        },
+        {
+          "source": "rules",
+          "target": "check",
+          "label": "Reviewed rules + sections",
+          "points": [
+            [
+              1980,
+              1155
+            ],
+            [
+              2015,
+              1155
+            ],
+            [
+              2015,
+              640
+            ],
+            [
+              1970,
+              640
+            ]
+          ]
+        },
+        {
+          "source": "review",
+          "target": "trace",
+          "label": "Decision + revision",
+          "points": [
+            [
+              2510,
+              670
+            ],
+            [
+              2510,
+              920
+            ],
+            [
+              2220,
+              920
+            ],
+            [
+              2220,
+              1070
+            ]
+          ]
+        },
+        {
+          "source": "review",
+          "target": "export",
+          "label": "Approved revision only",
+          "points": [
+            [
+              2670,
+              670
+            ],
+            [
+              2670,
+              940
+            ],
+            [
+              2800,
+              940
+            ],
+            [
+              2800,
+              1145
+            ],
+            [
+              2760,
+              1145
+            ]
+          ]
+        },
+        {
+          "source": "export",
+          "target": "file",
+          "label": "JSON document",
+          "points": [
+            [
+              2610,
+              1230
+            ],
+            [
+              2610,
+              1300
+            ]
+          ]
+        }
+      ],
+      "svg_sha256": "c7f4f3d6587f8f761c5220e42f3702f23626bdff4f44bc5e7aa04314c593da1a"
+    }
+  }
+}

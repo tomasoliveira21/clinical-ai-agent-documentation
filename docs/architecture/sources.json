@@ -1,0 +1,18 @@
+{
+  "baseline": "2026-10-30",
+  "repository": "tomasoliveira21/clinical-ai-agent",
+  "git_head": "a8c13536f86e3fb9893b72548805ab9ade5e0617",
+  "files": {
+    "README.md": "6268ce90196bb115a6dbc3496e276b3b908cfd388ae548dca292b9836eb6ce80",
+    "research/architecture.md": "864ff3903f295605c83f00b83f9a15dfafa583eb3f775c3a8d849ed5938f295a",
+    "docs/meetings/2026-10-30-status.md": "4babe6b438510af817961008a874b14c44037b1335c8cdf3853e0f779daa5a97",
+    "research/datasets.md": "a550994d2846b8b2b926464d7357cbd4cfd8a15df8320e824fa0131fb84a863e",
+    "research/pharmacological-sources.md": "b401f69171ecca9fc85b0e1ac97c2a737c5051c6c542f83463341eb9d4aa382d",
+    "research/clinical-scenarios/README.md": "fb58e35946c647c9dc898ba656fa1e149b288e81c8d25e7dc4c30191a37be463",
+    "poc/rdf-sparql/README.md": "5ddaaed9dbb902b59d1386edda5e3c60062f5c7b85b007cb2c3f0e71df9bfca4",
+    "poc/rdf-sparql/build_pilot.py": "712fa8d26ed4cfb0d077b3cd1374c46e914b82a0b3c96fe50b672f3f60b9bff1",
+    "poc/rdf-sparql/as_of_medication.sparql": "e3fd1d4a3e693e9cec72eb8ee3368d611689cd54805ce41ae98dca7b7db09f67",
+    "poc/rdf-sparql/results.json": "b370a41a3cb3ac773b1b61007937ab79cb70470b951a9921fade0ce0f181fe69",
+    "poc/rdf-sparql/requirements.txt": "b45d03be368f34862f1be3f871c56bed2692a4d7b0a4fc00bbde24b2d9744552"
+  }
+}
