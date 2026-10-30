@@ -1,61 +1,61 @@
-# Problem statement within the accepted thesis
+# Definição do problema no âmbito da tese aceite
 
-Updated 30 October 2026 against the [accepted formalization](../docs/proposal/accepted-formalization.md). The student explicitly requires preservation of the accepted topic. The initial proposal remains a historical baseline in [docs/proposal](../docs/proposal/README.md).
+Atualização de **30 de outubro de 2026**, tendo por base a [formalização aceite](../docs/proposal/accepted-formalization.md). O estudante exige a preservação do tema aceite. A proposta inicial mantém-se como referência histórica em [docs/proposal](../docs/proposal/README.md).
 
-## Accepted topic and contribution to investigate
+## Tema aceite e contributo a investigar
 
-**An Evidence-Grounded Clinical Agent for Longitudinal Record Review and Medication Safety Using Synthetic Data** investigates physician assistance using complementary clinical evidence. A medication-related question may require narrative notes, structured prescriptions or reported use, dates, allergy verification and external medication knowledge. The system must show the evidence behind answers and bounded concerns while identifying missing or conflicting information.
+**An Evidence-Grounded Clinical Agent for Longitudinal Record Review and Medication Safety Using Synthetic Data** investiga o apoio ao médico através de evidência clínica complementar. Uma pergunta sobre medicação pode exigir notas narrativas, prescrições estruturadas ou relatos de toma, datas, verificação de alergias e conhecimento externo sobre medicamentos. O sistema deve mostrar a evidência que suporta as respostas e preocupações delimitadas, identificando informação em falta ou contraditória.
 
-Development and evaluation use fully synthetic patient histories, including Portuguese narrative notes. Real-record studies remain eligible literature; their patient data do not become prototype inputs. Clinical interpretation and decisions remain with the physician. Experimental performance concerns the tested synthetic setting.
+O desenvolvimento e a avaliação usam históricos de doentes inteiramente sintéticos, incluindo notas narrativas em português. Estudos com registos reais continuam elegíveis para a literatura; os seus dados de doentes não passam a inputs do protótipo. A interpretação e a decisão clínica pertencem ao médico. O desempenho experimental refere-se ao contexto sintético testado.
 
-## Operational workflow after the meeting
+## Workflow após a reunião
 
-The student reports supervisor agreement on two modules: **optional pre-consultation history summary/Q&A** and **main live-consultation support**. In the latter, consultation extraction and history retrieval run in parallel, followed by temporal reconciliation, bounded medication/allergy checks, progressive physician-facing output, physician review and HL7 export. The [architecture](architecture.md) specifies this proposal; the [meeting record](../docs/meetings/2026-10-30-status.md) separates reported decisions from technical choices.
+O estudante comunica o acordo dos orientadores em dois módulos: **resumo/Q&A pré-consulta opcional** e **apoio durante a consulta ao vivo como módulo principal**. Neste último, a extração da consulta e o retrieval do histórico decorrem em paralelo, seguidos de interpretação temporal, verificações delimitadas de medicação/alergias, apresentação progressiva, revisão médica e exportação HL7. A [arquitetura](architecture.md) especifica a proposta; o [registo da reunião](../docs/meetings/2026-10-30-status.md) distingue decisões comunicadas de escolhas técnicas propostas.
 
-The Synthea/NHS/PT data direction was accepted, conditional on preparing cases for medical review. [V01–V03](clinical-scenarios/README.md) are three new review stories, not a validated corpus. Live input adds stream/extraction/latency evaluation, while retaining the medication/allergy research question below. Autonomous diagnosis, disease probabilities and online reinforcement learning are outside the first prototype.
+A direção Synthea/NHS/PT foi aceite, ficando a preparação de casos para revisão médica como condição seguinte. [V01–V03](clinical-scenarios/README.md) são três histórias novas para revisão, ainda sem corpus validado. O input ao vivo acrescenta avaliação de streaming, extraction e latency, mantendo a pergunta de investigação sobre medicação/alergias. Diagnóstico autónomo, probabilidades de doença e online reinforcement learning ficam fora do primeiro protótipo.
 
-## Operational research question
+## Pergunta operacional de investigação
 
-On fully synthetic longitudinal histories with Portuguese notes, does combining narrative retrieval, structured medication/allergy evidence and temporal-state handling improve the correctness, temporal consistency and evidence support of physician-facing answers and bounded medication alerts over task-appropriate narrative and structured/rule baselines?
+Em históricos longitudinais inteiramente sintéticos com notas em português, combinar narrative retrieval, evidência estruturada de medicação/alergias e tratamento explícito do estado temporal melhora a correção, a consistência temporal e o suporte das respostas e alertas delimitados apresentados ao médico, face a baselines narrativas e estruturadas/regras adequadas à tarefa?
 
-This question concretises the accepted problem. Medication safety is retained as an evaluated task, rather than replaced by general summarisation. A small, explicitly sourced clinical rule set bounds the first experiment. The [comparative synthesis](investigations/004-approved-scope-and-comparative-synthesis.md) documents the evidence and hypotheses, including contrary evidence and close systems.
+Esta pergunta concretiza o problema aceite. A segurança da medicação mantém-se como tarefa avaliada. Um pequeno conjunto de regras clínicas, com fontes explícitas, delimita a primeira experiência. A [síntese comparativa](investigations/004-approved-scope-and-comparative-synthesis.md) documenta a evidência e as hipóteses, incluindo resultados contrários e sistemas próximos.
 
-## Clinical questions and useful output
+## Perguntas clínicas e respostas úteis
 
-| ID | Physician's question | Required evidence | Expected response |
+| ID | Pergunta do médico | Evidência necessária | Resposta esperada |
 | --- | --- | --- | --- |
-| CQ01 | What medication was documented at date T, and what had been stopped or restarted? | Dated prescriptions, use reports and state-change events known by T | Ingredient/product, documented state, relevant dates, evidence IDs and uncertainty; separate prescribed from reported use |
-| CQ02 | Where was a drug allergy recorded, and was it confirmed, refuted or left uncertain by T? | Allergy assertions, verification/retraction records and notes available by T | Substance, reaction where documented, verification chronology and sources; missing documentation remains unknown |
-| CQ03 | Which documented allergy or interaction concerns require review for this proposed medication? | Proposed medication, dated patient state, product/ingredient mappings and a versioned rule source | Bounded concern or incomplete assessment, with patient evidence and source section; distinguish contraindication, precaution and unknown coverage |
+| CQ01 | Que medicação estava documentada na data T e o que tinha sido suspenso ou reiniciado? | Prescrições datadas, relatos de toma e eventos de alteração de estado conhecidos até T | Ingrediente/produto, estado documentado, datas relevantes, IDs de evidência e incerteza; distinguir prescrição de toma relatada |
+| CQ02 | Onde foi registada uma alergia a medicamento e estava confirmada, refutada ou incerta até T? | Afirmações de alergia, verificações/retrações e notas disponíveis até T | Substância, reação quando documentada, cronologia de verificação e fontes; ausência de documentação mantém-se desconhecida |
+| CQ03 | Que preocupações documentadas de alergia ou interação exigem revisão para este medicamento proposto? | Medicamento proposto, estado datado do doente, mappings de produtos/ingredientes e regra com fonte versionada | Preocupação delimitada ou avaliação incompleta, com evidência do doente e secção da fonte; distinguir contraindicação, precaução e cobertura desconhecida |
 
-The main outcomes are correctness, temporal consistency and traceability across these questions. Physician time savings, usability and clinical outcomes require their own evaluation and are not inferred from synthetic answer accuracy.
+Os principais outcomes são correção, consistência temporal e rastreabilidade nestas perguntas. Poupança de tempo médico, usabilidade e outcomes clínicos exigem avaliação própria; não são inferidos da precisão das respostas sintéticas.
 
-## Portuguese context and bounded case coverage
+## Contexto português e cobertura delimitada
 
-Use the [Portuguese-source investigation](investigations/002-semantic-medication-sources.md) for reconciliation requirements, allergy recording, terminology and product-specific evidence. Start with adult, simulated medication review and a small number of documented interactions/allergy situations. Medication identities should use DCI and verified Portuguese/EU product evidence; US brands and codes require explicit mapping rather than automatic transfer.
+Consultar a [investigação de fontes PT](investigations/002-semantic-medication-sources.md) para requisitos de reconciliação, registo de alergias, terminologia e evidência específica de produto. Começar com revisão de medicação simulada em adultos e um pequeno conjunto de situações documentadas de interação/alergia. Usar DCI e evidência verificada de produtos PT/UE; marcas e códigos dos EUA exigem mapping explícito.
 
-European Portuguese is the working localisation target, following the student's requested Portuguese context. Preserve that as a data/design choice and have terminology and narratives checked before experiment freeze. The accepted document requires Portuguese, but does not itself stipulate a particular Portuguese variant.
+Português de Portugal é o objetivo de localização, conforme o contexto pedido pelo estudante. A terminologia e as notas devem ser verificadas antes do freeze experimental. A formalização exige português, sem estipular uma variante específica.
 
-## Research questions and hypotheses
+## Perguntas de investigação e hipóteses
 
-1. Which questions require complementary notes and structured facts, and when is a structured lookup sufficient?
-2. Does explicit start/stop/restart and allergy-verification state improve answers and reduce outdated alerts?
-3. Can RDF/OWL/SPARQL or terminology/tool support improve mapping, provenance, inspectability or maintenance compared with a simpler representation of the same facts and rules?
-4. Does agent tool selection improve the chosen tasks over an equivalent fixed workflow with the same tools and budget?
-5. Which Portuguese sources and synthetic-data limitations constrain coverage and reference-answer checking?
+1. Que perguntas exigem notas e factos estruturados complementares e quando basta um structured lookup?
+2. O tratamento explícito de start/stop/restart e do estado de verificação de alergia melhora respostas e reduz alertas desatualizados?
+3. RDF/OWL/SPARQL ou apoio de terminologia/tools melhoram mapping, provenance, inspeção ou manutenção face a uma representação mais simples dos mesmos factos e regras?
+4. A seleção de tools por um agent melhora as tarefas face a um workflow fixo equivalente com as mesmas tools e orçamento?
+5. Que fontes PT e limitações dos dados sintéticos condicionam a cobertura e a verificação das respostas de referência?
 
-The first two questions define the primary matched comparisons. The semantic investigation remains an accepted objective. Agent orchestration is evaluated where feasible; no architecture or model is assumed optimal.
+As duas primeiras perguntas definem as comparações principais. A investigação semântica continua a ser um objetivo aceite. A orquestração de agents é avaliada quando viável; não se pressupõe que uma arquitetura ou modelo seja ótimo.
 
-## Information semantics to establish before implementation
+## Semântica da informação a fixar antes da implementação
 
-Distinguish event/effective time from the time evidence becomes available. For a simulated consultation at T, exclude later-available records from all compared conditions. A retrospective question that intentionally uses later evidence is a different task and must be labelled separately.
+Distinguir event/effective time do momento em que a evidência fica disponível. Para uma consulta simulada em T, excluir os registos disponibilizados depois de T em todas as condições comparadas. Uma pergunta retrospetiva que use intencionalmente evidência posterior é outra tarefa e deve ser identificada como tal.
 
-Keep prescription, dispensing, administration and reported use as different assertions. Do not resolve conflicts by universally preferring tables or the most recent note. An allergy statement, intolerance, absent record and explicitly refuted allergy have different meanings. The [information model](design-considerations.md) and [case protocol](evaluation.md) define the proposed operational conventions.
+Prescrição, dispensa, administração e toma relatada são afirmações diferentes. Não resolver conflitos preferindo sempre tabelas ou a nota mais recente. Uma afirmação de alergia, intolerância, registo ausente e alergia explicitamente refutada têm significados diferentes. O [modelo de informação](design-considerations.md) e o [protocolo de casos](evaluation.md) definem as convenções propostas.
 
-“Hybrid” may mean lexical/vector retrieval, narrative/structured access or pharmacological rules. Here the primary hypothesis is complementary narrative/structured evidence with temporal state; lexical/vector retrieval is a separate possible implementation choice.
+“Hybrid” pode significar lexical/vector retrieval, acesso narrativo/estruturado ou regras farmacológicas. A hipótese principal é a complementaridade narrativa/estruturada com estado temporal; lexical/vector retrieval é uma escolha de implementação separada.
 
-## Deliverables and outstanding validation
+## Entregáveis e validação pendente
 
-The accepted work includes a research prototype, demonstration interface, checked synthetic cases, knowledge-source configuration, evaluation scripts, error analysis and a scientific article. Research documentation can be completed before implementation; it does not establish measured results.
+O trabalho aceite inclui protótipo de investigação, interface de demonstração, casos sintéticos verificados, configuração das fontes, scripts de avaliação, error analysis e artigo científico. Documentação concluída antes da implementação não demonstra resultados medidos.
 
-Outstanding decisions concern the final bounded clinical coverage, independent checking of narratives/rules, source/version selection and the exact semantic comparison. They refine the accepted objectives without reopening the thesis title. No target paper count, model brand or preferred architecture establishes a research contribution by itself.
+Continuam por decidir a cobertura clínica final, a revisão independente de notas/regras, as fontes/versões e a comparação semântica concreta. Estas decisões concretizam os objetivos aceites sem reabrir o título da tese. Um número-alvo de papers, uma marca de modelo ou uma arquitetura preferida não demonstram, por si, um contributo científico.

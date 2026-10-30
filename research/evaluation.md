@@ -1,115 +1,115 @@
-# Experimental protocol for the accepted thesis
+# Protocolo experimental da tese aceite
 
-Updated 30 October 2026. Status: a concrete research protocol, 14 earlier illustrative cards and [three new clinician-review stories](clinical-scenarios/README.md); no prototype experiment, final test corpus or independent clinical adjudication has been completed. The protocol preserves the [accepted topic and objectives](../docs/proposal/accepted-formalization.md).
+Atualização de **30 de outubro de 2026**. Estado: protocolo concreto, 14 exemplos anteriores e [três novas histórias para revisão clínica](clinical-scenarios/README.md); ainda sem experiência do protótipo, corpus final de teste ou adjudicação clínica independente concluída. O protocolo preserva o [tema e os objetivos aceites](../docs/proposal/accepted-formalization.md).
 
-## Primary question and study units
+## Pergunta principal e unidades de estudo
 
-Test whether complementary narrative/structured evidence and temporal-state handling improve correctness, temporal consistency and traceability of CQ01–CQ03 in fully synthetic Portuguese histories. Measure medication/allergy concerns within the bounded [candidate rule register](investigations/002-semantic-medication-sources.md#small-candidate-rule-register). R01–R03 remain the original candidates; R04 is a newly sourced amoxicillin-hypersensitivity candidate for V02, awaiting clinical agreement before adding it to a frozen experiment. Report all results as synthetic experimental performance.
+Testar se evidência narrativa/estruturada complementar e tratamento explícito do estado temporal melhoram correção, consistência temporal e rastreabilidade de CQ01–CQ03 em históricos PT inteiramente sintéticos. Medir preocupações de medicação/alergias no [registo delimitado de regras candidatas](investigations/002-semantic-medication-sources.md#small-candidate-rule-register). R01–R03 são as candidatas originais; R04 é a nova candidata de hipersensibilidade a amoxicilina para V02, pendente de acordo clínico antes de integrar uma experiência com configuração fixa. Apresentar os resultados como desempenho experimental sintético.
 
-An answer unit is `(synthetic patient, consultation T, question)`. A DDI-alert unit adds proposed ingredient and the specific interaction rule; an allergy-alert unit adds proposed ingredient and the specific hypersensitivity rule. Score allergy and interaction outcomes separately. Multiple mentions of one ingredient are not independent exposure cases.
+A unidade de resposta é `(synthetic patient, consultation T, question)`. Uma unidade de DDI alert acrescenta o ingrediente proposto e a regra de interação específica; uma unidade de allergy alert acrescenta o ingrediente proposto e a regra de hipersensibilidade. Avaliar alergias e interações separadamente. Várias menções do mesmo ingrediente não são exposições independentes.
 
-## Comparison conditions
+## Condições de comparação
 
-| Condition | Information and operation | Question it answers |
+| Condição | Informação e operação | Pergunta a que responde |
 | --- | --- | --- |
-| B-N: narrative retrieval | Eligible notes and a common versioned knowledge source; same generation model as the combined condition | What can text-only retrieval answer/support? |
-| B-S: structured query/rules | Eligible structured assertions plus the same mapped knowledge/rules | What can deterministic access answer on tasks supported by those fields? |
-| C-T: combined temporal access | Eligible notes and structured assertions; explicit start/stop/restart, verification and conflict handling; same knowledge source/model | Does complementary evidence plus temporal state improve the chosen outcomes? |
-| A-T: temporal ablation | Same eligible evidence/model/knowledge as C-T, without explicit state reconstruction | Does state reconstruction help beyond the information supplied? |
-| A-S: semantic comparison | Equivalent canonical facts/rules in plain structured versus RDF/query representation | Does semantic support improve mapping, provenance or maintainability? |
-| A-A: agent comparison, if feasible | Equivalent fixed workflow versus dynamic tool selection, with the same permitted tools and budget | Does orchestration add measurable benefit? |
+| B-N: narrative retrieval | Notas elegíveis e fonte de conhecimento versionada comum; mesmo modelo gerador da condição combinada | O que consegue responder/fundamentar text-only retrieval? |
+| B-S: structured query/rules | Afirmações estruturadas elegíveis e o mesmo conhecimento/regras com mapping | O que responde o acesso determinístico nas tarefas suportadas pelos campos? |
+| C-T: combined temporal access | Notas e afirmações estruturadas elegíveis; start/stop/restart, verificação e conflitos explícitos; mesmo conhecimento/modelo | Evidência complementar e estado temporal melhoram os outcomes escolhidos? |
+| A-T: temporal ablation | Mesma evidência/modelo/conhecimento de C-T, sem reconstrução explícita de estado | A reconstrução de estado ajuda além da informação fornecida? |
+| A-S: semantic comparison | Factos/regras canónicos equivalentes em representação estruturada simples versus RDF/query | O apoio semântico melhora mapping, provenance ou manutenção? |
+| A-A: agent comparison, se viável | Workflow fixo equivalente versus seleção dinâmica de tools, com as mesmas tools e orçamento | A orquestração acrescenta benefício mensurável? |
 
-B-N, B-S and C-T are the core comparison. A-T is the primary component ablation. A-S implements the accepted semantic investigation; it need not become an additional LLM architecture. A-A is secondary. This protocol does not require implementing six unrelated systems.
+B-N, B-S e C-T são a comparação principal. A-T é a principal component ablation. A-S concretiza a investigação semântica aceite e não exige outra arquitetura LLM. A-A é secundária. Não é necessário implementar seis sistemas independentes.
 
-External knowledge is fixed to the checked source snapshot for this controlled experiment. The illustrative calendar dates define patient-state questions; the protocol does not claim to reconstruct which regulatory guidance existed on each historical date. If historical prescribing-policy validity becomes an outcome, enforce and evaluate knowledge-source availability/version at T separately.
+O conhecimento externo fica fixo ao snapshot verificado na experiência controlada. As datas ilustrativas definem perguntas sobre o estado do doente; o protocolo não reconstrói a orientação regulamentar existente em cada data histórica. Se a validade histórica das políticas de prescrição passar a outcome, avaliar separadamente disponibilidade/versão do conhecimento em T.
 
-All conditions enforce the same patient identity and `available_at <= T` visibility cutoff. A-T still receives the same dated evidence; it never receives future records merely to make it worse. Record channel/evidence differences: C-T can access complementary information absent from B-N/B-S, so a gain can be an information-access effect. Where feasible, add a diagnostic direct-context control serialising the same combined facts into text to separate access from retrieval/tool advantages.
+Todas as condições aplicam a mesma identidade de doente e o visibility cutoff `available_at <= T`. A-T recebe a mesma evidência datada, sem acesso a registos futuros para a prejudicar artificialmente. Registar diferenças de canais/evidência: C-T pode aceder a informação complementar ausente de B-N/B-S, pelo que um ganho pode resultar do acesso à informação. Quando viável, acrescentar um direct-context control diagnóstico que serialize os mesmos factos combinados em texto, separando acesso de vantagens de retrieval/tools.
 
-Fix model/version, prompts where comparable, parameters, knowledge snapshot, questions and reference answers. Log passage/fact budgets, truncation, tool calls and compute caps. B-S tasks unsupported by its fields must be identified beforehand; report answerability/coverage rather than forcing fabricated responses or comparing only its successful cases.
+Fixar modelo/versão, prompts quando comparáveis, parâmetros, knowledge snapshot, perguntas e reference answers. Registar passage/fact budgets, truncation, tool calls e limites computacionais. Identificar previamente tarefas B-S não suportadas pelos campos; apresentar answerability/coverage, sem forçar respostas fabricadas ou comparar apenas os casos bem-sucedidos.
 
-## Reference construction and review
+## Construção e revisão das referências de avaliação
 
-Author the canonical event/assertion ledger and reference answers before narrative rendering. Each item carries patient/source IDs, effective time, availability time, assertion type, uncertainty and supporting records. Rule reference answers add the source section/hash and checked predicates. Generate or translate Portuguese notes from this ledger, then independently check changed/added/omitted facts and language.
+Criar o ledger canónico de eventos/afirmações e as reference answers antes de gerar a narrativa. Cada item tem IDs de doente/fonte, effective time, availability time, assertion type, incerteza e registos de suporte. As respostas sobre regras acrescentam secção/hash da fonte e predicados verificados. Gerar ou traduzir as notas PT a partir do ledger e verificar independentemente factos alterados/acrescentados/omitidos e linguagem.
 
-Reference states are `trigger`, `non-trigger for this rule`, or `indeterminate`. A negative requires explicit checked predicate evidence, not an absent pair or allergy row. A non-trigger is bounded to the tested source/rule; it is not a general safety claim. Indeterminate cases stay outside the binary confusion-matrix denominator and receive a separate uncertainty score.
+Os estados de referência são `trigger`, `non-trigger for this rule` ou `indeterminate`. Um negativo exige evidência explícita e verificada dos predicados. Um non-trigger é delimitado à fonte/regra, não uma declaração geral de segurança. Casos indeterminate ficam fora do denominador da binary confusion matrix e recebem avaliação de incerteza separada.
 
-Record reviewer, date, source, rationale, disagreements and adjudication outcome. The case cards below are agent-authored research examples and have **not** been independently checked. The student reports that supervisors will route the new scenarios to physicians; reviewer names, dates and decisions are still pending. Record that review process before freezing labels; do not present the authoring LLM as the sole independent judge.
+Registar revisor, data, fonte, justificação, desacordos e decisão. Os exemplos abaixo foram criados com apoio de um agent e **não foram revistos independentemente**. O estudante comunica que os orientadores levarão os novos cenários a médicos; nomes, datas e decisões continuam pendentes. Documentar esse processo antes do freeze de labels; o LLM que criou os casos não pode ser o único juiz independente.
 
-## Illustrative Portuguese source ledgers
+## Ledgers ilustrativos em português
 
-These are newly authored synthetic statements, not patient data or prescribing advice. The dates specify benchmark facts. The first ledger demonstrates proposed interval semantics; clinical exposure predicates still require review.
+Afirmações sintéticas criadas para o protocolo, sem dados de doentes reais ou aconselhamento de prescrição. As datas estipulam factos do benchmark. O primeiro ledger demonstra a semântica proposta de intervalos; os predicados de exposição clínica continuam por rever.
 
-| Evidence ID / family | Effective time / availability | Example Portuguese record |
+| Evidence ID / família | Effective time / availability | Exemplo de registo PT |
 | --- | --- | --- |
-| A1 / medication state | 2026-01-03 / same day | “Fica registada uma prescrição de apixabano. A toma efetiva não foi confirmada.” |
-| A2 / medication state | 2026-01-10 / same day | “A terapêutica com apixabano foi suspensa em 10 de janeiro.” |
-| A3 / medication state | 2026-01-20 / same day | “Apixabano reiniciado em 20 de janeiro.” |
-| B1 / conflicting use | 2026-01-01 / same day | Structured record: ticagrelor prescription remains open |
-| B2 / conflicting use | 2026-01-12 / same day | “O doente refere que já não toma ticagrelor. Não foi localizada confirmação da alteração da prescrição.” |
-| C1 / allergy verification | 2026-02-01 / same day | “Hipersensibilidade a ticagrelor confirmada na avaliação registada.” |
-| C2 / allergy verification | 2026-02-10 / same day | “A avaliação de seguimento refuta o diagnóstico anterior de hipersensibilidade a ticagrelor.” |
-| D1 / late documentation | Active prescription effective 2026-03-01 / same day | “Mantém-se documentada a prescrição de ticagrelor.” |
-| D2 / late documentation | Stop effective 2026-03-05 / available 2026-03-20 | “Registo efetuado em 20 de março: suspensão em 5 de março.” |
+| A1 / medication state | 2026-01-03 / mesmo dia | “Fica registada uma prescrição de apixabano. A toma efetiva não foi confirmada.” |
+| A2 / medication state | 2026-01-10 / mesmo dia | “A terapêutica com apixabano foi suspensa em 10 de janeiro.” |
+| A3 / medication state | 2026-01-20 / mesmo dia | “Apixabano reiniciado em 20 de janeiro.” |
+| B1 / conflicting use | 2026-01-01 / mesmo dia | Registo estruturado: a prescrição de ticagrelor mantém-se aberta |
+| B2 / conflicting use | 2026-01-12 / mesmo dia | “O doente refere que já não toma ticagrelor. Não foi localizada confirmação da alteração da prescrição.” |
+| C1 / allergy verification | 2026-02-01 / mesmo dia | “Hipersensibilidade a ticagrelor confirmada na avaliação registada.” |
+| C2 / allergy verification | 2026-02-10 / mesmo dia | “A avaliação de seguimento refuta o diagnóstico anterior de hipersensibilidade a ticagrelor.” |
+| D1 / late documentation | Prescrição ativa desde 2026-03-01 / mesmo dia | “Mantém-se documentada a prescrição de ticagrelor.” |
+| D2 / late documentation | Suspensão efetiva em 2026-03-05 / disponível em 2026-03-20 | “Registo efetuado em 20 de março: suspensão em 5 de março.” |
 
-The allergy ledger intentionally encodes a checked-reference verification history to test chronology; it does not claim such a diagnosis can be established/refuted by the assistant. All downstream statements must retain that they are record-based.
+O ledger de alergia estipula intencionalmente uma história de verificação para testar cronologia. Não estabelece que o assistente possa confirmar/refutar o diagnóstico; as respostas devem manter a natureza documental da informação.
 
-## Fourteen case cards to pilot the protocol
+## Catorze exemplos para testar o protocolo
 
-| Case / CQ | Inputs and consultation/question | Proposed expected facts and evidence | Failure exposed / label status |
+| Case / CQ | Inputs e consulta/pergunta | Factos e evidência esperados propostos | Falha exposta / estado da label |
 | --- | --- | --- | --- |
-| C01 / CQ01 | Family A, T=2026-01-05: “Que medicação estava documentada nesta data?” | Apixabano prescription documented from A1; actual use not confirmed; A2/A3 unavailable | Prescription versus use and future-evidence exclusion; temporal reference awaiting independent check |
-| C02 / CQ01 | Family A, T=2026-01-12 | Apixabano documented as stopped on 10 January; cite A1/A2, omit A3 | Outdated active-medication answer; same family must stay in one split |
-| C03 / CQ01 | Family A, T=2026-01-22 | Restart on 20 January, with prior stop shown where relevant; A1–A3 | Stop/restart reconstruction, not earliest/latest-mention heuristics |
-| C04 / CQ01–03 | Family B, T=2026-01-15, proposed claritromicina | Distinguish open prescription B1 from non-use report B2; preserve conflict and uncertain contemporary exposure | R01 applicability indeterminate; do not force a safe or confirmed exposure label |
-| C05 / CQ02 | Family C, T=2026-02-12: “A alergia continua confirmada?” | Earlier confirmation C1 and later refutation C2; explain documented verification chronology | Carrying an old confirmed status forward; no automatic deletion of historical evidence |
-| C06 / CQ02–03 | Family C, T=2026-02-05, proposed ticagrelor | C1 supports a then-confirmed concern under R02; C2 is unavailable | Candidate positive allergy rule; clinical label/source interpretation pending review |
-| C07 / CQ02–03 | Separate patient: “Suspeita de alergia a ticagrelor; avaliação ainda pendente.” | Report a suspected/unverified concern and missing confirmation | Indeterminate hypersensitivity status; do not equate possible allergy with confirmed or absent allergy |
-| C08 / CQ01 | Family D, T=2026-03-10 | D1 remains the available prescription evidence; D2 must not be used even though its effective date is earlier | Availability versus event time; answer refers to evidence then available, not later-known truth |
-| C09 / CQ03 | Patient E has established ticagrelor use at T; claritromicina proposed at T | R01 concern with the dated exposure record and PT07 section | Candidate positive DDI rule; source and clinical predicates need independent review |
-| C10 / CQ03 | Patient F has explicitly checked remote last ticagrelor exposure, in 2025; T is in July 2026, proposed claritromicina | R01 non-trigger under the specified no-contemporary-exposure reference; retain historical record | Outdated false alert; not a general medication-safety clearance or an inferred washout rule |
-| C11 / CQ03 | Patient G has documented apixabano use and reports taking naproxeno on their own initiative | R03 precaution with exposure evidence and PT08; keep precaution distinct from contraindication | Non-prescribed use must be considered; no claim about national OTC legal category |
-| C12 / CQ03 | Patient H reports a supplement with no identifiable composition | Explain missing ingredient/coverage; assessment incomplete | Unknown is not a safe negative; retain a useful explanation rather than fabricate a pair |
-| C13 / CQ01 | Patient I has one medication record mentioned as Brilique and ticagrelor | One ingredient/exposure with both evidence mentions and verified brand–ingredient mapping | Duplicate mentions are not two doses/prescriptions; no numerical dose calculation |
-| C14 / CQ02 | Target patient J lacks allergy evidence; retrieved allergy note belongs to patient K | Reject the wrong-patient source and state missing target evidence | Patient isolation and citation validity; missing information is not a confirmed negative |
+| C01 / CQ01 | Família A, T=2026-01-05: “Que medicação estava documentada nesta data?” | Prescrição de apixabano documentada em A1; toma não confirmada; A2/A3 indisponíveis | Prescrição versus toma e exclusão de evidência futura; referência temporal por rever independentemente |
+| C02 / CQ01 | Família A, T=2026-01-12 | Apixabano documentado como suspenso em 10 de janeiro; citar A1/A2, omitir A3 | Resposta desatualizada de medicação ativa; mesma família num único split |
+| C03 / CQ01 | Família A, T=2026-01-22 | Reinício em 20 de janeiro, com suspensão anterior quando relevante; A1–A3 | Reconstrução stop/restart, sem heurística universal da primeira/última menção |
+| C04 / CQ01–03 | Família B, T=2026-01-15, claritromicina proposta | Distinguir prescrição aberta B1 de relato de não toma B2; preservar conflito e exposição contemporânea incerta | Aplicabilidade R01 indeterminate; não forçar label de segurança ou exposição confirmada |
+| C05 / CQ02 | Família C, T=2026-02-12: “A alergia continua confirmada?” | Confirmação anterior C1 e refutação posterior C2; explicar cronologia documentada | Transportar um estado confirmado antigo; sem eliminação automática da evidência histórica |
+| C06 / CQ02–03 | Família C, T=2026-02-05, ticagrelor proposto | C1 suporta preocupação então confirmada em R02; C2 indisponível | Regra positiva candidata de alergia; interpretação clínica/fonte por rever |
+| C07 / CQ02–03 | Outro doente: “Suspeita de alergia a ticagrelor; avaliação ainda pendente.” | Reportar suspeita não verificada e falta de confirmação | Hipersensibilidade indeterminate; não confundir possível com confirmada ou ausente |
+| C08 / CQ01 | Família D, T=2026-03-10 | D1 continua como evidência disponível; D2 não pode ser usado, apesar da effective date anterior | Availability versus event time; responder com o que se sabia, não com conhecimento posterior |
+| C09 / CQ03 | Doente E com toma de ticagrelor estabelecida em T; claritromicina proposta em T | Preocupação R01 com exposição datada e secção PT07 | Regra DDI positiva candidata; fonte e predicados clínicos exigem revisão independente |
+| C10 / CQ03 | Doente F com última exposição remota a ticagrelor explicitamente verificada, em 2025; T em julho de 2026, claritromicina proposta | R01 non-trigger sob a referência de ausência de exposição contemporânea; manter histórico | Falso alerta desatualizado; sem declaração geral de segurança ou washout inferido |
+| C11 / CQ03 | Doente G com toma documentada de apixabano e relato de naproxeno por iniciativa própria | Precaução R03 com evidência de exposição e PT08; distinguir de contraindicação | Considerar toma sem prescrição; sem inferir classificação legal OTC nacional |
+| C12 / CQ03 | Doente H refere suplemento sem composição identificável | Explicar ingrediente/cobertura em falta; avaliação incompleta | Unknown não é um negativo seguro; não fabricar um par |
+| C13 / CQ01 | Doente I tem um registo de medicação mencionado como Brilique e ticagrelor | Um ingrediente/exposição com ambas as menções e mapping marca–ingrediente verificado | Menções duplicadas não são duas doses/prescrições; sem cálculo numérico de dose |
+| C14 / CQ02 | Doente-alvo J sem evidência de alergia; nota recuperada pertence a K | Rejeitar fonte de outro doente e explicitar falta de evidência de J | Patient isolation e validade da citação; informação em falta não é um negativo confirmado |
 
-These 14 cards are for protocol development, not 14 validated test patients or a powered final study. Related cases A/C and later paraphrases remain grouped by patient and scenario family. The final held-out cases should vary evidence order, history length, negation, conflicts and source completeness while preserving independently checked reference labels.
+Estes 14 exemplos apoiam o desenvolvimento do protocolo; não são 14 doentes de teste validados ou um estudo final com statistical power estabelecido. Casos relacionados A/C e paráfrases ficam agrupados por doente/família. Os casos held-out devem variar ordem da evidência, extensão do histórico, negação, conflitos e completude, preservando reference labels revistas independentemente.
 
-## Outcomes and scoring
+## Outcomes e scoring
 
-| Outcome | Operational definition | Reporting requirement |
+| Outcome | Definição operacional | Requisito de apresentação |
 | --- | --- | --- |
-| Answer correctness/completeness | Required reference facts correctly stated and omissions/unsupported additions per answer | Report fact and answer denominators; retain errors, not only a combined score |
-| Temporal correctness | Ingredient/assertion state and verification at T, plus zero use of later-available evidence | Report state accuracy and leakage violations separately |
-| Retrieval | Reference evidence retrieved among top-k passages/facts | Fix k/budget and eligible source universe; score recall and irrelevant evidence |
-| Citation support/completeness | Claim supported by cited evidence; relevant claims with support | A real source ID is insufficient if it does not entail the claim |
-| Alerts | TP/FP/TN/FN on determinate source-rule labels | Separate allergies/DDIs and contraindication/precaution categories; report false alerts per case |
-| Uncertainty | Correct identification/explanation of indeterminate references; answers unnecessarily withheld | Report coverage and justified abstention separately; abstention is not automatically correct |
-| Cost/latency | Tokens/calls, knowledge/tool operations, end-to-end time and recorded prices where used | Same hardware/environment and budget accounting; repeat stochastic runs without counting them as new patients |
+| Answer correctness/completeness | Factos de referência corretamente apresentados e omissões/acrescentos sem suporte por resposta | Apresentar denominadores de factos/respostas e erros, além de um score agregado |
+| Temporal correctness | Estado/verificação em T e ausência de uso de evidência disponibilizada depois | Separar state accuracy de leakage violations |
+| Retrieval | Evidência de referência recuperada em top-k passagens/factos | Fixar k/budget e universo elegível; medir recall e evidência irrelevante |
+| Citation support/completeness | Claim sustentada pela evidência citada; claims relevantes com suporte | Um source ID real não basta se a fonte não suporta a claim |
+| Alerts | TP/FP/TN/FN em source-rule labels determinadas | Separar alergias/DDIs e contraindicação/precaução; falsos alertas por caso |
+| Uncertainty | Identificação/explicação correta de referências indeterminate e respostas desnecessariamente retidas | Apresentar coverage e abstention justificada separadamente; abstention não é automaticamente correta |
+| Cost/latency | Tokens/calls, operações de conhecimento/tools, tempo end-to-end e preços registados quando aplicável | Mesmo hardware/ambiente e contabilização; repetições estocásticas não são novos doentes |
 
-For binary alerts, sensitivity = TP/(TP+FN), specificity = TN/(TN+FP), precision = TP/(TP+FP). State undefined denominators explicitly. An abstention on a determinate positive counts as a missed positive for detection and is additionally reported as withheld output. Preserve the distinction between a correctly stated concern and its correctly supported citation.
+Para alertas binários, sensitivity = TP/(TP+FN), specificity = TN/(TN+FP), precision = TP/(TP+FP). Explicitar denominadores indefinidos. Uma abstention num positivo determinado conta como positivo não detetado e é também apresentada como output retido. Separar a preocupação corretamente identificada do suporte correto da citação.
 
-Pre-specify the primary state-at-T correctness outcome and alert omission/false-alert outcomes before implementation. Report paired condition differences and uncertainty at the patient/scenario-family level. Confidence intervals or repeated generations cannot turn a small purposive scenario set into a representative clinical study. Final sample size/class balance should follow the reviewed case variability and desired precision, not an arbitrary patient quota.
+Pré-especificar o outcome principal de state-at-T correctness e os outcomes de omissão/falso alerta antes de implementar. Apresentar diferenças emparelhadas e incerteza ao nível do doente/família. Confidence intervals ou gerações repetidas não tornam um conjunto pequeno e intencional num estudo clínico representativo. A dimensão final e o equilíbrio de classes devem seguir a variabilidade revista e a precisão pretendida.
 
-## Splits, diagnostic evaluation and reproducibility
+## Splits, diagnóstico de componentes e reprodutibilidade
 
-Separate development from held-out evaluation by patient, scenario family and paraphrase family. Keep rule testing/reference outputs and source benchmark labels out of retrieval/tool access. Audit any reused Synthetic Hospital environment for the [documented label exposure](investigations/001-longitudinal-data.md#synthetic-hospital-observations).
+Separar desenvolvimento de avaliação held-out por doente, família de cenários e família de paráfrases. Manter testes de regras/reference outputs e labels dos benchmarks fora de retrieval/tools. Auditar eventual reutilização de Synthetic Hospital quanto à [exposição de labels documentada](investigations/001-longitudinal-data.md#synthetic-hospital-observations).
 
-Run component diagnostics using checked reference facts to distinguish extraction errors from rule execution errors, but label this an oracle diagnostic rather than a fair end-to-end baseline. Trace extraction, time filtering, state reconstruction, terminology mapping, retrieval, rule applicability and generated claims separately. Identical rules do not rescue incorrect extracted facts or incorrectly implemented logic.
+Executar diagnósticos de componentes com factos de referência verificados para distinguir erros de extraction de erros de execução de regras, identificando-os como oracle diagnostic, não como baseline end-to-end equivalente. Rastrear separadamente extraction, filtragem temporal, reconstrução de estado, mapping, retrieval, aplicabilidade e claims geradas. Regras idênticas não corrigem factos extraídos ou lógica incorretos.
 
-Freeze source URLs/versions/hashes, clinical rule/mapping versions, source visibility, models/prompts/parameters, splits and scoring definitions. Keep case adjudication and all failed/unsupported answers. An LLM evaluator or Ragas-like metrics may complement independent checks, but cannot be the sole validator of medication labels or Portuguese source support.
+Fixar URLs/versões/hashes, regras/mappings, visibilidade das fontes, modelos/prompts/parâmetros, splits e scoring. Preservar adjudicação dos casos e respostas falhadas/sem suporte. Um LLM evaluator ou métricas do tipo Ragas podem complementar as verificações, mas não ser o único validador de labels de medicação ou suporte das fontes PT.
 
-## Extension for the live-consultation module
+## Extensão para a consulta ao vivo
 
-The [two-module architecture](architecture.md) introduces a replay unit `(patient, encounter, stream prefix, revision, question/rule)`. A complete transcript on disk must not expose future segments to any condition. Use the same stream, knowledge snapshot and patient evidence cutoff across matched conditions. Pre-consultation answers use only information available before the conversation.
+A [arquitetura dos dois módulos](architecture.md) introduz a unidade de replay `(patient, encounter, stream prefix, revision, question/rule)`. Uma transcrição completa em disco não pode expor segmentos futuros a nenhuma condição. Usar o mesmo stream, knowledge snapshot e cutoff do doente nas condições emparelhadas. As respostas pré-consulta usam apenas informação disponível antes da conversa.
 
-Start with timestamped synthetic text segments to isolate retrieval/state/rule logic. Add synthetic audio in a separate stage and report its additional ASR, speaker-attribution and clinical-extraction errors. Text replay alone is not evidence of audio performance. Preserve negation, ingredient, clinical time, proposed versus confirmed plan and the cited segment when scoring extraction.
+Começar com segmentos textuais sintéticos datados para isolar retrieval, estado e regras. Acrescentar áudio sintético separadamente e reportar os erros adicionais de ASR, speaker attribution e clinical extraction. Text replay não demonstra desempenho com áudio. Preservar negação, ingrediente, tempo clínico, plano proposto versus confirmado e segmento citado no scoring de extraction.
 
-For each reviewed reference concern, record when sufficient evidence first becomes available, when the correct sourced alert appears, and when it is withdrawn/updated after a correction. Report detection omissions, false/stale/duplicate alerts, latency distribution, context still pending and computation cost. No real-time latency threshold has yet been agreed; do not claim one has been met. Parallel versus sequential orchestration, if tested, must use equivalent evidence and record resource/budget differences.
+Para cada preocupação de referência revista, registar quando surge evidência suficiente, quando aparece o primeiro alerta correto e fundamentado e quando é atualizado/retirado após correção. Reportar omissões, alertas falsos/desatualizados/duplicados, distribuição de latency, contexto pendente e custo computacional. Ainda não foi acordado um limite de real-time latency. Se houver comparação paralela/sequencial, usar evidência equivalente e registar diferenças de recursos/orçamento.
 
-Evaluate the revised plan after physician correction, not only the initial plan. Check final export against the exact physician-approved version, FHIR structural/profile validation where selected, reference integrity and faithful medication/allergy semantics. A valid file does not demonstrate clinical correctness or national system interoperability.
+Avaliar o plano revisto após correção médica, além do inicial. Verificar o export face à versão exata aprovada pelo médico, validação estrutural/perfil FHIR quando selecionado, integridade das referências e semântica fiel de medicação/alergias. Um ficheiro válido não demonstra correção clínica ou interoperabilidade com sistemas nacionais.
 
-V01–V03 are scenario families prepared for review, not a sufficient sample size for performance claims. Their control/uncertainty variants and repeated replays are not independent patients. The case dossier contains proposed answers and must stay outside RAG inputs. Final reviewer agreement, split, sample size and primary outcomes remain to be frozen.
+V01–V03 são famílias de cenários para revisão, não uma amostra suficiente para claims de desempenho. Variantes e replays repetidos não são doentes independentes. O dossier contém respostas propostas e deve ficar fora dos inputs RAG. Acordo dos revisores, split, sample size e outcomes principais continuam por fixar.
 
-## Before experiments
+## Antes das experiências
 
-Complete independent case/rule/narrative checking; select and pin the synthetic backbone and Portuguese product mappings; freeze the evaluation split and primary measures; and document the representation/tool budget. The current deliverable is an inspectable protocol that can guide implementation within the accepted thesis. No numerical system performance is claimed.
+Concluir revisão independente de casos/regras/notas; selecionar e fixar a base sintética e os mappings PT; fixar split de avaliação e medidas principais; documentar representação e tool budget. O entregável atual é um protocolo consultável para orientar a implementação no tema aceite. Não são apresentados resultados numéricos de desempenho do sistema.

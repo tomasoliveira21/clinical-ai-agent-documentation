@@ -2,21 +2,21 @@
 <defs><marker id="arrow" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0,0 L8,4 L0,8" fill="#7795a6"/></marker></defs>
 <rect width="1640" height="1100" fill="#f5f8fb"/>
 <style>text{font-family:Arial,sans-serif;fill:#17364c;font-size:19px}.title{font-size:34px;font-weight:bold}.h{font-size:23px;font-weight:bold}.small{font-size:17px}.label{font-size:15px;fill:#526f82}.edge{fill:none;stroke:#7795a6;stroke-width:2;marker-end:url(#arrow)}</style>
-<text x="40" y="54" class="title">Grafo RDF · piloto de consultas temporais</text>
-<text x="40" y="89">4 doentes fictícios · 9 factos criados para o piloto · 87 triplos RDF</text>
-<text x="40" y="119" class="small">Vista resumida: campos literais dentro dos nós; ligações ao doente e à fonte de cada facto.</text>
+<text x="40" y="54" class="title">RDF graph · temporal query pilot</text>
+<text x="40" y="89">4 fictional patients · 9 authored pilot facts · 87 RDF triples</text>
+<text x="40" y="119" class="small">Compact view: literal fields inside nodes; each fact links to its patient and source.</text>
 <rect x="40" y="150" width="760" height="410" rx="10" fill="#ffffff" stroke="#cad8e2"/>
-<text x="60" y="181" class="h">Suspensão registada tarde / reinício</text>
+<text x="60" y="181" class="h">Late-recorded stop / restart</text>
 <rect x="310" y="198" width="220" height="54" rx="10" fill="#dceef9" stroke="#82b5d1"/>
-<text x="333" y="232" class="h">Doente SYN-E</text>
+<text x="333" y="232" class="h">Patient SYN-E</text>
 <path class="edge" d="M172.0,312 C172.0,275 420,285 420,252"/>
 <text x="149.0" y="299" class="label">patient</text>
 <rect x="58" y="312" width="228" height="154" rx="10" fill="#eaf6f0" stroke="#adc2cc"/>
 <text x="72" y="341" class="h">E1</text>
 <text x="72" y="369" class="">ticagrelor</text>
 <text x="72" y="395" class="small">state: active</text>
-<text x="72" y="424" class="small">Efetivo: 2026-01-01</text>
-<text x="72" y="451" class="small">Disponível: 2026-01-01</text>
+<text x="72" y="424" class="small">Effective: 2026-01-01</text>
+<text x="72" y="451" class="small">Available: 2026-01-01</text>
 <path class="edge" d="M172.0,466 V504"/>
 <text x="181.0" y="494" class="label">source</text>
 <rect x="80" y="504" width="184" height="38" rx="6" fill="#edf0f4" stroke="#a9b9c5"/>
@@ -27,8 +27,8 @@
 <text x="320" y="341" class="h">E3</text>
 <text x="320" y="369" class="">ticagrelor</text>
 <text x="320" y="395" class="small">state: stopped</text>
-<text x="320" y="424" class="small">Efetivo: 2026-06-20</text>
-<text x="320" y="451" class="small">Disponível: 2026-07-20</text>
+<text x="320" y="424" class="small">Effective: 2026-06-20</text>
+<text x="320" y="451" class="small">Available: 2026-07-20</text>
 <path class="edge" d="M420.0,466 V504"/>
 <text x="429.0" y="494" class="label">source</text>
 <rect x="328" y="504" width="184" height="38" rx="6" fill="#edf0f4" stroke="#a9b9c5"/>
@@ -39,40 +39,40 @@
 <text x="568" y="341" class="h">E4</text>
 <text x="568" y="369" class="">ticagrelor</text>
 <text x="568" y="395" class="small">state: active</text>
-<text x="568" y="424" class="small">Efetivo: 2026-08-01</text>
-<text x="568" y="451" class="small">Disponível: 2026-07-15</text>
+<text x="568" y="424" class="small">Effective: 2026-08-01</text>
+<text x="568" y="451" class="small">Available: 2026-07-15</text>
 <path class="edge" d="M668.0,466 V504"/>
 <text x="677.0" y="494" class="label">source</text>
 <rect x="576" y="504" width="184" height="38" rx="6" fill="#edf0f4" stroke="#a9b9c5"/>
 <text x="595" y="530" class="small">source-E4</text>
 <rect x="840" y="150" width="760" height="410" rx="10" fill="#ffffff" stroke="#cad8e2"/>
-<text x="860" y="181" class="h">Outro doente: controlo de isolamento</text>
+<text x="860" y="181" class="h">Other patient: isolation control</text>
 <rect x="1110" y="198" width="220" height="54" rx="10" fill="#dceef9" stroke="#82b5d1"/>
-<text x="1133" y="232" class="h">Doente SYN-K</text>
+<text x="1133" y="232" class="h">Patient SYN-K</text>
 <path class="edge" d="M1219.0,312 C1219.0,275 1220,285 1220,252"/>
 <text x="1196.0" y="299" class="label">patient</text>
 <rect x="1105" y="312" width="228" height="154" rx="10" fill="#fff1df" stroke="#adc2cc"/>
 <text x="1119" y="341" class="h">E5</text>
 <text x="1119" y="369" class="">ticagrelor</text>
 <text x="1119" y="395" class="small">state: stopped</text>
-<text x="1119" y="424" class="small">Efetivo: 2026-06-01</text>
-<text x="1119" y="451" class="small">Disponível: 2026-06-01</text>
+<text x="1119" y="424" class="small">Effective: 2026-06-01</text>
+<text x="1119" y="451" class="small">Available: 2026-06-01</text>
 <path class="edge" d="M1219.0,466 V504"/>
 <text x="1228.0" y="494" class="label">source</text>
 <rect x="1127" y="504" width="184" height="38" rx="6" fill="#edf0f4" stroke="#a9b9c5"/>
 <text x="1146" y="530" class="small">source-E5</text>
 <rect x="40" y="590" width="760" height="410" rx="10" fill="#ffffff" stroke="#cad8e2"/>
-<text x="60" y="621" class="h">Suspensão e reinício</text>
+<text x="60" y="621" class="h">Stop and restart</text>
 <rect x="310" y="638" width="220" height="54" rx="10" fill="#dceef9" stroke="#82b5d1"/>
-<text x="333" y="672" class="h">Doente SYN-B</text>
+<text x="333" y="672" class="h">Patient SYN-B</text>
 <path class="edge" d="M172.0,752 C172.0,715 420,725 420,692"/>
 <text x="149.0" y="739" class="label">patient</text>
 <rect x="58" y="752" width="228" height="154" rx="10" fill="#eaf6f0" stroke="#adc2cc"/>
 <text x="72" y="781" class="h">B1</text>
 <text x="72" y="809" class="">apixabano</text>
 <text x="72" y="835" class="small">state: active</text>
-<text x="72" y="864" class="small">Efetivo: 2026-02-01</text>
-<text x="72" y="891" class="small">Disponível: 2026-02-01</text>
+<text x="72" y="864" class="small">Effective: 2026-02-01</text>
+<text x="72" y="891" class="small">Available: 2026-02-01</text>
 <path class="edge" d="M172.0,906 V944"/>
 <text x="181.0" y="934" class="label">source</text>
 <rect x="80" y="944" width="184" height="38" rx="6" fill="#edf0f4" stroke="#a9b9c5"/>
@@ -83,8 +83,8 @@
 <text x="320" y="781" class="h">B2</text>
 <text x="320" y="809" class="">apixabano</text>
 <text x="320" y="835" class="small">state: stopped</text>
-<text x="320" y="864" class="small">Efetivo: 2026-02-10</text>
-<text x="320" y="891" class="small">Disponível: 2026-02-10</text>
+<text x="320" y="864" class="small">Effective: 2026-02-10</text>
+<text x="320" y="891" class="small">Available: 2026-02-10</text>
 <path class="edge" d="M420.0,906 V944"/>
 <text x="429.0" y="934" class="label">source</text>
 <rect x="328" y="944" width="184" height="38" rx="6" fill="#edf0f4" stroke="#a9b9c5"/>
@@ -95,24 +95,24 @@
 <text x="568" y="781" class="h">B3</text>
 <text x="568" y="809" class="">apixabano</text>
 <text x="568" y="835" class="small">state: active</text>
-<text x="568" y="864" class="small">Efetivo: 2026-02-20</text>
-<text x="568" y="891" class="small">Disponível: 2026-02-20</text>
+<text x="568" y="864" class="small">Effective: 2026-02-20</text>
+<text x="568" y="891" class="small">Available: 2026-02-20</text>
 <path class="edge" d="M668.0,906 V944"/>
 <text x="677.0" y="934" class="label">source</text>
 <rect x="576" y="944" width="184" height="38" rx="6" fill="#edf0f4" stroke="#a9b9c5"/>
 <text x="595" y="970" class="small">source-B3</text>
 <rect x="840" y="590" width="760" height="410" rx="10" fill="#ffffff" stroke="#cad8e2"/>
-<text x="860" y="621" class="h">Afirmações contraditórias</text>
+<text x="860" y="621" class="h">Conflicting assertions</text>
 <rect x="1110" y="638" width="220" height="54" rx="10" fill="#dceef9" stroke="#82b5d1"/>
-<text x="1133" y="672" class="h">Doente SYN-C</text>
+<text x="1133" y="672" class="h">Patient SYN-C</text>
 <path class="edge" d="M1096.0,752 C1096.0,715 1220,725 1220,692"/>
 <text x="1073.0" y="739" class="label">patient</text>
 <rect x="982" y="752" width="228" height="154" rx="10" fill="#eaf6f0" stroke="#adc2cc"/>
 <text x="996" y="781" class="h">C1</text>
 <text x="996" y="809" class="">ticagrelor</text>
 <text x="996" y="835" class="small">state: active</text>
-<text x="996" y="864" class="small">Efetivo: 2026-02-01</text>
-<text x="996" y="891" class="small">Disponível: 2026-02-01</text>
+<text x="996" y="864" class="small">Effective: 2026-02-01</text>
+<text x="996" y="891" class="small">Available: 2026-02-01</text>
 <path class="edge" d="M1096.0,906 V944"/>
 <text x="1105.0" y="934" class="label">source</text>
 <rect x="1004" y="944" width="184" height="38" rx="6" fill="#edf0f4" stroke="#a9b9c5"/>
@@ -123,12 +123,12 @@
 <text x="1244" y="781" class="h">C2</text>
 <text x="1244" y="809" class="">ticagrelor</text>
 <text x="1244" y="835" class="small">state: stopped</text>
-<text x="1244" y="864" class="small">Efetivo: 2026-02-01</text>
-<text x="1244" y="891" class="small">Disponível: 2026-02-02</text>
+<text x="1244" y="864" class="small">Effective: 2026-02-01</text>
+<text x="1244" y="891" class="small">Available: 2026-02-02</text>
 <path class="edge" d="M1344.0,906 V944"/>
 <text x="1353.0" y="934" class="label">source</text>
 <rect x="1252" y="944" width="184" height="38" rx="6" fill="#edf0f4" stroke="#a9b9c5"/>
 <text x="1271" y="970" class="small">source-C2</text>
-<text x="40" y="1040" class="small">Cada nó de facto: MedicationAssertion · assertionType = documented-use-state.</text>
-<text x="40" y="1068" class="small">Datas a 00:00 UTC. Estado documentado, não confirmação de toma. Fontes e identificadores locais fictícios.</text>
+<text x="40" y="1040" class="small">Each fact node: MedicationAssertion · assertionType = documented-use-state.</text>
+<text x="40" y="1068" class="small">Dates at 00:00 UTC. Documented state, not confirmed use. Fictional local sources and identifiers.</text>
 </svg>

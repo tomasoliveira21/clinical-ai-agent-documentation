@@ -33,7 +33,7 @@ A e B são **papéis lógicos**. Podem partilhar o mesmo modelo com contextos/fe
 - **Conhecimento externo:** recuperar secções de RCM e documentos PT versionados para fundamentar as regras; não pesquisar livremente a Web durante a demonstração para decidir um alerta.
 - **Resposta:** combinar a evidência recuperada com o estado temporal e as verificações; cada afirmação clínica deve ser rastreável à fonte.
 
-Esta combinação mantém o RAG da formalização. Uma combinação lexical/vetorial pode ser testada na recuperação textual, mas ainda não há motores, embeddings ou modelos escolhidos. RDF não substitui a recuperação narrativa; OWL não fornece automaticamente cronologia ou conhecimento farmacológico. O [piloto RDF/SPARQL](semantic-pilot/feasibility/README.md) continua a ser apenas um teste de equivalência de consultas.
+Esta combinação mantém o RAG da formalização. Uma combinação lexical/vetorial pode ser testada na recuperação textual, mas ainda não há motores, embeddings ou modelos escolhidos. RDF não substitui a recuperação narrativa; OWL não fornece automaticamente cronologia ou conhecimento farmacológico. O [piloto RDF/SPARQL](../poc/rdf-sparql/README.md) continua a ser apenas um teste de equivalência de consultas.
 
 ## Coordenação durante a consulta
 

@@ -1,31 +1,31 @@
-# Medication knowledge for the Portuguese synthetic experiment
+# Conhecimento farmacológico para a experiência sintética no contexto português
 
-Updated 30 October 2026; original source checks remain dated 13 October, with the new scenario-source check explicitly recorded below. The [Portuguese-source investigation](investigations/002-semantic-medication-sources.md) contains the verified source register, candidate rule predicates, section/page locations, snapshot hashes and access limitations. It is the authoritative detailed record for this resource investigation.
+Atualização de **30 de outubro de 2026**. As verificações originais das fontes mantêm a data de 13 de outubro; a nova verificação para os cenários está identificada abaixo. A [investigação de fontes portuguesas](investigations/002-semantic-medication-sources.md) contém o registo de fontes verificadas, os predicados das regras candidatas, as secções/páginas, os hashes dos snapshots e as limitações de acesso. É o registo detalhado de referência para esta investigação de recursos.
 
-## Current decision
+## Decisão atual
 
-Prioritise Portuguese reconciliation/allergy requirements and a bounded set of approved Portuguese-language RCM/SmPC passages for the first experiment. Use terminology resources to map ingredients and products. Keep SNS care-process rules, medicine-use/access criteria and product interactions separate.
+Priorizar os requisitos portugueses de reconciliação da medicação e registo de alergias, juntamente com um conjunto delimitado de passagens de RCM/SmPC aprovados em português para a primeira experiência. Usar recursos terminológicos para o mapping de ingredientes e produtos. Distinguir regras dos processos de prestação de cuidados no SNS, critérios de utilização/acesso a medicamentos e interações específicas dos produtos.
 
-| Source family | Intended role | Current evidence and limit |
+| Família de fontes | Função prevista | Evidência atual e limites |
 | --- | --- | --- |
-| DGS reconciliation/allergy norms; SPMS/CTC CPARA | Portuguese information requirements, source reconciliation and allergy recording | Verified sources are in Investigation 002; they are not a complete drug-pair table |
-| INFARMED FNM/CNFT | SNS-specific medicine-use criteria and access procedures | Select and check a therapeutic module when needed; do not turn access/economic criteria into patient-risk labels |
-| INFOMED and approved RCMs; EMA Portuguese SmPCs | Versioned product-specific contraindication/interaction evidence | Evidence register R01–R03 exists; R04 is a new amoxicillin-hypersensitivity candidate for medical review. National identifiers/commercialisation and clinical rule adjudication remain pending |
-| RxNorm/RxNav | Mapping Synthea-origin medication names/codes | Mapping resource, not planned DDI detection. RxNav's interaction functionality was discontinued; verify compatible local identities |
-| openFDA labels | Optional supplementary regulatory text | US product context and variable fields; not the main Portuguese rule source or a complete pair catalogue |
-| DDInter | Optional pair discovery/coverage comparison | Prior candidate, not downloaded or matched to Portuguese products in this pass; recheck exact release, fields and terms before use |
-| DrugBank / DrugCentral | Conditional supplementary mapping/knowledge | Access, licence and task coverage require current verification. Do not make the Portuguese prototype depend on unconfirmed access |
+| Normas DGS de reconciliação/alergias; SPMS/CTC CPARA | Requisitos de informação no contexto português, reconciliação de fontes e registo de alergias | Fontes verificadas na Investigação 002; não constituem uma tabela completa de pares de medicamentos |
+| INFARMED FNM/CNFT | Critérios de utilização de medicamentos e procedimentos de acesso específicos do SNS | Selecionar e verificar um módulo terapêutico quando necessário; não transformar critérios de acesso/económicos em labels de risco para o doente |
+| INFOMED e RCM aprovados; SmPC da EMA em português | Evidência versionada de contraindicações/interações específicas de produto | Existe um registo de evidência R01–R03; R04 é uma nova candidata de hipersensibilidade a amoxicilina para revisão médica. Identificadores nacionais, comercialização e adjudicação clínica das regras continuam pendentes |
+| RxNorm/RxNav | Mapping de nomes/códigos de medicamentos provenientes de Synthea | Recurso de mapping; não está previsto para deteção de DDI. A funcionalidade de interações de RxNav foi descontinuada; verificar a correspondência com as identidades locais |
+| openFDA labels | Texto regulamentar suplementar opcional | Contexto de produtos dos EUA e campos variáveis; não é a fonte principal de regras PT nem um catálogo completo de pares |
+| DDInter | Descoberta opcional de pares e comparação de cobertura | Candidato anterior, sem download ou correspondência com produtos PT neste passe; verificar release, campos e condições de utilização antes de usar |
+| DrugBank / DrugCentral | Mapping e conhecimento suplementares, sujeitos a condições | Acesso, licença e cobertura da tarefa exigem verificação atual. A implementação do protótipo PT não deve depender de acesso por confirmar |
 
-Earlier availability/licence observations were checked on 22 September and must not be presented as newly verified current access. No pharmacological corpus was imported or redistributed.
+As observações anteriores sobre disponibilidade/licenças foram verificadas em 22 de setembro e não devem ser apresentadas como acesso atual novamente confirmado. Não foi importado ou redistribuído um corpus farmacológico.
 
-## Rule and mapping requirements
+## Requisitos das regras e do mapping
 
-Record rule ID, covered ingredient/product, context predicates, source title and section, exact version/hash, proposition category, evidence link and adjudication status. Preserve source qualifiers, especially contraindication versus precaution and indication-dependent conditions. A product RCM is documentary evidence; transforming it into executable predicates is a separate checked step.
+Registar ID da regra, ingrediente/produto abrangido, predicados de contexto, título e secção da fonte, versão/hash exatos, categoria da proposição, link de evidência e estado de adjudicação. Preservar as condições da fonte, em particular a diferença entre contraindicação e precaução e as condições dependentes da indicação terapêutica. O RCM de um produto é evidência documental; a sua transformação em predicados executáveis é uma etapa separada que exige verificação.
 
-For Portuguese mapping, retain DCI, brand/generic identity, form/strength, CNP/registration where verified, AIM holder and provenance. A US terminology code, EU authorisation and current national commercialisation are distinct facts. Keep unresolved mappings explicit.
+No mapping PT, preservar DCI, identidade de marca/genérico, forma/dosagem, CNP/registo quando verificado, titular da AIM e provenance. Um código terminológico dos EUA, uma autorização europeia e a comercialização atual em Portugal são factos distintos. Identificar explicitamente os mappings por resolver.
 
-## Evaluation meaning
+## Significado da avaliação
 
-If reference alerts and system rules use the same source, the experiment measures correct retrieval/application of that bounded knowledge, not independent clinical truth. Separately test entity/state extraction, source support, rule applicability and end-to-end alerts. Do not count absent pairs as safe negatives or undocumented allergies as confirmed absence. [Evaluation](evaluation.md) defines trigger, non-trigger and indeterminate reference states.
+Se os alertas de referência e as regras do sistema usarem a mesma fonte, a experiência mede o retrieval e a aplicação corretos desse conhecimento delimitado; não estabelece verdade clínica independente. Testar separadamente entity/state extraction, suporte da fonte, aplicabilidade das regras e alertas end-to-end. Não tratar pares ausentes como negativos seguros ou alergias não documentadas como ausência confirmada. O [protocolo de avaliação](evaluation.md) define os estados de referência `trigger`, `non-trigger` e `indeterminate`.
 
-Initial source-backed coverage is contemporary ticagrelor/claritromicina, confirmed ticagrelor hypersensitivity and an apixabano/NSAID precaution. A 30 October extension documents same-ingredient amoxicillin hypersensitivity (R04), supported by harmonised RCM text hosted by INFARMED and awaiting product/version and clinical review. The [three review scenarios](clinical-scenarios/README.md) apply R01, R04 and R03 without claiming validation. Other drug pairs, cross-reactive allergies, dose adjustment and comprehensive Portuguese medicine coverage are outside the initial rule set until explicitly sourced and reviewed.
+A cobertura inicial fundamentada nas fontes inclui exposição contemporânea a ticagrelor/claritromicina, hipersensibilidade confirmada a ticagrelor e uma precaução apixabano/NSAID (AINE). A extensão de 30 de outubro documenta hipersensibilidade à própria amoxicilina (R04), apoiada no texto de RCM harmonizado alojado no INFARMED, ainda por verificar quanto ao produto/versão e à interpretação clínica. Os [três cenários para revisão](clinical-scenarios/README.md) aplicam R01, R04 e R03 sem afirmar validação. Outros pares, alergias com reatividade cruzada, ajustes de dose e cobertura abrangente de medicamentos PT ficam fora do conjunto inicial até terem fontes explícitas e revisão.

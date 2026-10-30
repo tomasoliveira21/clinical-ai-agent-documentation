@@ -1,65 +1,67 @@
-# Information model and semantic comparison
+# Modelo de informação e comparação semântica
 
-Updated 30 October 2026 within the [accepted formalization](../docs/proposal/accepted-formalization.md). This is a research specification with a limited executed RDF/SPARQL feasibility pilot, not an implemented or clinically validated clinical architecture.
+Atualização de **30 de outubro de 2026**, no âmbito da [formalização aceite](../docs/proposal/accepted-formalization.md). Especificação de investigação com um pequeno piloto RDF/SPARQL executado; a arquitetura clínica ainda não está implementada ou validada clinicamente.
 
-The current [two-module architecture](architecture.md) adds optional pre-consultation use and parallel live consultation/history processing. The [three clinical scenarios](clinical-scenarios/README.md) await independent review. Existing RDF pilot results below are unchanged.
+A [arquitetura dos dois módulos](architecture.md) acrescenta utilização pré-consulta opcional e processamento paralelo da consulta/histórico. Os [três cenários clínicos](clinical-scenarios/README.md) aguardam revisão independente. Os resultados do piloto RDF apresentados abaixo mantêm-se.
 
-## Model decision
+## Decisão de modelação
 
-Represent patient assertions, external knowledge and reference answers separately. Store the same canonical facts in the plain structured and candidate RDF representations. Investigate whether semantic representation/query support improves mapping, provenance, inspectability or maintenance; do not give that condition extra patient facts or reference labels.
+Separar afirmações sobre o doente, conhecimento externo e respostas de referência. Guardar os mesmos factos canónicos nas representações estruturada simples e RDF candidata. Investigar se a representação/query semântica melhora mapping, provenance, inspeção ou manutenção, sem dar factos adicionais ou reference labels a essa condição.
 
-## Minimum information model
+## Modelo mínimo de informação
 
-| Entity | Required fields/relations | Reason |
+| Entity | Campos/relações necessários | Justificação |
 | --- | --- | --- |
-| SyntheticPatient | Stable patient ID; synthetic-source/version; scenario-family and split | Prevent cross-patient evidence and related-family split leakage |
-| Encounter | ID, patient, effective date/time and source | Link longitudinal records without using note position as time |
-| SourceRecord | ID, patient/encounter, document/row locator, authored/recorded/available time, version | Reconstruct what evidence was inspectable at T |
-| MedicationAssertion | Ingredient/product, prescription/use/administration/dispensing type, state, effective interval, source | A prescription and actual use are not interchangeable |
-| AllergyAssertion | Substance, reaction, allergy/intolerance classification, verification state, effective time, source | Preserve confirmed, suspected, refuted and unknown information |
-| KnowledgeRule | Rule ID, typed predicates, source section/version/hash, category and review status | An executable rule requires provenance beyond an ontology term |
-| AnswerClaim | Requested fact/concern, evidence IDs, time, uncertainty and knowledge-rule link where needed | Score support at claim level |
-| ReferenceAnswer | Checked facts, permissible uncertainty and evidence/rule IDs | Evaluation-only; never exposed to retrieval or patient tools |
-| ConsultationSegment | Patient/encounter, speaker, text/audio locator, capture/availability time, sequence and revision | Prevent future-dialogue leakage and distinguish physician proposals from patient reports |
-| ClinicalUpdate | Extracted assertion, originating segment, clinical time, negation/uncertainty, revision and superseded event | Reconcile concurrent branches and remove alerts unsupported after a correction |
-| ReviewedEpisode | Approved note/data version, reviewer, decision time and source/update links | Export only the selected reviewed version; maintain provenance |
+| SyntheticPatient | ID estável; fonte/versão sintética; família de cenários e split | Evitar evidência de outro doente e leakage entre famílias relacionadas |
+| Encounter | ID, doente, effective date/time e fonte | Ligar registos longitudinais sem usar a posição da nota como tempo |
+| SourceRecord | ID, doente/episódio, localização do documento/linha, authored/recorded/available time, versão | Reconstruir a evidência consultável em T |
+| MedicationAssertion | Ingrediente/produto, tipo prescrição/toma/administração/dispensa, estado, effective interval, fonte | Prescrição e toma efetiva têm significados diferentes |
+| AllergyAssertion | Substância, reação, classificação alergia/intolerância, verification state, effective time, fonte | Preservar informação confirmada, suspeita, refutada e desconhecida |
+| KnowledgeRule | ID, predicados tipados, secção/versão/hash da fonte, categoria e estado de revisão | Uma regra executável exige provenance além de um termo de ontologia |
+| AnswerClaim | Facto/preocupação pedido, IDs de evidência, tempo, incerteza e ligação à regra quando necessário | Avaliar suporte ao nível de cada claim |
+| ReferenceAnswer | Factos verificados, incerteza admissível e IDs de evidência/regras | Apenas avaliação; nunca exposta ao retrieval ou às tools do doente |
+| ConsultationSegment | Doente/episódio, speaker, localização do texto/áudio, capture/availability time, sequência e revision | Evitar future-dialogue leakage e distinguir propostas médicas de relatos do doente |
+| ClinicalUpdate | Afirmação extraída, segmento de origem, tempo clínico, negação/incerteza, revision e evento substituído | Conciliar os ramos concorrentes e retirar alertas sem suporte após correção |
+| ReviewedEpisode | Versão aprovada da nota/dados, revisor, momento de decisão e ligações às fontes/updates | Exportar apenas a versão revista selecionada, preservando provenance |
 
-Use local concept IDs until exact terminology mappings are checked. No SNOMED, RxNorm or CNP code is invented merely to populate the model. Preserve the original name and mapping status.
+Usar IDs locais até verificar os mappings terminológicos exatos. Não inventar códigos SNOMED, RxNorm ou CNP para preencher o modelo. Preservar o nome original e o estado do mapping.
 
-## Temporal and uncertainty semantics
+## Semântica temporal e incerteza
 
-`effective_from/effective_to` describe clinical/assertion validity; `recorded_at` describes documentation; `available_at` describes inspectable evidence in the simulated workflow. For consultation T, first enforce `available_at <= T`, then interpret effective time. Apply this visibility cutoff to every experimental condition, including temporal ablations.
+`effective_from/effective_to` descrevem a validade clínica/da afirmação; `recorded_at`, a documentação; `available_at`, a evidência consultável no workflow simulado. Para a consulta T, aplicar primeiro `available_at <= T` e depois interpretar effective time. Todas as condições experimentais, incluindo temporal ablations, respeitam o mesmo visibility cutoff.
 
-For explicitly timed authored cases, use start-inclusive/end-exclusive intervals as a declared benchmark convention. Date-only or uncertain events retain their precision; do not manufacture exact hours. A future planned start known by T is distinguishable from an active treatment. A later-recorded correction is unavailable in an as-of-T answer, even if its effective date is earlier.
+Nos casos criados com horas explícitas, usar intervalos start-inclusive/end-exclusive como convenção declarada do benchmark. Eventos apenas com data ou incertos mantêm a precisão original; não inventar horas exatas. Um início futuro planeado e conhecido até T distingue-se de tratamento ativo. Uma correção registada posteriormente não está disponível numa resposta as-of-T, mesmo com effective date anterior.
 
-Retain contradictory assertions with their evidence, rather than universally preferring the latest note or the structured table. Represent `unknown`, `conflicting`, `not applicable` and a documented negative separately. “No known drug allergies” is an explicit assertion with a date/source; an empty allergy table is not the same assertion. Refutation needs a verification/retraction event, not an absent row.
+Preservar afirmações contraditórias com a sua evidência. Distinguir `unknown`, `conflicting`, `not applicable` e um negativo documentado. “Sem alergias medicamentosas conhecidas” é uma afirmação explícita com data/fonte; uma tabela de alergias vazia não representa a mesma afirmação. A refutação exige um evento de verificação/retração.
 
-Medication exposure for rule applicability may depend on last administration and residual effects. A database stop date alone does not establish a pharmacological washout interval. Keep that predicate clinically checked or indeterminate; the illustrative negative control specifies an explicitly remote last exposure.
+A exposição relevante para uma regra pode depender da última administração e de efeitos residuais. Uma stop date na base de dados não estabelece, por si, um washout farmacológico. Esse predicado exige revisão clínica ou permanece indeterminado; o controlo negativo ilustrativo estipula explicitamente uma última exposição remota.
 
-## Small representation comparison on paper
+## Comparação conceptual das representações
 
-Use one shared example ledger: patient SYN-E, source E1 records ticagrelor exposure from 1 January and is available that day; E2 is a proposed claritromicina at the July consultation; rule R01 links its predicates to the Portuguese source in Investigation 002. A hypothetical later stop record E3 is excluded if not available at the consultation. These are authored benchmark facts, not an actual patient record.
+Usar um ledger partilhado: doente SYN-E; E1 documenta exposição a ticagrelor desde 1 de janeiro e fica disponível nesse dia; E2 é claritromicina proposta na consulta de julho; R01 liga os predicados à fonte PT da Investigação 002. Um registo hipotético de suspensão E3 é excluído se ainda não estiver disponível na consulta. São factos criados para o benchmark, não um processo real.
 
-| Operation | Plain structured design | Candidate semantic design | Expected equivalence |
+| Operação | Representação estruturada simples | Representação semântica candidata | Equivalência esperada |
 | --- | --- | --- | --- |
-| Facts and identity | Patient/source/assertion/rule rows with explicit foreign keys | Corresponding RDF entities and typed relations | Same patient, ingredient, time and source facts |
-| Available evidence | Filter source availability, then effective interval | SPARQL filters over the same availability/interval values | E3 excluded in both conditions |
-| Medication state | Explicit state-change resolver retaining conflicts | Equivalent resolver over queried facts; OWL does not supply a temporal state algorithm | Same state/uncertainty and evidence IDs |
-| Clinical rule | Reviewed predicate function using R01 | Same reviewed predicate over graph-returned facts | Same source-conditioned concern, not an extra inference from missing edges |
-| Provenance inspection | Join claim to assertion/source/rule | Follow claim/assertion/source/rule relations | Same inspectable support |
-| Terminology consistency | Explicit checked mapping table/type constraints | Equivalent mapping relations, optional ontology typing | No unverified broader allergy/interaction relation |
+| Factos e identidade | Linhas de doente/fonte/afirmação/regra com foreign keys explícitas | Entidades RDF e relações tipadas correspondentes | Mesmos factos de doente, ingrediente, tempo e fonte |
+| Evidência disponível | Filtrar disponibilidade da fonte e depois effective interval | Filtros SPARQL sobre os mesmos valores | E3 excluído em ambas |
+| Estado da medicação | Resolver explícito de alterações, preservando conflitos | Resolver equivalente sobre os factos consultados; OWL não fornece um algoritmo de estado temporal | Mesmo estado/incerteza e IDs de evidência |
+| Regra clínica | Função de predicados revista usando R01 | Mesmos predicados revistos sobre os factos do grafo | Mesma preocupação condicionada à fonte, sem inferir a partir de arestas ausentes |
+| Inspeção de provenance | Join entre claim, afirmação, fonte e regra | Seguir as relações claim/afirmação/fonte/regra | Mesmo suporte consultável |
+| Consistência terminológica | Mapping table e restrições de tipos explícitos e verificados | Relações de mapping equivalentes, com ontology typing opcional | Sem relações mais amplas de alergia/interação não verificadas |
 
-RDF is the graph representation, OWL provides ontology semantics and SPARQL queries RDF. Those are distinct responsibilities. Candidate ontology typing can express entity categories and relations; chronology, source visibility, completeness checks and clinical predicates still require explicit design. Closed-world completeness validation is a separate mechanism, not a clinical guarantee from OWL.
+RDF é a representação em grafo, OWL fornece semântica de ontologias e SPARQL consulta RDF. São responsabilidades distintas. Ontology typing pode representar categorias e relações; cronologia, visibilidade, completeness checks e predicados clínicos exigem desenho explícito. A validação closed-world é um mecanismo separado, não uma garantia clínica de OWL.
 
-The paper design is supplemented by the executed query feasibility check below. It establishes no comparative clinical or maintenance advantage. Later compare full reviewed queries/cases and record mismatched results, inspectability, maintenance effort and performance. Adopt graph components for a demonstrated requirement or an explicitly justified trade-off within the accepted semantic objective.
+O teste de queries abaixo complementa este desenho conceptual, sem demonstrar vantagem clínica ou de manutenção. Comparar depois queries/casos revistos e registar divergências, facilidade de inspeção, esforço de manutenção e desempenho. Adotar componentes de grafo para um requisito demonstrado ou trade-off justificado no objetivo semântico aceite.
 
-## Executed RDF and SPARQL feasibility pilot on 13 October
+<a id="executed-rdf-and-sparql-feasibility-pilot-on-13-october"></a>
 
-Ran the same nine newly authored synthetic assertions as plain Python records and as 87 RDF triples using RDFLib 7.2.1 with pyparsing 3.3.3 in an isolated temporary package directory. No dependency, script, RDF data file or patient corpus was added to the thesis repository. The graph includes explicit OWL class declarations, but **no OWL reasoner or clinical-rule execution was tested**.
+## Piloto de viabilidade RDF/SPARQL executado em 13 de outubro
 
-**Reproducible reconstruction:** on 20 October 2026, the documented facts, query and expected outcomes were materialised as [versioned pilot artefacts](semantic-pilot/feasibility/README.md), including Turtle, input facts, executable comparison, six checked cases and a graph visualisation. These are a reconstruction of the preserved specification, not the recovered original temporary files. The six equivalence checks passed again.
+Foram executadas as mesmas nove afirmações sintéticas criadas para o piloto como registos Python simples e como 87 triplos RDF, com RDFLib 7.2.1 e pyparsing 3.3.3 numa pasta temporária isolada de packages. Na execução original não foram acrescentados ao repositório dependências, scripts, ficheiros RDF ou corpus de doentes. O grafo inclui declarações de classes OWL, mas **não foi testado um OWL reasoner ou execução de regras clínicas**.
 
-Every date below denotes 00:00 UTC. Every assertion has its own `urn:thesis:feasibility:source-<ID>` provenance link and `documented-use-state` assertion type. Identifiers are local illustrative IDs, not validated clinical terminology codes.
+**Reconstrução reproduzível:** em 20 de outubro de 2026, os factos, query e resultados documentados foram materializados como [artefactos versionados](../poc/rdf-sparql/README.md): Turtle, inputs, comparação executável, seis casos verificados e visualização. São uma reconstrução da especificação preservada, não os ficheiros temporários originais recuperados. As seis verificações de equivalência voltaram a passar.
+
+Todas as datas abaixo correspondem a 00:00 UTC. Cada afirmação tem uma ligação própria `urn:thesis:feasibility:source-<ID>` e assertion type `documented-use-state`. Os identificadores são locais e ilustrativos, não códigos clínicos validados.
 
 | Assertion | Patient | Ingredient | Documented state | Effective date | Available date |
 | --- | --- | --- | --- | --- | --- |
@@ -73,7 +75,7 @@ Every date below denotes 00:00 UTC. Every assertion has its own `urn:thesis:feas
 | C1 | SYN-C | ticagrelor | active | 2026-02-01 | 2026-02-01 |
 | C2 | SYN-C | ticagrelor | stopped | 2026-02-01 | 2026-02-02 |
 
-The executed SPARQL query used bound patient/cutoff values:
+A query SPARQL usou valores vinculados de patient/cutoff:
 
 ```sparql
 PREFIX ex: <urn:thesis:feasibility:>
@@ -87,27 +89,27 @@ WHERE {
 ORDER BY ?effective ?identifier
 ```
 
-The plain-record comparator applies the same patient/effective/availability predicates. Canonicalised returned tuples include identifier, ingredient, state, both timestamps and source. A shared illustrative resolver selects the latest effective event for each ingredient, retaining `conflicting` if contradictory assertions share that effective time. It does not claim to resolve every clinical conflict or to infer actual exposure.
+O comparador de registos simples aplica os mesmos predicados de doente/effective time/availability. Os tuplos canonizados incluem identificador, ingrediente, estado, ambos os timestamps e fonte. Um resolver ilustrativo partilhado seleciona o evento com effective time mais recente por ingrediente e preserva `conflicting` se existirem afirmações contraditórias nesse instante. Não pretende resolver todos os conflitos clínicos ou inferir exposição efetiva.
 
-| Patient / cutoff | Returned assertion IDs in both representations | Shared documented-state result |
+| Patient / cutoff | IDs devolvidos em ambas as representações | Estado documentado partilhado |
 | --- | --- | --- |
-| SYN-E / 2026-07-01 | E1 | active; late-recorded E3 unavailable, planned E4 not yet effective |
-| SYN-E / 2026-07-21 | E1, E3 | stopped; E4 is known but not yet effective |
+| SYN-E / 2026-07-01 | E1 | active; E3 ainda indisponível, E4 planeado ainda sem efeito |
+| SYN-E / 2026-07-21 | E1, E3 | stopped; E4 conhecido mas ainda sem efeito |
 | SYN-E / 2026-08-02 | E1, E3, E4 | restarted/active |
 | SYN-B / 2026-02-15 | B1, B2 | stopped |
 | SYN-B / 2026-02-22 | B1, B2, B3 | restarted/active |
-| SYN-C / 2026-02-03 | C1, C2 | conflicting; neither assertion silently discarded |
+| SYN-C / 2026-02-03 | C1, C2 | conflicting; nenhuma afirmação eliminada silenciosamente |
 
-All six query outputs matched exactly after canonicalisation, including provenance. E5 never entered SYN-E's results. Canonical JSON fact snapshot SHA-256: `570e13121ef5f9ad8153e504c395d320e107cc61a774959eb61d555f386f0e27`. The table, predicates, query and resolver description preserve the reproducible specification; temporary outputs are research support files.
+Os seis outputs coincidiram após canonização, incluindo provenance. E5 nunca entrou nos resultados SYN-E. SHA-256 do snapshot JSON canónico histórico: `570e13121ef5f9ad8153e504c395d320e107cc61a774959eb61d555f386f0e27`. A tabela, os predicados, a query e a descrição do resolver preservam a especificação reproduzível; os outputs temporários são ficheiros de apoio à investigação.
 
-**Interpretation:** RDF/SPARQL can express the tested typed, sourced temporal queries without changing the facts returned by a simple structured lookup. This is a small technical feasibility result. It establishes neither greater clinical correctness, an OWL reasoning benefit, a speed advantage, nor better LLM answers. Those require the controlled comparisons and checked cases in the evaluation protocol.
+**Interpretação:** RDF/SPARQL representa as queries temporais tipadas e com fonte testadas sem alterar os factos devolvidos por um structured lookup simples. É um resultado técnico limitado de viabilidade. Não estabelece maior correção clínica, benefício de OWL reasoning, vantagem de velocidade ou melhores respostas de um LLM. Essas conclusões exigem comparações controladas e casos verificados no protocolo de avaliação.
 
-## Live revisions and export boundary
+## Revisões durante a consulta e limite da exportação
 
-Use a per-patient/encounter revision sequence when merging consultation and history events. An incomplete history retrieval remains visibly pending. On an ASR or physician correction, supersede the prior assertion, recompute dependent concerns and preserve their trace rather than accumulating stale alerts. Feedback is review material, not an automatic training label. The proposed FHIR export maps the reviewed information; it does not replace the canonical event ledger or the RDF comparison.
+Usar uma sequência de revisions por doente/episódio ao combinar os eventos de consulta e histórico. Um retrieval incompleto mantém-se visivelmente pendente. Uma correção ASR ou médica substitui a afirmação anterior, recalcula preocupações dependentes e preserva o rasto, evitando alertas desatualizados acumulados. Feedback é material para revisão, não uma training label automática. A exportação FHIR proposta representa a informação revista; não substitui o ledger canónico ou a comparação RDF.
 
-## Components and experimental responsibility
+## Componentes e responsabilidade experimental
 
-The planned prototype separates synthetic evidence ingestion, narrative retrieval, structured access, temporal state, terminology/knowledge lookup, explicit checks and supported response generation. A fixed workflow is a baseline; tool selection by an agent can be an isolated comparison. Keep the model, cases, available evidence, tools and compute limits comparable when attributing gains to orchestration.
+O protótipo planeado separa ingestão de evidência sintética, narrative retrieval, acesso estruturado, estado temporal, consulta de terminologia/conhecimento, verificações explícitas e geração de respostas fundamentadas. Um workflow fixo é uma baseline; a seleção de tools por um agent pode ser uma comparação isolada. Manter comparáveis modelo, casos, evidência, tools e limites computacionais ao atribuir ganhos à orquestração.
 
-Clinical sources and current feasibility are in [Investigation 002](investigations/002-semantic-medication-sources.md); dataset observations are in [Investigation 001](investigations/001-longitudinal-data.md); hypotheses are in [Investigation 004](investigations/004-approved-scope-and-comparative-synthesis.md). The prototype must not prescribe or automatically change treatment. Its physician-facing interface should show the relevant evidence and uncertainty for review.
+As fontes clínicas e a viabilidade atual estão na [Investigação 002](investigations/002-semantic-medication-sources.md); as observações dos datasets, na [Investigação 001](investigations/001-longitudinal-data.md); as hipóteses, na [Investigação 004](investigations/004-approved-scope-and-comparative-synthesis.md). O protótipo não deve prescrever ou alterar tratamentos automaticamente. A interface deve mostrar a evidência relevante e a incerteza para revisão médica.

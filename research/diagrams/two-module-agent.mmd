@@ -1,21 +1,21 @@
 flowchart LR
-    subgraph M1["Antes da consulta · opcional"]
+    subgraph M1["Before the consultation · optional"]
         direction LR
-        Q["Pedido do médico"] --> H["Consultar histórico<br/>Notas + eventos + datas"]
-        H --> S["Resumo e perguntas<br/>Com fontes e incertezas"]
+        Q["Physician request"] --> H["Retrieve history<br/>Notes + events + dates"]
+        H --> S["Summary and questions<br/>Sources and uncertainty"]
     end
-    subgraph M2["Durante a consulta · módulo principal"]
+    subgraph M2["During the consultation · primary module"]
         direction LR
-        C["Consulta<br/>Conversa e perguntas"] --> A["Agente da consulta<br/>Extrair informação clínica"]
-        C --> B["Agente do histórico<br/>RAG + dados estruturados"]
-        A --> T["Juntar e interpretar<br/>no tempo"]
+        C["Consultation<br/>Conversation and questions"] --> A["Consultation agent<br/>Extract clinical information"]
+        C --> B["History agent<br/>RAG + structured data"]
+        A --> T["Merge evidence<br/>Interpret over time"]
         B --> T
-        T --> R["Verificar regras PT<br/>Medicação e alergias"]
-        R --> O["Mostrar ao médico<br/>Fontes e incertezas"]
-        O --> V["Médico revê e decide"]
-        V -->|"Versão final validada"| E["Exportar HL7<br/>Formato por confirmar"]
-        V -.->|"Correções ou novo plano"| T
-        R -.->|"Falta contexto"| B
+        T --> R["Check Portuguese rules<br/>Medication and allergies"]
+        R --> O["Show the physician<br/>Sources and uncertainty"]
+        O --> V["Physician reviews and decides"]
+        V -->|"Approved final version"| E["Export HL7<br/>Format to be agreed"]
+        V -.->|"Corrections or a new plan"| T
+        R -.->|"Missing context"| B
     end
     classDef blue fill:#e3f0ff,stroke:#4f7eab,color:#18334c,stroke-width:1.5px;
     classDef green fill:#e5f4eb,stroke:#64957a,color:#234b37,stroke-width:1.5px;

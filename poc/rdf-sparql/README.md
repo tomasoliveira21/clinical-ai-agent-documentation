@@ -4,7 +4,7 @@ Pequeno teste de representação e consulta temporal de **9 factos sintéticos c
 
 ## Origem e limites
 
-Estes ficheiros foram reconstruídos em **20 de outubro de 2026** a partir da tabela, consulta e resultados preservados na [especificação do piloto de 13 de outubro](../../design-considerations.md#executed-rdf-and-sparql-feasibility-pilot-on-13-october). A execução original usou ficheiros temporários que não foram adicionados ao repositório. Estes são novos artefactos reproduzíveis dessa especificação, não uma recuperação dos ficheiros originais nem prova de identidade byte a byte com eles. O hash do JSON histórico não é apresentado como hash deste novo formato.
+Estes ficheiros foram reconstruídos em **20 de outubro de 2026** a partir da tabela, consulta e resultados preservados na [especificação do piloto de 13 de outubro](../../research/design-considerations.md#executed-rdf-and-sparql-feasibility-pilot-on-13-october). A execução original usou ficheiros temporários que não foram adicionados ao repositório. Estes são novos artefactos reproduzíveis dessa especificação, não uma recuperação dos ficheiros originais nem prova de identidade byte a byte com eles. O hash do JSON histórico não é apresentado como hash deste novo formato.
 
 ## Visualização
 
@@ -30,7 +30,7 @@ A figura é gerada a partir de `pilot.ttl`. Mostra os nove nós de factos, os qu
 Na raiz do repositório:
 
 ```sh
-cd research/semantic-pilot/feasibility
+cd poc/rdf-sparql
 python3 -m venv .venv
 .venv/bin/python -m pip install -r requirements.txt
 .venv/bin/python build_pilot.py

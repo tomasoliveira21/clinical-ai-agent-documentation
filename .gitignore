@@ -4,3 +4,5 @@ elicit_files/
 source-cache/
 supplementary-cache/
 __pycache__/
+# Local virtual environments for proof-of-concept experiments.
+poc/**/.venv/
