@@ -59,7 +59,7 @@ Cada atualização transporta `patient_id`, `encounter_id`, `event_id`, `revisio
 
 Uma revisão substitui a afirmação anterior com o mesmo `event_id`, preservando o diálogo/auditoria. Revisões fora de ordem são rejeitadas. O último relato temporal elegível informa o estado; relatos contraditórios no mesmo instante mantêm `conflict`. Afirmações históricas permanecem visíveis, sem se confundirem com o estado atual. Uma frase fora da gramática controlada invalida a completude da avaliação em vez de manter silenciosamente um alerta antigo.
 
-O alerta tem um ID estável por doente/episódio/regra. Alterações recalculam, atualizam ou retiram esse alerta; as menções repetidas não criam vários alertas ativos. A correção do plano volta a ser avaliada. A versão atual não inclui ação de aprovação/finalização médica nem exportação.
+O alerta tem um ID estável por doente/episódio/regra. Alterações recalculam, atualizam ou retiram esse alerta; as menções repetidas não criam vários alertas ativos. A correção do plano volta a ser avaliada. Inclui agora revisão, aprovação **simulada** de uma versão fixa e download de um documento HL7 FHIR R4 JSON. Ver [exportação e verificações](results/fhir-export.md).
 
 A extração é um adapter de frases exatas em `GRAMMAR`, não um extrator genérico de entidades/negação. B faz retrieval delimitado de eventos do ingrediente e das notas ligadas; não é um motor vetorial nem uma comparação experimental de RAG. Os nomes «agente A/B» representam papéis lógicos com orquestração fixa.
 
@@ -80,4 +80,10 @@ O primeiro comando obtém apenas fontes em falta e exige os hashes registados. O
 
 A suite cobre ativação/retirada, correções de toma/plano, citações, duplicados, negação, desconhecido, contradição, isolamento do doente, informação futura, documentação tardia, revisões inválidas e consistência factual limitada dos templates. Os resultados e a inspeção do painel estão em `results/verification.md`. São verificações do código, não resultados clínicos ou métricas de LLM.
 
-Para a reunião: rever plausibilidade da ligação entre o histórico Synthea e os acréscimos PT, predicados/linguagem de R01, interpretação de exposição e prioridade do alerta. Depois: revisão independente das notas/casos, mais famílias Synthea, adapter LLM com avaliação própria, áudio sintético, comparação de condições do protocolo e exportação no formato acordado. A PoC não implementa o módulo pré-consulta, diagnóstico, gravação de consultas reais, aprendizagem automática com correções ou integração hospitalar.
+Para a reunião: rever plausibilidade da ligação entre o histórico Synthea e os acréscimos PT, predicados/linguagem de R01, interpretação de exposição e prioridade do alerta. Depois: revisão independente das notas/casos, mais famílias Synthea, adapter LLM com avaliação própria, áudio sintético, comparação de condições do protocolo e adequação da exportação ao formato/perfil que vier a ser acordado com o destinatário. A PoC não implementa o módulo pré-consulta, diagnóstico, gravação de consultas reais, aprendizagem automática com correções ou integração hospitalar.
+
+## Rever e exportar a consulta
+
+Depois da última frase, clicar em **Rever e exportar**, ler o resumo e assinalar a revisão simulada. É possível acrescentar um comentário complementar, que não altera os factos estruturados. Clicar em **Aprovar versão em simulação** e depois em **Descarregar FHIR JSON**. Alterar o comentário exige nova aprovação; mudar ou repetir o guião limpa a aprovação anterior. O ficheiro contém apenas o retrato aprovado, com incertezas e proveniência. Propostas de medicamentos não se transformam em prescrições e alergias não avaliadas não são inventadas.
+
+A exportação é local, sem assinatura profissional ou integração hospitalar. A PoC continua a exigir revisão clínica independente. O [registo da exportação](results/fhir-export.md) descreve o mapping, os 33 testes, os limites da validação por schema e os comandos de reprodução.

@@ -1,0 +1,2 @@
+# Optional schema QA only; runtime and unit tests remain Python standard library.
+jsonschema==4.25.1

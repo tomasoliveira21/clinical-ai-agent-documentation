@@ -1,0 +1,326 @@
+{
+  "resourceType": "Bundle",
+  "id": "3a3ed483-b99b-48a6-9b34-d578dedc75f8",
+  "type": "document",
+  "identifier": {
+    "system": "urn:clinical-poc:fhir-document",
+    "value": "3a3ed483-b99b-48a6-9b34-d578dedc75f8"
+  },
+  "timestamp": "2026-10-31T17:57:14Z",
+  "entry": [
+    {
+      "fullUrl": "urn:uuid:f5b8870c-33aa-5a0c-a931-18beee29ee55",
+      "resource": {
+        "resourceType": "Composition",
+        "id": "f5b8870c-33aa-5a0c-a931-18beee29ee55",
+        "status": "final",
+        "type": {
+          "text": "Relatório de consulta sintética com revisão simulada"
+        },
+        "date": "2026-10-31T17:57:14Z",
+        "title": "Consulta sintética — versão revista e aprovada em simulação",
+        "text": {
+          "status": "generated",
+          "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p>Demonstração com dados sintéticos. Aprovação simulada; não é validação clínica, prescrição ou assinatura profissional.<br/>Medicação relatada: Toma por esclarecer. Não comprova toma efetiva; não foram confirmadas dose ou posologia.<br/>Plano em discussão: Claritromicina apenas em discussão; nenhuma prescrição emitida.<br/>Avaliação delimitada: Aplicação de R01 por esclarecer; avaliação incompleta. Regra e casos por validar clinicamente.<br/>Comentário complementar do revisor: Exemplo sintético para verificação técnica.</p></div>"
+        },
+        "meta": {
+          "tag": [
+            {
+              "system": "urn:clinical-poc:tags",
+              "code": "synthetic",
+              "display": "Synthetic research data"
+            }
+          ]
+        },
+        "subject": {
+          "reference": "urn:uuid:fb7c213e-9819-56f3-85e5-e10f3839af05"
+        },
+        "encounter": {
+          "reference": "urn:uuid:e9e1be0d-80b1-586c-993e-c6cdc3d94e5c"
+        },
+        "author": [
+          {
+            "reference": "urn:uuid:50e0e68d-884e-5ebb-932c-b503818eed67"
+          }
+        ],
+        "identifier": {
+          "system": "urn:clinical-poc:approved-composition",
+          "value": "3a3ed483-b99b-48a6-9b34-d578dedc75f8"
+        },
+        "attester": [
+          {
+            "mode": "personal",
+            "time": "2026-10-31T17:57:14Z",
+            "party": {
+              "reference": "urn:uuid:50e0e68d-884e-5ebb-932c-b503818eed67"
+            }
+          }
+        ],
+        "section": [
+          {
+            "title": "Nota final revista em simulação",
+            "text": {
+              "status": "generated",
+              "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p>Medicação relatada: Toma por esclarecer. Não comprova toma efetiva; não foram confirmadas dose ou posologia.<br/>Plano em discussão: Claritromicina apenas em discussão; nenhuma prescrição emitida.<br/>Avaliação delimitada: Aplicação de R01 por esclarecer; avaliação incompleta. Regra e casos por validar clinicamente.<br/>Comentário complementar do revisor: Exemplo sintético para verificação técnica.</p></div>"
+            }
+          },
+          {
+            "title": "Contexto",
+            "text": {
+              "status": "generated",
+              "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p>Controlo: toma por esclarecer. Última frase recebida em 2026-10-31T10:00:25Z.</p></div>"
+            }
+          },
+          {
+            "title": "Medicação relatada",
+            "text": {
+              "status": "generated",
+              "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p>Toma por esclarecer. Não comprova toma efetiva; não foram confirmadas dose ou posologia.</p></div>"
+            },
+            "entry": [
+              {
+                "reference": "urn:uuid:80daabfd-3845-52d1-a879-8060bfaa188a"
+              }
+            ]
+          },
+          {
+            "title": "Plano em discussão",
+            "text": {
+              "status": "generated",
+              "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p>Claritromicina apenas em discussão; nenhuma prescrição emitida.</p></div>"
+            }
+          },
+          {
+            "title": "Avaliação delimitada",
+            "text": {
+              "status": "generated",
+              "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p>Aplicação de R01 por esclarecer; avaliação incompleta. Regra e casos por validar clinicamente.</p></div>"
+            }
+          },
+          {
+            "title": "Alergias",
+            "text": {
+              "status": "generated",
+              "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p>Não avaliadas nesta PoC. Não existe uma conclusão de ausência de alergias.</p></div>"
+            }
+          },
+          {
+            "title": "Snapshot aprovado e proveniência",
+            "text": {
+              "status": "generated",
+              "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p>Demonstração com dados sintéticos. Aprovação simulada; não é validação clínica, prescrição ou assinatura profissional.<br/>SHA-256 do estado revisto: 16d41b69d53a54750030f55c7c43a7a465f965d96bdfe485cfc21d0c06c0cf58</p></div>"
+            },
+            "entry": [
+              {
+                "reference": "urn:uuid:1c0ad7c6-b00c-59a7-871e-d6f7e510da43"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "fullUrl": "urn:uuid:fb7c213e-9819-56f3-85e5-e10f3839af05",
+      "resource": {
+        "resourceType": "Patient",
+        "id": "fb7c213e-9819-56f3-85e5-e10f3839af05",
+        "identifier": [
+          {
+            "system": "urn:clinical-poc:synthea-patient",
+            "value": "3428c73d-cb8d-c081-e31c-bfee397eb4bb"
+          }
+        ],
+        "name": [
+          {
+            "use": "anonymous",
+            "text": "Doente sintético V01"
+          }
+        ],
+        "text": {
+          "status": "generated",
+          "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p>Doente inteiramente sintético V01; identificador de origem Synthea.</p></div>"
+        },
+        "meta": {
+          "tag": [
+            {
+              "system": "urn:clinical-poc:tags",
+              "code": "synthetic",
+              "display": "Synthetic research data"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "fullUrl": "urn:uuid:50e0e68d-884e-5ebb-932c-b503818eed67",
+      "resource": {
+        "resourceType": "Practitioner",
+        "id": "50e0e68d-884e-5ebb-932c-b503818eed67",
+        "name": [
+          {
+            "text": "Revisor fictício da demonstração"
+          }
+        ],
+        "text": {
+          "status": "generated",
+          "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p>Identidade fictícia para aprovação simulada, sem autenticação ou credenciais profissionais.</p></div>"
+        },
+        "meta": {
+          "tag": [
+            {
+              "system": "urn:clinical-poc:tags",
+              "code": "synthetic",
+              "display": "Synthetic research data"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "fullUrl": "urn:uuid:e9e1be0d-80b1-586c-993e-c6cdc3d94e5c",
+      "resource": {
+        "resourceType": "Encounter",
+        "id": "e9e1be0d-80b1-586c-993e-c6cdc3d94e5c",
+        "status": "finished",
+        "class": {
+          "system": "http://terminology.hl7.org/CodeSystem/v3-ActCode",
+          "code": "AMB"
+        },
+        "identifier": [
+          {
+            "system": "urn:clinical-poc:encounter",
+            "value": "V01-CONSULTA"
+          }
+        ],
+        "subject": {
+          "reference": "urn:uuid:fb7c213e-9819-56f3-85e5-e10f3839af05"
+        },
+        "period": {
+          "start": "2026-10-31T10:00:00Z",
+          "end": "2026-10-31T10:00:25Z"
+        },
+        "text": {
+          "status": "generated",
+          "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p>Consulta textual simulada; tempos clínicos do guião, não tempos de desempenho.</p></div>"
+        },
+        "meta": {
+          "tag": [
+            {
+              "system": "urn:clinical-poc:tags",
+              "code": "synthetic",
+              "display": "Synthetic research data"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "fullUrl": "urn:uuid:80daabfd-3845-52d1-a879-8060bfaa188a",
+      "resource": {
+        "resourceType": "MedicationStatement",
+        "id": "80daabfd-3845-52d1-a879-8060bfaa188a",
+        "status": "unknown",
+        "medicationCodeableConcept": {
+          "text": "ticagrelor"
+        },
+        "subject": {
+          "reference": "urn:uuid:fb7c213e-9819-56f3-85e5-e10f3839af05"
+        },
+        "context": {
+          "reference": "urn:uuid:e9e1be0d-80b1-586c-993e-c6cdc3d94e5c"
+        },
+        "effectiveDateTime": "2026-10-31T10:00:25Z",
+        "dateAsserted": "2026-10-31T10:00:25Z",
+        "note": [
+          {
+            "text": "Toma por esclarecer. Estado documental, não prova de adesão. Fontes: L1@1"
+          }
+        ],
+        "text": {
+          "status": "generated",
+          "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p>Toma por esclarecer. Dose e posologia não confirmadas. Sem ordem de prescrição.</p></div>"
+        },
+        "informationSource": {
+          "reference": "urn:uuid:fb7c213e-9819-56f3-85e5-e10f3839af05"
+        },
+        "meta": {
+          "tag": [
+            {
+              "system": "urn:clinical-poc:tags",
+              "code": "synthetic",
+              "display": "Synthetic research data"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "fullUrl": "urn:uuid:1c0ad7c6-b00c-59a7-871e-d6f7e510da43",
+      "resource": {
+        "resourceType": "Binary",
+        "id": "1c0ad7c6-b00c-59a7-871e-d6f7e510da43",
+        "contentType": "application/json",
+        "data": "eyJhcHByb3ZhbCI6eyJpZCI6IjNhM2VkNDgzLWI5OWItNDhhNi05YjM0LWQ1NzhkZWRjNzVmOCIsInJlY29yZGVkIjoiMjAyNi0xMC0zMVQxNzo1NzoxNFoiLCJzaW11bGF0ZWQiOnRydWUsInNvdXJjZV9zaGEyNTYiOiIxNmQ0MWI2OWQ1M2E1NDc1MDAzMGY1NWM3YzQzYTdhNDY1Zjk2NWQ5NmJkZmU0ODVjZmMyMWQwYzA2YzBjZjU4In0sImVuY291bnRlcl9pZCI6IlYwMS1DT05TVUxUQSIsInBhdGllbnRfaWQiOiIzNDI4YzczZC1jYjhkLWMwODEtZTMxYy1iZmVlMzk3ZWI0YmIiLCJyZXZpZXdfbm90ZSI6Ik1lZGljYcOnw6NvIHJlbGF0YWRhOiBUb21hIHBvciBlc2NsYXJlY2VyLiBOw6NvIGNvbXByb3ZhIHRvbWEgZWZldGl2YTsgbsOjbyBmb3JhbSBjb25maXJtYWRhcyBkb3NlIG91IHBvc29sb2dpYS5cblBsYW5vIGVtIGRpc2N1c3PDo286IENsYXJpdHJvbWljaW5hIGFwZW5hcyBlbSBkaXNjdXNzw6NvOyBuZW5odW1hIHByZXNjcmnDp8OjbyBlbWl0aWRhLlxuQXZhbGlhw6fDo28gZGVsaW1pdGFkYTogQXBsaWNhw6fDo28gZGUgUjAxIHBvciBlc2NsYXJlY2VyOyBhdmFsaWHDp8OjbyBpbmNvbXBsZXRhLiBSZWdyYSBlIGNhc29zIHBvciB2YWxpZGFyIGNsaW5pY2FtZW50ZS5cbkNvbWVudMOhcmlvIGNvbXBsZW1lbnRhciBkbyByZXZpc29yOiBFeGVtcGxvIHNpbnTDqXRpY28gcGFyYSB2ZXJpZmljYcOnw6NvIHTDqWNuaWNhLiIsInJ1bGVzIjpbeyJjYXRlZ29yeSI6ImNvbnRyYWluZGljYXRpb24iLCJjaGVja2VkX2RhdGUiOiIyMDI2LTEwLTMxIiwiZXhwb3N1cmUiOiJ0aWNhZ3JlbG9yIiwicGFnZXMiOlszLDZdLCJwcm9wb3NlZCI6ImNsYXJpdHJvbWljaW5hIiwicmV2aWV3IjoicGVuZGluZyIsInJ1bGVfaWQiOiJSMDEiLCJzZWN0aW9ucyI6WyI0LjMiLCI0LjUiXSwic2hhMjU2IjoiODY2ZTczZjU5ZGNiNGE0ZjhmZWRlNmMyNGI3YTIyYjAwZDlmMWIxZGY1MmM3MTMxNzQwZGY3MTA2MmQxZWMzMyIsInNvdXJjZV9pZCI6IlBUMDciLCJzdW1tYXJ5X3B0IjoiQSBhc3NvY2lhw6fDo28gZGUgdGljYWdyZWxvciBjb20gY2xhcml0cm9taWNpbmEgw6kgY29udHJhaW5kaWNhZGEgbm8gUkNNLiIsInRpdGxlIjoiQnJpbGlxdWUg4oCUIGluZm9ybWHDp8OjbyBkbyBtZWRpY2FtZW50byBlbSBwb3J0dWd1w6pzIiwidXJsIjoiaHR0cHM6Ly93d3cuZW1hLmV1cm9wYS5ldS9wdC9kb2N1bWVudHMvcHJvZHVjdC1pbmZvcm1hdGlvbi9icmlsaXF1ZS1lcGFyLXByb2R1Y3QtaW5mb3JtYXRpb25fcHQucGRmIn1dLCJzdGFydF9hdCI6IjIwMjYtMTAtMzFUMTA6MDA6MDBaIiwic3RhdGUiOnsiYWxlcnRzIjpbXSwiYXNzZXNzbWVudCI6IkF2YWxpYcOnw6NvIGxpbWl0YWRhIMOgIHJlZ3JhIFIwMTsgbsOjbyBjb25zdGl0dWkgdW1hIGRlY2xhcmHDp8OjbyBnZXJhbCBkZSBzZWd1cmFuw6dhLiIsImF1ZGl0IjpbeyJhY3Rpb24iOiJyZXRyaWV2YWxfcGVuZGluZyIsImF0IjoiMjAyNi0xMC0zMVQxMDowMDoxMFoiLCJldmVudF9pZCI6IkwxIn0seyJhY3Rpb24iOiJyZWNvbXB1dGVkIiwiYXQiOiIyMDI2LTEwLTMxVDEwOjAwOjEwWiIsImVsYXBzZWRfbXMiOjAuNzU4LCJlbGlnaWJsZV9ldmVudF9jb3VudCI6NTUsImV2ZW50X2lkIjoiTDEiLCJsYWJlbCI6ImluZGV0ZXJtaW5hdGUiLCJyZXZpc2lvbiI6MSwidW5wYXJzZWQiOmZhbHNlfSx7ImFjdGlvbiI6InJldHJpZXZhbF9wZW5kaW5nIiwiYXQiOiIyMDI2LTEwLTMxVDEwOjAwOjI1WiIsImV2ZW50X2lkIjoiTDIifSx7ImFjdGlvbiI6InJlY29tcHV0ZWQiLCJhdCI6IjIwMjYtMTAtMzFUMTA6MDA6MjVaIiwiZWxhcHNlZF9tcyI6MC42NDQsImVsaWdpYmxlX2V2ZW50X2NvdW50Ijo1NSwiZXZlbnRfaWQiOiJMMiIsImxhYmVsIjoiaW5kZXRlcm1pbmF0ZSIsInJldmlzaW9uIjoxLCJ1bnBhcnNlZCI6ZmFsc2V9XSwiY3V0b2ZmIjoiMjAyNi0xMC0zMVQxMDowMDoyNVoiLCJkaWFsb2d1ZSI6W3siYXZhaWxhYmxlX2F0IjoiMjAyNi0xMC0zMVQxMDowMDoxMFoiLCJlZmZlY3RpdmVfYXQiOiIyMDI2LTEwLTMxVDEwOjAwOjEwWiIsImVuY291bnRlcl9pZCI6IlYwMS1DT05TVUxUQSIsImV2ZW50X2lkIjoiTDEiLCJvcmlnaW4iOiJhdXRob3JlZF9wdF9kaWFsb2d1ZSIsInBhdGllbnRfaWQiOiIzNDI4YzczZC1jYjhkLWMwODEtZTMxYy1iZmVlMzk3ZWI0YmIiLCJyZXZpc2lvbiI6MSwic3BlYWtlciI6ImRvZW50ZSIsInRleHQiOiJOw6NvIHNlaSBzZSBhaW5kYSB0b21vIHRpY2FncmVsb3IuIn0seyJhdmFpbGFibGVfYXQiOiIyMDI2LTEwLTMxVDEwOjAwOjI1WiIsImVmZmVjdGl2ZV9hdCI6IjIwMjYtMTAtMzFUMTA6MDA6MjVaIiwiZW5jb3VudGVyX2lkIjoiVjAxLUNPTlNVTFRBIiwiZXZlbnRfaWQiOiJMMiIsIm9yaWdpbiI6ImF1dGhvcmVkX3B0X2RpYWxvZ3VlIiwicGF0aWVudF9pZCI6IjM0MjhjNzNkLWNiOGQtYzA4MS1lMzFjLWJmZWUzOTdlYjRiYiIsInJldmlzaW9uIjoxLCJzcGVha2VyIjoibcOpZGljbyIsInRleHQiOiJFc3RvdSBhIGNvbnNpZGVyYXIgY2xhcml0cm9taWNpbmEuIn1dLCJldmlkZW5jZSI6W3siYXZhaWxhYmlsaXR5X2Jhc2lzIjoiYXV0aG9yZWQgYXNzdW1wdGlvbjogYXZhaWxhYmxlIGF0IHNvdXJjZSBzdGFydCIsImF2YWlsYWJsZV9hdCI6IjIwMjQtMTItMjRUMTY6MjI6MDRaIiwiY29kZSI6IjExMTY2MzUiLCJkZXNjcmlwdGlvbiI6InRpY2FncmVsb3IgOTAgTUcgT3JhbCBUYWJsZXQiLCJlZmZlY3RpdmVfYXQiOiIyMDI0LTEyLTI0VDE2OjIyOjA0WiIsImVuY291bnRlcl9pZCI6IjM0MjhjNzNkLWNiOGQtYzA4MS0xOWZlLTIxODdhNGVmNDJjZSIsImV2ZW50X2lkIjoiU1lOLW1lZGljYXRpb25zLTU5NCIsImluZ3JlZGllbnQiOiJ0aWNhZ3JlbG9yIiwia2luZCI6Im1lZGljYXRpb25fcmVjb3JkIiwib3JpZ2luIjoic3ludGhlYSIsInBhdGllbnRfaWQiOiIzNDI4YzczZC1jYjhkLWMwODEtZTMxYy1iZmVlMzk3ZWI0YmIiLCJyZXZpc2lvbiI6MSwic291cmNlIjp7ImNzdl9saW5lIjo1OTQsImRhdGFzZXQiOiJTeW50aGVhIiwib3JpZ2luYWxfcm93IjpudWxsLCJyb3dfc2hhMjU2IjoiMjgyMzc5ZmM5YjdiYjczOGIwMmQ0ZmI0ZGNiM2UyODNiMjg5YTQ5MmRjZDhkZWU5NjNhNDUxYjk5N2FkODcyZCIsInNuYXBzaG90X3NoYTI1NiI6Ijk5MGQ1MjA2NDAzN2JiZjgzZDEwZjEzMTYzZGE0Mjg5NjRiNTZhZTY3M2I3ZjM5YmY1NDlkNzhjMWU3ZWRhMTYiLCJ0YWJsZSI6Im1lZGljYXRpb25zLmNzdiJ9LCJzcGVha2VyIjoic291cmNlIiwic3RvcCI6IjIwMjQtMTItMjRUMTY6NTI6MDRaIn0seyJhdmFpbGFibGVfYXQiOiIyMDI2LTEwLTMxVDEwOjAwOjEwWiIsImVmZmVjdGl2ZV9hdCI6IjIwMjYtMTAtMzFUMTA6MDA6MTBaIiwiZW5jb3VudGVyX2lkIjoiVjAxLUNPTlNVTFRBIiwiZXZlbnRfaWQiOiJMMSIsImluZ3JlZGllbnQiOiJ0aWNhZ3JlbG9yIiwia2luZCI6ImV4cG9zdXJlIiwib3JpZ2luIjoiYXV0aG9yZWRfcHRfZGlhbG9ndWUiLCJwYXRpZW50X2lkIjoiMzQyOGM3M2QtY2I4ZC1jMDgxLWUzMWMtYmZlZTM5N2ViNGJiIiwicmV2aXNpb24iOjEsInNwZWFrZXIiOiJkb2VudGUiLCJ0ZXh0IjoiTsOjbyBzZWkgc2UgYWluZGEgdG9tbyB0aWNhZ3JlbG9yLiIsInZhbHVlIjoidW5rbm93biJ9LHsiYXZhaWxhYmxlX2F0IjoiMjAyNi0xMC0zMVQxMDowMDoyNVoiLCJlZmZlY3RpdmVfYXQiOiIyMDI2LTEwLTMxVDEwOjAwOjI1WiIsImVuY291bnRlcl9pZCI6IlYwMS1DT05TVUxUQSIsImV2ZW50X2lkIjoiTDIiLCJpbmdyZWRpZW50IjoiY2xhcml0cm9taWNpbmEiLCJraW5kIjoicHJvcG9zYWwiLCJvcmlnaW4iOiJhdXRob3JlZF9wdF9kaWFsb2d1ZSIsInBhdGllbnRfaWQiOiIzNDI4YzczZC1jYjhkLWMwODEtZTMxYy1iZmVlMzk3ZWI0YmIiLCJyZXZpc2lvbiI6MSwic3BlYWtlciI6Im3DqWRpY28iLCJ0ZXh0IjoiRXN0b3UgYSBjb25zaWRlcmFyIGNsYXJpdHJvbWljaW5hLiIsInZhbHVlIjoicHJvcG9zZWQifV0sImV4cG9zdXJlIjp7ImV2aWRlbmNlX2lkcyI6WyJMMUAxIl0sInJlYXNvbiI6IkVzdGFkbyBiYXNlYWRvIGVtIGFmaXJtYcOnw7VlcyBkb2N1bWVudGFkYXM7IHJldmlzw6NvIGNsw61uaWNhIHBlbmRlbnRlLiIsInZhbHVlIjoidW5rbm93biJ9LCJsYWJlbCI6ImluZGV0ZXJtaW5hdGUiLCJub3RlcyI6W3siYXV0aG9yaW5nIjoiZGV0ZXJtaW5pc3RpYyBQVCB0ZW1wbGF0ZSIsImF2YWlsYWJsZV9hdCI6IjIwMjQtMTItMjRUMTY6MjI6MDRaIiwiY2xpbmljYWxfcmV2aWV3IjoicGVuZGluZyIsImV2aWRlbmNlX2lkcyI6WyJTWU4tbWVkaWNhdGlvbnMtNTk0Il0sImxhbmd1YWdlX3JldmlldyI6InBlbmRpbmciLCJub3RlX2lkIjoiUFQtU1lOLW1lZGljYXRpb25zLTU5NCIsInBhdGllbnRfaWQiOiIzNDI4YzczZC1jYjhkLWMwODEtZTMxYy1iZmVlMzk3ZWI0YmIiLCJzdHJ1Y3R1cmVkX2ZpZWxkc19wcmVzZXJ2ZWQiOlsiZGVzY3JpcHRpb24iLCJlZmZlY3RpdmVfYXQiXSwidGV4dCI6IlJlZ2lzdG8gZGUgbWVkaWNhw6fDo286IHRpY2FncmVsb3IgOTAgTUcgT3JhbCBUYWJsZXQuIEluw61jaW8gcmVnaXN0YWRvOiAyMDI0LTEyLTI0VDE2OjIyOjA0Wi4gQSB0b21hIGVmZXRpdmEgbsOjbyBmb2kgY29uZmlybWFkYS4ifV0sIm5vdGljZSI6IlBvQyBkZXRlcm1pbsOtc3RpY2Eg4oCiIGRhZG9zIHNpbnTDqXRpY29zIOKAoiByZWdyYXMgZSBjYXNvcyBwb3IgdmFsaWRhciBjbGluaWNhbWVudGUiLCJzY2VuYXJpbyI6InVuY2VydGFpbiIsInN0YXR1cyI6ImluY29tcGxldGUiLCJzdGVwIjoyLCJ0aXRsZSI6IkNvbnRyb2xvOiB0b21hIHBvciBlc2NsYXJlY2VyIiwidG90YWwiOjIsInRyYW5zaXRpb25zIjpbXSwidW5zdXBwb3J0ZWRfaW5wdXQiOmZhbHNlfX0=",
+        "meta": {
+          "tag": [
+            {
+              "system": "urn:clinical-poc:tags",
+              "code": "synthetic",
+              "display": "Synthetic research data"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "fullUrl": "urn:uuid:bb19f356-a110-566e-9e9f-d1b45380ce18",
+      "resource": {
+        "resourceType": "Provenance",
+        "id": "bb19f356-a110-566e-9e9f-d1b45380ce18",
+        "target": [
+          {
+            "reference": "urn:uuid:f5b8870c-33aa-5a0c-a931-18beee29ee55"
+          },
+          {
+            "reference": "urn:uuid:80daabfd-3845-52d1-a879-8060bfaa188a"
+          },
+          {
+            "reference": "urn:uuid:e9e1be0d-80b1-586c-993e-c6cdc3d94e5c"
+          }
+        ],
+        "recorded": "2026-10-31T17:57:14Z",
+        "activity": {
+          "text": "Revisão e aprovação simuladas de um snapshot de investigação"
+        },
+        "agent": [
+          {
+            "who": {
+              "reference": "urn:uuid:50e0e68d-884e-5ebb-932c-b503818eed67"
+            }
+          }
+        ],
+        "entity": [
+          {
+            "role": "source",
+            "what": {
+              "reference": "urn:uuid:1c0ad7c6-b00c-59a7-871e-d6f7e510da43"
+            }
+          }
+        ],
+        "text": {
+          "status": "generated",
+          "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p>Demonstração com dados sintéticos. Aprovação simulada; não é validação clínica, prescrição ou assinatura profissional.<br/>A origem de cada evento, as revisões e as fontes estão no snapshot incluído.</p></div>"
+        },
+        "meta": {
+          "tag": [
+            {
+              "system": "urn:clinical-poc:tags",
+              "code": "synthetic",
+              "display": "Synthetic research data"
+            }
+          ]
+        }
+      }
+    }
+  ]
+}

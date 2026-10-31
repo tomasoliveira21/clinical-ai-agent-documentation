@@ -13,6 +13,8 @@
 
 @media(max-width:760px){.quick-guide{grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}.quick-guide li{flex-direction:column;align-items:flex-start;gap:7px}.quick-guide p{display:none}.quick-guide strong{font-size:12px}.contextbar .source-chips{display:none}.contextbar .patient strong{font-size:13px}.patient small{font-size:12px}.review-note{margin:12px 0 14px}.hero p{line-height:1.6}.contextbar{padding-bottom:12px}.scenario-controls #reset{font-size:12px}.recommended{display:block;width:fit-content;margin-bottom:6px}}
 
+.export-card{margin-top:20px}.export-card #export-hint{font-size:13px;color:#a9bed0;margin:0 0 13px}.review-disclaimer{padding:12px 14px;background:#2b2420;border:1px solid #644c31;border-radius:8px;color:#e5c39d;font-size:13px;margin:18px 0}.review-sections{display:grid;grid-template-columns:190px minmax(0,1fr);gap:12px 20px;margin:20px 0}.review-sections dt{font-weight:550;color:#cde0eb;font-size:13px}.review-sections dd{margin:0;color:#a9bfd2;font-size:13px;overflow-wrap:anywhere}.review-reference{font-size:12px;color:#9bb2c7}.export-card label[for=review-note]{display:block;font-size:13px;margin:20px 0 7px}.optional{color:#94aabd}.export-card textarea{width:100%;resize:vertical;min-height:90px;background:#0d1621;color:#dce9f3;border:1px solid #354a5b;border-radius:8px;padding:12px;font:inherit}.export-card textarea:focus-visible,.review-check input:focus-visible{outline:2px solid var(--mint);outline-offset:3px}.review-check{display:flex;align-items:flex-start;gap:10px;font-size:13px;margin:18px 0}.review-check input{width:19px;height:19px;accent-color:var(--mint);flex-shrink:0;margin-top:2px}.export-actions{display:flex;flex-wrap:wrap;gap:12px}.export-actions button{font-size:13px;height:auto;min-height:44px;padding:10px 14px}#export-status{font-size:13px;color:#afcbd6;overflow-wrap:anywhere;margin-bottom:0}#export-status.error{color:#f2b3a1}#export-metadata{font-size:12px;color:#9db5c8;overflow-wrap:anywhere}#export-details{margin-top:16px}#export-details[hidden],#review-panel[hidden]{display:none}#review-note-help{margin:7px 0 0}#open-review[hidden]{display:none}@media(max-width:760px){.review-sections{grid-template-columns:1fr;gap:4px}.review-sections dd{margin-bottom:12px}.export-actions button{width:100%}.export-card textarea{font-size:16px}.export-card .card-head{align-items:flex-start;flex-wrap:wrap}.review-check input{min-width:20px}}
+
 </style>
 </head>
 <body>
@@ -40,9 +42,11 @@
 <div class="actionbar"><button class="primary" id="next" aria-describedby="action-description" disabled><span id="next-label">A carregar…</span><svg aria-hidden="true"><use href="#i-arrow"/></svg></button><div class="action-help"><strong id="action-title">A preparar o guião</strong><p id="action-description">A conversa será apresentada uma frase de cada vez.</p></div><div class="stream-progress"><div id="progress" role="status"></div><div class="progress-track" role="progressbar" aria-label="Frases da consulta já recebidas" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0"><div class="progress-fill" id="progress-fill"></div></div></div></div><div id="request-status" class="sr-status" role="status" aria-live="polite"></div>
 <div class="grid"><section class="card workspace-card" aria-labelledby="consultation-heading"><div class="card-head"><div class="card-title"><svg aria-hidden="true"><use href="#i-chat"/></svg><h2 id="consultation-heading">1. A conversa</h2></div><span class="task-state" id="consultation-state">Por começar</span></div><div class="card-body"><div id="dialogue" aria-live="polite"></div></div></section>
 <section class="card workspace-card" id="assessment-card" aria-labelledby="assessment-heading"><div class="card-head"><div class="card-title"><svg aria-hidden="true"><use href="#i-shield"/></svg><h2 id="assessment-heading">2. O que o sistema encontrou</h2></div></div><div class="card-body"><div id="assessment" aria-live="polite"></div></div></section></div></section>
+<section class="card export-card" id="export-card" aria-labelledby="export-heading"><div class="card-head"><div class="card-title"><svg aria-hidden="true"><use href="#i-file"/></svg><h2 id="export-heading">3. Rever e exportar</h2></div><span class="card-count">HL7 FHIR R4 · JSON</span></div><div class="card-body"><p class="card-subtitle">Reveja o retrato final desta consulta. O ficheiro só fica disponível após aprovação simulada desta versão.</p><p id="export-hint">Termine todas as frases para abrir a revisão.</p><button type="button" id="open-review" disabled>Rever versão final</button><div id="review-panel" hidden><div class="review-disclaimer">Aprovação de demonstração por um revisor fictício. Não é validação clínica, assinatura profissional ou emissão de receita.</div><dl id="review-sections" class="review-sections"></dl><p class="review-reference">Os registos de evidência e as revisões desta consulta serão incluídos no ficheiro. Não se exportam frases futuras nem alergias inferidas.</p><label for="review-note">Comentário complementar do revisor <span class="optional">(opcional)</span></label><textarea id="review-note" rows="3" maxlength="4000" aria-describedby="review-note-help"></textarea><p class="field-help" id="review-note-help">O comentário acompanha o resumo; não altera os estados estruturados. As correções dos factos continuam a ser as do guião.</p><label class="review-check"><input type="checkbox" id="review-confirm"><span>Revi os dados e as incertezas acima. Confirmo a aprovação <strong>simulada</strong> desta versão.</span></label><div class="export-actions"><button type="button" class="primary" id="approve-review" disabled>Aprovar versão em simulação</button><button type="button" id="download-fhir" disabled>Descarregar FHIR JSON</button></div></div><p id="export-status" role="status" aria-live="polite"></p><details id="export-details" hidden><summary>Identificação e verificações do documento</summary><div id="export-metadata"></div></details></div></section>
+
 <details class="support-block" id="support"><summary><span>Explorar o histórico e as fontes</span><span class="support-description" id="support-count">Os registos surgem após a primeira frase.</span></summary><div class="grid support-grid"><section class="card" id="evidence-card" aria-labelledby="evidence-heading"><div class="card-head"><div class="card-title"><svg aria-hidden="true"><use href="#i-layers"/></svg><h2 id="evidence-heading">Histórico e afirmações recuperadas</h2></div><span class="card-count" id="evidence-count">—</span></div><div class="card-body"><p class="card-subtitle">A etiqueta indica a origem: Synthea, cenário escrito em PT ou conversa atual.</p><div id="evidence"></div></div></section><section class="card" id="notes-card" aria-labelledby="notes-heading"><div class="card-head"><div class="card-title"><svg aria-hidden="true"><use href="#i-file"/></svg><h2 id="notes-heading">Notas em português</h2></div><span class="card-count" id="notes-count">—</span></div><div class="card-body"><p class="card-subtitle">Notas próprias ligadas aos factos. NHS usado apenas como referência de organização.</p><div id="notes"></div></div></section></div></details>
 <section class="card" id="audit-card" aria-labelledby="audit-heading" style="margin-top:20px"><div class="card-head"><div class="card-title"><svg aria-hidden="true"><use href="#i-clock"/></svg><h2 id="audit-heading">O que aconteceu ao alerta</h2></div><span class="card-count">Histórico de alterações</span></div><div class="card-body audit-layout"><div id="transitions" aria-live="polite"></div><details class="audit-expand"><summary>Ver detalhes técnicos</summary><pre id="audit"></pre></details></div></section>
-<details class="explanation" id="about"><summary>Como usar e o que esta demonstração faz</summary><div class="about-grid"><div><strong>Para experimentar</strong><ul><li>Escolha um guião. Todos pertencem ao caso fictício V01.</li><li>Clique em «Começar consulta» e depois em «Ler próxima frase».</li><li>Leia a conversa e a explicação da avaliação.</li><li>Abra as fontes se quiser perceber a origem dos registos.</li><li>No fim, repita o guião ou escolha outra história.</li></ul></div><div><strong>Âmbito da PoC</strong><p>Demonstra parte do módulo 2, de apoio durante a consulta. O módulo 1, de resumo e perguntas antes da consulta, ainda não foi implementado.</p><p>As falas estão escritas antecipadamente e são processadas por lógica programada. Não há LLM, texto livre, áudio ou gravação. A única regra avaliada é R01. O médico mantém a decisão sobre o plano.</p><p>Os eventos de origem Synthea e os acréscimos do cenário mantêm-se identificados. Notas, casos e regra aguardam revisão independente. Os horários da simulação são em UTC.</p></div></div></details>
+<details class="explanation" id="about"><summary>Como usar e o que esta demonstração faz</summary><div class="about-grid"><div><strong>Para experimentar</strong><ul><li>Escolha um guião. Todos pertencem ao caso fictício V01.</li><li>Clique em «Começar consulta» e depois em «Ler próxima frase».</li><li>Leia a conversa e a explicação da avaliação.</li><li>Abra as fontes se quiser perceber a origem dos registos.</li><li>No fim, repita o guião ou escolha outra história.</li></ul></div><div><strong>Âmbito da PoC</strong><p>Demonstra parte do módulo 2, de apoio durante a consulta. O módulo 1, de resumo e perguntas antes da consulta, ainda não foi implementado. Após o guião, pode rever o retrato final, acrescentar um comentário e aprová-lo em simulação para exportar um documento HL7 FHIR R4 JSON. A aprovação não representa validação clínica ou assinatura profissional.</p><p>As falas estão escritas antecipadamente e são processadas por lógica programada. A extração da consulta não usa LLM, texto livre, áudio ou gravação. O comentário de revisão é texto livre e não altera os estados estruturados. A única regra avaliada é R01. O médico mantém a decisão sobre o plano.</p><p>Os eventos de origem Synthea e os acréscimos do cenário mantêm-se identificados. Notas, casos e regra aguardam revisão independente. Os horários da simulação são em UTC.</p></div></div></details>
 <footer class="footer"><span>CLINICAL · Apoio ao médico com evidência</span><span>PoC de investigação · Módulo 2 · PT-PT</span></footer></main></div>
 
 <script>
@@ -114,11 +118,11 @@ function render(state){
  $('scenario-description').innerHTML=(guide?.recommended?'<span class="recommended">Recomendado para começar</span>':'')+esc(guide?.description||state.title);
  $('progress').textContent=`Frase ${state.step} de ${state.total}`;
  $('progress-fill').style.width=percent+'%';document.querySelector('[role=progressbar]').setAttribute('aria-valuenow',String(Math.round(percent)));
- $('next').disabled=complete;
- $('next-label').textContent=complete?'Consulta terminada':state.step?'Ler próxima frase':'Começar consulta';
+ $('next').disabled=false;
+ $('next-label').textContent=complete?'Rever e exportar':state.step?'Ler próxima frase':'Começar consulta';
  $('reset').disabled=state.step===0;
- $('action-title').textContent=complete?'Chegou ao fim deste guião':state.step?'A conversa avança ao seu ritmo':'Está tudo pronto para começar';
- $('action-description').textContent=complete?'Pode repetir este guião ou escolher outra história na lista.':state.step?'Clique para receber mais uma fala e atualizar a avaliação.':'Clique no botão. A primeira frase aparece na conversa e o resultado na avaliação.';
+ $('action-title').textContent=complete?'Conversa terminada. Reveja a versão final':state.step?'A conversa avança ao seu ritmo':'Está tudo pronto para começar';
+ $('action-description').textContent=complete?'A aprovação simulada permite descarregar esta versão em FHIR JSON.':state.step?'Clique para receber mais uma fala e atualizar a avaliação.':'Clique no botão. A primeira frase aparece na conversa e o resultado na avaliação.';
  $('action-description').insertAdjacentHTML('beforeend',' <a class="assessment-jump" href="#assessment-card">Ver avaliação ↓</a>');
  $('consultation-state').textContent=complete?'Terminada':state.step?'Frase recebida':'Por começar';
  $('consultation-state').classList.toggle('received',state.step>0);
@@ -166,7 +170,7 @@ async function act(path,data){
  try{
   const state=await request(path,data);
   if(path==='/api/reset'){$('support').open=false;}
-  render(state);
+  render(state);syncExport(state,path==='/api/reset');
   $('request-status').textContent=path==='/api/reset'?'Guião pronto. Clique em «Começar consulta».':state.step===state.total?'Guião terminado. Pode repetir ou escolher outra história.':`Frase ${state.step} recebida. Veja o que mudou na avaliação.`;
  }catch(error){
   if(lastState){render(lastState);}
@@ -175,11 +179,11 @@ async function act(path,data){
   $('assessment').innerHTML=`<div class="error-box" role="alert">${esc(error.message)}. Tente repetir o guião.</div>`;
  }finally{
   busy=false;document.body.classList.remove('busy');$('scenario').disabled=false;
-  $('reset').disabled=!lastState||lastState.step===0;$('next').disabled=!lastState||lastState.step===lastState.total;
+  $('reset').disabled=!lastState||lastState.step===0;$('next').disabled=!lastState;
   $('assessment').setAttribute('aria-busy','false');
  }
 }
-$('next').onclick=()=>act('/api/next',{});
+$('next').onclick=()=>lastState&&lastState.step===lastState.total?openReview():act('/api/next',{});
 $('reset').onclick=()=>act('/api/reset',{scenario:$('scenario').value});
 $('scenario').onchange=()=>act('/api/reset',{scenario:$('scenario').value});
 document.addEventListener('click',event=>{
@@ -209,6 +213,59 @@ document.addEventListener('click',event=>{
   $('next').disabled=true;$('scenario').disabled=true;$('reset').disabled=true;
  }
 })();
+
+let reviewPreview=null,approval=null,reviewBusy=false;
+function clearReview(){
+ reviewPreview=null;approval=null;$('review-panel').hidden=true;$('open-review').hidden=false;
+ $('review-note').value='';$('review-confirm').checked=false;$('approve-review').disabled=true;
+ $('download-fhir').disabled=true;$('export-details').hidden=true;$('export-metadata').textContent='';
+ $('export-status').textContent='';$('export-status').classList.remove('error');
+}
+function syncExport(state,reset){
+ if(reset)clearReview();
+ const complete=state.step===state.total;
+ $('open-review').disabled=!complete;
+ $('export-hint').textContent=complete?'A conversa terminou. Reveja a informação que vai constar do ficheiro.':'Termine todas as frases para abrir a revisão.';
+}
+function reviewControls(){
+ const available=!!reviewPreview&&!busy&&!reviewBusy;
+ $('approve-review').disabled=!available||!$('review-confirm').checked;
+ $('download-fhir').disabled=!available||!$('review-confirm').checked||!approval||approval.comment!==$('review-note').value.trim();
+ $('open-review').disabled=!lastState||lastState.step!==lastState.total||busy||reviewBusy;
+ $('review-note').disabled=reviewBusy;$('review-confirm').disabled=reviewBusy;
+}
+async function reviewAction(work){
+ if(reviewBusy||busy)return;
+ reviewBusy=true;$('next').disabled=true;$('reset').disabled=true;$('scenario').disabled=true;
+ $('export-status').classList.remove('error');reviewControls();
+ try{await work()}catch(error){$('export-status').textContent=error.message;$('export-status').classList.add('error')}
+ finally{reviewBusy=false;$('scenario').disabled=false;$('reset').disabled=!lastState||lastState.step===0;$('next').disabled=!lastState;reviewControls()}
+}
+function openReview(){return reviewAction(async()=>{
+ const data=await request('/api/review',{});clearReview();reviewPreview=data;
+ $('review-sections').innerHTML=data.sections.map(s=>`<dt>${esc(s.title)}</dt><dd>${esc(s.text)}</dd>`).join('');
+ $('review-panel').hidden=false;$('open-review').hidden=true;
+ $('export-status').textContent='Leia o resumo e confirme a revisão simulada para aprovar esta versão.';
+ $('export-card').scrollIntoView({block:'start'});
+})}
+$('open-review').onclick=openReview;
+$('review-confirm').onchange=reviewControls;
+$('review-note').oninput=()=>{
+ approval=null;$('review-confirm').checked=false;$('export-details').hidden=true;
+ $('export-status').textContent='Comentário alterado. Confirme e aprove esta versão antes de descarregar.';reviewControls();
+};
+$('approve-review').onclick=()=>reviewAction(async()=>{
+ approval=await request('/api/approve',{review_token:reviewPreview.review_token,note:$('review-note').value,confirmed:$('review-confirm').checked});
+ $('export-status').textContent='Versão aprovada em simulação. O download contém exatamente este retrato e o comentário aprovado.';
+ $('export-details').hidden=false;$('export-metadata').textContent=`Aprovação: ${approval.approval_id} · ${approval.approved_at}. SHA-256 do ficheiro: ${approval.document_sha256}. Verificações locais de referências, integridade do snapshot e nota aprovada concluídas. Não equivalem a validação clínica ou de um perfil nacional.`;
+});
+$('download-fhir').onclick=()=>reviewAction(async()=>{
+ const response=await fetch('/api/export',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({approval_id:approval.approval_id})});
+ if(!response.ok){const error=await response.json();throw Error(error.error||'Não foi possível exportar')}
+ const blob=await response.blob(),url=URL.createObjectURL(blob),a=document.createElement('a');
+ a.href=url;a.download='consulta-sintetica-fhir-r4.json';document.body.appendChild(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(url),1000);
+ $('export-status').textContent='Ficheiro FHIR JSON descarregado. Alergias não avaliadas e propostas sem prescrição mantêm esse significado.';
+});
 
 </script>
 </body></html>

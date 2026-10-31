@@ -1,0 +1,207 @@
+"""FHIR R4 document export bound to an explicitly approved, immutable PoC snapshot."""
+from base64 import b64encode, b64decode
+from copy import deepcopy
+from datetime import datetime, timezone
+from hashlib import sha256
+from html import escape
+import json
+from secrets import token_urlsafe
+from uuid import uuid4, uuid5, NAMESPACE_URL
+from xml.etree import ElementTree
+
+DISCLAIMER = 'Demonstração com dados sintéticos. Aprovação simulada; não é validação clínica, prescrição ou assinatura profissional.'
+EXPOSURE = {'current': 'Toma atual relatada', 'not_current': 'Sem toma atual segundo o relato',
+            'unknown': 'Toma por esclarecer', 'conflict': 'Relatos contraditórios'}
+
+
+def canonical(value):
+    return json.dumps(value, ensure_ascii=False, sort_keys=True, separators=(',', ':')).encode()
+
+
+def now():
+    return datetime.now(timezone.utc).isoformat(timespec='seconds').replace('+00:00', 'Z')
+
+
+def narrative(text):
+    return {'status': 'generated', 'div': '<div xmlns="http://www.w3.org/1999/xhtml"><p>' + escape(text).replace('\n', '<br/>') + '</p></div>'}
+
+
+def review_content(replay):
+    state = deepcopy(replay.state)
+    if replay.index != len(replay.case['segments']) or not state.get('cutoff') or state.get('status') == 'updating':
+        raise ValueError('Termine todas as frases antes de rever e aprovar a consulta.')
+    plans = [e for e in state['evidence'] if e.get('kind') == 'proposal']
+    plan = max(plans, key=lambda e: e['available_at'], default=None)
+    plan_text = ('Claritromicina apenas em discussão; nenhuma prescrição emitida.' if plan and plan['value'] == 'proposed'
+                 else 'Claritromicina não proposta ou proposta retirada; nenhuma alternativa prescrita.' if plan
+                 else 'Sem proposta de medicamento documentada.')
+    assessment = ('Alerta provisório R01 presente, para revisão.' if state['label'] == 'trigger'
+                  else 'Aplicação de R01 por esclarecer; avaliação incompleta.' if state['label'] == 'indeterminate'
+                  else 'Sem alerta da regra R01 neste estado; não é uma declaração geral de segurança.')
+    sections = [
+        {'title': 'Contexto', 'text': f"{state['title']}. Última frase recebida em {state['cutoff']}."},
+        {'title': 'Medicação relatada', 'text': EXPOSURE[state['exposure']['value']] + '. Não comprova toma efetiva; não foram confirmadas dose ou posologia.'},
+        {'title': 'Plano em discussão', 'text': plan_text},
+        {'title': 'Avaliação delimitada', 'text': assessment + ' Regra e casos por validar clinicamente.'},
+        {'title': 'Alergias', 'text': 'Não avaliadas nesta PoC. Não existe uma conclusão de ausência de alergias.'},
+    ]
+    default_note = '\n'.join(s['title'] + ': ' + s['text'] for s in sections[1:4])
+    snapshot = {'patient_id': replay.case['patient_id'], 'encounter_id': replay.case['encounter_id'],
+                'start_at': replay.case['start_at'], 'state': state, 'rules': deepcopy(replay.rules)}
+    return snapshot, sections, default_note
+
+
+def build_document(snapshot, note, approval_id, recorded, source_sha):
+    state = snapshot['state']
+    entries = []
+    def add(name, resource):
+        rid = str(uuid5(NAMESPACE_URL, approval_id + ':' + name))
+        resource = {'resourceType': resource['resourceType'], 'id': rid, **resource}
+        resource['meta'] = {'tag': [{'system': 'urn:clinical-poc:tags', 'code': 'synthetic', 'display': 'Synthetic research data'}]}
+        # Binary has Resource base; meta is valid, narrative is not.
+        url = 'urn:uuid:' + rid
+        entries.append({'fullUrl': url, 'resource': resource})
+        return {'reference': url}
+    composition = {'resourceType': 'Composition', 'status': 'final',
+                   'type': {'text': 'Relatório de consulta sintética com revisão simulada'},
+                   'date': recorded, 'title': 'Consulta sintética — versão revista e aprovada em simulação',
+                   'text': narrative(DISCLAIMER + '\n' + note)}
+    comp_ref = add('composition', composition)
+    # add() copies the object; keep the actual resource when wiring subsequent references.
+    composition = entries[0]['resource']
+    patient = add('patient', {'resourceType': 'Patient',
+                             'identifier': [{'system': 'urn:clinical-poc:synthea-patient', 'value': snapshot['patient_id']}],
+                             'name': [{'use': 'anonymous', 'text': 'Doente sintético V01'}],
+                             'text': narrative('Doente inteiramente sintético V01; identificador de origem Synthea.')})
+    reviewer = add('reviewer', {'resourceType': 'Practitioner',
+                               'name': [{'text': 'Revisor fictício da demonstração'}],
+                               'text': narrative('Identidade fictícia para aprovação simulada, sem autenticação ou credenciais profissionais.')})
+    encounter = add('encounter', {'resourceType': 'Encounter', 'status': 'finished',
+                                 'class': {'system': 'http://terminology.hl7.org/CodeSystem/v3-ActCode', 'code': 'AMB'},
+                                 'identifier': [{'system': 'urn:clinical-poc:encounter', 'value': snapshot['encounter_id']}],
+                                 'subject': patient, 'period': {'start': snapshot['start_at'], 'end': state['cutoff']},
+                                 'text': narrative('Consulta textual simulada; tempos clínicos do guião, não tempos de desempenho.')})
+    exposure = state['exposure']['value']
+    medication = {'resourceType': 'MedicationStatement',
+                  'status': {'current': 'active', 'not_current': 'not-taken'}.get(exposure, 'unknown'),
+                  'medicationCodeableConcept': {'text': 'ticagrelor'}, 'subject': patient, 'context': encounter,
+                  'effectiveDateTime': state['cutoff'], 'dateAsserted': state['cutoff'],
+                  'note': [{'text': EXPOSURE[exposure] + '. Estado documental, não prova de adesão. Fontes: ' + ', '.join(state['exposure']['evidence_ids'])}],
+                  'text': narrative(EXPOSURE[exposure] + '. Dose e posologia não confirmadas. Sem ordem de prescrição.')}
+    if any(e.startswith('L') for e in state['exposure']['evidence_ids']):
+        medication['informationSource'] = patient
+    med_ref = add('medication', medication)
+    payload = canonical(snapshot | {'review_note': note, 'approval': {'id': approval_id, 'recorded': recorded,
+                          'simulated': True, 'source_sha256': source_sha}})
+    source = add('snapshot', {'resourceType': 'Binary', 'contentType': 'application/json', 'data': b64encode(payload).decode()})
+    _, sections, _ = _sections_from_snapshot(snapshot)
+    composition.update({'subject': patient, 'encounter': encounter, 'author': [reviewer],
+                        'identifier': {'system': 'urn:clinical-poc:approved-composition', 'value': approval_id},
+                        'attester': [{'mode': 'personal', 'time': recorded, 'party': reviewer}],
+                        'section': [{'title': 'Nota final revista em simulação', 'text': narrative(note)},
+                                    *[{'title': s['title'], 'text': narrative(s['text']),
+                                       **({'entry': [med_ref]} if s['title'] == 'Medicação relatada' else {})} for s in sections],
+                                    {'title': 'Snapshot aprovado e proveniência', 'text': narrative(DISCLAIMER + '\nSHA-256 do estado revisto: ' + source_sha), 'entry': [source]}]})
+    add('provenance', {'resourceType': 'Provenance', 'target': [comp_ref, med_ref, encounter], 'recorded': recorded,
+                       'activity': {'text': 'Revisão e aprovação simuladas de um snapshot de investigação'},
+                       'agent': [{'who': reviewer}], 'entity': [{'role': 'source', 'what': source}],
+                       'text': narrative(DISCLAIMER + '\nA origem de cada evento, as revisões e as fontes estão no snapshot incluído.')})
+    return {'resourceType': 'Bundle', 'id': approval_id, 'type': 'document',
+            'identifier': {'system': 'urn:clinical-poc:fhir-document', 'value': approval_id},
+            'timestamp': recorded, 'entry': entries}
+
+
+def _sections_from_snapshot(snapshot):
+    # Reuse the same review text builder without reading mutable files or replay state.
+    class View:
+        pass
+    view = View()
+    view.state = deepcopy(snapshot['state'])
+    view.case = {k: snapshot[k] for k in ('patient_id', 'encounter_id', 'start_at')}
+    view.case['segments'] = [None] * view.state['total']
+    view.index = view.state['total']
+    view.rules = deepcopy(snapshot['rules'])
+    return review_content(view)
+
+
+def check_document(bundle):
+    """Bounded runtime checks; not full FHIR/terminology/profile validation."""
+    if bundle.get('resourceType') != 'Bundle' or bundle.get('type') != 'document':
+        raise ValueError('Expected a FHIR document Bundle')
+    entries = bundle.get('entry', [])
+    if not entries or entries[0]['resource'].get('resourceType') != 'Composition':
+        raise ValueError('Composition must be the first entry')
+    urls = [e['fullUrl'] for e in entries]
+    if len(set(urls)) != len(urls):
+        raise ValueError('Duplicate fullUrl')
+    def walk(value):
+        if isinstance(value, dict):
+            for key, item in value.items():
+                if key == 'reference' and item not in urls:
+                    raise ValueError('Unresolved document reference: ' + item)
+                if key == 'div':
+                    root = ElementTree.fromstring(item)
+                    if root.tag != '{http://www.w3.org/1999/xhtml}div':
+                        raise ValueError('Narrative must use XHTML')
+                walk(item)
+        elif isinstance(value, list):
+            for item in value: walk(item)
+    walk(bundle)
+    resources = [e['resource'] for e in entries]
+    if any(r['resourceType'] in ('MedicationRequest', 'AllergyIntolerance') for r in resources):
+        raise ValueError('This PoC cannot emit prescriptions or allergy assertions')
+    sources = [r for r in resources if r['resourceType'] == 'Binary']
+    if len(sources) != 1:
+        raise ValueError('One approved snapshot is required')
+    approved = json.loads(b64decode(sources[0]['data'], validate=True))
+    expected_sha = approved['approval']['source_sha256']
+    snapshot = {k: v for k,v in approved.items() if k not in ('approval', 'review_note')}
+    if sha256(canonical(snapshot)).hexdigest() != expected_sha:
+        raise ValueError('Snapshot integrity mismatch')
+    if entries[0]['resource']['section'][0]['text'] != narrative(approved['review_note']):
+        raise ValueError('Approved note mismatch')
+    return {'reference_integrity': True, 'snapshot_integrity': True, 'approved_note_match': True,
+            'validation_scope': 'bounded local checks; official schema validation is a separate QA step'}
+
+
+class Review:
+    def __init__(self, replay):
+        self.replay = replay
+        self.nonce = token_urlsafe(24)
+        self.approved = None
+
+    def preview(self):
+        snapshot, sections, note = review_content(self.replay)
+        source_sha = sha256(canonical(snapshot)).hexdigest()
+        token = sha256((self.nonce + source_sha).encode()).hexdigest()
+        return {'review_token': token, 'source_sha256': source_sha, 'sections': sections,
+                'default_note': note, 'simulated': True, 'notice': DISCLAIMER}, snapshot
+
+    def approve(self, token, note, confirmed):
+        preview, snapshot = self.preview()
+        if token != preview['review_token']:
+            raise ValueError('A versão mudou. Abra a revisão novamente.')
+        if confirmed is not True:
+            raise ValueError('Confirme a revisão simulada antes de aprovar.')
+        if not isinstance(note, str) or len(note) > 4000:
+            raise ValueError('O comentário deve ter até 4000 caracteres.')
+        if any(ord(c) < 32 and c not in '\t\r\n' for c in note):
+            raise ValueError('A nota contém caracteres de controlo inválidos.')
+        approval_id, recorded = str(uuid4()), now()
+        comment = note.strip()
+        note = preview['default_note'] + ('\nComentário complementar do revisor: ' + comment if comment else '')
+        bundle = build_document(snapshot, note, approval_id, recorded, preview['source_sha256'])
+        checks = check_document(bundle)
+        content = json.dumps(bundle, ensure_ascii=False, indent=2).encode() + b'\n'
+        self.approved = {'approval_id': approval_id, 'approved_at': recorded,
+                         'source_token': token, 'note': note, 'comment': comment, 'content': content,
+                         'document_sha256': sha256(content).hexdigest(), 'checks': checks}
+        return {k:v for k,v in self.approved.items() if k not in ('content', 'source_token')}
+
+    def export(self, approval_id):
+        if self.approved is None or self.approved['approval_id'] != approval_id:
+            raise ValueError('É necessária uma aprovação válida desta versão antes de exportar.')
+        preview, _ = self.preview()
+        if preview['review_token'] != self.approved['source_token']:
+            raise ValueError('A consulta mudou. Reveja e aprove a nova versão.')
+        return self.approved['content']

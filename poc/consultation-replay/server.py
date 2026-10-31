@@ -9,6 +9,7 @@ import secrets
 import threading
 from urllib.parse import urlparse
 from engine import Replay, read
+from fhir_export import Review
 
 ROOT = Path(__file__).resolve().parent
 SESSIONS = {}
@@ -52,11 +53,16 @@ class Handler(BaseHTTPRequestHandler):
             return self.json_response({'error': 'Origem inválida'}, 403)
         if self.headers.get_content_type() != 'application/json':
             return self.json_response({'error': 'JSON required'}, 415)
-        length = int(self.headers.get('Content-Length', 0))
-        if not 0 < length <= 2048:
+        try:
+            length = int(self.headers.get('Content-Length', 0))
+        except ValueError:
+            return self.json_response({'error': 'Invalid body size'}, 400)
+        if not 0 < length <= 65536:
             return self.json_response({'error': 'Invalid body size'}, 400)
         try:
             payload = json.loads(self.rfile.read(length))
+            if not isinstance(payload, dict):
+                raise ValueError('Expected a JSON object')
             cookies = SimpleCookie(self.headers.get('Cookie', ''))
             sid = cookies['replay'].value if 'replay' in cookies else None
             with LOCK:
@@ -65,10 +71,28 @@ class Handler(BaseHTTPRequestHandler):
                         SESSIONS.clear()
                     sid = sid if sid in SESSIONS else secrets.token_urlsafe(24)
                     replay = Replay(payload.get('scenario', 'correction'))
-                    SESSIONS[sid] = replay
+                    SESSIONS[sid] = {'replay': replay, 'review': Review(replay)}
                     value = replay.state
                 elif self.path == '/api/next' and sid in SESSIONS:
-                    value = asyncio.run(SESSIONS[sid].step())
+                    session = SESSIONS[sid]
+                    before = session['replay'].index
+                    value = asyncio.run(session['replay'].step())
+                    if session['replay'].index != before:
+                        session['review'].approved = None
+                elif self.path == '/api/review' and sid in SESSIONS:
+                    value, _ = SESSIONS[sid]['review'].preview()
+                elif self.path == '/api/approve' and sid in SESSIONS:
+                    value = SESSIONS[sid]['review'].approve(payload.get('review_token'), payload.get('note'), payload.get('confirmed'))
+                elif self.path == '/api/export' and sid in SESSIONS:
+                    content = SESSIONS[sid]['review'].export(payload.get('approval_id'))
+                    self.send_response(200)
+                    self.send_header('Content-Type', 'application/fhir+json; charset=utf-8')
+                    self.send_header('Content-Disposition', 'attachment; filename="consulta-sintetica-fhir-r4.json"')
+                    self.send_header('Content-Length', str(len(content)))
+                    self.send_header('Cache-Control', 'no-store')
+                    self.end_headers()
+                    self.wfile.write(content)
+                    return
                 else:
                     return self.json_response({'error': 'Reinicie o cenário'}, 400)
             self.json_response(value, cookie=sid)

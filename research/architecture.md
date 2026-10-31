@@ -47,6 +47,9 @@ Se o médico rejeitar uma sugestão e escolher outro plano, esse plano passa pel
 
 ## Exportação HL7 — proposta delimitada
 
+**PoC implementada em 31/10/2026:** [revisão e exportação local](../poc/consultation-replay/results/fhir-export.md), com aprovação simulada de um retrato fixo e download HL7 FHIR R4 JSON. Inclui incerteza, evidência e proveniência; não emite prescrições, inventa alergias ou representa assinatura clínica. O formato/perfil de um destinatário real continua por acordar. Os parágrafos seguintes conservam a proposta de interoperabilidade mais ampla.
+
+
 O requisito comunicado é **HL7**. Propõe-se começar por um **documento HL7 FHIR R4 (4.0.1), em JSON**, para inspeção local. A escolha precisa de confirmação do destinatário; HL7 v2, CDA e FHIR têm estruturas e finalidades diferentes. R4 é uma versão de trabalho proposta, não uma exigência do SNS nem a versão mais recente de FHIR.
 
 Um documento FHIR usa um `Bundle` de tipo `document`, com `Composition` como primeiro recurso e os recursos referenciados incluídos conforme as regras da especificação. [HL7 FHIR R4 — Documents](https://www.hl7.org/fhir/R4/documents.html).

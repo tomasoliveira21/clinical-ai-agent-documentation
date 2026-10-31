@@ -1,0 +1,41 @@
+{
+  "standard": "HL7 FHIR R4 4.0.1",
+  "schema_url": "https://hl7.org/fhir/R4/fhir.schema.json.zip",
+  "schema_zip_sha256": "75e5560da3cf503895a44c8ca7af17a83b4cca6c2cb5ba1883d2aec0d1cb5ac6",
+  "validator": "jsonschema 4.25.1 / Draft6Validator",
+  "scope": "JSON structure, cardinality and values covered by schema; no terminology server, full invariants or national profiles",
+  "results": [
+    {
+      "sample": "browser-approved.json",
+      "schema_errors": 0
+    },
+    {
+      "sample": "correction.json",
+      "schema_errors": 0
+    },
+    {
+      "sample": "historical.json",
+      "schema_errors": 0
+    },
+    {
+      "sample": "history-driven.json",
+      "schema_errors": 0
+    },
+    {
+      "sample": "medication-correction.json",
+      "schema_errors": 0
+    },
+    {
+      "sample": "negated-plan.json",
+      "schema_errors": 0
+    },
+    {
+      "sample": "positive.json",
+      "schema_errors": 0
+    },
+    {
+      "sample": "uncertain.json",
+      "schema_errors": 0
+    }
+  ]
+}

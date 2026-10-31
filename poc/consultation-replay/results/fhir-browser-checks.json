@@ -1,0 +1,15 @@
+{
+  "checks": [
+    "blocked before completion and approval",
+    "review before explicit simulated approval",
+    "downloaded FHIR document",
+    "no prescriptions or invented allergies",
+    "changed comment requires reapproval",
+    "previous approval rejected after reapproval",
+    "reset invalidates approval",
+    "uncertainty exported as unknown",
+    "session isolation",
+    "mobile no overflow"
+  ],
+  "pageErrors": []
+}
