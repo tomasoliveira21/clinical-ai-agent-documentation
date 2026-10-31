@@ -1,0 +1,76 @@
+@startuml
+hide footbox
+autonumber
+skinparam shadowing false
+skinparam sequenceMessageAlign center
+skinparam maxMessageSize 220
+skinparam defaultFontName Arial
+
+title Current PoC — Review, simulated approval and FHIR export\nIMPLEMENTED — HL7 FHIR R4 JSON document
+
+actor "Demo user\nSimulated reviewer" as User
+boundary "Local web UI" as UI
+control "HTTP server" as Server
+participant "Review service\nSession memory" as Review
+participant "Replay state" as State
+participant "FHIR document builder" as Builder
+
+User -> UI: Finish all scripted phrases; select Review and export
+UI -> Server: POST /api/review
+Server -> Review: preview()
+Review -> State: Read the completed, current replay state
+State --> Review: State, eligible evidence, revisions and rule snapshots
+Review -> Review: Derive review sections and canonical source SHA-256
+Review -> Review: Bind review token to source hash and this session
+Review --> Server: Review sections and token
+Server --> UI: Reviewable final snapshot
+UI --> User: Display medication report, plan, uncertainty and scope
+
+User -> UI: Read summary; optionally add a complementary comment
+User -> UI: Explicitly confirm simulated review and approve
+UI -> Server: POST /api/approve {review_token, note, confirmed}
+Server -> Review: approve(token, comment, confirmation)
+Review -> State: Read the current state again
+State --> Review: Current snapshot
+Review -> Review: Require completed replay, valid token and confirmed = true
+
+alt Missing confirmation or stale/foreign token
+    Review --> Server: Reject approval
+    Server --> UI: Error; no download authorized
+else Valid simulated approval
+    Review -> Review: Create approval ID and approval timestamp
+    Review -> Builder: Approved snapshot, summary/comment and source hash
+    Builder -> Builder: Build document Bundle with Composition first
+    Builder -> Builder: Include Patient, Encounter, fictional Practitioner,\nMedicationStatement, Binary snapshot and Provenance
+    Builder -> Builder: Check references, XHTML, snapshot hash and approved note
+    Builder --> Review: FHIR document
+    Review -> Review: Freeze serialized bytes and document SHA-256 in session memory
+    Review --> Server: Approval ID, document hash and local checks
+    Server --> UI: Approved version metadata
+    UI --> User: Enable Download FHIR JSON
+
+    User -> UI: Download the approved version
+    UI -> Server: POST /api/export {approval_id}
+    Server -> Review: export(approval_id)
+    Review -> State: Check current source snapshot
+    State --> Review: Current state
+    Review -> Review: Verify approval ID and unchanged source token
+    Review --> Server: Return previously frozen document bytes
+    Server --> UI: application/fhir+json attachment
+    UI --> User: Save consulta-sintetica-fhir-r4.json
+end
+
+opt Scenario is reset or replaced
+    User -> UI: Repeat or select another scenario
+    UI -> Server: POST /api/reset
+    Server -> Server: Replace session replay and review; discard approval
+    Server --> UI: Fresh state without an approved document
+end
+
+note over Review, Builder
+Simulated approval only: no authenticated clinician or legal signature.
+No MedicationRequest for a discussed drug; no invented AllergyIntolerance.
+Comment edits require reapproval in the UI; reapproval replaces the old ID.
+Official JSON Schema validation is a separate QA step, not a runtime server call.
+end note
+@enduml

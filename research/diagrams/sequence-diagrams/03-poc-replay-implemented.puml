@@ -1,0 +1,70 @@
+@startuml
+hide footbox
+autonumber
+skinparam shadowing false
+skinparam sequenceMessageAlign center
+skinparam maxMessageSize 220
+skinparam defaultFontName Arial
+
+title Current PoC — Scripted consultation replay\nIMPLEMENTED — deterministic extraction, one provisional rule
+
+actor "Demo user" as User
+boundary "Local web UI" as UI
+control "HTTP server" as Server
+control "Replay engine" as Replay
+participant "Task A\nconsultation_agent()" as A
+participant "Task B\nhistory_agent()" as B
+collections "Local JSON fixtures" as Files
+
+User -> UI: Select a scripted scenario
+UI -> Server: POST /api/reset {scenario}
+Server -> Replay: Create Replay for this scenario
+Replay -> Files: Load history, linked PT notes, scenario and rule metadata
+Files --> Replay: Synthea events, authored PT layer and scripted segments
+Server -> Server: Create fresh replay/review session; discard previous approval
+Server --> UI: Initial state; no received dialogue
+
+loop User advances one scripted segment
+    User -> UI: Start consultation / read next phrase
+    UI -> Server: POST /api/next
+    Server -> Replay: step()
+    Replay -> Replay: Select next segment; check patient, encounter and revision
+    par Task A
+        Replay -> A: Current segment only
+        A -> A: Match exact predefined phrase and expected speaker
+        A --> Replay: Typed assertion or unparsed input
+    else Task B
+        Replay -> B: In-memory history, notes, patient and cutoff
+        B -> B: Filter patient and available_at <= cutoff
+        B -> B: Select ticagrelor events and their linked notes
+        B --> Replay: Eligible events, notes and evidence count
+    end
+
+    note over A, B
+Concurrent logical tasks in one Python process; no LLM or audio.
+PT note prose is returned for inspection, not semantically interpreted.
+Neither task receives future conversation segments.
+    end note
+
+    Replay -> Replay: Replace earlier assertion with the same event ID
+    Replay -> Replay: Resolve latest eligible exposure report; preserve ties/conflicts
+    Replay -> Replay: Check scripted proposal against provisional rule R01
+
+    alt Current reported exposure and proposed clarithromycin
+        Replay -> Replay: Activate or update one stable, sourced alert
+    else Explicit non-trigger or indeterminate state
+        Replay -> Replay: No active alert; withdraw previous alert if unsupported
+        Replay -> Replay: Preserve missing or conflicting information
+    end
+
+    Replay --> Server: Current state, received dialogue, evidence and alert transitions
+    Server --> UI: JSON state
+    UI --> User: Conversation, explanation, sources and updated concern
+end
+
+note over User, Replay
+Corrections are scripted later segments with a new revision.
+The user does not submit free-form clinical conversation in this version.
+All seven scenario variants belong to one development-case family.
+end note
+@enduml

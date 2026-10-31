@@ -1,0 +1,73 @@
+@startuml
+hide footbox
+autonumber
+skinparam shadowing false
+skinparam sequenceMessageAlign center
+skinparam maxMessageSize 220
+skinparam defaultFontName Arial
+
+title Module 2 — Live-consultation assistance\nPLANNED architecture — broader than the current deterministic PoC
+
+actor Physician
+boundary "Consultation UI" as UI
+participant Coordinator
+participant "Agent A\nConsultation extraction" as A
+participant "Agent B\nHistory retrieval" as B
+collections "Patient evidence\nNotes and structured events" as Evidence
+participant "Temporal reconciliation" as Temporal
+participant "Bounded checks\nVersioned sources" as Checks
+
+note over Coordinator, B
+A and B are logical roles and may share one model/process.
+Synthetic text replay first; synthetic audio and transcription later.
+end note
+
+Physician -> UI: Start the synthetic encounter
+UI -> Coordinator: Patient, encounter and current availability cutoff
+
+loop Each newly available synthetic conversation segment
+    UI -> Coordinator: Segment with speaker, clinical time and revision
+    Coordinator -> Coordinator: Enforce patient, encounter and revision boundaries
+    par Extract the current conversation segment
+        Coordinator -> A: Current segment and permitted context
+        A -> A: Extract medication/allergy assertions, negation and plan
+        A --> Coordinator: Source-linked assertions and new topics
+    else Prepare patient history concurrently
+        Coordinator -> B: Patient, cutoff and topics already available
+        B -> Evidence: Retrieve eligible narrative and structured evidence
+        Evidence --> B: Dated evidence, sources and gaps
+        B --> Coordinator: Current evidence set
+    end
+
+    opt New topics require additional history evidence
+        Coordinator -> B: Topics extracted from the current segment
+        B -> Evidence: Retrieve additional patient evidence available by cutoff
+        Evidence --> B: Additional evidence or unresolved gap
+        B --> Coordinator: Updated evidence set
+    end
+
+    Coordinator -> Temporal: Combine current assertions and available history
+    Temporal -> Temporal: Reconstruct states and preserve contradictions
+    Temporal -> Checks: Documented states, proposed plan and provenance
+    Checks -> Checks: Apply bounded rules using versioned source sections
+    Checks --> Coordinator: Sourced concern, non-trigger or incomplete assessment
+    Coordinator --> UI: Update answer/concern with evidence and uncertainty
+    UI --> Physician: Display progressive findings
+end
+
+opt Physician corrects a fact or changes the proposed plan
+    Physician -> UI: Submit correction or revised plan
+    UI -> Coordinator: New revision; retain the previous version in the audit trail
+    Coordinator -> Temporal: Replace affected assertion and recompute state
+    Temporal -> Checks: Recheck the revised plan
+    Checks --> Coordinator: Updated findings
+    Coordinator --> UI: Update or withdraw unsupported/stale concerns
+    UI --> Physician: Present revised result and its justification
+end
+
+note over Physician, Checks
+The physician makes the clinical decision.
+History still pending or missing evidence must remain visible as incomplete.
+Finalization and export require an explicitly approved version.
+end note
+@enduml

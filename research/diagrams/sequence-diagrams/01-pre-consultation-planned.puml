@@ -1,0 +1,55 @@
+@startuml
+hide footbox
+autonumber
+skinparam shadowing false
+skinparam sequenceMessageAlign center
+skinparam maxMessageSize 220
+skinparam defaultFontName Arial
+
+title Module 1 — Pre-consultation review\nPLANNED — not implemented in the current PoC
+
+actor Physician
+boundary "Pre-consultation UI" as UI
+participant "Evidence access" as Access
+collections "Synthetic history\nPT notes and structured events" as History
+participant "Temporal reconciliation" as Temporal
+participant "Bounded checks\nand versioned knowledge" as Checks
+participant "Answer composition" as Answer
+
+note over Physician, UI
+Optional module: not required to start the live-consultation module.
+Logical responsibilities; models and storage engines are not fixed.
+end note
+
+Physician -> UI: Select synthetic patient and consultation date T
+Physician -> UI: Request history summary or ask a bounded question
+UI -> Access: Patient, question and evidence-availability cutoff
+Access -> History: Retrieve eligible notes and structured assertions
+History --> Access: Patient-matched evidence available by T
+Access -> Temporal: Dated assertions, passages and provenance
+Temporal -> Temporal: Reconstruct documented medication/allergy state
+Temporal -> Temporal: Preserve uncertainty and contradictory evidence
+Temporal -> Checks: Documented state and proposed medication, if relevant
+Checks -> Checks: Apply only reviewed, applicable rules
+Checks -> Checks: Retrieve corresponding versioned source sections
+
+opt A required predicate or supporting passage is missing
+    Checks -> Access: Request additional eligible evidence
+    Access -> History: Retrieve within the same patient and time boundary
+    History --> Access: Evidence or explicit information gap
+    Access -> Temporal: Additional eligible evidence or unresolved gap
+    Temporal -> Temporal: Update the documented state if new facts were retrieved
+    Temporal --> Checks: Revised state, supporting passages and remaining gaps
+end
+
+Checks -> Answer: Findings, supporting records and unresolved questions
+Temporal -> Answer: Documented state and temporal qualifications
+Answer -> Answer: Compose a sourced summary or answer
+Answer --> UI: Answer with dates, citations and uncertainty
+UI --> Physician: Present evidence for physician review
+
+note over Access, Answer
+Research objective: compare narrative, structured and combined access.
+A benefit from combining them must be measured, not assumed.
+end note
+@enduml

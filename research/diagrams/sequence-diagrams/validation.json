@@ -1,0 +1,55 @@
+{
+  "renderer": "PlantUML 1.2026.9",
+  "reference_commit": "7f9bba4d2bd1a812b4a884037e15a97b3f6b8ed9",
+  "visual_paradigm_desktop_import": "not_executed",
+  "diagrams": [
+    {
+      "source": "01-pre-consultation-planned.puml",
+      "sha256": "a4e9718f40374e36a905e654b2ceb054eef62165f6982364173d82e82dc931de",
+      "syntax_check": "passed",
+      "svg_render": "passed",
+      "png_render": "passed",
+      "png_size": [
+        1707,
+        1295
+      ],
+      "visual_inspection": "passed"
+    },
+    {
+      "source": "02-live-consultation-planned.puml",
+      "sha256": "3fb9e747b2a78894e437afb0909c03251d34585fb1b5aa53f465a61fc3d41e6c",
+      "syntax_check": "passed",
+      "svg_render": "passed",
+      "png_render": "passed",
+      "png_size": [
+        1960,
+        1685
+      ],
+      "visual_inspection": "passed"
+    },
+    {
+      "source": "03-poc-replay-implemented.puml",
+      "sha256": "224ed9c5dbae620aa6a83da4dbbc9d945438d8abdf9fc91a5a6072491f349a13",
+      "syntax_check": "passed",
+      "svg_render": "passed",
+      "png_render": "passed",
+      "png_size": [
+        1715,
+        1647
+      ],
+      "visual_inspection": "passed"
+    },
+    {
+      "source": "04-poc-fhir-export-implemented.puml",
+      "sha256": "c59fd0125298e96dd0dbfa991d1b0d3d78ba34f9bdf5d36c40193ce90b67ce1b",
+      "syntax_check": "passed",
+      "svg_render": "passed",
+      "png_render": "passed",
+      "png_size": [
+        1478,
+        2076
+      ],
+      "visual_inspection": "passed"
+    }
+  ]
+}
