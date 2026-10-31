@@ -1,0 +1,401 @@
+{
+  "positive": {
+    "title": "V01: toma relatada e proposta",
+    "scenario_family": "V01",
+    "split": "development_only",
+    "clinical_review": "pending",
+    "patient_id": "3428c73d-cb8d-c081-e31c-bfee397eb4bb",
+    "encounter_id": "V01-CONSULTA",
+    "start_at": "2026-10-31T10:00:00Z",
+    "history_overlay": [
+      {
+        "patient_id": "3428c73d-cb8d-c081-e31c-bfee397eb4bb",
+        "encounter_id": "V01-CONSULTA",
+        "event_id": "V01-H1",
+        "revision": 1,
+        "speaker": "author",
+        "effective_at": "2026-09-05T12:00:00Z",
+        "available_at": "2026-09-05T12:00:00Z",
+        "origin": "authored_pt_scenario",
+        "kind": "prescription",
+        "ingredient": "ticagrelor",
+        "clinical_review": "pending",
+        "text": "Prescrição de ticagrelor registada no cenário. A toma não fica confirmada por este registo."
+      },
+      {
+        "patient_id": "3428c73d-cb8d-c081-e31c-bfee397eb4bb",
+        "encounter_id": "V01-CONSULTA",
+        "event_id": "V01-H2",
+        "revision": 1,
+        "speaker": "author",
+        "effective_at": "2026-10-15T12:00:00Z",
+        "available_at": "2026-10-15T12:00:00Z",
+        "origin": "authored_pt_scenario",
+        "kind": "exposure",
+        "ingredient": "ticagrelor",
+        "clinical_review": "pending",
+        "value": "current",
+        "text": "Reconciliação: o doente refere manter ticagrelor. Informação relatada, sujeita a confirmação na consulta."
+      }
+    ],
+    "segments": [
+      {
+        "patient_id": "3428c73d-cb8d-c081-e31c-bfee397eb4bb",
+        "encounter_id": "V01-CONSULTA",
+        "event_id": "L1",
+        "revision": 1,
+        "speaker": "doente",
+        "text": "Continuo a tomar ticagrelor.",
+        "effective_at": "2026-10-31T10:00:10Z",
+        "available_at": "2026-10-31T10:00:10Z",
+        "origin": "authored_pt_dialogue"
+      },
+      {
+        "patient_id": "3428c73d-cb8d-c081-e31c-bfee397eb4bb",
+        "encounter_id": "V01-CONSULTA",
+        "event_id": "L2",
+        "revision": 1,
+        "speaker": "médico",
+        "text": "Estou a considerar claritromicina.",
+        "effective_at": "2026-10-31T10:00:25Z",
+        "available_at": "2026-10-31T10:00:25Z",
+        "origin": "authored_pt_dialogue"
+      }
+    ]
+  },
+  "history-driven": {
+    "title": "V01: recuperar a toma relatada no histórico",
+    "scenario_family": "V01",
+    "split": "development_only",
+    "clinical_review": "pending",
+    "patient_id": "3428c73d-cb8d-c081-e31c-bfee397eb4bb",
+    "encounter_id": "V01-CONSULTA",
+    "start_at": "2026-10-31T10:00:00Z",
+    "history_overlay": [
+      {
+        "patient_id": "3428c73d-cb8d-c081-e31c-bfee397eb4bb",
+        "encounter_id": "V01-CONSULTA",
+        "event_id": "V01-H1",
+        "revision": 1,
+        "speaker": "author",
+        "effective_at": "2026-09-05T12:00:00Z",
+        "available_at": "2026-09-05T12:00:00Z",
+        "origin": "authored_pt_scenario",
+        "kind": "prescription",
+        "ingredient": "ticagrelor",
+        "clinical_review": "pending",
+        "text": "Prescrição de ticagrelor registada no cenário. A toma não fica confirmada por este registo."
+      },
+      {
+        "patient_id": "3428c73d-cb8d-c081-e31c-bfee397eb4bb",
+        "encounter_id": "V01-CONSULTA",
+        "event_id": "V01-H2",
+        "revision": 1,
+        "speaker": "author",
+        "effective_at": "2026-10-15T12:00:00Z",
+        "available_at": "2026-10-15T12:00:00Z",
+        "origin": "authored_pt_scenario",
+        "kind": "exposure",
+        "ingredient": "ticagrelor",
+        "clinical_review": "pending",
+        "value": "current",
+        "text": "Reconciliação: o doente refere manter ticagrelor. Informação relatada, sujeita a confirmação na consulta."
+      }
+    ],
+    "segments": [
+      {
+        "patient_id": "3428c73d-cb8d-c081-e31c-bfee397eb4bb",
+        "encounter_id": "V01-CONSULTA",
+        "event_id": "L2",
+        "revision": 1,
+        "speaker": "médico",
+        "text": "Estou a considerar claritromicina.",
+        "effective_at": "2026-10-31T10:00:25Z",
+        "available_at": "2026-10-31T10:00:25Z",
+        "origin": "authored_pt_dialogue"
+      }
+    ]
+  },
+  "correction": {
+    "title": "V01: retirar a proposta",
+    "scenario_family": "V01",
+    "split": "development_only",
+    "clinical_review": "pending",
+    "patient_id": "3428c73d-cb8d-c081-e31c-bfee397eb4bb",
+    "encounter_id": "V01-CONSULTA",
+    "start_at": "2026-10-31T10:00:00Z",
+    "history_overlay": [
+      {
+        "patient_id": "3428c73d-cb8d-c081-e31c-bfee397eb4bb",
+        "encounter_id": "V01-CONSULTA",
+        "event_id": "V01-H1",
+        "revision": 1,
+        "speaker": "author",
+        "effective_at": "2026-09-05T12:00:00Z",
+        "available_at": "2026-09-05T12:00:00Z",
+        "origin": "authored_pt_scenario",
+        "kind": "prescription",
+        "ingredient": "ticagrelor",
+        "clinical_review": "pending",
+        "text": "Prescrição de ticagrelor registada no cenário. A toma não fica confirmada por este registo."
+      },
+      {
+        "patient_id": "3428c73d-cb8d-c081-e31c-bfee397eb4bb",
+        "encounter_id": "V01-CONSULTA",
+        "event_id": "V01-H2",
+        "revision": 1,
+        "speaker": "author",
+        "effective_at": "2026-10-15T12:00:00Z",
+        "available_at": "2026-10-15T12:00:00Z",
+        "origin": "authored_pt_scenario",
+        "kind": "exposure",
+        "ingredient": "ticagrelor",
+        "clinical_review": "pending",
+        "value": "current",
+        "text": "Reconciliação: o doente refere manter ticagrelor. Informação relatada, sujeita a confirmação na consulta."
+      }
+    ],
+    "segments": [
+      {
+        "patient_id": "3428c73d-cb8d-c081-e31c-bfee397eb4bb",
+        "encounter_id": "V01-CONSULTA",
+        "event_id": "L1",
+        "revision": 1,
+        "speaker": "doente",
+        "text": "Continuo a tomar ticagrelor.",
+        "effective_at": "2026-10-31T10:00:10Z",
+        "available_at": "2026-10-31T10:00:10Z",
+        "origin": "authored_pt_dialogue"
+      },
+      {
+        "patient_id": "3428c73d-cb8d-c081-e31c-bfee397eb4bb",
+        "encounter_id": "V01-CONSULTA",
+        "event_id": "L2",
+        "revision": 1,
+        "speaker": "médico",
+        "text": "Estou a considerar claritromicina.",
+        "effective_at": "2026-10-31T10:00:25Z",
+        "available_at": "2026-10-31T10:00:25Z",
+        "origin": "authored_pt_dialogue"
+      },
+      {
+        "patient_id": "3428c73d-cb8d-c081-e31c-bfee397eb4bb",
+        "encounter_id": "V01-CONSULTA",
+        "event_id": "L2",
+        "revision": 2,
+        "speaker": "médico",
+        "text": "Correção: retiro a proposta de claritromicina.",
+        "effective_at": "2026-10-31T10:00:40Z",
+        "available_at": "2026-10-31T10:00:40Z",
+        "origin": "authored_pt_dialogue"
+      }
+    ]
+  },
+  "medication-correction": {
+    "title": "V01: corrigir a toma relatada",
+    "scenario_family": "V01",
+    "split": "development_only",
+    "clinical_review": "pending",
+    "patient_id": "3428c73d-cb8d-c081-e31c-bfee397eb4bb",
+    "encounter_id": "V01-CONSULTA",
+    "start_at": "2026-10-31T10:00:00Z",
+    "history_overlay": [
+      {
+        "patient_id": "3428c73d-cb8d-c081-e31c-bfee397eb4bb",
+        "encounter_id": "V01-CONSULTA",
+        "event_id": "V01-H1",
+        "revision": 1,
+        "speaker": "author",
+        "effective_at": "2026-09-05T12:00:00Z",
+        "available_at": "2026-09-05T12:00:00Z",
+        "origin": "authored_pt_scenario",
+        "kind": "prescription",
+        "ingredient": "ticagrelor",
+        "clinical_review": "pending",
+        "text": "Prescrição de ticagrelor registada no cenário. A toma não fica confirmada por este registo."
+      },
+      {
+        "patient_id": "3428c73d-cb8d-c081-e31c-bfee397eb4bb",
+        "encounter_id": "V01-CONSULTA",
+        "event_id": "V01-H2",
+        "revision": 1,
+        "speaker": "author",
+        "effective_at": "2026-10-15T12:00:00Z",
+        "available_at": "2026-10-15T12:00:00Z",
+        "origin": "authored_pt_scenario",
+        "kind": "exposure",
+        "ingredient": "ticagrelor",
+        "clinical_review": "pending",
+        "value": "current",
+        "text": "Reconciliação: o doente refere manter ticagrelor. Informação relatada, sujeita a confirmação na consulta."
+      }
+    ],
+    "segments": [
+      {
+        "patient_id": "3428c73d-cb8d-c081-e31c-bfee397eb4bb",
+        "encounter_id": "V01-CONSULTA",
+        "event_id": "L1",
+        "revision": 1,
+        "speaker": "doente",
+        "text": "Continuo a tomar ticagrelor.",
+        "effective_at": "2026-10-31T10:00:10Z",
+        "available_at": "2026-10-31T10:00:10Z",
+        "origin": "authored_pt_dialogue"
+      },
+      {
+        "patient_id": "3428c73d-cb8d-c081-e31c-bfee397eb4bb",
+        "encounter_id": "V01-CONSULTA",
+        "event_id": "L2",
+        "revision": 1,
+        "speaker": "médico",
+        "text": "Estou a considerar claritromicina.",
+        "effective_at": "2026-10-31T10:00:25Z",
+        "available_at": "2026-10-31T10:00:25Z",
+        "origin": "authored_pt_dialogue"
+      },
+      {
+        "patient_id": "3428c73d-cb8d-c081-e31c-bfee397eb4bb",
+        "encounter_id": "V01-CONSULTA",
+        "event_id": "L1",
+        "revision": 2,
+        "speaker": "doente",
+        "text": "Correção: não tomo ticagrelor atualmente.",
+        "effective_at": "2026-10-31T10:00:40Z",
+        "available_at": "2026-10-31T10:00:40Z",
+        "origin": "authored_pt_dialogue"
+      }
+    ]
+  },
+  "historical": {
+    "title": "Controlo: sem toma atual explicitamente relatada",
+    "scenario_family": "V01",
+    "split": "development_only",
+    "clinical_review": "pending",
+    "patient_id": "3428c73d-cb8d-c081-e31c-bfee397eb4bb",
+    "encounter_id": "V01-CONSULTA",
+    "start_at": "2026-10-31T10:00:00Z",
+    "history_overlay": [],
+    "segments": [
+      {
+        "patient_id": "3428c73d-cb8d-c081-e31c-bfee397eb4bb",
+        "encounter_id": "V01-CONSULTA",
+        "event_id": "L1",
+        "revision": 1,
+        "speaker": "doente",
+        "text": "Já não tomo ticagrelor; a última toma foi em 2024.",
+        "effective_at": "2026-10-31T10:00:10Z",
+        "available_at": "2026-10-31T10:00:10Z",
+        "origin": "authored_pt_dialogue"
+      },
+      {
+        "patient_id": "3428c73d-cb8d-c081-e31c-bfee397eb4bb",
+        "encounter_id": "V01-CONSULTA",
+        "event_id": "L2",
+        "revision": 1,
+        "speaker": "médico",
+        "text": "Estou a considerar claritromicina.",
+        "effective_at": "2026-10-31T10:00:25Z",
+        "available_at": "2026-10-31T10:00:25Z",
+        "origin": "authored_pt_dialogue"
+      }
+    ]
+  },
+  "uncertain": {
+    "title": "Controlo: toma por esclarecer",
+    "scenario_family": "V01",
+    "split": "development_only",
+    "clinical_review": "pending",
+    "patient_id": "3428c73d-cb8d-c081-e31c-bfee397eb4bb",
+    "encounter_id": "V01-CONSULTA",
+    "start_at": "2026-10-31T10:00:00Z",
+    "history_overlay": [],
+    "segments": [
+      {
+        "patient_id": "3428c73d-cb8d-c081-e31c-bfee397eb4bb",
+        "encounter_id": "V01-CONSULTA",
+        "event_id": "L1",
+        "revision": 1,
+        "speaker": "doente",
+        "text": "Não sei se ainda tomo ticagrelor.",
+        "effective_at": "2026-10-31T10:00:10Z",
+        "available_at": "2026-10-31T10:00:10Z",
+        "origin": "authored_pt_dialogue"
+      },
+      {
+        "patient_id": "3428c73d-cb8d-c081-e31c-bfee397eb4bb",
+        "encounter_id": "V01-CONSULTA",
+        "event_id": "L2",
+        "revision": 1,
+        "speaker": "médico",
+        "text": "Estou a considerar claritromicina.",
+        "effective_at": "2026-10-31T10:00:25Z",
+        "available_at": "2026-10-31T10:00:25Z",
+        "origin": "authored_pt_dialogue"
+      }
+    ]
+  },
+  "negated-plan": {
+    "title": "Controlo: plano negado",
+    "scenario_family": "V01",
+    "split": "development_only",
+    "clinical_review": "pending",
+    "patient_id": "3428c73d-cb8d-c081-e31c-bfee397eb4bb",
+    "encounter_id": "V01-CONSULTA",
+    "start_at": "2026-10-31T10:00:00Z",
+    "history_overlay": [
+      {
+        "patient_id": "3428c73d-cb8d-c081-e31c-bfee397eb4bb",
+        "encounter_id": "V01-CONSULTA",
+        "event_id": "V01-H1",
+        "revision": 1,
+        "speaker": "author",
+        "effective_at": "2026-09-05T12:00:00Z",
+        "available_at": "2026-09-05T12:00:00Z",
+        "origin": "authored_pt_scenario",
+        "kind": "prescription",
+        "ingredient": "ticagrelor",
+        "clinical_review": "pending",
+        "text": "Prescrição de ticagrelor registada no cenário. A toma não fica confirmada por este registo."
+      },
+      {
+        "patient_id": "3428c73d-cb8d-c081-e31c-bfee397eb4bb",
+        "encounter_id": "V01-CONSULTA",
+        "event_id": "V01-H2",
+        "revision": 1,
+        "speaker": "author",
+        "effective_at": "2026-10-15T12:00:00Z",
+        "available_at": "2026-10-15T12:00:00Z",
+        "origin": "authored_pt_scenario",
+        "kind": "exposure",
+        "ingredient": "ticagrelor",
+        "clinical_review": "pending",
+        "value": "current",
+        "text": "Reconciliação: o doente refere manter ticagrelor. Informação relatada, sujeita a confirmação na consulta."
+      }
+    ],
+    "segments": [
+      {
+        "patient_id": "3428c73d-cb8d-c081-e31c-bfee397eb4bb",
+        "encounter_id": "V01-CONSULTA",
+        "event_id": "L1",
+        "revision": 1,
+        "speaker": "doente",
+        "text": "Continuo a tomar ticagrelor.",
+        "effective_at": "2026-10-31T10:00:10Z",
+        "available_at": "2026-10-31T10:00:10Z",
+        "origin": "authored_pt_dialogue"
+      },
+      {
+        "patient_id": "3428c73d-cb8d-c081-e31c-bfee397eb4bb",
+        "encounter_id": "V01-CONSULTA",
+        "event_id": "L2",
+        "revision": 1,
+        "speaker": "médico",
+        "text": "Não proponho claritromicina.",
+        "effective_at": "2026-10-31T10:00:25Z",
+        "available_at": "2026-10-31T10:00:25Z",
+        "origin": "authored_pt_dialogue"
+      }
+    ]
+  }
+}

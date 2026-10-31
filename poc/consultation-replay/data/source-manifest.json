@@ -1,0 +1,54 @@
+{
+  "sources": [
+    {
+      "file": "synthea.zip",
+      "url": "https://synthetichealth.github.io/synthea-sample-data/downloads/latest/synthea_sample_data_csv_latest.zip",
+      "sha256": "990d52064037bbf83d10f13163da428964b56ae673b7f39bf549d78c1e7eda16",
+      "retrieved_date": "2026-10-31"
+    },
+    {
+      "file": "nhs-notes.csv",
+      "url": "https://huggingface.co/datasets/NHSEDataScience/synthetic_clinical_notes/resolve/d7d81d80e9fbac31d0b12cf376c19107eeab4fa4/silver/synthetic_clinical_notes.csv",
+      "sha256": "2b33c63308c3dcdb6542d23b926acc570c235215eacc6975ac8b5879fca43299",
+      "retrieved_date": "2026-10-31"
+    },
+    {
+      "file": "brilique.pdf",
+      "url": "https://www.ema.europa.eu/pt/documents/product-information/brilique-epar-product-information_pt.pdf",
+      "sha256": "866e73f59dcb4a4f8fede6c24b7a22b00d9f1b1df52c7131740df71062d1ec33",
+      "retrieved_date": "2026-10-31"
+    }
+  ],
+  "counts": {
+    "patients": 111,
+    "encounters": 5059,
+    "medications": 3216,
+    "allergies": 101
+  },
+  "patient_selection": "First source-order living adult with ticagrelor code 1116635",
+  "patient_id": "3428c73d-cb8d-c081-e31c-bfee397eb4bb",
+  "synthea_origin": "US synthetic sample; PT adaptation is authored",
+  "nhs_style": {
+    "snapshot_sha256": "2b33c63308c3dcdb6542d23b926acc570c235215eacc6975ac8b5879fca43299",
+    "revision": "d7d81d80e9fbac31d0b12cf376c19107eeab4fa4",
+    "inspected_notes": [
+      {
+        "clinical_note_id": "17bf845b-88f8-4604-8983-6e74453aada5",
+        "note_subject": "ED Triage",
+        "text_sha256": "3f295d5d7e55744e6f2fa651555fc2491536de08ffde9501c924fb078d5b6da4"
+      },
+      {
+        "clinical_note_id": "e5d9c0a4-299a-425e-abbc-27fabe9cb742",
+        "note_subject": "ED Triage Follow-Up",
+        "text_sha256": "1d0d43ffe380a54910cd865ac5a70077ab9bd4ce9ff7f874d7c9a3a98de38404"
+      }
+    ],
+    "adopted_organisation": [
+      "date and time",
+      "documented history",
+      "current report",
+      "plan under discussion"
+    ],
+    "adaptation": "Original PT wording; organisation only, no text translation or clinical facts copied."
+  }
+}

@@ -1,6 +1,6 @@
 # Arquitetura proposta — dois módulos de apoio ao médico
 
-Atualização: **30 de outubro de 2026**. Especificação de investigação após a reunião, ainda sem implementação dos módulos. Ver [decisões e respetiva origem](../docs/meetings/2026-10-30-status.md). Mantém-se a [formalização aceite](../docs/proposal/accepted-formalization.md).
+Atualização: **30 de outubro de 2026**. Especificação de investigação após a reunião. Em **31/10/2026**, foi acrescentada uma [PoC textual delimitada do módulo 2](../poc/consultation-replay/README.md): eventos Synthea, acréscimos PT separados, tarefas A/B determinísticas concorrentes, regra R01 provisória e correções. A implementação completa dos módulos continua planeada. Ver [decisões e respetiva origem](../docs/meetings/2026-10-30-status.md). Mantém-se a [formalização aceite](../docs/proposal/accepted-formalization.md).
 
 ![Arquitetura dos dois módulos](diagrams/two-module-agent.png)
 

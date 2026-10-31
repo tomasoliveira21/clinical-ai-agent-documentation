@@ -1,0 +1,23 @@
+[
+  {
+    "rule_id": "R01",
+    "exposure": "ticagrelor",
+    "proposed": "claritromicina",
+    "category": "contraindication",
+    "review": "pending",
+    "source_id": "PT07",
+    "title": "Brilique — informação do medicamento em português",
+    "url": "https://www.ema.europa.eu/pt/documents/product-information/brilique-epar-product-information_pt.pdf",
+    "sections": [
+      "4.3",
+      "4.5"
+    ],
+    "pages": [
+      3,
+      6
+    ],
+    "sha256": "866e73f59dcb4a4f8fede6c24b7a22b00d9f1b1df52c7131740df71062d1ec33",
+    "checked_date": "2026-10-31",
+    "summary_pt": "A associação de ticagrelor com claritromicina é contraindicada no RCM."
+  }
+]

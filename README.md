@@ -13,7 +13,7 @@ Este repositório investiga o apoio ao médico com históricos longitudinais sin
 
 Atualização de **30 de outubro de 2026**. O estudante comunica a aceitação de Synthea como base de eventos, das notas sintéticas NHS como referência de organização documental e de notas/casos PT sujeitos a verificação independente. A interface proposta tem um módulo opcional de resumo/Q&A pré-consulta e um módulo principal de consulta ao vivo, com agents de consulta/histórico em paralelo, interpretação temporal, verificações delimitadas, revisão médica e exportação HL7.
 
-Começar pelo [estado da reunião e decisões seguintes](docs/meetings/2026-10-30-status.md), pela [arquitetura dos dois módulos e diagrama](research/architecture.md) e pelos [três cenários referenciados para revisão clínica](research/clinical-scenarios/README.md). São propostas documentadas, ainda sem implementação dos módulos ou validação clínica dos casos. HL7 FHIR R4 é uma proposta de exportação; o formato/perfil do destinatário continua por acordar. A formalização aceite mantém-se.
+Começar pelo [estado da reunião e decisões seguintes](docs/meetings/2026-10-30-status.md), pela [arquitetura dos dois módulos e diagrama](research/architecture.md) e pelos [três cenários referenciados para revisão clínica](research/clinical-scenarios/README.md). A arquitetura está documentada; existe agora uma [PoC textual delimitada do módulo 2](poc/consultation-replay/README.md), com dados Synthea e acréscimos PT identificados. A implementação completa dos módulos e a validação clínica dos casos continuam pendentes. HL7 FHIR R4 é uma proposta de exportação; o formato/perfil do destinatário continua por acordar. A formalização aceite mantém-se.
 
 ## Provas de conceito e testes experimentais
 

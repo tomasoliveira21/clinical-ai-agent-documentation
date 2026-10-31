@@ -1,0 +1,882 @@
+[
+  {
+    "note_id": "PT-SYN-encounters-1659",
+    "patient_id": "3428c73d-cb8d-c081-e31c-bfee397eb4bb",
+    "available_at": "1967-05-01T01:54:08Z",
+    "evidence_ids": [
+      "SYN-encounters-1659"
+    ],
+    "text": "Episódio: Encounter for symptom (procedure). Data: 1967-05-01T01:54:08Z.",
+    "authoring": "deterministic PT template",
+    "clinical_review": "pending",
+    "language_review": "pending",
+    "structured_fields_preserved": [
+      "description",
+      "effective_at"
+    ]
+  },
+  {
+    "note_id": "PT-SYN-encounters-1660",
+    "patient_id": "3428c73d-cb8d-c081-e31c-bfee397eb4bb",
+    "available_at": "1967-05-05T22:54:08Z",
+    "evidence_ids": [
+      "SYN-encounters-1660"
+    ],
+    "text": "Episódio: Encounter for problem (procedure). Data: 1967-05-05T22:54:08Z.",
+    "authoring": "deterministic PT template",
+    "clinical_review": "pending",
+    "language_review": "pending",
+    "structured_fields_preserved": [
+      "description",
+      "effective_at"
+    ]
+  },
+  {
+    "note_id": "PT-SYN-encounters-1661",
+    "patient_id": "3428c73d-cb8d-c081-e31c-bfee397eb4bb",
+    "available_at": "1979-07-23T01:54:08Z",
+    "evidence_ids": [
+      "SYN-encounters-1661"
+    ],
+    "text": "Episódio: General examination of patient (procedure). Data: 1979-07-23T01:54:08Z.",
+    "authoring": "deterministic PT template",
+    "clinical_review": "pending",
+    "language_review": "pending",
+    "structured_fields_preserved": [
+      "description",
+      "effective_at"
+    ]
+  },
+  {
+    "note_id": "PT-SYN-encounters-1662",
+    "patient_id": "3428c73d-cb8d-c081-e31c-bfee397eb4bb",
+    "available_at": "1992-08-10T01:54:08Z",
+    "evidence_ids": [
+      "SYN-encounters-1662"
+    ],
+    "text": "Episódio: General examination of patient (procedure). Data: 1992-08-10T01:54:08Z.",
+    "authoring": "deterministic PT template",
+    "clinical_review": "pending",
+    "language_review": "pending",
+    "structured_fields_preserved": [
+      "description",
+      "effective_at"
+    ]
+  },
+  {
+    "note_id": "PT-SYN-encounters-1663",
+    "patient_id": "3428c73d-cb8d-c081-e31c-bfee397eb4bb",
+    "available_at": "1995-08-14T01:54:08Z",
+    "evidence_ids": [
+      "SYN-encounters-1663"
+    ],
+    "text": "Episódio: General examination of patient (procedure). Data: 1995-08-14T01:54:08Z.",
+    "authoring": "deterministic PT template",
+    "clinical_review": "pending",
+    "language_review": "pending",
+    "structured_fields_preserved": [
+      "description",
+      "effective_at"
+    ]
+  },
+  {
+    "note_id": "PT-SYN-encounters-1666",
+    "patient_id": "3428c73d-cb8d-c081-e31c-bfee397eb4bb",
+    "available_at": "1998-01-12T01:54:08Z",
+    "evidence_ids": [
+      "SYN-encounters-1666"
+    ],
+    "text": "Episódio: Urgent care clinic (environment). Data: 1998-01-12T01:54:08Z.",
+    "authoring": "deterministic PT template",
+    "clinical_review": "pending",
+    "language_review": "pending",
+    "structured_fields_preserved": [
+      "description",
+      "effective_at"
+    ]
+  },
+  {
+    "note_id": "PT-SYN-encounters-1667",
+    "patient_id": "3428c73d-cb8d-c081-e31c-bfee397eb4bb",
+    "available_at": "2007-06-18T01:54:08Z",
+    "evidence_ids": [
+      "SYN-encounters-1667"
+    ],
+    "text": "Episódio: General examination of patient (procedure). Data: 2007-06-18T01:54:08Z.",
+    "authoring": "deterministic PT template",
+    "clinical_review": "pending",
+    "language_review": "pending",
+    "structured_fields_preserved": [
+      "description",
+      "effective_at"
+    ]
+  },
+  {
+    "note_id": "PT-SYN-encounters-1668",
+    "patient_id": "3428c73d-cb8d-c081-e31c-bfee397eb4bb",
+    "available_at": "2009-08-17T01:54:08Z",
+    "evidence_ids": [
+      "SYN-encounters-1668"
+    ],
+    "text": "Episódio: Encounter for problem (procedure). Data: 2009-08-17T01:54:08Z.",
+    "authoring": "deterministic PT template",
+    "clinical_review": "pending",
+    "language_review": "pending",
+    "structured_fields_preserved": [
+      "description",
+      "effective_at"
+    ]
+  },
+  {
+    "note_id": "PT-SYN-encounters-1669",
+    "patient_id": "3428c73d-cb8d-c081-e31c-bfee397eb4bb",
+    "available_at": "2016-06-27T01:54:08Z",
+    "evidence_ids": [
+      "SYN-encounters-1669"
+    ],
+    "text": "Episódio: General examination of patient (procedure). Data: 2016-06-27T01:54:08Z.",
+    "authoring": "deterministic PT template",
+    "clinical_review": "pending",
+    "language_review": "pending",
+    "structured_fields_preserved": [
+      "description",
+      "effective_at"
+    ]
+  },
+  {
+    "note_id": "PT-SYN-encounters-1670",
+    "patient_id": "3428c73d-cb8d-c081-e31c-bfee397eb4bb",
+    "available_at": "2016-07-11T01:54:08Z",
+    "evidence_ids": [
+      "SYN-encounters-1670"
+    ],
+    "text": "Episódio: Encounter for check up (procedure). Data: 2016-07-11T01:54:08Z.",
+    "authoring": "deterministic PT template",
+    "clinical_review": "pending",
+    "language_review": "pending",
+    "structured_fields_preserved": [
+      "description",
+      "effective_at"
+    ]
+  },
+  {
+    "note_id": "PT-SYN-encounters-1671",
+    "patient_id": "3428c73d-cb8d-c081-e31c-bfee397eb4bb",
+    "available_at": "2017-06-14T01:54:08Z",
+    "evidence_ids": [
+      "SYN-encounters-1671"
+    ],
+    "text": "Episódio: Domiciliary or rest home patient evaluation and management (procedure). Data: 2017-06-14T01:54:08Z.",
+    "authoring": "deterministic PT template",
+    "clinical_review": "pending",
+    "language_review": "pending",
+    "structured_fields_preserved": [
+      "description",
+      "effective_at"
+    ]
+  },
+  {
+    "note_id": "PT-SYN-encounters-1672",
+    "patient_id": "3428c73d-cb8d-c081-e31c-bfee397eb4bb",
+    "available_at": "2017-07-03T01:54:08Z",
+    "evidence_ids": [
+      "SYN-encounters-1672"
+    ],
+    "text": "Episódio: General examination of patient (procedure). Data: 2017-07-03T01:54:08Z.",
+    "authoring": "deterministic PT template",
+    "clinical_review": "pending",
+    "language_review": "pending",
+    "structured_fields_preserved": [
+      "description",
+      "effective_at"
+    ]
+  },
+  {
+    "note_id": "PT-SYN-encounters-1673",
+    "patient_id": "3428c73d-cb8d-c081-e31c-bfee397eb4bb",
+    "available_at": "2017-07-14T01:54:08Z",
+    "evidence_ids": [
+      "SYN-encounters-1673"
+    ],
+    "text": "Episódio: Domiciliary or rest home patient evaluation and management (procedure). Data: 2017-07-14T01:54:08Z.",
+    "authoring": "deterministic PT template",
+    "clinical_review": "pending",
+    "language_review": "pending",
+    "structured_fields_preserved": [
+      "description",
+      "effective_at"
+    ]
+  },
+  {
+    "note_id": "PT-SYN-encounters-1675",
+    "patient_id": "3428c73d-cb8d-c081-e31c-bfee397eb4bb",
+    "available_at": "2018-07-09T01:54:08Z",
+    "evidence_ids": [
+      "SYN-encounters-1675"
+    ],
+    "text": "Episódio: General examination of patient (procedure). Data: 2018-07-09T01:54:08Z.",
+    "authoring": "deterministic PT template",
+    "clinical_review": "pending",
+    "language_review": "pending",
+    "structured_fields_preserved": [
+      "description",
+      "effective_at"
+    ]
+  },
+  {
+    "note_id": "PT-SYN-encounters-1681",
+    "patient_id": "3428c73d-cb8d-c081-e31c-bfee397eb4bb",
+    "available_at": "2018-07-23T01:54:08Z",
+    "evidence_ids": [
+      "SYN-encounters-1681"
+    ],
+    "text": "Episódio: Encounter for check up (procedure). Data: 2018-07-23T01:54:08Z.",
+    "authoring": "deterministic PT template",
+    "clinical_review": "pending",
+    "language_review": "pending",
+    "structured_fields_preserved": [
+      "description",
+      "effective_at"
+    ]
+  },
+  {
+    "note_id": "PT-SYN-encounters-1683",
+    "patient_id": "3428c73d-cb8d-c081-e31c-bfee397eb4bb",
+    "available_at": "2019-07-15T01:54:08Z",
+    "evidence_ids": [
+      "SYN-encounters-1683"
+    ],
+    "text": "Episódio: General examination of patient (procedure). Data: 2019-07-15T01:54:08Z.",
+    "authoring": "deterministic PT template",
+    "clinical_review": "pending",
+    "language_review": "pending",
+    "structured_fields_preserved": [
+      "description",
+      "effective_at"
+    ]
+  },
+  {
+    "note_id": "PT-SYN-encounters-1686",
+    "patient_id": "3428c73d-cb8d-c081-e31c-bfee397eb4bb",
+    "available_at": "2019-07-29T01:54:08Z",
+    "evidence_ids": [
+      "SYN-encounters-1686"
+    ],
+    "text": "Episódio: Encounter for check up (procedure). Data: 2019-07-29T01:54:08Z.",
+    "authoring": "deterministic PT template",
+    "clinical_review": "pending",
+    "language_review": "pending",
+    "structured_fields_preserved": [
+      "description",
+      "effective_at"
+    ]
+  },
+  {
+    "note_id": "PT-SYN-encounters-1687",
+    "patient_id": "3428c73d-cb8d-c081-e31c-bfee397eb4bb",
+    "available_at": "2020-07-20T01:54:08Z",
+    "evidence_ids": [
+      "SYN-encounters-1687"
+    ],
+    "text": "Episódio: General examination of patient (procedure). Data: 2020-07-20T01:54:08Z.",
+    "authoring": "deterministic PT template",
+    "clinical_review": "pending",
+    "language_review": "pending",
+    "structured_fields_preserved": [
+      "description",
+      "effective_at"
+    ]
+  },
+  {
+    "note_id": "PT-SYN-encounters-1688",
+    "patient_id": "3428c73d-cb8d-c081-e31c-bfee397eb4bb",
+    "available_at": "2021-03-08T01:54:08Z",
+    "evidence_ids": [
+      "SYN-encounters-1688"
+    ],
+    "text": "Episódio: Encounter for check up (procedure). Data: 2021-03-08T01:54:08Z.",
+    "authoring": "deterministic PT template",
+    "clinical_review": "pending",
+    "language_review": "pending",
+    "structured_fields_preserved": [
+      "description",
+      "effective_at"
+    ]
+  },
+  {
+    "note_id": "PT-SYN-encounters-1689",
+    "patient_id": "3428c73d-cb8d-c081-e31c-bfee397eb4bb",
+    "available_at": "2021-03-15T01:54:08Z",
+    "evidence_ids": [
+      "SYN-encounters-1689"
+    ],
+    "text": "Episódio: Administration of vaccine to produce active immunity (procedure). Data: 2021-03-15T01:54:08Z.",
+    "authoring": "deterministic PT template",
+    "clinical_review": "pending",
+    "language_review": "pending",
+    "structured_fields_preserved": [
+      "description",
+      "effective_at"
+    ]
+  },
+  {
+    "note_id": "PT-SYN-encounters-1690",
+    "patient_id": "3428c73d-cb8d-c081-e31c-bfee397eb4bb",
+    "available_at": "2021-03-15T01:54:08Z",
+    "evidence_ids": [
+      "SYN-encounters-1690"
+    ],
+    "text": "Episódio: Encounter for symptom (procedure). Data: 2021-03-15T01:54:08Z.",
+    "authoring": "deterministic PT template",
+    "clinical_review": "pending",
+    "language_review": "pending",
+    "structured_fields_preserved": [
+      "description",
+      "effective_at"
+    ]
+  },
+  {
+    "note_id": "PT-SYN-encounters-1691",
+    "patient_id": "3428c73d-cb8d-c081-e31c-bfee397eb4bb",
+    "available_at": "2021-03-22T01:54:08Z",
+    "evidence_ids": [
+      "SYN-encounters-1691"
+    ],
+    "text": "Episódio: Encounter for check up (procedure). Data: 2021-03-22T01:54:08Z.",
+    "authoring": "deterministic PT template",
+    "clinical_review": "pending",
+    "language_review": "pending",
+    "structured_fields_preserved": [
+      "description",
+      "effective_at"
+    ]
+  },
+  {
+    "note_id": "PT-SYN-encounters-1692",
+    "patient_id": "3428c73d-cb8d-c081-e31c-bfee397eb4bb",
+    "available_at": "2021-04-12T01:54:08Z",
+    "evidence_ids": [
+      "SYN-encounters-1692"
+    ],
+    "text": "Episódio: Administration of vaccine to produce active immunity (procedure). Data: 2021-04-12T01:54:08Z.",
+    "authoring": "deterministic PT template",
+    "clinical_review": "pending",
+    "language_review": "pending",
+    "structured_fields_preserved": [
+      "description",
+      "effective_at"
+    ]
+  },
+  {
+    "note_id": "PT-SYN-encounters-1693",
+    "patient_id": "3428c73d-cb8d-c081-e31c-bfee397eb4bb",
+    "available_at": "2021-06-05T03:06:35Z",
+    "evidence_ids": [
+      "SYN-encounters-1693"
+    ],
+    "text": "Episódio: Encounter for check up (procedure). Data: 2021-06-05T03:06:35Z.",
+    "authoring": "deterministic PT template",
+    "clinical_review": "pending",
+    "language_review": "pending",
+    "structured_fields_preserved": [
+      "description",
+      "effective_at"
+    ]
+  },
+  {
+    "note_id": "PT-SYN-encounters-1694",
+    "patient_id": "3428c73d-cb8d-c081-e31c-bfee397eb4bb",
+    "available_at": "2021-07-26T01:54:08Z",
+    "evidence_ids": [
+      "SYN-encounters-1694"
+    ],
+    "text": "Episódio: General examination of patient (procedure). Data: 2021-07-26T01:54:08Z.",
+    "authoring": "deterministic PT template",
+    "clinical_review": "pending",
+    "language_review": "pending",
+    "structured_fields_preserved": [
+      "description",
+      "effective_at"
+    ]
+  },
+  {
+    "note_id": "PT-SYN-encounters-1695",
+    "patient_id": "3428c73d-cb8d-c081-e31c-bfee397eb4bb",
+    "available_at": "2022-08-01T01:54:08Z",
+    "evidence_ids": [
+      "SYN-encounters-1695"
+    ],
+    "text": "Episódio: General examination of patient (procedure). Data: 2022-08-01T01:54:08Z.",
+    "authoring": "deterministic PT template",
+    "clinical_review": "pending",
+    "language_review": "pending",
+    "structured_fields_preserved": [
+      "description",
+      "effective_at"
+    ]
+  },
+  {
+    "note_id": "PT-SYN-encounters-1696",
+    "patient_id": "3428c73d-cb8d-c081-e31c-bfee397eb4bb",
+    "available_at": "2023-08-07T01:54:08Z",
+    "evidence_ids": [
+      "SYN-encounters-1696"
+    ],
+    "text": "Episódio: General examination of patient (procedure). Data: 2023-08-07T01:54:08Z.",
+    "authoring": "deterministic PT template",
+    "clinical_review": "pending",
+    "language_review": "pending",
+    "structured_fields_preserved": [
+      "description",
+      "effective_at"
+    ]
+  },
+  {
+    "note_id": "PT-SYN-encounters-1697",
+    "patient_id": "3428c73d-cb8d-c081-e31c-bfee397eb4bb",
+    "available_at": "2023-08-21T01:54:08Z",
+    "evidence_ids": [
+      "SYN-encounters-1697"
+    ],
+    "text": "Episódio: Encounter for check up (procedure). Data: 2023-08-21T01:54:08Z.",
+    "authoring": "deterministic PT template",
+    "clinical_review": "pending",
+    "language_review": "pending",
+    "structured_fields_preserved": [
+      "description",
+      "effective_at"
+    ]
+  },
+  {
+    "note_id": "PT-SYN-encounters-1698",
+    "patient_id": "3428c73d-cb8d-c081-e31c-bfee397eb4bb",
+    "available_at": "2024-08-12T01:54:08Z",
+    "evidence_ids": [
+      "SYN-encounters-1698"
+    ],
+    "text": "Episódio: General examination of patient (procedure). Data: 2024-08-12T01:54:08Z.",
+    "authoring": "deterministic PT template",
+    "clinical_review": "pending",
+    "language_review": "pending",
+    "structured_fields_preserved": [
+      "description",
+      "effective_at"
+    ]
+  },
+  {
+    "note_id": "PT-SYN-encounters-1699",
+    "patient_id": "3428c73d-cb8d-c081-e31c-bfee397eb4bb",
+    "available_at": "2024-08-26T01:54:08Z",
+    "evidence_ids": [
+      "SYN-encounters-1699"
+    ],
+    "text": "Episódio: Encounter for check up (procedure). Data: 2024-08-26T01:54:08Z.",
+    "authoring": "deterministic PT template",
+    "clinical_review": "pending",
+    "language_review": "pending",
+    "structured_fields_preserved": [
+      "description",
+      "effective_at"
+    ]
+  },
+  {
+    "note_id": "PT-SYN-encounters-1700",
+    "patient_id": "3428c73d-cb8d-c081-e31c-bfee397eb4bb",
+    "available_at": "2024-12-24T01:54:08Z",
+    "evidence_ids": [
+      "SYN-encounters-1700"
+    ],
+    "text": "Episódio: Emergency room admission (procedure). Data: 2024-12-24T01:54:08Z.",
+    "authoring": "deterministic PT template",
+    "clinical_review": "pending",
+    "language_review": "pending",
+    "structured_fields_preserved": [
+      "description",
+      "effective_at"
+    ]
+  },
+  {
+    "note_id": "PT-SYN-encounters-1701",
+    "patient_id": "3428c73d-cb8d-c081-e31c-bfee397eb4bb",
+    "available_at": "2024-12-24T02:52:44Z",
+    "evidence_ids": [
+      "SYN-encounters-1701"
+    ],
+    "text": "Episódio: Hospital admission (procedure). Data: 2024-12-24T02:52:44Z.",
+    "authoring": "deterministic PT template",
+    "clinical_review": "pending",
+    "language_review": "pending",
+    "structured_fields_preserved": [
+      "description",
+      "effective_at"
+    ]
+  },
+  {
+    "note_id": "PT-SYN-encounters-1702",
+    "patient_id": "3428c73d-cb8d-c081-e31c-bfee397eb4bb",
+    "available_at": "2025-08-18T01:54:08Z",
+    "evidence_ids": [
+      "SYN-encounters-1702"
+    ],
+    "text": "Episódio: General examination of patient (procedure). Data: 2025-08-18T01:54:08Z.",
+    "authoring": "deterministic PT template",
+    "clinical_review": "pending",
+    "language_review": "pending",
+    "structured_fields_preserved": [
+      "description",
+      "effective_at"
+    ]
+  },
+  {
+    "note_id": "PT-SYN-encounters-1703",
+    "patient_id": "3428c73d-cb8d-c081-e31c-bfee397eb4bb",
+    "available_at": "2026-06-05T03:32:20Z",
+    "evidence_ids": [
+      "SYN-encounters-1703"
+    ],
+    "text": "Episódio: Encounter for check up (procedure). Data: 2026-06-05T03:32:20Z.",
+    "authoring": "deterministic PT template",
+    "clinical_review": "pending",
+    "language_review": "pending",
+    "structured_fields_preserved": [
+      "description",
+      "effective_at"
+    ]
+  },
+  {
+    "note_id": "PT-SYN-encounters-1704",
+    "patient_id": "3428c73d-cb8d-c081-e31c-bfee397eb4bb",
+    "available_at": "2026-08-24T01:54:08Z",
+    "evidence_ids": [
+      "SYN-encounters-1704"
+    ],
+    "text": "Episódio: General examination of patient (procedure). Data: 2026-08-24T01:54:08Z.",
+    "authoring": "deterministic PT template",
+    "clinical_review": "pending",
+    "language_review": "pending",
+    "structured_fields_preserved": [
+      "description",
+      "effective_at"
+    ]
+  },
+  {
+    "note_id": "PT-SYN-encounters-1705",
+    "patient_id": "3428c73d-cb8d-c081-e31c-bfee397eb4bb",
+    "available_at": "2026-09-07T01:54:08Z",
+    "evidence_ids": [
+      "SYN-encounters-1705"
+    ],
+    "text": "Episódio: Encounter for check up (procedure). Data: 2026-09-07T01:54:08Z.",
+    "authoring": "deterministic PT template",
+    "clinical_review": "pending",
+    "language_review": "pending",
+    "structured_fields_preserved": [
+      "description",
+      "effective_at"
+    ]
+  },
+  {
+    "note_id": "PT-SYN-medications-578",
+    "patient_id": "3428c73d-cb8d-c081-e31c-bfee397eb4bb",
+    "available_at": "1967-05-01T01:54:08Z",
+    "evidence_ids": [
+      "SYN-medications-578"
+    ],
+    "text": "Registo de medicação: Chlorpheniramine Maleate 2 MG/ML Oral Solution. Início registado: 1967-05-01T01:54:08Z. A toma efetiva não foi confirmada.",
+    "authoring": "deterministic PT template",
+    "clinical_review": "pending",
+    "language_review": "pending",
+    "structured_fields_preserved": [
+      "description",
+      "effective_at"
+    ]
+  },
+  {
+    "note_id": "PT-SYN-medications-580",
+    "patient_id": "3428c73d-cb8d-c081-e31c-bfee397eb4bb",
+    "available_at": "2009-08-17T01:54:08Z",
+    "evidence_ids": [
+      "SYN-medications-580"
+    ],
+    "text": "Registo de medicação: Naproxen sodium 220 MG Oral Tablet. Início registado: 2009-08-17T01:54:08Z. A toma efetiva não foi confirmada.",
+    "authoring": "deterministic PT template",
+    "clinical_review": "pending",
+    "language_review": "pending",
+    "structured_fields_preserved": [
+      "description",
+      "effective_at"
+    ]
+  },
+  {
+    "note_id": "PT-SYN-medications-582",
+    "patient_id": "3428c73d-cb8d-c081-e31c-bfee397eb4bb",
+    "available_at": "2018-07-23T04:15:35Z",
+    "evidence_ids": [
+      "SYN-medications-582"
+    ],
+    "text": "Registo de medicação: sodium fluoride 0.0272 MG/MG Oral Gel. Início registado: 2018-07-23T04:15:35Z. A toma efetiva não foi confirmada.",
+    "authoring": "deterministic PT template",
+    "clinical_review": "pending",
+    "language_review": "pending",
+    "structured_fields_preserved": [
+      "description",
+      "effective_at"
+    ]
+  },
+  {
+    "note_id": "PT-SYN-medications-585",
+    "patient_id": "3428c73d-cb8d-c081-e31c-bfee397eb4bb",
+    "available_at": "2019-07-29T04:58:54Z",
+    "evidence_ids": [
+      "SYN-medications-585"
+    ],
+    "text": "Registo de medicação: sodium fluoride 0.0272 MG/MG Oral Gel. Início registado: 2019-07-29T04:58:54Z. A toma efetiva não foi confirmada.",
+    "authoring": "deterministic PT template",
+    "clinical_review": "pending",
+    "language_review": "pending",
+    "structured_fields_preserved": [
+      "description",
+      "effective_at"
+    ]
+  },
+  {
+    "note_id": "PT-SYN-medications-587",
+    "patient_id": "3428c73d-cb8d-c081-e31c-bfee397eb4bb",
+    "available_at": "2021-03-15T02:07:49Z",
+    "evidence_ids": [
+      "SYN-medications-587"
+    ],
+    "text": "Registo de medicação: Acetaminophen 325 MG Oral Tablet. Início registado: 2021-03-15T02:07:49Z. A toma efetiva não foi confirmada.",
+    "authoring": "deterministic PT template",
+    "clinical_review": "pending",
+    "language_review": "pending",
+    "structured_fields_preserved": [
+      "description",
+      "effective_at"
+    ]
+  },
+  {
+    "note_id": "PT-SYN-medications-588",
+    "patient_id": "3428c73d-cb8d-c081-e31c-bfee397eb4bb",
+    "available_at": "2021-03-22T04:27:05Z",
+    "evidence_ids": [
+      "SYN-medications-588"
+    ],
+    "text": "Registo de medicação: sodium fluoride 0.0272 MG/MG Oral Gel. Início registado: 2021-03-22T04:27:05Z. A toma efetiva não foi confirmada.",
+    "authoring": "deterministic PT template",
+    "clinical_review": "pending",
+    "language_review": "pending",
+    "structured_fields_preserved": [
+      "description",
+      "effective_at"
+    ]
+  },
+  {
+    "note_id": "PT-SYN-medications-589",
+    "patient_id": "3428c73d-cb8d-c081-e31c-bfee397eb4bb",
+    "available_at": "2023-08-21T05:14:37Z",
+    "evidence_ids": [
+      "SYN-medications-589"
+    ],
+    "text": "Registo de medicação: sodium fluoride 0.0272 MG/MG Oral Gel. Início registado: 2023-08-21T05:14:37Z. A toma efetiva não foi confirmada.",
+    "authoring": "deterministic PT template",
+    "clinical_review": "pending",
+    "language_review": "pending",
+    "structured_fields_preserved": [
+      "description",
+      "effective_at"
+    ]
+  },
+  {
+    "note_id": "PT-SYN-medications-590",
+    "patient_id": "3428c73d-cb8d-c081-e31c-bfee397eb4bb",
+    "available_at": "2024-08-26T04:53:28Z",
+    "evidence_ids": [
+      "SYN-medications-590"
+    ],
+    "text": "Registo de medicação: sodium fluoride 0.0272 MG/MG Oral Gel. Início registado: 2024-08-26T04:53:28Z. A toma efetiva não foi confirmada.",
+    "authoring": "deterministic PT template",
+    "clinical_review": "pending",
+    "language_review": "pending",
+    "structured_fields_preserved": [
+      "description",
+      "effective_at"
+    ]
+  },
+  {
+    "note_id": "PT-SYN-medications-591",
+    "patient_id": "3428c73d-cb8d-c081-e31c-bfee397eb4bb",
+    "available_at": "2024-12-24T02:03:50Z",
+    "evidence_ids": [
+      "SYN-medications-591"
+    ],
+    "text": "Registo de medicação: aspirin 325 MG Oral Tablet. Início registado: 2024-12-24T02:03:50Z. A toma efetiva não foi confirmada.",
+    "authoring": "deterministic PT template",
+    "clinical_review": "pending",
+    "language_review": "pending",
+    "structured_fields_preserved": [
+      "description",
+      "effective_at"
+    ]
+  },
+  {
+    "note_id": "PT-SYN-medications-592",
+    "patient_id": "3428c73d-cb8d-c081-e31c-bfee397eb4bb",
+    "available_at": "2024-12-24T02:03:50Z",
+    "evidence_ids": [
+      "SYN-medications-592"
+    ],
+    "text": "Registo de medicação: 2 ML morphine sulfate 1 MG/ML Injection. Início registado: 2024-12-24T02:03:50Z. A toma efetiva não foi confirmada.",
+    "authoring": "deterministic PT template",
+    "clinical_review": "pending",
+    "language_review": "pending",
+    "structured_fields_preserved": [
+      "description",
+      "effective_at"
+    ]
+  },
+  {
+    "note_id": "PT-SYN-medications-593",
+    "patient_id": "3428c73d-cb8d-c081-e31c-bfee397eb4bb",
+    "available_at": "2024-12-24T03:22:44Z",
+    "evidence_ids": [
+      "SYN-medications-593"
+    ],
+    "text": "Registo de medicação: 50 ML bivalirudin 5 MG/ML Injection. Início registado: 2024-12-24T03:22:44Z. A toma efetiva não foi confirmada.",
+    "authoring": "deterministic PT template",
+    "clinical_review": "pending",
+    "language_review": "pending",
+    "structured_fields_preserved": [
+      "description",
+      "effective_at"
+    ]
+  },
+  {
+    "note_id": "PT-SYN-medications-594",
+    "patient_id": "3428c73d-cb8d-c081-e31c-bfee397eb4bb",
+    "available_at": "2024-12-24T16:22:04Z",
+    "evidence_ids": [
+      "SYN-medications-594"
+    ],
+    "text": "Registo de medicação: ticagrelor 90 MG Oral Tablet. Início registado: 2024-12-24T16:22:04Z. A toma efetiva não foi confirmada.",
+    "authoring": "deterministic PT template",
+    "clinical_review": "pending",
+    "language_review": "pending",
+    "structured_fields_preserved": [
+      "description",
+      "effective_at"
+    ]
+  },
+  {
+    "note_id": "PT-SYN-medications-595",
+    "patient_id": "3428c73d-cb8d-c081-e31c-bfee397eb4bb",
+    "available_at": "2024-12-24T16:52:04Z",
+    "evidence_ids": [
+      "SYN-medications-595"
+    ],
+    "text": "Registo de medicação: aspirin 81 MG Oral Tablet. Início registado: 2024-12-24T16:52:04Z. A toma efetiva não foi confirmada.",
+    "authoring": "deterministic PT template",
+    "clinical_review": "pending",
+    "language_review": "pending",
+    "structured_fields_preserved": [
+      "description",
+      "effective_at"
+    ]
+  },
+  {
+    "note_id": "PT-SYN-medications-596",
+    "patient_id": "3428c73d-cb8d-c081-e31c-bfee397eb4bb",
+    "available_at": "2024-12-24T16:52:04Z",
+    "evidence_ids": [
+      "SYN-medications-596"
+    ],
+    "text": "Registo de medicação: 24 HR metoprolol succinate 50 MG Extended Release Oral Tablet. Início registado: 2024-12-24T16:52:04Z. A toma efetiva não foi confirmada.",
+    "authoring": "deterministic PT template",
+    "clinical_review": "pending",
+    "language_review": "pending",
+    "structured_fields_preserved": [
+      "description",
+      "effective_at"
+    ]
+  },
+  {
+    "note_id": "PT-SYN-medications-597",
+    "patient_id": "3428c73d-cb8d-c081-e31c-bfee397eb4bb",
+    "available_at": "2024-12-24T16:52:04Z",
+    "evidence_ids": [
+      "SYN-medications-597"
+    ],
+    "text": "Registo de medicação: rosuvastatin calcium 10 MG Oral Tablet. Início registado: 2024-12-24T16:52:04Z. A toma efetiva não foi confirmada.",
+    "authoring": "deterministic PT template",
+    "clinical_review": "pending",
+    "language_review": "pending",
+    "structured_fields_preserved": [
+      "description",
+      "effective_at"
+    ]
+  },
+  {
+    "note_id": "PT-SYN-medications-598",
+    "patient_id": "3428c73d-cb8d-c081-e31c-bfee397eb4bb",
+    "available_at": "2024-12-24T16:52:04Z",
+    "evidence_ids": [
+      "SYN-medications-598"
+    ],
+    "text": "Registo de medicação: lisinopril 5 MG Oral Tablet. Início registado: 2024-12-24T16:52:04Z. A toma efetiva não foi confirmada.",
+    "authoring": "deterministic PT template",
+    "clinical_review": "pending",
+    "language_review": "pending",
+    "structured_fields_preserved": [
+      "description",
+      "effective_at"
+    ]
+  },
+  {
+    "note_id": "PT-SYN-medications-599",
+    "patient_id": "3428c73d-cb8d-c081-e31c-bfee397eb4bb",
+    "available_at": "2024-12-24T16:52:04Z",
+    "evidence_ids": [
+      "SYN-medications-599"
+    ],
+    "text": "Registo de medicação: prasugrel 10 MG Oral Tablet. Início registado: 2024-12-24T16:52:04Z. A toma efetiva não foi confirmada.",
+    "authoring": "deterministic PT template",
+    "clinical_review": "pending",
+    "language_review": "pending",
+    "structured_fields_preserved": [
+      "description",
+      "effective_at"
+    ]
+  },
+  {
+    "note_id": "PT-SYN-allergies-38",
+    "patient_id": "3428c73d-cb8d-c081-e31c-bfee397eb4bb",
+    "available_at": "1967-05-05T00:00:00Z",
+    "evidence_ids": [
+      "SYN-allergies-38"
+    ],
+    "text": "Registo de alergia: Allergic disposition (finding). Data: 1967-05-05T00:00:00Z. O export não fornece estado de verificação.",
+    "authoring": "deterministic PT template",
+    "clinical_review": "pending",
+    "language_review": "pending",
+    "structured_fields_preserved": [
+      "description",
+      "effective_at"
+    ]
+  },
+  {
+    "note_id": "PT-SYN-allergies-39",
+    "patient_id": "3428c73d-cb8d-c081-e31c-bfee397eb4bb",
+    "available_at": "1967-05-05T00:00:00Z",
+    "evidence_ids": [
+      "SYN-allergies-39"
+    ],
+    "text": "Registo de alergia: Bee venom (substance). Data: 1967-05-05T00:00:00Z. O export não fornece estado de verificação.",
+    "authoring": "deterministic PT template",
+    "clinical_review": "pending",
+    "language_review": "pending",
+    "structured_fields_preserved": [
+      "description",
+      "effective_at"
+    ]
+  }
+]

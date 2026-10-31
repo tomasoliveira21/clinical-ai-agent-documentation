@@ -1,0 +1,81 @@
+[
+  {
+    "scenario": "positive",
+    "labels": [
+      "indeterminate",
+      "trigger"
+    ],
+    "alert_counts": [
+      0,
+      1
+    ]
+  },
+  {
+    "scenario": "history-driven",
+    "labels": [
+      "trigger"
+    ],
+    "alert_counts": [
+      1
+    ]
+  },
+  {
+    "scenario": "correction",
+    "labels": [
+      "indeterminate",
+      "trigger",
+      "non-trigger"
+    ],
+    "alert_counts": [
+      0,
+      1,
+      0
+    ]
+  },
+  {
+    "scenario": "medication-correction",
+    "labels": [
+      "indeterminate",
+      "trigger",
+      "non-trigger"
+    ],
+    "alert_counts": [
+      0,
+      1,
+      0
+    ]
+  },
+  {
+    "scenario": "historical",
+    "labels": [
+      "indeterminate",
+      "non-trigger"
+    ],
+    "alert_counts": [
+      0,
+      0
+    ]
+  },
+  {
+    "scenario": "uncertain",
+    "labels": [
+      "indeterminate",
+      "indeterminate"
+    ],
+    "alert_counts": [
+      0,
+      0
+    ]
+  },
+  {
+    "scenario": "negated-plan",
+    "labels": [
+      "indeterminate",
+      "non-trigger"
+    ],
+    "alert_counts": [
+      0,
+      0
+    ]
+  }
+]
