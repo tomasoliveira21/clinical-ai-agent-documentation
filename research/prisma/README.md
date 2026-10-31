@@ -1,6 +1,14 @@
 # Direct literature search and review guide
 
-Updated **17 October 2026**. The active review uses direct database queries, original publications and documented supplementary identification. No Elicit account, export-processing step, screening decision or generated report is required to continue. The accepted thesis topic remains unchanged.
+Updated **31 October 2026**. The active search package uses direct database queries, original-source metadata and documented supplementary identification. The accepted thesis topic remains unchanged. Historical runs below retain their original dates and counts.
+
+## Current multi-source search — 31 October 2026
+
+The [completed search and assisted-screening package](runs/2026-10-31/README.md) contains **225 PubMed, 1,389 Europe PMC and 159 arXiv records**, plus the **84 existing candidates**. Deduplication reconciles 1,857 source entries to 1,711 distinct reports. The [priority review workbook](runs/2026-10-31/outputs/prisma-2026-10-31/revisao-literatura-150.xlsx) contains **150 references: all 84 existing candidates + 66 new references**, including all 66 P01–P64/S01–S02 notes. The [known-reference coverage audit](runs/2026-10-31/cobertura-referencias-existentes.csv) records all 84 directed queries and distinguishes their results from the 26 thematic matches.
+
+**Search acquisition and assisted title/abstract triage are complete for this recorded scope/date; human full-text eligibility and final included-study counts are not complete.** There are 1,361 proposed core exclusions, 28 preserved background references and 322 retained candidates. Of the retained candidates, 117 are in the priority list and **205 remain in the explicit annex**, without a capacity-based exclusion. The 150-reference list also preserves 28 background and five older references. It is a workload priority, not a final inclusion quota or the full retained population. OpenAlex pagination failed; the partial pilot is disclosed separately. Scopus/IEEE/ACM searches were not executed in this round.
+
+Use the [exact methods and source-specific queries](runs/2026-10-31/metodos-pesquisa.md), [criteria and appraisal form](runs/2026-10-31/criterios-e-avaliacao.md), [traceable counts](runs/2026-10-31/counts.json) and [progress flow](runs/2026-10-31/fluxo-prisma.png). Student decisions are blank; the earlier reported reading of 66 references is preserved independently. No new full-text reading total is inferred.
 
 ## Focused-query development — 20 October 2026
 
@@ -16,7 +24,7 @@ A new [direct-source run and operational flow](runs/2026-10-17/README.md) export
 
 ## Current position and reporting boundaries
 
-The repository contains an exploratory reference collection, AI-assisted notes, targeted original-source checks a direct PubMed query pilot and a complete metadata export with automated proposals and retrieval logs. These support drafting and prioritisation. They do not establish a completed literature review, a final included-study set or the student's personal reading history.
+The repository contains the current three-source search/assisted-screening package, an exploratory reference collection, AI-assisted notes and historical PubMed pilots/exports with retrieval logs. These support drafting and prioritisation. They do not establish a completed literature review, a final included-study set or the student's personal reading history.
 
 | Evidence available | What it establishes | What it does not establish |
 | --- | --- | --- |
@@ -36,8 +44,8 @@ When describing a particular paper, name the sections personally read, the findi
 
 ## Working sequence
 
-1. Use the corrected Q0/Q1 concepts and the complete 17 October run; preserve the earlier pilot as history; retain Q2 temporal/medication views for orientation. Do not return to the defective v0.1 expression.
-2. Agree the review's breadth, sources and eligibility boundaries before freezing formal searches. Prioritise close comparators for reading now; priorities are not inclusion quotas.
+1. Start with the complete 31 October multi-source package and its priority/annex lists. Preserve the 17 October execution and 20 October query development as history; do not sum their overlapping counts into the current run.
+2. Apply the documented C1–C6/E1–E6 boundaries and record student decisions. Resolve retained annex candidates before claiming a complete systematic selection; priorities are not inclusion quotas.
 3. Record only actual runs/exports and supplementary discoveries; identify duplicates and publication versions. Admit an old tool-discovered article only through an explicit, honest supplementary provenance entry and the same eligibility criteria.
 4. Build student-confirmed reading/appraisal entries and write the thematic synthesis progressively. Access failures and uncertainty stay explicit.
 5. Reconcile any declared selection flow from the active logs. If the chosen scope is focused rather than exhaustive, report that limit; do not manufacture a completed PRISMA flow.
@@ -50,7 +58,8 @@ Obsolete exploratory tool payloads and their long audit/guide were removed from 
 
 ## Contents
 
-- [Current direct execution](#direct-execution-on-17-october-2026)
+- [Current multi-source package](#current-multi-source-search--31-october-2026)
+- [Historical direct execution](#direct-execution-on-17-october-2026)
 - [Search strategy](#search-strategy)
 - [PubMed pilot](#pubmed-pilot)
 - [Paper-route register](#paper-route-register)
@@ -63,6 +72,8 @@ Obsolete exploratory tool payloads and their long audit/guide were removed from 
 - [Work plan](#work-plan)
 
 ## Search strategy
+
+**Active execution:** use the [31 October source-specific strategies](runs/2026-10-31/metodos-pesquisa.md). The version history and broad-query development below remain historical context; they do not replace that recorded run.
 
 Query version **0.2** retains the corrected original Q0/Q1 concept blocks. Workflow amendment **0.3-draft, 17 October 2026** makes direct-source searches and explicit supplementary identification the active route. It does not change query terms or imply a new search execution. The direct PubMed pilot of 13 October is documented below; Scopus and other platform translations remain unexecuted drafts.
 

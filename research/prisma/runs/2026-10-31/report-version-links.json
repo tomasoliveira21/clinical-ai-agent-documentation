@@ -1,0 +1,744 @@
+[
+  {
+    "record_a": "R0003",
+    "record_b": "R0522",
+    "relationship": "possible_version_same_title",
+    "evidence": "Exact normalized title; distinct identifiers; author/version check needed.",
+    "study_identity": "not independently adjudicated"
+  },
+  {
+    "record_a": "R0021",
+    "record_b": "R1584",
+    "relationship": "possible_version_same_title",
+    "evidence": "Exact normalized title; distinct identifiers; author/version check needed.",
+    "study_identity": "not independently adjudicated"
+  },
+  {
+    "record_a": "R0081",
+    "record_b": "R1601",
+    "relationship": "possible_version_same_title",
+    "evidence": "Exact normalized title; distinct identifiers; author/version check needed.",
+    "study_identity": "not independently adjudicated"
+  },
+  {
+    "record_a": "R0084",
+    "record_b": "R0128",
+    "relationship": "possible_version_same_title",
+    "evidence": "Exact normalized title; distinct identifiers; author/version check needed.",
+    "study_identity": "not independently adjudicated"
+  },
+  {
+    "record_a": "R0099",
+    "record_b": "R1564",
+    "relationship": "possible_version_same_title",
+    "evidence": "Exact normalized title; distinct identifiers; author/version check needed.",
+    "study_identity": "not independently adjudicated"
+  },
+  {
+    "record_a": "R0101",
+    "record_b": "R1543",
+    "relationship": "possible_version_same_title",
+    "evidence": "Exact normalized title; distinct identifiers; author/version check needed.",
+    "study_identity": "not independently adjudicated"
+  },
+  {
+    "record_a": "R0102",
+    "record_b": "R1572",
+    "relationship": "possible_version_same_title",
+    "evidence": "Exact normalized title; distinct identifiers; author/version check needed.",
+    "study_identity": "not independently adjudicated"
+  },
+  {
+    "record_a": "R0109",
+    "record_b": "R0991",
+    "relationship": "possible_version_same_title",
+    "evidence": "Exact normalized title; distinct identifiers; author/version check needed.",
+    "study_identity": "not independently adjudicated"
+  },
+  {
+    "record_a": "R0116",
+    "record_b": "R1578",
+    "relationship": "possible_version_same_title",
+    "evidence": "Exact normalized title; distinct identifiers; author/version check needed.",
+    "study_identity": "not independently adjudicated"
+  },
+  {
+    "record_a": "R0130",
+    "record_b": "R1542",
+    "relationship": "possible_version_same_title",
+    "evidence": "Exact normalized title; distinct identifiers; author/version check needed.",
+    "study_identity": "not independently adjudicated"
+  },
+  {
+    "record_a": "R0135",
+    "record_b": "R1577",
+    "relationship": "possible_version_same_title",
+    "evidence": "Exact normalized title; distinct identifiers; author/version check needed.",
+    "study_identity": "not independently adjudicated"
+  },
+  {
+    "record_a": "R0145",
+    "record_b": "R1539",
+    "relationship": "possible_version_same_title",
+    "evidence": "Exact normalized title; distinct identifiers; author/version check needed.",
+    "study_identity": "not independently adjudicated"
+  },
+  {
+    "record_a": "R0151",
+    "record_b": "R1530",
+    "relationship": "possible_version_same_title",
+    "evidence": "Exact normalized title; distinct identifiers; author/version check needed.",
+    "study_identity": "not independently adjudicated"
+  },
+  {
+    "record_a": "R0160",
+    "record_b": "R0829",
+    "relationship": "possible_version_same_title",
+    "evidence": "Exact normalized title; distinct identifiers; author/version check needed.",
+    "study_identity": "not independently adjudicated"
+  },
+  {
+    "record_a": "R0168",
+    "record_b": "R1516",
+    "relationship": "preprint_links_journal_doi",
+    "evidence": "arXiv metadata journal DOI; distinct report versions.",
+    "study_identity": "not independently adjudicated"
+  },
+  {
+    "record_a": "R0170",
+    "record_b": "R1526",
+    "relationship": "possible_version_same_title",
+    "evidence": "Exact normalized title; distinct identifiers; author/version check needed.",
+    "study_identity": "not independently adjudicated"
+  },
+  {
+    "record_a": "R0172",
+    "record_b": "R1532",
+    "relationship": "possible_version_same_title",
+    "evidence": "Exact normalized title; distinct identifiers; author/version check needed.",
+    "study_identity": "not independently adjudicated"
+  },
+  {
+    "record_a": "R0173",
+    "record_b": "R0183",
+    "relationship": "possible_version_same_title",
+    "evidence": "Exact normalized title; distinct identifiers; author/version check needed.",
+    "study_identity": "not independently adjudicated"
+  },
+  {
+    "record_a": "R0194",
+    "record_b": "R1524",
+    "relationship": "possible_version_same_title",
+    "evidence": "Exact normalized title; distinct identifiers; author/version check needed.",
+    "study_identity": "not independently adjudicated"
+  },
+  {
+    "record_a": "R0209",
+    "record_b": "R1504",
+    "relationship": "possible_version_same_title",
+    "evidence": "Exact normalized title; distinct identifiers; author/version check needed.",
+    "study_identity": "not independently adjudicated"
+  },
+  {
+    "record_a": "R0242",
+    "record_b": "R0272",
+    "relationship": "possible_version_same_title",
+    "evidence": "Exact normalized title; distinct identifiers; author/version check needed.",
+    "study_identity": "not independently adjudicated"
+  },
+  {
+    "record_a": "R0243",
+    "record_b": "R0266",
+    "relationship": "possible_version_same_title",
+    "evidence": "Exact normalized title; distinct identifiers; author/version check needed.",
+    "study_identity": "not independently adjudicated"
+  },
+  {
+    "record_a": "R0268",
+    "record_b": "R0346",
+    "relationship": "possible_version_same_title",
+    "evidence": "Exact normalized title; distinct identifiers; author/version check needed.",
+    "study_identity": "not independently adjudicated"
+  },
+  {
+    "record_a": "R0290",
+    "record_b": "R0294",
+    "relationship": "possible_version_same_title",
+    "evidence": "Exact normalized title; distinct identifiers; author/version check needed.",
+    "study_identity": "not independently adjudicated"
+  },
+  {
+    "record_a": "R0325",
+    "record_b": "R0493",
+    "relationship": "possible_version_same_title",
+    "evidence": "Exact normalized title; distinct identifiers; author/version check needed.",
+    "study_identity": "not independently adjudicated"
+  },
+  {
+    "record_a": "R0336",
+    "record_b": "R0439",
+    "relationship": "possible_version_same_title",
+    "evidence": "Exact normalized title; distinct identifiers; author/version check needed.",
+    "study_identity": "not independently adjudicated"
+  },
+  {
+    "record_a": "R0343",
+    "record_b": "R0528",
+    "relationship": "possible_version_same_title",
+    "evidence": "Exact normalized title; distinct identifiers; author/version check needed.",
+    "study_identity": "not independently adjudicated"
+  },
+  {
+    "record_a": "R0348",
+    "record_b": "R0545",
+    "relationship": "possible_version_same_title",
+    "evidence": "Exact normalized title; distinct identifiers; author/version check needed.",
+    "study_identity": "not independently adjudicated"
+  },
+  {
+    "record_a": "R0366",
+    "record_b": "R0384",
+    "relationship": "possible_version_same_title",
+    "evidence": "Exact normalized title; distinct identifiers; author/version check needed.",
+    "study_identity": "not independently adjudicated"
+  },
+  {
+    "record_a": "R0366",
+    "record_b": "R0734",
+    "relationship": "possible_version_same_title",
+    "evidence": "Exact normalized title; distinct identifiers; author/version check needed.",
+    "study_identity": "not independently adjudicated"
+  },
+  {
+    "record_a": "R0374",
+    "record_b": "R0495",
+    "relationship": "possible_version_same_title",
+    "evidence": "Exact normalized title; distinct identifiers; author/version check needed.",
+    "study_identity": "not independently adjudicated"
+  },
+  {
+    "record_a": "R0384",
+    "record_b": "R0734",
+    "relationship": "possible_version_same_title",
+    "evidence": "Exact normalized title; distinct identifiers; author/version check needed.",
+    "study_identity": "not independently adjudicated"
+  },
+  {
+    "record_a": "R0404",
+    "record_b": "R0864",
+    "relationship": "possible_version_same_title",
+    "evidence": "Exact normalized title; distinct identifiers; author/version check needed.",
+    "study_identity": "not independently adjudicated"
+  },
+  {
+    "record_a": "R0423",
+    "record_b": "R0435",
+    "relationship": "possible_version_same_title",
+    "evidence": "Exact normalized title; distinct identifiers; author/version check needed.",
+    "study_identity": "not independently adjudicated"
+  },
+  {
+    "record_a": "R0425",
+    "record_b": "R0594",
+    "relationship": "possible_version_same_title",
+    "evidence": "Exact normalized title; distinct identifiers; author/version check needed.",
+    "study_identity": "not independently adjudicated"
+  },
+  {
+    "record_a": "R0441",
+    "record_b": "R0478",
+    "relationship": "possible_version_same_title",
+    "evidence": "Exact normalized title; distinct identifiers; author/version check needed.",
+    "study_identity": "not independently adjudicated"
+  },
+  {
+    "record_a": "R0450",
+    "record_b": "R0494",
+    "relationship": "possible_version_same_title",
+    "evidence": "Exact normalized title; distinct identifiers; author/version check needed.",
+    "study_identity": "not independently adjudicated"
+  },
+  {
+    "record_a": "R0465",
+    "record_b": "R0716",
+    "relationship": "possible_version_same_title",
+    "evidence": "Exact normalized title; distinct identifiers; author/version check needed.",
+    "study_identity": "not independently adjudicated"
+  },
+  {
+    "record_a": "R0480",
+    "record_b": "R0579",
+    "relationship": "possible_version_same_title",
+    "evidence": "Exact normalized title; distinct identifiers; author/version check needed.",
+    "study_identity": "not independently adjudicated"
+  },
+  {
+    "record_a": "R0498",
+    "record_b": "R0595",
+    "relationship": "possible_version_same_title",
+    "evidence": "Exact normalized title; distinct identifiers; author/version check needed.",
+    "study_identity": "not independently adjudicated"
+  },
+  {
+    "record_a": "R0513",
+    "record_b": "R0647",
+    "relationship": "possible_version_same_title",
+    "evidence": "Exact normalized title; distinct identifiers; author/version check needed.",
+    "study_identity": "not independently adjudicated"
+  },
+  {
+    "record_a": "R0532",
+    "record_b": "R0590",
+    "relationship": "possible_version_same_title",
+    "evidence": "Exact normalized title; distinct identifiers; author/version check needed.",
+    "study_identity": "not independently adjudicated"
+  },
+  {
+    "record_a": "R0575",
+    "record_b": "R0944",
+    "relationship": "possible_version_same_title",
+    "evidence": "Exact normalized title; distinct identifiers; author/version check needed.",
+    "study_identity": "not independently adjudicated"
+  },
+  {
+    "record_a": "R0646",
+    "record_b": "R0693",
+    "relationship": "possible_version_same_title",
+    "evidence": "Exact normalized title; distinct identifiers; author/version check needed.",
+    "study_identity": "not independently adjudicated"
+  },
+  {
+    "record_a": "R0653",
+    "record_b": "R1043",
+    "relationship": "possible_version_same_title",
+    "evidence": "Exact normalized title; distinct identifiers; author/version check needed.",
+    "study_identity": "not independently adjudicated"
+  },
+  {
+    "record_a": "R0656",
+    "record_b": "R0776",
+    "relationship": "possible_version_same_title",
+    "evidence": "Exact normalized title; distinct identifiers; author/version check needed.",
+    "study_identity": "not independently adjudicated"
+  },
+  {
+    "record_a": "R0661",
+    "record_b": "R0862",
+    "relationship": "possible_version_same_title",
+    "evidence": "Exact normalized title; distinct identifiers; author/version check needed.",
+    "study_identity": "not independently adjudicated"
+  },
+  {
+    "record_a": "R0680",
+    "record_b": "R0758",
+    "relationship": "possible_version_same_title",
+    "evidence": "Exact normalized title; distinct identifiers; author/version check needed.",
+    "study_identity": "not independently adjudicated"
+  },
+  {
+    "record_a": "R0682",
+    "record_b": "R0787",
+    "relationship": "possible_version_same_title",
+    "evidence": "Exact normalized title; distinct identifiers; author/version check needed.",
+    "study_identity": "not independently adjudicated"
+  },
+  {
+    "record_a": "R0682",
+    "record_b": "R0788",
+    "relationship": "possible_version_same_title",
+    "evidence": "Exact normalized title; distinct identifiers; author/version check needed.",
+    "study_identity": "not independently adjudicated"
+  },
+  {
+    "record_a": "R0704",
+    "record_b": "R0768",
+    "relationship": "possible_version_same_title",
+    "evidence": "Exact normalized title; distinct identifiers; author/version check needed.",
+    "study_identity": "not independently adjudicated"
+  },
+  {
+    "record_a": "R0714",
+    "record_b": "R0869",
+    "relationship": "possible_version_same_title",
+    "evidence": "Exact normalized title; distinct identifiers; author/version check needed.",
+    "study_identity": "not independently adjudicated"
+  },
+  {
+    "record_a": "R0722",
+    "record_b": "R1132",
+    "relationship": "possible_version_same_title",
+    "evidence": "Exact normalized title; distinct identifiers; author/version check needed.",
+    "study_identity": "not independently adjudicated"
+  },
+  {
+    "record_a": "R0767",
+    "record_b": "R1007",
+    "relationship": "possible_version_same_title",
+    "evidence": "Exact normalized title; distinct identifiers; author/version check needed.",
+    "study_identity": "not independently adjudicated"
+  },
+  {
+    "record_a": "R0787",
+    "record_b": "R0788",
+    "relationship": "possible_version_same_title",
+    "evidence": "Exact normalized title; distinct identifiers; author/version check needed.",
+    "study_identity": "not independently adjudicated"
+  },
+  {
+    "record_a": "R0792",
+    "record_b": "R0826",
+    "relationship": "possible_version_same_title",
+    "evidence": "Exact normalized title; distinct identifiers; author/version check needed.",
+    "study_identity": "not independently adjudicated"
+  },
+  {
+    "record_a": "R0792",
+    "record_b": "R1011",
+    "relationship": "possible_version_same_title",
+    "evidence": "Exact normalized title; distinct identifiers; author/version check needed.",
+    "study_identity": "not independently adjudicated"
+  },
+  {
+    "record_a": "R0792",
+    "record_b": "R1353",
+    "relationship": "possible_version_same_title",
+    "evidence": "Exact normalized title; distinct identifiers; author/version check needed.",
+    "study_identity": "not independently adjudicated"
+  },
+  {
+    "record_a": "R0800",
+    "record_b": "R0958",
+    "relationship": "possible_version_same_title",
+    "evidence": "Exact normalized title; distinct identifiers; author/version check needed.",
+    "study_identity": "not independently adjudicated"
+  },
+  {
+    "record_a": "R0821",
+    "record_b": "R1082",
+    "relationship": "possible_version_same_title",
+    "evidence": "Exact normalized title; distinct identifiers; author/version check needed.",
+    "study_identity": "not independently adjudicated"
+  },
+  {
+    "record_a": "R0826",
+    "record_b": "R1011",
+    "relationship": "possible_version_same_title",
+    "evidence": "Exact normalized title; distinct identifiers; author/version check needed.",
+    "study_identity": "not independently adjudicated"
+  },
+  {
+    "record_a": "R0826",
+    "record_b": "R1353",
+    "relationship": "possible_version_same_title",
+    "evidence": "Exact normalized title; distinct identifiers; author/version check needed.",
+    "study_identity": "not independently adjudicated"
+  },
+  {
+    "record_a": "R0841",
+    "record_b": "R1217",
+    "relationship": "possible_version_same_title",
+    "evidence": "Exact normalized title; distinct identifiers; author/version check needed.",
+    "study_identity": "not independently adjudicated"
+  },
+  {
+    "record_a": "R0857",
+    "record_b": "R0909",
+    "relationship": "possible_version_same_title",
+    "evidence": "Exact normalized title; distinct identifiers; author/version check needed.",
+    "study_identity": "not independently adjudicated"
+  },
+  {
+    "record_a": "R0870",
+    "record_b": "R1098",
+    "relationship": "possible_version_same_title",
+    "evidence": "Exact normalized title; distinct identifiers; author/version check needed.",
+    "study_identity": "not independently adjudicated"
+  },
+  {
+    "record_a": "R0877",
+    "record_b": "R0987",
+    "relationship": "possible_version_same_title",
+    "evidence": "Exact normalized title; distinct identifiers; author/version check needed.",
+    "study_identity": "not independently adjudicated"
+  },
+  {
+    "record_a": "R0879",
+    "record_b": "R0988",
+    "relationship": "possible_version_same_title",
+    "evidence": "Exact normalized title; distinct identifiers; author/version check needed.",
+    "study_identity": "not independently adjudicated"
+  },
+  {
+    "record_a": "R0880",
+    "record_b": "R0993",
+    "relationship": "possible_version_same_title",
+    "evidence": "Exact normalized title; distinct identifiers; author/version check needed.",
+    "study_identity": "not independently adjudicated"
+  },
+  {
+    "record_a": "R0889",
+    "record_b": "R1153",
+    "relationship": "possible_version_same_title",
+    "evidence": "Exact normalized title; distinct identifiers; author/version check needed.",
+    "study_identity": "not independently adjudicated"
+  },
+  {
+    "record_a": "R0922",
+    "record_b": "R1058",
+    "relationship": "possible_version_same_title",
+    "evidence": "Exact normalized title; distinct identifiers; author/version check needed.",
+    "study_identity": "not independently adjudicated"
+  },
+  {
+    "record_a": "R0924",
+    "record_b": "R1148",
+    "relationship": "possible_version_same_title",
+    "evidence": "Exact normalized title; distinct identifiers; author/version check needed.",
+    "study_identity": "not independently adjudicated"
+  },
+  {
+    "record_a": "R0938",
+    "record_b": "R1108",
+    "relationship": "possible_version_same_title",
+    "evidence": "Exact normalized title; distinct identifiers; author/version check needed.",
+    "study_identity": "not independently adjudicated"
+  },
+  {
+    "record_a": "R0941",
+    "record_b": "R1602",
+    "relationship": "possible_version_same_title",
+    "evidence": "Exact normalized title; distinct identifiers; author/version check needed.",
+    "study_identity": "not independently adjudicated"
+  },
+  {
+    "record_a": "R1009",
+    "record_b": "R1053",
+    "relationship": "possible_version_same_title",
+    "evidence": "Exact normalized title; distinct identifiers; author/version check needed.",
+    "study_identity": "not independently adjudicated"
+  },
+  {
+    "record_a": "R1011",
+    "record_b": "R1353",
+    "relationship": "possible_version_same_title",
+    "evidence": "Exact normalized title; distinct identifiers; author/version check needed.",
+    "study_identity": "not independently adjudicated"
+  },
+  {
+    "record_a": "R1023",
+    "record_b": "R1101",
+    "relationship": "possible_version_same_title",
+    "evidence": "Exact normalized title; distinct identifiers; author/version check needed.",
+    "study_identity": "not independently adjudicated"
+  },
+  {
+    "record_a": "R1067",
+    "record_b": "R1188",
+    "relationship": "possible_version_same_title",
+    "evidence": "Exact normalized title; distinct identifiers; author/version check needed.",
+    "study_identity": "not independently adjudicated"
+  },
+  {
+    "record_a": "R1125",
+    "record_b": "R1205",
+    "relationship": "possible_version_same_title",
+    "evidence": "Exact normalized title; distinct identifiers; author/version check needed.",
+    "study_identity": "not independently adjudicated"
+  },
+  {
+    "record_a": "R1126",
+    "record_b": "R1167",
+    "relationship": "possible_version_same_title",
+    "evidence": "Exact normalized title; distinct identifiers; author/version check needed.",
+    "study_identity": "not independently adjudicated"
+  },
+  {
+    "record_a": "R1142",
+    "record_b": "R1213",
+    "relationship": "possible_version_same_title",
+    "evidence": "Exact normalized title; distinct identifiers; author/version check needed.",
+    "study_identity": "not independently adjudicated"
+  },
+  {
+    "record_a": "R1189",
+    "record_b": "R1243",
+    "relationship": "possible_version_same_title",
+    "evidence": "Exact normalized title; distinct identifiers; author/version check needed.",
+    "study_identity": "not independently adjudicated"
+  },
+  {
+    "record_a": "R1207",
+    "record_b": "R1257",
+    "relationship": "possible_version_same_title",
+    "evidence": "Exact normalized title; distinct identifiers; author/version check needed.",
+    "study_identity": "not independently adjudicated"
+  },
+  {
+    "record_a": "R1222",
+    "record_b": "R1236",
+    "relationship": "possible_version_same_title",
+    "evidence": "Exact normalized title; distinct identifiers; author/version check needed.",
+    "study_identity": "not independently adjudicated"
+  },
+  {
+    "record_a": "R1253",
+    "record_b": "R1414",
+    "relationship": "possible_version_same_title",
+    "evidence": "Exact normalized title; distinct identifiers; author/version check needed.",
+    "study_identity": "not independently adjudicated"
+  },
+  {
+    "record_a": "R1259",
+    "record_b": "R1311",
+    "relationship": "possible_version_same_title",
+    "evidence": "Exact normalized title; distinct identifiers; author/version check needed.",
+    "study_identity": "not independently adjudicated"
+  },
+  {
+    "record_a": "R1276",
+    "record_b": "R1305",
+    "relationship": "possible_version_same_title",
+    "evidence": "Exact normalized title; distinct identifiers; author/version check needed.",
+    "study_identity": "not independently adjudicated"
+  },
+  {
+    "record_a": "R1283",
+    "record_b": "R1326",
+    "relationship": "possible_version_same_title",
+    "evidence": "Exact normalized title; distinct identifiers; author/version check needed.",
+    "study_identity": "not independently adjudicated"
+  },
+  {
+    "record_a": "R1284",
+    "record_b": "R1325",
+    "relationship": "possible_version_same_title",
+    "evidence": "Exact normalized title; distinct identifiers; author/version check needed.",
+    "study_identity": "not independently adjudicated"
+  },
+  {
+    "record_a": "R1291",
+    "record_b": "R1327",
+    "relationship": "possible_version_same_title",
+    "evidence": "Exact normalized title; distinct identifiers; author/version check needed.",
+    "study_identity": "not independently adjudicated"
+  },
+  {
+    "record_a": "R1303",
+    "record_b": "R1313",
+    "relationship": "possible_version_same_title",
+    "evidence": "Exact normalized title; distinct identifiers; author/version check needed.",
+    "study_identity": "not independently adjudicated"
+  },
+  {
+    "record_a": "R1331",
+    "record_b": "R1361",
+    "relationship": "possible_version_same_title",
+    "evidence": "Exact normalized title; distinct identifiers; author/version check needed.",
+    "study_identity": "not independently adjudicated"
+  },
+  {
+    "record_a": "R1375",
+    "record_b": "R1379",
+    "relationship": "possible_version_same_title",
+    "evidence": "Exact normalized title; distinct identifiers; author/version check needed.",
+    "study_identity": "not independently adjudicated"
+  },
+  {
+    "record_a": "R1404",
+    "record_b": "R1423",
+    "relationship": "possible_version_same_title",
+    "evidence": "Exact normalized title; distinct identifiers; author/version check needed.",
+    "study_identity": "not independently adjudicated"
+  },
+  {
+    "record_a": "R1405",
+    "record_b": "R1406",
+    "relationship": "possible_version_same_title",
+    "evidence": "Exact normalized title; distinct identifiers; author/version check needed.",
+    "study_identity": "not independently adjudicated"
+  },
+  {
+    "record_a": "R1427",
+    "record_b": "R1434",
+    "relationship": "possible_version_same_title",
+    "evidence": "Exact normalized title; distinct identifiers; author/version check needed.",
+    "study_identity": "not independently adjudicated"
+  },
+  {
+    "record_a": "R1483",
+    "record_b": "R1489",
+    "relationship": "possible_version_same_title",
+    "evidence": "Exact normalized title; distinct identifiers; author/version check needed.",
+    "study_identity": "not independently adjudicated"
+  },
+  {
+    "record_a": "R1500",
+    "record_b": "R1669",
+    "relationship": "possible_version_same_title",
+    "evidence": "Exact normalized title; distinct identifiers; author/version check needed.",
+    "study_identity": "not independently adjudicated"
+  },
+  {
+    "record_a": "R1520",
+    "record_b": "R1665",
+    "relationship": "possible_version_same_title",
+    "evidence": "Exact normalized title; distinct identifiers; author/version check needed.",
+    "study_identity": "not independently adjudicated"
+  },
+  {
+    "record_a": "R1546",
+    "record_b": "R1667",
+    "relationship": "possible_version_same_title",
+    "evidence": "Exact normalized title; distinct identifiers; author/version check needed.",
+    "study_identity": "not independently adjudicated"
+  },
+  {
+    "record_a": "R1563",
+    "record_b": "R1692",
+    "relationship": "possible_version_same_title",
+    "evidence": "Exact normalized title; distinct identifiers; author/version check needed.",
+    "study_identity": "not independently adjudicated"
+  },
+  {
+    "record_a": "R1576",
+    "record_b": "R1690",
+    "relationship": "possible_version_same_title",
+    "evidence": "Exact normalized title; distinct identifiers; author/version check needed.",
+    "study_identity": "not independently adjudicated"
+  },
+  {
+    "record_a": "R0258",
+    "record_b": "R0102",
+    "relationship": "possible_version_supported_by_abstract",
+    "evidence": "Temporal summarization: matching task, datasets and temporal synthesis; confirm complete authors/version.",
+    "study_identity": "confirm final report and shared cohort before synthesis"
+  },
+  {
+    "record_a": "R1224",
+    "record_b": "R1280",
+    "relationship": "possible_version_supported_by_abstract",
+    "evidence": "Clinical text summarization preprint/final title variant; existing P42 note.",
+    "study_identity": "confirm final report and shared cohort before synthesis"
+  },
+  {
+    "record_a": "R0098",
+    "record_b": "R0020",
+    "relationship": "possible_version_supported_by_abstract",
+    "evidence": "SAFE-AI alternate title; same named method/medication-chart task.",
+    "study_identity": "confirm final report and shared cohort before synthesis"
+  },
+  {
+    "record_a": "R0568",
+    "record_b": "R0367",
+    "relationship": "possible_version_supported_by_abstract",
+    "evidence": "CAR-T adverse events: matching dataset size, products, model and evaluation in abstracts.",
+    "study_identity": "confirm final report and shared cohort before synthesis"
+  },
+  {
+    "record_a": "R0004",
+    "record_b": "R0053",
+    "relationship": "possible_version_supported_by_abstract",
+    "evidence": "GLLaucoMed: same 1,250 subjects, medication fields, clinician split and five models; final/preprint title variant.",
+    "study_identity": "verify final versus preprint before synthesis"
+  }
+]

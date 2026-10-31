@@ -1,0 +1,2444 @@
+[
+  {
+    "left": 136,
+    "right": 126,
+    "key_type": "title_year",
+    "key": "alargelanguagemodelframeworkforrelativetimelineextractionfrompubmedcasereports|2025"
+  },
+  {
+    "left": 228,
+    "right": 9,
+    "key_type": "doi",
+    "key": "10.1093/jamiaopen/ooag167"
+  },
+  {
+    "left": 228,
+    "right": 9,
+    "key_type": "pmid",
+    "key": "42857748"
+  },
+  {
+    "left": 228,
+    "right": 9,
+    "key_type": "title_year",
+    "key": "rxreduceamedicationdeprescribingagentframeworkleveraginglargelanguagemodelstooptimizeprotonpumpinhibitoruse|2026"
+  },
+  {
+    "left": 230,
+    "right": 56,
+    "key_type": "doi",
+    "key": "10.1007/s00117-026-01632-4"
+  },
+  {
+    "left": 230,
+    "right": 56,
+    "key_type": "pmid",
+    "key": "42334582"
+  },
+  {
+    "left": 230,
+    "right": 56,
+    "key_type": "title_year",
+    "key": "keepingtrackofthingslargelanguagemodelsforpatientsynopsessourceboundsystemforclinicalinformationsystems|2026"
+  },
+  {
+    "left": 236,
+    "right": 163,
+    "key_type": "doi",
+    "key": "10.3389/fdata.2024.1371680"
+  },
+  {
+    "left": 236,
+    "right": 163,
+    "key_type": "pmid",
+    "key": "38988646"
+  },
+  {
+    "left": 236,
+    "right": 163,
+    "key_type": "title_year",
+    "key": "medt5sqlatransformersbasedlargelanguagemodelfortexttosqlconversioninthehealthcaredomain|2024"
+  },
+  {
+    "left": 239,
+    "right": 60,
+    "key_type": "doi",
+    "key": "10.1038/s41746-026-02664-9"
+  },
+  {
+    "left": 239,
+    "right": 60,
+    "key_type": "pmid",
+    "key": "42277300"
+  },
+  {
+    "left": 239,
+    "right": 60,
+    "key_type": "title_year",
+    "key": "embeddingsofclinicalcodesenableknowledgegroundedaiinmedicine|2026"
+  },
+  {
+    "left": 240,
+    "right": 98,
+    "key_type": "doi",
+    "key": "10.1038/s43856-025-01283-x"
+  },
+  {
+    "left": 240,
+    "right": 98,
+    "key_type": "pmid",
+    "key": "41420084"
+  },
+  {
+    "left": 240,
+    "right": 98,
+    "key_type": "title_year",
+    "key": "simulatedpatientsystemspoweredbylargelanguagemodelbasedaiagentsofferpotentialfortransformingmedicaleducation|2025"
+  },
+  {
+    "left": 241,
+    "right": 101,
+    "key_type": "doi",
+    "key": "10.18653/v1/2025.findings-emnlp.1128"
+  },
+  {
+    "left": 241,
+    "right": 101,
+    "key_type": "pmid",
+    "key": "41399802"
+  },
+  {
+    "left": 241,
+    "right": 101,
+    "key_type": "title_year",
+    "key": "largelanguagemodelswithtemporalreasoningforlongitudinalclinicalsummarizationandprediction|2025"
+  },
+  {
+    "left": 242,
+    "right": 70,
+    "key_type": "doi",
+    "key": "10.1109/jbhi.2026.3691375"
+  },
+  {
+    "left": 242,
+    "right": 70,
+    "key_type": "pmid",
+    "key": "42096393"
+  },
+  {
+    "left": 242,
+    "right": 70,
+    "key_type": "title_year",
+    "key": "lelnalargelanguagemodeldynamicallyenhancedlearningnetworkforpatientsimilaritycalculation|2026"
+  },
+  {
+    "left": 248,
+    "right": 106,
+    "key_type": "doi",
+    "key": "10.1007/s13755-025-00390-2"
+  },
+  {
+    "left": 248,
+    "right": 106,
+    "key_type": "pmid",
+    "key": "41250680"
+  },
+  {
+    "left": 248,
+    "right": 106,
+    "key_type": "title_year",
+    "key": "structuredreflectivereasoningforprecisemedicalknowledgegraphretrievalaugmentedgeneration|2025"
+  },
+  {
+    "left": 253,
+    "right": 69,
+    "key_type": "doi",
+    "key": "10.1371/journal.pdig.0001326"
+  },
+  {
+    "left": 253,
+    "right": 69,
+    "key_type": "pmid",
+    "key": "42096401"
+  },
+  {
+    "left": 253,
+    "right": 69,
+    "key_type": "title_year",
+    "key": "largelanguagemodelsarepoorclinicaladministratorsanevaluationofstructuredqueriesinrealworldelectronichealthrecords|2026"
+  },
+  {
+    "left": 255,
+    "right": 29,
+    "key_type": "doi",
+    "key": "10.1109/jbhi.2026.3727471"
+  },
+  {
+    "left": 255,
+    "right": 29,
+    "key_type": "pmid",
+    "key": "42647701"
+  },
+  {
+    "left": 255,
+    "right": 29,
+    "key_type": "title_year",
+    "key": "guardmllmoverconfidenceawaredynamicfusionforearlyoutcomeprediction|2026"
+  },
+  {
+    "left": 258,
+    "right": 38,
+    "key_type": "doi",
+    "key": "10.1002/cpt.70421"
+  },
+  {
+    "left": 258,
+    "right": 38,
+    "key_type": "pmid",
+    "key": "42572160"
+  },
+  {
+    "left": 258,
+    "right": 38,
+    "key_type": "title_year",
+    "key": "promptengineeringoflargelanguagemodelsformedicationdosecalculation|2026"
+  },
+  {
+    "left": 261,
+    "right": 145,
+    "key_type": "doi",
+    "key": "10.18653/v1/2024.emnlp-main.1245"
+  },
+  {
+    "left": 261,
+    "right": 145,
+    "key_type": "pmid",
+    "key": "40018366"
+  },
+  {
+    "left": 261,
+    "right": 145,
+    "key_type": "title_year",
+    "key": "ehragentcodeempowerslargelanguagemodelsforfewshotcomplextabularreasoningonelectronichealthrecords|2024"
+  },
+  {
+    "left": 263,
+    "right": 82,
+    "key_type": "doi",
+    "key": "10.1186/s12911-026-03366-8"
+  },
+  {
+    "left": 263,
+    "right": 82,
+    "key_type": "pmid",
+    "key": "41742185"
+  },
+  {
+    "left": 263,
+    "right": 82,
+    "key_type": "title_year",
+    "key": "evaluatinglargelanguagemodelsforclinicalnoteprocessinglocalfinetuningandinternalexternalvalidationusingelectronichealthrecordsfromsouthasia|2026"
+  },
+  {
+    "left": 266,
+    "right": 48,
+    "key_type": "doi",
+    "key": "10.64898/2026.06.19.26355815"
+  },
+  {
+    "left": 266,
+    "right": 48,
+    "key_type": "title_year",
+    "key": "phoagentsalargelanguagemodelpoweredmultiagentsystemforpredictinghealthoutcomes|2026"
+  },
+  {
+    "left": 271,
+    "right": 49,
+    "key_type": "doi",
+    "key": "10.1371/journal.pdig.0001491"
+  },
+  {
+    "left": 271,
+    "right": 49,
+    "key_type": "pmid",
+    "key": "42424264"
+  },
+  {
+    "left": 271,
+    "right": 49,
+    "key_type": "title_year",
+    "key": "largelanguagemodelgeneratedclinicalsummariesinemergencydepartmentsablindedcomparisonstudy|2026"
+  },
+  {
+    "left": 276,
+    "right": 44,
+    "key_type": "doi",
+    "key": "10.3350/cmh.2026.0258"
+  },
+  {
+    "left": 276,
+    "right": 44,
+    "key_type": "pmid",
+    "key": "42487578"
+  },
+  {
+    "left": 276,
+    "right": 44,
+    "key_type": "title_year",
+    "key": "artificialintelligenceandgenerativemodelsinhepatologyfromlargelanguagemodelstodigitalpathologyinliverdiseasediagnosisandtreatment|2026"
+  },
+  {
+    "left": 278,
+    "right": 18,
+    "key_type": "doi",
+    "key": "10.1159/ear/acrag006"
+  },
+  {
+    "left": 278,
+    "right": 18,
+    "key_type": "pmid",
+    "key": "42758653"
+  },
+  {
+    "left": 278,
+    "right": 18,
+    "key_type": "title_year",
+    "key": "artificialintelligenceenabledprescribinginopioidusedisordercaredecisionsupportriskscoreslargelanguagemodelcopilotsanddigitaltherapeutics20242025|2026"
+  },
+  {
+    "left": 280,
+    "right": 120,
+    "key_type": "doi",
+    "key": "10.1200/cci-25-00011"
+  },
+  {
+    "left": 280,
+    "right": 120,
+    "key_type": "pmid",
+    "key": "40911811"
+  },
+  {
+    "left": 280,
+    "right": 120,
+    "key_type": "title_year",
+    "key": "enhancingoncologyspecificquestionansweringwithlargelanguagemodelsthroughfinetunedembeddingswithsyntheticdata|2025"
+  },
+  {
+    "left": 286,
+    "right": 47,
+    "key_type": "doi",
+    "key": "10.2196/91249"
+  },
+  {
+    "left": 286,
+    "right": 47,
+    "key_type": "pmid",
+    "key": "42430721"
+  },
+  {
+    "left": 286,
+    "right": 47,
+    "key_type": "title_year",
+    "key": "naturallanguageprocessingappliedtopsychiatricclinicalnotesscopingreview|2026"
+  },
+  {
+    "left": 287,
+    "right": 62,
+    "key_type": "doi",
+    "key": "10.1016/j.neunet.2026.109178"
+  },
+  {
+    "left": 287,
+    "right": 62,
+    "key_type": "pmid",
+    "key": "42214929"
+  },
+  {
+    "left": 287,
+    "right": 62,
+    "key_type": "title_year",
+    "key": "largelanguagemodelaugmentedframeworkwithdomainspecificknowledgeintegrationformedicalnamedentityrecognition|2026"
+  },
+  {
+    "left": 300,
+    "right": 83,
+    "key_type": "doi",
+    "key": "10.1038/s41597-026-06639-z"
+  },
+  {
+    "left": 300,
+    "right": 83,
+    "key_type": "pmid",
+    "key": "41741485"
+  },
+  {
+    "left": 300,
+    "right": 83,
+    "key_type": "title_year",
+    "key": "adatasetforaddressingpatientsinformationneedsrelatedtoclinicalcourseofhospitalization|2026"
+  },
+  {
+    "left": 317,
+    "right": 37,
+    "key_type": "doi",
+    "key": "10.1016/j.xcrm.2026.102975"
+  },
+  {
+    "left": 317,
+    "right": 37,
+    "key_type": "pmid",
+    "key": "42580345"
+  },
+  {
+    "left": 317,
+    "right": 37,
+    "key_type": "title_year",
+    "key": "aunifiedframeworkandbenchmarkforgeneralizablebiomedicalknowledgeextractionandapplicationswithlargelanguagemodels|2026"
+  },
+  {
+    "left": 323,
+    "right": 72,
+    "key_type": "doi",
+    "key": "10.1038/s41746-026-02674-7"
+  },
+  {
+    "left": 323,
+    "right": 72,
+    "key_type": "pmid",
+    "key": "42045532"
+  },
+  {
+    "left": 323,
+    "right": 72,
+    "key_type": "title_year",
+    "key": "agentclinicamultimodalbenchmarkfortoolusingclinicalaiagents|2026"
+  },
+  {
+    "left": 326,
+    "right": 180,
+    "key_type": "pmid",
+    "key": "38222436"
+  },
+  {
+    "left": 326,
+    "right": 180,
+    "key_type": "title_year",
+    "key": "towardsunderstandingthegeneralizationofmedicaltexttosqlmodelsanddatasets|2023"
+  },
+  {
+    "left": 332,
+    "right": 36,
+    "key_type": "doi",
+    "key": "10.3389/fdgth.2026.1698657"
+  },
+  {
+    "left": 332,
+    "right": 36,
+    "key_type": "pmid",
+    "key": "42591218"
+  },
+  {
+    "left": 332,
+    "right": 36,
+    "key_type": "title_year",
+    "key": "developmentofanaidrivenchatbotformedicationassistedtreatmentstandardsinscotland|2026"
+  },
+  {
+    "left": 350,
+    "right": 34,
+    "key_type": "doi",
+    "key": "10.1016/j.xops.2026.101315"
+  },
+  {
+    "left": 350,
+    "right": 34,
+    "key_type": "pmid",
+    "key": "42598632"
+  },
+  {
+    "left": 350,
+    "right": 34,
+    "key_type": "title_year",
+    "key": "ophthochatahipaacompliantartificialintelligencedrivennaturallanguagechatbotforophthalmicelectronicmedicalrecordqueryingandanalysis|2026"
+  },
+  {
+    "left": 353,
+    "right": 31,
+    "key_type": "doi",
+    "key": "10.2196/96347"
+  },
+  {
+    "left": 353,
+    "right": 31,
+    "key_type": "pmid",
+    "key": "42617111"
+  },
+  {
+    "left": 353,
+    "right": 31,
+    "key_type": "title_year",
+    "key": "multilingualevidencebasedquestionansweringforstrokedischargesummariesstudyofcrosslingualheterogeneityinclinicalreports|2026"
+  },
+  {
+    "left": 374,
+    "right": 11,
+    "key_type": "doi",
+    "key": "10.34133/hds.0454"
+  },
+  {
+    "left": 374,
+    "right": 11,
+    "key_type": "pmid",
+    "key": "42835900"
+  },
+  {
+    "left": 374,
+    "right": 11,
+    "key_type": "title_year",
+    "key": "biomambadomainadaptivebiomedicallanguagemodels|2026"
+  },
+  {
+    "left": 378,
+    "right": 0,
+    "key_type": "doi",
+    "key": "10.1016/j.rcsop.2026.100866"
+  },
+  {
+    "left": 378,
+    "right": 0,
+    "key_type": "pmid",
+    "key": "42959829"
+  },
+  {
+    "left": 378,
+    "right": 0,
+    "key_type": "title_year",
+    "key": "triggerfirstlargelanguagemodelassistedadversedrugreactionsurveillanceapharmacistsupervisedretrospectivecohortstudy|2026"
+  },
+  {
+    "left": 379,
+    "right": 2,
+    "key_type": "doi",
+    "key": "10.1136/bmjdh-2026-000027"
+  },
+  {
+    "left": 379,
+    "right": 2,
+    "key_type": "pmid",
+    "key": "42948623"
+  },
+  {
+    "left": 379,
+    "right": 2,
+    "key_type": "title_year",
+    "key": "clinesclinicalllmbasedinformationextractionandstructuringagent|2026"
+  },
+  {
+    "left": 388,
+    "right": 140,
+    "key_type": "doi",
+    "key": "10.1177/1759720x251331529"
+  },
+  {
+    "left": 388,
+    "right": 140,
+    "key_type": "pmid",
+    "key": "40292012"
+  },
+  {
+    "left": 388,
+    "right": 140,
+    "key_type": "title_year",
+    "key": "ragingaheadinrheumatologynewlanguagemodelarchitecturestotameartificialintelligence|2025"
+  },
+  {
+    "left": 403,
+    "right": 26,
+    "key_type": "doi",
+    "key": "10.1186/s42494-026-00271-5"
+  },
+  {
+    "left": 403,
+    "right": 26,
+    "key_type": "pmid",
+    "key": "42681698"
+  },
+  {
+    "left": 403,
+    "right": 26,
+    "key_type": "title_year",
+    "key": "moderngenerativelargelanguagemodelsinepilepsycareascopingreviewofcurrentapplicationschallengesandfuturedirections|2026"
+  },
+  {
+    "left": 404,
+    "right": 57,
+    "key_type": "doi",
+    "key": "10.1038/s41586-026-10675-5"
+  },
+  {
+    "left": 404,
+    "right": 57,
+    "key_type": "pmid",
+    "key": "42310457"
+  },
+  {
+    "left": 404,
+    "right": 57,
+    "key_type": "title_year",
+    "key": "towardsautonomousmedicalartificialintelligenceagents|2026"
+  },
+  {
+    "left": 427,
+    "right": 58,
+    "key_type": "doi",
+    "key": "10.1002/epi.70341"
+  },
+  {
+    "left": 427,
+    "right": 58,
+    "key_type": "pmid",
+    "key": "42284021"
+  },
+  {
+    "left": 427,
+    "right": 58,
+    "key_type": "title_year",
+    "key": "bridgingtheoutcomedocumentationgapinepilepsysurgeryvalidatinglargelanguagemodelagentsforautomatedengelandinternationalleagueagainstepilepsyscoringfromclinicalnotes|2026"
+  },
+  {
+    "left": 428,
+    "right": 136,
+    "key_type": "pmid",
+    "key": "40502242"
+  },
+  {
+    "left": 428,
+    "right": 126,
+    "key_type": "title_year",
+    "key": "alargelanguagemodelframeworkforrelativetimelineextractionfrompubmedcasereports|2025"
+  },
+  {
+    "left": 430,
+    "right": 116,
+    "key_type": "doi",
+    "key": "10.1055/a-2707-2862"
+  },
+  {
+    "left": 430,
+    "right": 116,
+    "key_type": "pmid",
+    "key": "40992430"
+  },
+  {
+    "left": 430,
+    "right": 116,
+    "key_type": "title_year",
+    "key": "leveragingelectronichealthrecorddataanduptodateclinicalguidelinesforhighaccuracyclinicaldiabetesdruganddosagerecommendation|2025"
+  },
+  {
+    "left": 440,
+    "right": 3,
+    "key_type": "doi",
+    "key": "10.1016/j.xops.2026.101366"
+  },
+  {
+    "left": 440,
+    "right": 3,
+    "key_type": "pmid",
+    "key": "42927148"
+  },
+  {
+    "left": 440,
+    "right": 3,
+    "key_type": "title_year",
+    "key": "gllaucomedasecurelargelanguagemodelpoweredagenticworkflowforautomatedmedicationextractionfromfreetextglaucomaclinicalnotes|2026"
+  },
+  {
+    "left": 441,
+    "right": 301,
+    "key_type": "title_year",
+    "key": "largelanguagemodelbasedidentificationofsubjectivecognitivedeclineinelectronichealthrecordsamongolderadultswithnormalcognitivetestingretrospectivecohortstudy|2026"
+  },
+  {
+    "left": 442,
+    "right": 25,
+    "key_type": "doi",
+    "key": "10.2196/92921"
+  },
+  {
+    "left": 442,
+    "right": 25,
+    "key_type": "pmid",
+    "key": "42696525"
+  },
+  {
+    "left": 442,
+    "right": 25,
+    "key_type": "title_year",
+    "key": "largelanguagemodelsforheterogeneousdatamininginliverdiseaseframeworkdevelopmentandretrospectivevalidationstudy|2026"
+  },
+  {
+    "left": 449,
+    "right": 46,
+    "key_type": "doi",
+    "key": "10.1542/hpeds.2026-009238"
+  },
+  {
+    "left": 449,
+    "right": 46,
+    "key_type": "pmid",
+    "key": "42448342"
+  },
+  {
+    "left": 449,
+    "right": 46,
+    "key_type": "title_year",
+    "key": "enhancingehrusabilityforchildrenwithmedicalcomplexityusingastructuredsummarytool|2026"
+  },
+  {
+    "left": 450,
+    "right": 115,
+    "key_type": "doi",
+    "key": "10.1038/s41746-025-01965-9"
+  },
+  {
+    "left": 450,
+    "right": 115,
+    "key_type": "pmid",
+    "key": "41006898"
+  },
+  {
+    "left": 450,
+    "right": 115,
+    "key_type": "title_year",
+    "key": "timertemporalinstructionmodelingandevaluationforlongitudinalclinicalrecords|2025"
+  },
+  {
+    "left": 452,
+    "right": 99,
+    "key_type": "doi",
+    "key": "10.1186/s13326-025-00341-6"
+  },
+  {
+    "left": 452,
+    "right": 99,
+    "key_type": "pmid",
+    "key": "41413824"
+  },
+  {
+    "left": 452,
+    "right": 99,
+    "key_type": "title_year",
+    "key": "simsumsimulatedbenchmarkwithstructuredandunstructuredmedicalrecords|2025"
+  },
+  {
+    "left": 456,
+    "right": 166,
+    "key_type": "doi",
+    "key": "10.1056/aioa2400181"
+  },
+  {
+    "left": 456,
+    "right": 166,
+    "key_type": "pmid",
+    "key": "42932487"
+  },
+  {
+    "left": 456,
+    "right": 166,
+    "key_type": "title_year",
+    "key": "retrievalaugmentedgenerationenabledgpt4forclinicaltrialscreening|2024"
+  },
+  {
+    "left": 463,
+    "right": 81,
+    "key_type": "doi",
+    "key": "10.1038/s41591-026-04252-6"
+  },
+  {
+    "left": 463,
+    "right": 81,
+    "key_type": "pmid",
+    "key": "41820673"
+  },
+  {
+    "left": 463,
+    "right": 81,
+    "key_type": "title_year",
+    "key": "aclinicalenvironmentsimulatorfordynamicaievaluation|2026"
+  },
+  {
+    "left": 466,
+    "right": 130,
+    "key_type": "doi",
+    "key": "10.1016/j.jceh.2025.102627"
+  },
+  {
+    "left": 466,
+    "right": 130,
+    "key_type": "pmid",
+    "key": "40689366"
+  },
+  {
+    "left": 466,
+    "right": 130,
+    "key_type": "title_year",
+    "key": "towardrealtimedetectionofdruginducedliverinjuryusinglargelanguagemodelsafeasibilitystudyfromclinicalnotes|2025"
+  },
+  {
+    "left": 491,
+    "right": 80,
+    "key_type": "doi",
+    "key": "10.3389/fdgth.2026.1780700"
+  },
+  {
+    "left": 491,
+    "right": 80,
+    "key_type": "pmid",
+    "key": "41890309"
+  },
+  {
+    "left": 491,
+    "right": 80,
+    "key_type": "title_year",
+    "key": "unlockingelectronichealthrecordsahybridgraphragapproachtosafeclinicalaiforpatientqa|2026"
+  },
+  {
+    "left": 500,
+    "right": 59,
+    "key_type": "doi",
+    "key": "10.3390/healthcare14111457"
+  },
+  {
+    "left": 500,
+    "right": 59,
+    "key_type": "pmid",
+    "key": "42278710"
+  },
+  {
+    "left": 500,
+    "right": 59,
+    "key_type": "title_year",
+    "key": "edgehostedllmassistednicudischargesummarygenerationfieldlevelevaluationusingacliniciandefinedrubric|2026"
+  },
+  {
+    "left": 510,
+    "right": 172,
+    "key_type": "doi",
+    "key": "10.1609/aaai.v38i20.30205"
+  },
+  {
+    "left": 510,
+    "right": 172,
+    "key_type": "pmid",
+    "key": "41584261"
+  },
+  {
+    "left": 510,
+    "right": 172,
+    "key_type": "title_year",
+    "key": "medalignacliniciangenerateddatasetforinstructionfollowingwithelectronicmedicalrecords|2024"
+  },
+  {
+    "left": 525,
+    "right": 182,
+    "key_type": "doi",
+    "key": "10.3390/s23239355"
+  },
+  {
+    "left": 525,
+    "right": 182,
+    "key_type": "pmid",
+    "key": "38067736"
+  },
+  {
+    "left": 525,
+    "right": 182,
+    "key_type": "title_year",
+    "key": "birbiomedicalinformationretrievalsystemforcancertreatmentinelectronichealthrecordusingtransformers|2023"
+  },
+  {
+    "left": 528,
+    "right": 149,
+    "key_type": "doi",
+    "key": "10.1109/bibm66473.2025.11356803"
+  },
+  {
+    "left": 528,
+    "right": 149,
+    "key_type": "pmid",
+    "key": "42828025"
+  },
+  {
+    "left": 528,
+    "right": 149,
+    "key_type": "title_year",
+    "key": "railedadrationaleguidedknowledgetransferforalzheimersdiseasepredictionfromelectronichealthrecords|2025"
+  },
+  {
+    "left": 558,
+    "right": 117,
+    "key_type": "doi",
+    "key": "10.1001/jamanetworkopen.2025.33277"
+  },
+  {
+    "left": 558,
+    "right": 117,
+    "key_type": "pmid",
+    "key": "40986301"
+  },
+  {
+    "left": 558,
+    "right": 117,
+    "key_type": "title_year",
+    "key": "optimizingordersetswithalargelanguagemodelpoweredmultiagentsystem|2025"
+  },
+  {
+    "left": 590,
+    "right": 105,
+    "key_type": "doi",
+    "key": "10.7759/cureus.95083"
+  },
+  {
+    "left": 590,
+    "right": 105,
+    "key_type": "pmid",
+    "key": "41281051"
+  },
+  {
+    "left": 590,
+    "right": 105,
+    "key_type": "title_year",
+    "key": "cardiaaipassivecardiaceventmonitoringusingsmartwatchsensorsandpredictiveanalysisvialargelanguagemodels|2025"
+  },
+  {
+    "left": 605,
+    "right": 154,
+    "key_type": "doi",
+    "key": "10.2196/53636"
+  },
+  {
+    "left": 605,
+    "right": 154,
+    "key_type": "pmid",
+    "key": "39475821"
+  },
+  {
+    "left": 605,
+    "right": 154,
+    "key_type": "title_year",
+    "key": "questionansweringforelectronichealthrecordsscopingreviewofdatasetsandmodels|2024"
+  },
+  {
+    "left": 613,
+    "right": 139,
+    "key_type": "doi",
+    "key": "10.2196/65656"
+  },
+  {
+    "left": 613,
+    "right": 139,
+    "key_type": "pmid",
+    "key": "40344205"
+  },
+  {
+    "left": 613,
+    "right": 139,
+    "key_type": "title_year",
+    "key": "assessingtheimpactonelectronichealthrecordburdenafterfiveyearsofphysicianengagementinacanadianmentalhealthorganizationmixedmethodsstudy|2025"
+  },
+  {
+    "left": 617,
+    "right": 84,
+    "key_type": "doi",
+    "key": "10.1016/j.dib.2026.112586"
+  },
+  {
+    "left": 617,
+    "right": 84,
+    "key_type": "pmid",
+    "key": "41737797"
+  },
+  {
+    "left": 617,
+    "right": 84,
+    "key_type": "title_year",
+    "key": "asqphianadversarialsyntheticdatabenchmarkforclinicaldeidentificationandsearchutility|2026"
+  },
+  {
+    "left": 626,
+    "right": 118,
+    "key_type": "doi",
+    "key": "10.1109/jbhi.2025.3609064"
+  },
+  {
+    "left": 626,
+    "right": 118,
+    "key_type": "pmid",
+    "key": "40953413"
+  },
+  {
+    "left": 626,
+    "right": 118,
+    "key_type": "title_year",
+    "key": "towardssmarterclinicalpredictionsfoundationmodelsforintegratingmultisourcedomainknowledgeinehrs|2025"
+  },
+  {
+    "left": 635,
+    "right": 205,
+    "key_type": "doi",
+    "key": "10.2196/32698"
+  },
+  {
+    "left": 635,
+    "right": 205,
+    "key_type": "pmid",
+    "key": "34889749"
+  },
+  {
+    "left": 635,
+    "right": 205,
+    "key_type": "title_year",
+    "key": "abertbasedgenerationmodeltotransformmedicaltextstosqlqueriesforelectronicmedicalrecordsmodeldevelopmentandvalidation|2021"
+  },
+  {
+    "left": 640,
+    "right": 176,
+    "key_type": "doi",
+    "key": "10.1101/2024.02.08.24302376"
+  },
+  {
+    "left": 640,
+    "right": 176,
+    "key_type": "title_year",
+    "key": "retrievalaugmentedgenerationenabledgenerativepretrainedtransformer4gpt4performanceforclinicaltrialscreening|2024"
+  },
+  {
+    "left": 652,
+    "right": 52,
+    "key_type": "doi",
+    "key": "10.64898/2026.06.12.26355525"
+  },
+  {
+    "left": 652,
+    "right": 52,
+    "key_type": "title_year",
+    "key": "gllaucomedasecurellmpoweredagenticworkflowforautomatedmedicationextractionfromfreetextglaucomaclinicalnotes|2026"
+  },
+  {
+    "left": 659,
+    "right": 103,
+    "key_type": "doi",
+    "key": "10.3390/s25226879"
+  },
+  {
+    "left": 659,
+    "right": 103,
+    "key_type": "pmid",
+    "key": "41305085"
+  },
+  {
+    "left": 659,
+    "right": 103,
+    "key_type": "title_year",
+    "key": "explainableartificialintelligenceframeworkforpredictingtreatmentoutcomesinagerelatedmaculardegeneration|2025"
+  },
+  {
+    "left": 676,
+    "right": 135,
+    "key_type": "doi",
+    "key": "10.1101/2025.06.02.25328807"
+  },
+  {
+    "left": 676,
+    "right": 135,
+    "key_type": "title_year",
+    "key": "verifiablesummarizationofelectronichealthrecordsusinglargelanguagemodelstosupportchartreview|2025"
+  },
+  {
+    "left": 701,
+    "right": 10,
+    "key_type": "doi",
+    "key": "10.1016/j.livres.2026.08.001"
+  },
+  {
+    "left": 701,
+    "right": 10,
+    "key_type": "pmid",
+    "key": "42856947"
+  },
+  {
+    "left": 701,
+    "right": 10,
+    "key_type": "title_year",
+    "key": "artificialintelligenceinhepatocellularcarcinomadiagnosisandaiassistedtreatmentsupportcurrentlandscapeandfuturedirections|2026"
+  },
+  {
+    "left": 719,
+    "right": 91,
+    "key_type": "doi",
+    "key": "10.1016/j.tipsro.2025.100372"
+  },
+  {
+    "left": 719,
+    "right": 91,
+    "key_type": "pmid",
+    "key": "41550701"
+  },
+  {
+    "left": 719,
+    "right": 91,
+    "key_type": "title_year",
+    "key": "fromberttogpt4asystematicreviewofaidriventoxicityextractionandgradinginradiationoncology|2026"
+  },
+  {
+    "left": 734,
+    "right": 92,
+    "key_type": "doi",
+    "key": "10.1007/s13755-025-00415-w"
+  },
+  {
+    "left": 734,
+    "right": 92,
+    "key_type": "pmid",
+    "key": "41523783"
+  },
+  {
+    "left": 734,
+    "right": 92,
+    "key_type": "title_year",
+    "key": "leveragingelectronichealthrecordsforatrialfibrillationcohortgeneration|2026"
+  },
+  {
+    "left": 749,
+    "right": 55,
+    "key_type": "doi",
+    "key": "10.1177/14604582261463639"
+  },
+  {
+    "left": 749,
+    "right": 55,
+    "key_type": "pmid",
+    "key": "42338315"
+  },
+  {
+    "left": 749,
+    "right": 55,
+    "key_type": "title_year",
+    "key": "needsassessmentanddevelopmentofanemrintegratedaisystemtoenhancenursinghandovernursync|2026"
+  },
+  {
+    "left": 754,
+    "right": 71,
+    "key_type": "doi",
+    "key": "10.1093/bjrai/ubaf010"
+  },
+  {
+    "left": 754,
+    "right": 71,
+    "key_type": "pmid",
+    "key": "42063997"
+  },
+  {
+    "left": 754,
+    "right": 71,
+    "key_type": "title_year",
+    "key": "integratingnaturallanguageprocessingintoradiationoncologyapracticalguidetotransformerarchitectureandlargelanguagemodels|2025"
+  },
+  {
+    "left": 755,
+    "right": 68,
+    "key_type": "doi",
+    "key": "10.2196/94241"
+  },
+  {
+    "left": 755,
+    "right": 68,
+    "key_type": "pmid",
+    "key": "42097608"
+  },
+  {
+    "left": 755,
+    "right": 68,
+    "key_type": "title_year",
+    "key": "clinicalcontextvariablescollectivelyrivalmodelchoiceinembeddingbasedretrievalmulticorpusbenchmarkstudy|2026"
+  },
+  {
+    "left": 765,
+    "right": 147,
+    "key_type": "doi",
+    "key": "10.3389/fmed.2024.1496866"
+  },
+  {
+    "left": 765,
+    "right": 147,
+    "key_type": "pmid",
+    "key": "39895821"
+  },
+  {
+    "left": 765,
+    "right": 147,
+    "key_type": "title_year",
+    "key": "neurologicalhistorybothtwinnedandqueriedbygenerativeartificialintelligence|2024"
+  },
+  {
+    "left": 768,
+    "right": 20,
+    "key_type": "doi",
+    "key": "10.1371/journal.pdig.0001671"
+  },
+  {
+    "left": 768,
+    "right": 20,
+    "key_type": "pmid",
+    "key": "42752561"
+  },
+  {
+    "left": 768,
+    "right": 20,
+    "key_type": "title_year",
+    "key": "m3conversationalllmssimplifysecureclinicaldataaccessunderstandingandanalysis|2026"
+  },
+  {
+    "left": 798,
+    "right": 160,
+    "key_type": "doi",
+    "key": "10.1093/jamiaopen/ooae075"
+  },
+  {
+    "left": 798,
+    "right": 160,
+    "key_type": "pmid",
+    "key": "39139700"
+  },
+  {
+    "left": 798,
+    "right": 160,
+    "key_type": "title_year",
+    "key": "generalizableclinicalnotesectionidentificationwithlargelanguagemodels|2024"
+  },
+  {
+    "left": 821,
+    "right": 173,
+    "key_type": "doi",
+    "key": "10.1111/head.14702"
+  },
+  {
+    "left": 821,
+    "right": 173,
+    "key_type": "pmid",
+    "key": "38525734"
+  },
+  {
+    "left": 821,
+    "right": 173,
+    "key_type": "title_year",
+    "key": "alargelanguagemodelbasedgenerativenaturallanguageprocessingframeworkfinetunedonclinicalnotesaccuratelyextractsheadachefrequencyfromelectronichealthrecords|2024"
+  },
+  {
+    "left": 824,
+    "right": 183,
+    "key_type": "doi",
+    "key": "10.1101/2023.10.02.23296403"
+  },
+  {
+    "left": 824,
+    "right": 183,
+    "key_type": "title_year",
+    "key": "alargelanguagemodelbasedgenerativenaturallanguageprocessingframeworkfinetunedonclinicalnotesaccuratelyextractsheadachefrequencyfromelectronichealthrecords|2023"
+  },
+  {
+    "left": 831,
+    "right": 134,
+    "key_type": "doi",
+    "key": "10.1186/s13040-025-00458-5"
+  },
+  {
+    "left": 831,
+    "right": 134,
+    "key_type": "pmid",
+    "key": "40517253"
+  },
+  {
+    "left": 831,
+    "right": 134,
+    "key_type": "title_year",
+    "key": "enhancinghepatopathyclinicaltrialefficiencyasecurelargelanguagemodelpoweredprescreeningpipeline|2025"
+  },
+  {
+    "left": 840,
+    "right": 43,
+    "key_type": "doi",
+    "key": "10.1136/bmjopen-2026-120670"
+  },
+  {
+    "left": 840,
+    "right": 43,
+    "key_type": "pmid",
+    "key": "42498468"
+  },
+  {
+    "left": 840,
+    "right": 43,
+    "key_type": "title_year",
+    "key": "impactevaluationofaprescriptionsearchsupportpssforantimicrobialsprotocolforasteppedwedgeclusterrandomisedtrialinbelgianprimarycare|2026"
+  },
+  {
+    "left": 845,
+    "right": 193,
+    "key_type": "doi",
+    "key": "10.1038/s41746-022-00742-2"
+  },
+  {
+    "left": 845,
+    "right": 193,
+    "key_type": "pmid",
+    "key": "36572766"
+  },
+  {
+    "left": 845,
+    "right": 193,
+    "key_type": "title_year",
+    "key": "alargelanguagemodelforelectronichealthrecords|2022"
+  },
+  {
+    "left": 849,
+    "right": 65,
+    "key_type": "doi",
+    "key": "10.1097/yco.0000000000001096"
+  },
+  {
+    "left": 849,
+    "right": 65,
+    "key_type": "pmid",
+    "key": "42154481"
+  },
+  {
+    "left": 849,
+    "right": 65,
+    "key_type": "title_year",
+    "key": "integratinghumanandnonhumanintelligencetoreducetobaccospublichealthburden|2026"
+  },
+  {
+    "left": 866,
+    "right": 191,
+    "key_type": "doi",
+    "key": "10.1093/jamia/ocad050"
+  },
+  {
+    "left": 866,
+    "right": 191,
+    "key_type": "pmid",
+    "key": "37087111"
+  },
+  {
+    "left": 866,
+    "right": 191,
+    "key_type": "title_year",
+    "key": "quehryaquestionansweringsystemtoqueryelectronichealthrecords|2023"
+  },
+  {
+    "left": 872,
+    "right": 138,
+    "key_type": "doi",
+    "key": "10.1038/s41598-025-01618-7"
+  },
+  {
+    "left": 872,
+    "right": 138,
+    "key_type": "pmid",
+    "key": "40355506"
+  },
+  {
+    "left": 872,
+    "right": 138,
+    "key_type": "title_year",
+    "key": "automatedgenerationofdischargesummariesleveraginglargelanguagemodelswithclinicaldata|2025"
+  },
+  {
+    "left": 881,
+    "right": 4,
+    "key_type": "doi",
+    "key": "10.1007/s11060-026-05832-9"
+  },
+  {
+    "left": 881,
+    "right": 4,
+    "key_type": "pmid",
+    "key": "42905223"
+  },
+  {
+    "left": 881,
+    "right": 4,
+    "key_type": "title_year",
+    "key": "artificialintelligenceforsymptomassessmentandpatientreportedoutcomesinneurooncology|2026"
+  },
+  {
+    "left": 892,
+    "right": 41,
+    "key_type": "doi",
+    "key": "10.1371/journal.pcbi.1014480"
+  },
+  {
+    "left": 892,
+    "right": 41,
+    "key_type": "pmid",
+    "key": "42531331"
+  },
+  {
+    "left": 892,
+    "right": 41,
+    "key_type": "title_year",
+    "key": "aparalleldualstreamstatespacemoduleforreliableandefficientbiomedicalrelationextraction|2026"
+  },
+  {
+    "left": 895,
+    "right": 76,
+    "key_type": "doi",
+    "key": "10.1111/dom.70720"
+  },
+  {
+    "left": 895,
+    "right": 76,
+    "key_type": "pmid",
+    "key": "41913548"
+  },
+  {
+    "left": 895,
+    "right": 76,
+    "key_type": "title_year",
+    "key": "artificialintelligenceindiabetescare|2026"
+  },
+  {
+    "left": 908,
+    "right": 108,
+    "key_type": "doi",
+    "key": "10.3390/jcm14217845"
+  },
+  {
+    "left": 908,
+    "right": 108,
+    "key_type": "pmid",
+    "key": "41227241"
+  },
+  {
+    "left": 908,
+    "right": 108,
+    "key_type": "title_year",
+    "key": "onestepclosertoconversationalmedicalrecordschatgptparsespsoriasistreatmentsfromemrs|2025"
+  },
+  {
+    "left": 949,
+    "right": 190,
+    "key_type": "pmid",
+    "key": "37128406"
+  },
+  {
+    "left": 949,
+    "right": 190,
+    "key_type": "title_year",
+    "key": "towardaneuralsemanticparsingsystemforehrquestionanswering|2022"
+  },
+  {
+    "left": 957,
+    "right": 77,
+    "key_type": "doi",
+    "key": "10.1093/jamiaopen/ooag036"
+  },
+  {
+    "left": 957,
+    "right": 77,
+    "key_type": "pmid",
+    "key": "41907169"
+  },
+  {
+    "left": 957,
+    "right": 77,
+    "key_type": "title_year",
+    "key": "convertingunstructuredcardiaccatheterizationandechocardiographyreportsintostructureddatausingtransformerbasedlanguagemodels|2026"
+  },
+  {
+    "left": 997,
+    "right": 185,
+    "key_type": "doi",
+    "key": "10.1016/j.jopan.2022.12.006"
+  },
+  {
+    "left": 997,
+    "right": 185,
+    "key_type": "pmid",
+    "key": "37589633"
+  },
+  {
+    "left": 997,
+    "right": 185,
+    "key_type": "title_year",
+    "key": "sustainabilityofanoperatingroomtopediatricpostanesthesiacareunithandofftool|2023"
+  },
+  {
+    "left": 1029,
+    "right": 978,
+    "key_type": "doi",
+    "key": "10.1101/2024.03.21.24304616"
+  },
+  {
+    "left": 1029,
+    "right": 978,
+    "key_type": "title_year",
+    "key": "anovelsentencetransformerbasednaturallanguageprocessingapproachforschemamappingofelectronichealthrecordstotheomopcommondatamodel|2024"
+  },
+  {
+    "left": 1034,
+    "right": 141,
+    "key_type": "doi",
+    "key": "10.1016/j.sapharm.2025.04.002"
+  },
+  {
+    "left": 1034,
+    "right": 141,
+    "key_type": "pmid",
+    "key": "40274466"
+  },
+  {
+    "left": 1034,
+    "right": 141,
+    "key_type": "title_year",
+    "key": "impactevaluationofthemodifiedadverseinpatientmedicationeventaimefrailmodelinhospitalisedadults|2025"
+  },
+  {
+    "left": 1035,
+    "right": 109,
+    "key_type": "doi",
+    "key": "10.1016/j.mcpdig.2025.100269"
+  },
+  {
+    "left": 1035,
+    "right": 109,
+    "key_type": "pmid",
+    "key": "41211528"
+  },
+  {
+    "left": 1035,
+    "right": 109,
+    "key_type": "title_year",
+    "key": "artificialintelligencetechniquesandhealthliteracyasystematicreview|2025"
+  },
+  {
+    "left": 1042,
+    "right": 170,
+    "key_type": "doi",
+    "key": "10.1038/s43856-024-00470-6"
+  },
+  {
+    "left": 1042,
+    "right": 170,
+    "key_type": "pmid",
+    "key": "38570620"
+  },
+  {
+    "left": 1042,
+    "right": 170,
+    "key_type": "title_year",
+    "key": "questionansweringsystemextractsinformationoninjectiondrugusefromclinicalnotes|2024"
+  },
+  {
+    "left": 1061,
+    "right": 156,
+    "key_type": "doi",
+    "key": "10.1016/j.rcsop.2024.100492"
+  },
+  {
+    "left": 1061,
+    "right": 156,
+    "key_type": "pmid",
+    "key": "39257533"
+  },
+  {
+    "left": 1061,
+    "right": 156,
+    "key_type": "title_year",
+    "key": "unlockingthepotentialofadvancedlargelanguagemodelsinmedicationreviewandreconciliationaproofofconceptinvestigation|2024"
+  },
+  {
+    "left": 1073,
+    "right": 918,
+    "key_type": "doi",
+    "key": "10.1101/2023.09.25.23295917"
+  },
+  {
+    "left": 1094,
+    "right": 150,
+    "key_type": "doi",
+    "key": "10.1101/2024.12.03.24318322"
+  },
+  {
+    "left": 1116,
+    "right": 112,
+    "key_type": "doi",
+    "key": "10.1055/a-2722-3871"
+  },
+  {
+    "left": 1116,
+    "right": 112,
+    "key_type": "pmid",
+    "key": "41086879"
+  },
+  {
+    "left": 1116,
+    "right": 112,
+    "key_type": "title_year",
+    "key": "thepediatricsurgeonsaitoolboxhowlargelanguagemodelslikechatgptaresimplifyingpracticeandexpandingglobalaccess|2026"
+  },
+  {
+    "left": 1152,
+    "right": 211,
+    "key_type": "pmid",
+    "key": "32477685"
+  },
+  {
+    "left": 1152,
+    "right": 211,
+    "key_type": "title_year",
+    "key": "paraphrasingtoimprovetheperformanceofelectronichealthrecordsquestionanswering|2020"
+  },
+  {
+    "left": 1154,
+    "right": 167,
+    "key_type": "doi",
+    "key": "10.1093/jamia/ocae090"
+  },
+  {
+    "left": 1154,
+    "right": 167,
+    "key_type": "pmid",
+    "key": "38950417"
+  },
+  {
+    "left": 1154,
+    "right": 167,
+    "key_type": "title_year",
+    "key": "thefirststepisthehardestpitfallsofrepresentingandtokenizingtemporaldataforlargelanguagemodels|2024"
+  },
+  {
+    "left": 1161,
+    "right": 186,
+    "key_type": "doi",
+    "key": "10.3934/mbe.2023596"
+  },
+  {
+    "left": 1161,
+    "right": 186,
+    "key_type": "pmid",
+    "key": "37501492"
+  },
+  {
+    "left": 1161,
+    "right": 186,
+    "key_type": "title_year",
+    "key": "constructionofcardiovascularinformationextractioncorpusbasedonelectronicmedicalrecords|2023"
+  },
+  {
+    "left": 1164,
+    "right": 1036,
+    "key_type": "doi",
+    "key": "10.1101/2024.09.12.24313594"
+  },
+  {
+    "left": 1164,
+    "right": 1036,
+    "key_type": "title_year",
+    "key": "optimizinglargelanguagemodelsfordischargepredictionbestpracticesinleveragingelectronichealthrecordauditlogs|2024"
+  },
+  {
+    "left": 1172,
+    "right": 179,
+    "key_type": "doi",
+    "key": "10.1007/s41666-023-00157-y"
+  },
+  {
+    "left": 1172,
+    "right": 179,
+    "key_type": "pmid",
+    "key": "38273979"
+  },
+  {
+    "left": 1172,
+    "right": 179,
+    "key_type": "title_year",
+    "key": "contextualwordembeddingforbiomedicalknowledgeextractionarapidreviewandcasestudy|2024"
+  },
+  {
+    "left": 1175,
+    "right": 66,
+    "key_type": "doi",
+    "key": "10.3389/fphar.2026.1816394"
+  },
+  {
+    "left": 1175,
+    "right": 66,
+    "key_type": "pmid",
+    "key": "42137320"
+  },
+  {
+    "left": 1175,
+    "right": 66,
+    "key_type": "title_year",
+    "key": "computationalapproachesfordrugdruginteractionpredictionasystematicreviewofdatasourcesmodelingstrategiesandevaluationframeworks|2026"
+  },
+  {
+    "left": 1243,
+    "right": 169,
+    "key_type": "doi",
+    "key": "10.3389/fmed.2024.1272224"
+  },
+  {
+    "left": 1243,
+    "right": 169,
+    "key_type": "pmid",
+    "key": "38784240"
+  },
+  {
+    "left": 1243,
+    "right": 169,
+    "key_type": "title_year",
+    "key": "bcslinkerautomaticmethodforconstructingaknowledgegraphofvenousthromboembolismbasedonjointlearning|2024"
+  },
+  {
+    "left": 1312,
+    "right": 196,
+    "key_type": "doi",
+    "key": "10.3389/fmed.2022.906554"
+  },
+  {
+    "left": 1312,
+    "right": 196,
+    "key_type": "pmid",
+    "key": "36004369"
+  },
+  {
+    "left": 1312,
+    "right": 196,
+    "key_type": "title_year",
+    "key": "applicationsofnaturallanguageprocessinginophthalmologypresentandfuture|2022"
+  },
+  {
+    "left": 1314,
+    "right": 214,
+    "key_type": "doi",
+    "key": "10.1145/3292500.3330770"
+  },
+  {
+    "left": 1314,
+    "right": 214,
+    "key_type": "pmid",
+    "key": "31799022"
+  },
+  {
+    "left": 1314,
+    "right": 214,
+    "key_type": "title_year",
+    "key": "naranjoquestionansweringusingendtoendmultitasklearningmodel|2019"
+  },
+  {
+    "left": 1327,
+    "right": 210,
+    "key_type": "doi",
+    "key": "10.1016/j.ijmedinf.2020.104225"
+  },
+  {
+    "left": 1327,
+    "right": 210,
+    "key_type": "pmid",
+    "key": "32590229"
+  },
+  {
+    "left": 1327,
+    "right": 210,
+    "key_type": "title_year",
+    "key": "clinicalquestionnairefillingbasedonquestionansweringframework|2020"
+  },
+  {
+    "left": 1343,
+    "right": 1251,
+    "key_type": "doi",
+    "key": "10.1101/2023.08.24.23294597"
+  },
+  {
+    "left": 1352,
+    "right": 201,
+    "key_type": "doi",
+    "key": "10.2196/35475"
+  },
+  {
+    "left": 1352,
+    "right": 201,
+    "key_type": "pmid",
+    "key": "35468085"
+  },
+  {
+    "left": 1352,
+    "right": 201,
+    "key_type": "title_year",
+    "key": "usingnaturallanguageprocessingandmachinelearningtopreoperativelypredictlymphnodemetastasisfornonsmallcelllungcancerwithelectronicmedicalrecordsdevelopmentandvalidationstudy|2022"
+  },
+  {
+    "left": 1361,
+    "right": 213,
+    "key_type": "pmid",
+    "key": "31897452"
+  },
+  {
+    "left": 1361,
+    "right": 213,
+    "key_type": "title_year",
+    "key": "clinicaljudgementstudyusingquestionansweringfromelectronichealthrecords|2019"
+  },
+  {
+    "left": 1394,
+    "right": 195,
+    "key_type": "pmid",
+    "key": "40198015"
+  },
+  {
+    "left": 1394,
+    "right": 195,
+    "key_type": "title_year",
+    "key": "designingandtestingasearchengineforclinicalnotesincludedinelectronichealthrecords|2022"
+  },
+  {
+    "left": 1395,
+    "right": 198,
+    "key_type": "doi",
+    "key": "10.1186/s12911-022-01924-4"
+  },
+  {
+    "left": 1395,
+    "right": 198,
+    "key_type": "pmid",
+    "key": "35908055"
+  },
+  {
+    "left": 1395,
+    "right": 198,
+    "key_type": "title_year",
+    "key": "amultilayersoftlatticebasedmodelforchineseclinicalnamedentityrecognition|2022"
+  },
+  {
+    "left": 1403,
+    "right": 144,
+    "key_type": "doi",
+    "key": "10.23736/s2724-5683.24.06808-x"
+  },
+  {
+    "left": 1403,
+    "right": 144,
+    "key_type": "pmid",
+    "key": "40052277"
+  },
+  {
+    "left": 1403,
+    "right": 144,
+    "key_type": "title_year",
+    "key": "leveragingchatgptincardiogeriatrics|2025"
+  },
+  {
+    "left": 1435,
+    "right": 207,
+    "key_type": "doi",
+    "key": "10.1055/s-0041-1731390"
+  },
+  {
+    "left": 1435,
+    "right": 207,
+    "key_type": "pmid",
+    "key": "34237783"
+  },
+  {
+    "left": 1435,
+    "right": 207,
+    "key_type": "title_year",
+    "key": "semantictextualsimilarityinjapaneseclinicaldomaintextsusingbert|2021"
+  },
+  {
+    "left": 1442,
+    "right": 181,
+    "key_type": "doi",
+    "key": "10.1016/j.ijmedinf.2023.105321"
+  },
+  {
+    "left": 1442,
+    "right": 181,
+    "key_type": "pmid",
+    "key": "38157785"
+  },
+  {
+    "left": 1442,
+    "right": 181,
+    "key_type": "title_year",
+    "key": "zeroshotinformationextractionfromradiologicalreportsusingchatgpt|2024"
+  },
+  {
+    "left": 1465,
+    "right": 215,
+    "key_type": "doi",
+    "key": "10.2196/14830"
+  },
+  {
+    "left": 1465,
+    "right": 215,
+    "key_type": "pmid",
+    "key": "31516126"
+  },
+  {
+    "left": 1465,
+    "right": 215,
+    "key_type": "title_year",
+    "key": "finetuningbidirectionalencoderrepresentationsfromtransformersbertbasedmodelsonlargescaleelectronichealthrecordnotesanempiricalstudy|2019"
+  },
+  {
+    "left": 1504,
+    "right": 197,
+    "key_type": "doi",
+    "key": "10.1371/journal.pone.0270595"
+  },
+  {
+    "left": 1504,
+    "right": 197,
+    "key_type": "pmid",
+    "key": "35925971"
+  },
+  {
+    "left": 1504,
+    "right": 197,
+    "key_type": "title_year",
+    "key": "multilabelclassificationofsymptomtermsfromfreetextbilingualadversedrugreactionreportsusingnaturallanguageprocessing|2022"
+  },
+  {
+    "left": 1526,
+    "right": 222,
+    "key_type": "doi",
+    "key": "10.1186/s13326-018-0180-2"
+  },
+  {
+    "left": 1526,
+    "right": 222,
+    "key_type": "pmid",
+    "key": "29751829"
+  },
+  {
+    "left": 1526,
+    "right": 222,
+    "key_type": "title_year",
+    "key": "queryingarchetypebasedehrsbysearchontologybasedxpathengineering|2018"
+  },
+  {
+    "left": 1550,
+    "right": 223,
+    "key_type": "doi",
+    "key": "10.1071/ah17156"
+  },
+  {
+    "left": 1550,
+    "right": 223,
+    "key_type": "pmid",
+    "key": "29081349"
+  },
+  {
+    "left": 1550,
+    "right": 223,
+    "key_type": "title_year",
+    "key": "personcentredcareinadigitalhospitalobservationsandperspectivesfromaspecialistrehabilitationsetting|2018"
+  },
+  {
+    "left": 1605,
+    "right": 224,
+    "key_type": "doi",
+    "key": "10.1007/s10278-017-0021-3"
+  },
+  {
+    "left": 1605,
+    "right": 224,
+    "key_type": "pmid",
+    "key": "28924815"
+  },
+  {
+    "left": 1605,
+    "right": 224,
+    "key_type": "title_year",
+    "key": "automaticdeterminationoftheneedforintravenouscontrastinmusculoskeletalmriexaminationsusingibmwatsonsnaturallanguageprocessingalgorithm|2018"
+  },
+  {
+    "left": 1640,
+    "right": 190,
+    "key_type": "title_year",
+    "key": "towardaneuralsemanticparsingsystemforehrquestionanswering|2022"
+  },
+  {
+    "left": 1696,
+    "right": 125,
+    "key_type": "title_year",
+    "key": "mimicrnum4ext22mctsa22millionseventtemporalclinicaltimeseriesdatasetwithrelativetimestampforriskprediction|2025"
+  },
+  {
+    "left": 1699,
+    "right": 127,
+    "key_type": "title_year",
+    "key": "adatasetforaddressingpatientsinformationneedsrelatedtoclinicalcourseofhospitalization|2025"
+  },
+  {
+    "left": 1774,
+    "right": 101,
+    "key_type": "doi",
+    "key": "10.18653/v1/2025.findings-emnlp.1128"
+  },
+  {
+    "left": 1774,
+    "right": 101,
+    "key_type": "pmid",
+    "key": "41399802"
+  },
+  {
+    "left": 1774,
+    "right": 101,
+    "key_type": "title_year",
+    "key": "largelanguagemodelswithtemporalreasoningforlongitudinalclinicalsummarizationandprediction|2025"
+  },
+  {
+    "left": 1775,
+    "right": 115,
+    "key_type": "doi",
+    "key": "10.1038/s41746-025-01965-9"
+  },
+  {
+    "left": 1775,
+    "right": 115,
+    "key_type": "pmid",
+    "key": "41006898"
+  },
+  {
+    "left": 1775,
+    "right": 115,
+    "key_type": "title_year",
+    "key": "timertemporalinstructionmodelingandevaluationforlongitudinalclinicalrecords|2025"
+  },
+  {
+    "left": 1776,
+    "right": 145,
+    "key_type": "doi",
+    "key": "10.18653/v1/2024.emnlp-main.1245"
+  },
+  {
+    "left": 1776,
+    "right": 145,
+    "key_type": "pmid",
+    "key": "40018366"
+  },
+  {
+    "left": 1776,
+    "right": 145,
+    "key_type": "title_year",
+    "key": "ehragentcodeempowerslargelanguagemodelsforfewshotcomplextabularreasoningonelectronichealthrecords|2024"
+  },
+  {
+    "left": 1789,
+    "right": 129,
+    "key_type": "doi",
+    "key": "10.1007/s41666-025-00204-w"
+  },
+  {
+    "left": 1789,
+    "right": 129,
+    "key_type": "pmid",
+    "key": "40726742"
+  },
+  {
+    "left": 1798,
+    "right": 199,
+    "key_type": "doi",
+    "key": "10.3389/falgy.2022.904923"
+  },
+  {
+    "left": 1798,
+    "right": 199,
+    "key_type": "pmid",
+    "key": "35769562"
+  },
+  {
+    "left": 1798,
+    "right": 199,
+    "key_type": "title_year",
+    "key": "reconcilingallergyinformationintheelectronichealthrecordafteradrugchallengeusingnaturallanguageprocessing|2022"
+  },
+  {
+    "left": 1806,
+    "right": 750,
+    "key_type": "doi",
+    "key": "10.2196/65317"
+  },
+  {
+    "left": 1806,
+    "right": 750,
+    "key_type": "pmid",
+    "key": "40354109"
+  },
+  {
+    "left": 1806,
+    "right": 750,
+    "key_type": "title_year",
+    "key": "evaluationandbiasanalysisoflargelanguagemodelsingeneratingsyntheticelectronichealthrecordscomparativestudy|2025"
+  },
+  {
+    "left": 1807,
+    "right": 646,
+    "key_type": "doi",
+    "key": "10.1590/0102-311xen145025"
+  },
+  {
+    "left": 1807,
+    "right": 646,
+    "key_type": "pmid",
+    "key": "42561294"
+  },
+  {
+    "left": 1807,
+    "right": 646,
+    "key_type": "title_year",
+    "key": "benchmarkinglargelanguagemodelsforclinicaldataextractionfromportuguesemedicalnotesinauniversityhospital|2026"
+  },
+  {
+    "left": 1814,
+    "right": 1386,
+    "key_type": "doi",
+    "key": "10.1038/s41591-024-02855-5"
+  },
+  {
+    "left": 1814,
+    "right": 1386,
+    "key_type": "pmid",
+    "key": "38413730"
+  },
+  {
+    "left": 1814,
+    "right": 1386,
+    "key_type": "title_year",
+    "key": "adaptedlargelanguagemodelscanoutperformmedicalexpertsinclinicaltextsummarization|2024"
+  },
+  {
+    "left": 1820,
+    "right": 83,
+    "key_type": "doi",
+    "key": "10.1038/s41597-026-06639-z"
+  },
+  {
+    "left": 1820,
+    "right": 83,
+    "key_type": "pmid",
+    "key": "41741485"
+  },
+  {
+    "left": 1820,
+    "right": 83,
+    "key_type": "title_year",
+    "key": "adatasetforaddressingpatientsinformationneedsrelatedtoclinicalcourseofhospitalization|2026"
+  },
+  {
+    "left": 1827,
+    "right": 577,
+    "key_type": "doi",
+    "key": "10.1016/j.jclinepi.2025.112049"
+  },
+  {
+    "left": 1827,
+    "right": 577,
+    "key_type": "pmid",
+    "key": "41232578"
+  },
+  {
+    "left": 1827,
+    "right": 577,
+    "key_type": "title_year",
+    "key": "scalablemedicationextractionanddiscontinuationidentificationfromelectronichealthrecordsusinglargelanguagemodels|2026"
+  },
+  {
+    "left": 1833,
+    "right": 828,
+    "key_type": "doi",
+    "key": "10.1056/aidbp2500144"
+  },
+  {
+    "left": 1833,
+    "right": 828,
+    "key_type": "pmid",
+    "key": "42932685"
+  },
+  {
+    "left": 1833,
+    "right": 828,
+    "key_type": "title_year",
+    "key": "medagentbenchavirtualehrenvironmenttobenchmarkmedicalllmagents|2025"
+  },
+  {
+    "left": 1834,
+    "right": 1707,
+    "key_type": "doi",
+    "key": "10.48550/arxiv.2509.19319"
+  },
+  {
+    "left": 1834,
+    "right": 1707,
+    "key_type": "arxiv_id",
+    "key": "2509.19319"
+  },
+  {
+    "left": 1834,
+    "right": 1707,
+    "key_type": "title_year",
+    "key": "fhiragentbenchbenchmarkingllmagentsforrealisticinteroperableehrquestionanswering|2025"
+  },
+  {
+    "left": 1837,
+    "right": 1756,
+    "key_type": "doi",
+    "key": "10.48550/arxiv.2606.26879"
+  },
+  {
+    "left": 1837,
+    "right": 1756,
+    "key_type": "arxiv_id",
+    "key": "2606.26879"
+  },
+  {
+    "left": 1837,
+    "right": 1756,
+    "key_type": "title_year",
+    "key": "apipelineforgeneratinglongitudinalsyntheticclinicalnotesusinglargelanguagemodels|2026"
+  },
+  {
+    "left": 1839,
+    "right": 19,
+    "key_type": "doi",
+    "key": "10.1371/journal.pdig.0001174"
+  },
+  {
+    "left": 1839,
+    "right": 19,
+    "key_type": "pmid",
+    "key": "42752617"
+  },
+  {
+    "left": 1839,
+    "right": 19,
+    "key_type": "title_year",
+    "key": "amedicallygroundedllmagentbasedtooltodetectpatientsafetyeventsinmedicalrecords|2026"
+  },
+  {
+    "left": 1840,
+    "right": 57,
+    "key_type": "doi",
+    "key": "10.1038/s41586-026-10675-5"
+  },
+  {
+    "left": 1840,
+    "right": 57,
+    "key_type": "pmid",
+    "key": "42310457"
+  },
+  {
+    "left": 1840,
+    "right": 57,
+    "key_type": "title_year",
+    "key": "towardsautonomousmedicalartificialintelligenceagents|2026"
+  },
+  {
+    "left": 1841,
+    "right": 42,
+    "key_type": "doi",
+    "key": "10.64898/2026.07.10.26357759"
+  },
+  {
+    "left": 1841,
+    "right": 42,
+    "key_type": "pmid",
+    "key": "42528499"
+  },
+  {
+    "left": 1841,
+    "right": 42,
+    "key_type": "title_year",
+    "key": "pauseagentsaclinicianintheloopmultiagentaipipelineforicutowardhandoffbriefs|2026"
+  },
+  {
+    "left": 1842,
+    "right": 22,
+    "key_type": "doi",
+    "key": "10.1038/s41591-026-04695-x"
+  },
+  {
+    "left": 1842,
+    "right": 22,
+    "key_type": "pmid",
+    "key": "42742184"
+  },
+  {
+    "left": 1842,
+    "right": 22,
+    "key_type": "title_year",
+    "key": "computablelongitudinalpatientjourneysfromstructuredandunstructuredehrdata|2026"
+  },
+  {
+    "left": 1845,
+    "right": 9,
+    "key_type": "doi",
+    "key": "10.1093/jamiaopen/ooag167"
+  },
+  {
+    "left": 1845,
+    "right": 9,
+    "key_type": "pmid",
+    "key": "42857748"
+  },
+  {
+    "left": 1845,
+    "right": 9,
+    "key_type": "title_year",
+    "key": "rxreduceamedicationdeprescribingagentframeworkleveraginglargelanguagemodelstooptimizeprotonpumpinhibitoruse|2026"
+  },
+  {
+    "left": 1846,
+    "right": 546,
+    "key_type": "doi",
+    "key": "10.1016/j.ijmedinf.2026.106727"
+  },
+  {
+    "left": 1846,
+    "right": 546,
+    "key_type": "pmid",
+    "key": "42784988"
+  },
+  {
+    "left": 1846,
+    "right": 546,
+    "key_type": "title_year",
+    "key": "promemagentproceduralmemoryaugmentedlargelanguagemodelagentsforclinicaltrajectoryreasoning|2026"
+  },
+  {
+    "left": 1847,
+    "right": 559,
+    "key_type": "doi",
+    "key": "10.3389/frai.2026.1883853"
+  },
+  {
+    "left": 1847,
+    "right": 559,
+    "key_type": "pmid",
+    "key": "42761240"
+  },
+  {
+    "left": 1847,
+    "right": 559,
+    "key_type": "title_year",
+    "key": "anagenticaiframeworkconnectinglanguagemodelstoelectronichealthrecordsandabiomedicalknowledgegraphforrealworldevidence|2026"
+  },
+  {
+    "left": 1849,
+    "right": 24,
+    "key_type": "doi",
+    "key": "10.2196/95644"
+  },
+  {
+    "left": 1849,
+    "right": 24,
+    "key_type": "pmid",
+    "key": "42709992"
+  },
+  {
+    "left": 1849,
+    "right": 24,
+    "key_type": "title_year",
+    "key": "sentencelevelprovenanceforaimedicalrecordsummarizationinaclicktoinspectinterfaceformativeusabilityevaluation|2026"
+  },
+  {
+    "left": 1851,
+    "right": 51,
+    "key_type": "doi",
+    "key": "10.3233/shti260823"
+  },
+  {
+    "left": 1851,
+    "right": 51,
+    "key_type": "pmid",
+    "key": "42393985"
+  },
+  {
+    "left": 1851,
+    "right": 51,
+    "key_type": "title_year",
+    "key": "acliniciansupervisedpipelinefordetectingandcommunicatingdrugdruginteractionsinorthopedicsurgerydischargeprescriptions|2026"
+  },
+  {
+    "left": 1852,
+    "right": 52,
+    "key_type": "doi",
+    "key": "10.64898/2026.06.12.26355525"
+  },
+  {
+    "left": 1852,
+    "right": 52,
+    "key_type": "pmid",
+    "key": "42369494"
+  },
+  {
+    "left": 1852,
+    "right": 52,
+    "key_type": "title_year",
+    "key": "gllaucomedasecurellmpoweredagenticworkflowforautomatedmedicationextractionfromfreetextglaucomaclinicalnotes|2026"
+  },
+  {
+    "left": 1853,
+    "right": 1370,
+    "key_type": "doi",
+    "key": "10.1016/j.ijmedinf.2026.106514"
+  },
+  {
+    "left": 1853,
+    "right": 1370,
+    "key_type": "pmid",
+    "key": "42217263"
+  },
+  {
+    "left": 1853,
+    "right": 1370,
+    "key_type": "title_year",
+    "key": "clinicalagentsfailsilentlyonpatientidentity|2026"
+  },
+  {
+    "left": 1854,
+    "right": 1129,
+    "key_type": "doi",
+    "key": "10.1001/jamanetworkopen.2026.16556"
+  },
+  {
+    "left": 1854,
+    "right": 1129,
+    "key_type": "pmid",
+    "key": "42101844"
+  },
+  {
+    "left": 1854,
+    "right": 1129,
+    "key_type": "title_year",
+    "key": "physicianreportedsafetyoutcomesofaigeneratedhospitalcoursesummaries|2026"
+  },
+  {
+    "left": 1856,
+    "right": 972,
+    "key_type": "doi",
+    "key": "10.64898/2026.05.23.26353963"
+  },
+  {
+    "left": 1856,
+    "right": 972,
+    "key_type": "title_year",
+    "key": "extractionofhumanphenotypeontologyhpoconceptsfromclinicalnotesutilizinglargelanguagemodelsllmwithmodelcontextprotocolmcp|2026"
+  }
+]

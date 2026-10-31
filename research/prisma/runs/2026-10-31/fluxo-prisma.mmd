@@ -1,0 +1,24 @@
+flowchart TB
+  DB["Complete database/repository searches: 1,773<br/>PubMed 225 · Europe PMC 1,389 · arXiv 159"]
+  OLD["Previously identified repository candidates: 84<br/>Includes all 66 P/S references"]
+  RAW["Identified source entries: 1,857"]
+  DUP["Duplicate source entries removed: 146"]
+  SCREEN["Distinct reports screened with assistant support: 1,711"]
+  EX["Proposed core exclusions: 1,361<br/>E1: 6 · E3: 197 · E4: 1,158"]
+  BG["Existing background references preserved: 28"]
+  RET["Retained for eligibility confirmation: 322"]
+  HUMAN["Human full-text eligibility: not yet performed<br/>Final included studies: undetermined"]
+  WORK["Priority human worklist: 150<br/>84 existing + 66 new<br/>117 retained + 28 background + 5 older references"]
+  OTHER["Other retained reports: 205<br/>Not excluded for capacity"]
+  DB --> RAW
+  OLD --> RAW
+  RAW --> SCREEN
+  RAW --> DUP
+  SCREEN --> EX
+  SCREEN --> BG
+  SCREEN --> RET
+  RET --> HUMAN
+  RET -. prioritisation .-> WORK
+  RET -.-> OTHER
+  BG -. preserved .-> WORK
+  EX -. 5 known older references preserved .-> WORK

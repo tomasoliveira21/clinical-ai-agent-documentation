@@ -1,0 +1,674 @@
+[
+  {
+    "alias": "P01",
+    "query": "DOI:\"10.18653/v1/2024.findings-acl.372\"",
+    "lookup_only": true,
+    "doi": "10.18653/v1/2024.findings-acl.372",
+    "pmid": "",
+    "title": "Benchmarking Retrieval-Augmented Generation for Medicine"
+  },
+  {
+    "alias": "P02",
+    "query": "(DOI:\"10.18653/v1/2025.findings-emnlp.1128\" OR EXT_ID:41399802)",
+    "lookup_only": true,
+    "doi": "10.18653/v1/2025.findings-emnlp.1128",
+    "pmid": "41399802",
+    "title": "Large Language Models with Temporal Reasoning for Longitudinal Clinical Summarization and Prediction"
+  },
+  {
+    "alias": "P03",
+    "query": "(DOI:\"10.1038/s41746-025-01965-9\" OR EXT_ID:41006898)",
+    "lookup_only": true,
+    "doi": "10.1038/s41746-025-01965-9",
+    "pmid": "41006898",
+    "title": "TIMER: temporal instruction modeling and evaluation for longitudinal clinical records"
+  },
+  {
+    "alias": "P04",
+    "query": "(DOI:\"10.18653/v1/2024.emnlp-main.1245\" OR EXT_ID:40018366)",
+    "lookup_only": true,
+    "doi": "10.18653/v1/2024.emnlp-main.1245",
+    "pmid": "40018366",
+    "title": "EHRAgent: Code Empowers Large Language Models for Few-shot Complex Tabular Reasoning on Electronic Health Records"
+  },
+  {
+    "alias": "P05",
+    "query": "DOI:\"10.18653/v1/2023.emnlp-main.398\"",
+    "lookup_only": true,
+    "doi": "10.18653/v1/2023.emnlp-main.398",
+    "pmid": "",
+    "title": "Enabling Large Language Models to Generate Text with Citations"
+  },
+  {
+    "alias": "P06",
+    "query": "DOI:\"10.1093/jamia/ocx079\"",
+    "lookup_only": true,
+    "doi": "10.1093/jamia/ocx079",
+    "pmid": "",
+    "title": "Synthea: An approach, method, and software mechanism for generating synthetic patients and the synthetic electronic health care record"
+  },
+  {
+    "alias": "P07",
+    "query": "DOI:\"10.1038/s41597-023-02487-3\"",
+    "lookup_only": true,
+    "doi": "10.1038/s41597-023-02487-3",
+    "pmid": "",
+    "title": "Aci-bench: a Novel Ambient Clinical Intelligence Dataset for Benchmarking Automatic Visit Note Generation"
+  },
+  {
+    "alias": "P08",
+    "query": "DOI:\"10.48550/arxiv.2601.21340\"",
+    "lookup_only": true,
+    "doi": "10.48550/arxiv.2601.21340",
+    "pmid": "",
+    "title": "EHR-RAG: Bridging Long-Horizon Structured Electronic Health Records and Large Language Models via Enhanced Retrieval-Augmented Generation"
+  },
+  {
+    "alias": "P09",
+    "query": "TITLE:\"Retrieval-Augmented Generation for Knowledge-Intensive NLP Tasks\"",
+    "lookup_only": true,
+    "doi": "",
+    "pmid": "",
+    "title": "Retrieval-Augmented Generation for Knowledge-Intensive NLP Tasks"
+  },
+  {
+    "alias": "P10",
+    "query": "DOI:\"10.1056/aioa2300068\"",
+    "lookup_only": true,
+    "doi": "10.1056/aioa2300068",
+    "pmid": "",
+    "title": "Almanac — Retrieval-Augmented Language Models for Clinical Medicine"
+  },
+  {
+    "alias": "P11",
+    "query": "DOI:\"10.1093/bioinformatics/btad651\"",
+    "lookup_only": true,
+    "doi": "10.1093/bioinformatics/btad651",
+    "pmid": "",
+    "title": "MedCPT: Contrastive Pre-trained Transformers with large-scale PubMed search logs for zero-shot biomedical information retrieval"
+  },
+  {
+    "alias": "P12",
+    "query": "DOI:\"10.18653/v1/2025.acl-long.1381\"",
+    "lookup_only": true,
+    "doi": "10.18653/v1/2025.acl-long.1381",
+    "pmid": "",
+    "title": "Medical Graph RAG: Evidence-based Medical Large Language Model via Graph Retrieval-Augmented Generation"
+  },
+  {
+    "alias": "P13",
+    "query": "TITLE:\"Self-RAG: Learning to Retrieve, Generate, and Critique through Self-Reflection\"",
+    "lookup_only": true,
+    "doi": "",
+    "pmid": "",
+    "title": "Self-RAG: Learning to Retrieve, Generate, and Critique through Self-Reflection"
+  },
+  {
+    "alias": "P14",
+    "query": "DOI:\"10.48550/arxiv.2210.03629\"",
+    "lookup_only": true,
+    "doi": "10.48550/arxiv.2210.03629",
+    "pmid": "",
+    "title": "ReAct: Synergizing Reasoning and Acting in Language Models"
+  },
+  {
+    "alias": "P15",
+    "query": "DOI:\"10.18653/v1/2022.lrec-1.117\"",
+    "lookup_only": true,
+    "doi": "10.18653/v1/2022.lrec-1.117",
+    "pmid": "",
+    "title": "DrugEHRQA: A Question Answering Dataset on Structured and Unstructured Electronic Health Records For Medicine Related Queries"
+  },
+  {
+    "alias": "P16",
+    "query": "DOI:\"10.52202/068431-1134\"",
+    "lookup_only": true,
+    "doi": "10.52202/068431-1134",
+    "pmid": "",
+    "title": "EHRSQL: A Practical Text-to-SQL Benchmark for Electronic Health Records"
+  },
+  {
+    "alias": "P17",
+    "query": "(DOI:\"10.1007/s41666-025-00204-w\" OR EXT_ID:40726742)",
+    "lookup_only": true,
+    "doi": "10.1007/s41666-025-00204-w",
+    "pmid": "40726742",
+    "title": "LongHealth: A Question Answering Benchmark with Long Clinical Documents"
+  },
+  {
+    "alias": "P18",
+    "query": "DOI:\"10.52202/079017-3958\"",
+    "lookup_only": true,
+    "doi": "10.52202/079017-3958",
+    "pmid": "",
+    "title": "EHRNoteQA: An LLM Benchmark for Real-World Clinical Practice Using Discharge Summaries"
+  },
+  {
+    "alias": "P19",
+    "query": "DOI:\"10.52202/079017-2835\"",
+    "lookup_only": true,
+    "doi": "10.52202/079017-2835",
+    "pmid": "",
+    "title": "EHRCon: Dataset for Checking Consistency between Unstructured Notes and Structured Tables in Electronic Health Records"
+  },
+  {
+    "alias": "P20",
+    "query": "DOI:\"10.18653/v1/d18-1258\"",
+    "lookup_only": true,
+    "doi": "10.18653/v1/d18-1258",
+    "pmid": "",
+    "title": "emrQA: A Large Corpus for Question Answering on Electronic Medical Records"
+  },
+  {
+    "alias": "P21",
+    "query": "(DOI:\"10.1136/amiajnl-2013-001628\" OR EXT_ID:23564629)",
+    "lookup_only": true,
+    "doi": "10.1136/amiajnl-2013-001628",
+    "pmid": "23564629",
+    "title": "Evaluating temporal relations in clinical text: 2012 i2b2 Challenge"
+  },
+  {
+    "alias": "P22",
+    "query": "DOI:\"10.1016/j.jbi.2009.05.002\"",
+    "lookup_only": true,
+    "doi": "10.1016/j.jbi.2009.05.002",
+    "pmid": "",
+    "title": "ConText: An algorithm for determining negation, experiencer, and temporal status from clinical reports"
+  },
+  {
+    "alias": "P23",
+    "query": "TITLE:\"MALADE: Orchestration of LLM-powered Agents with Retrieval Augmented Generation for Pharmacovigilance\"",
+    "lookup_only": true,
+    "doi": "",
+    "pmid": "",
+    "title": "MALADE: Orchestration of LLM-powered Agents with Retrieval Augmented Generation for Pharmacovigilance"
+  },
+  {
+    "alias": "P24",
+    "query": "DOI:\"10.1038/s41551-025-01471-z\"",
+    "lookup_only": true,
+    "doi": "10.1038/s41551-025-01471-z",
+    "pmid": "",
+    "title": "A collaborative large language model for drug analysis"
+  },
+  {
+    "alias": "P25",
+    "query": "DOI:\"10.1177/20420986251339358\"",
+    "lookup_only": true,
+    "doi": "10.1177/20420986251339358",
+    "pmid": "",
+    "title": "Can large language models detect drug-drug interactions leading to adverse drug reactions?"
+  },
+  {
+    "alias": "P26",
+    "query": "DOI:\"10.3389/falgy.2022.904923\"",
+    "lookup_only": true,
+    "doi": "10.3389/falgy.2022.904923",
+    "pmid": "",
+    "title": "Reconciling Allergy Information in the Electronic Health Record After a Drug Challenge Using Natural Language Processing"
+  },
+  {
+    "alias": "P27",
+    "query": "DOI:\"10.1093/nar/gkx1037\"",
+    "lookup_only": true,
+    "doi": "10.1093/nar/gkx1037",
+    "pmid": "",
+    "title": "DrugBank 5.0: a major update to the DrugBank database for 2018."
+  },
+  {
+    "alias": "P28",
+    "query": "DOI:\"10.1136/amiajnl-2011-000116\"",
+    "lookup_only": true,
+    "doi": "10.1136/amiajnl-2011-000116",
+    "pmid": "",
+    "title": "Normalized names for clinical drugs: RxNorm at 6 years"
+  },
+  {
+    "alias": "P29",
+    "query": "DOI:\"10.1016/j.jbi.2013.07.011\"",
+    "lookup_only": true,
+    "doi": "10.1016/j.jbi.2013.07.011",
+    "pmid": "",
+    "title": "The DDI corpus: An annotated corpus with pharmacological substances and drug–drug interactions"
+  },
+  {
+    "alias": "P30",
+    "query": "DOI:\"10.1136/amiajnl-2013-001813\"",
+    "lookup_only": true,
+    "doi": "10.1136/amiajnl-2013-001813",
+    "pmid": "",
+    "title": "Overrides of medication-related clinical decision support alerts in outpatients"
+  },
+  {
+    "alias": "P31",
+    "query": "DOI:\"10.18653/v1/2024.findings-acl.305\"",
+    "lookup_only": true,
+    "doi": "10.18653/v1/2024.findings-acl.305",
+    "pmid": "",
+    "title": "Publicly Shareable Clinical Large Language Model Built on Synthetic Clinical Notes"
+  },
+  {
+    "alias": "P32",
+    "query": "DOI:\"10.1186/s12911-019-0793-0\"",
+    "lookup_only": true,
+    "doi": "10.1186/s12911-019-0793-0",
+    "pmid": "",
+    "title": "The validity of synthetic clinical data: a validation study of a leading synthetic data generator (Synthea) using clinical quality measures"
+  },
+  {
+    "alias": "P33",
+    "query": "(DOI:\"10.1016/j.jbi.2025.104927\" OR EXT_ID:41110740)",
+    "lookup_only": true,
+    "doi": "10.1016/j.jbi.2025.104927",
+    "pmid": "41110740",
+    "title": "TriMedPrompt: A unified prompting framework for realistic and layout-conformant clinical progress note synthesis"
+  },
+  {
+    "alias": "P34",
+    "query": "(DOI:\"10.2196/65317\" OR EXT_ID:40354109)",
+    "lookup_only": true,
+    "doi": "10.2196/65317",
+    "pmid": "40354109",
+    "title": "Evaluation and Bias Analysis of Large Language Models in Generating Synthetic Electronic Health Records: Comparative Study"
+  },
+  {
+    "alias": "P35",
+    "query": "(DOI:\"10.1590/0102-311xen145025\" OR EXT_ID:42561294)",
+    "lookup_only": true,
+    "doi": "10.1590/0102-311xen145025",
+    "pmid": "42561294",
+    "title": "Benchmarking large language models for clinical data extraction from Portuguese medical notes in a university hospital"
+  },
+  {
+    "alias": "P36",
+    "query": "(DOI:\"10.1038/s41598-026-62884-7\" OR EXT_ID:42581210)",
+    "lookup_only": true,
+    "doi": "10.1038/s41598-026-62884-7",
+    "pmid": "42581210",
+    "title": "Domain-specific versus general large language models: a review and empirical benchmark in real medical texts"
+  },
+  {
+    "alias": "P37",
+    "query": "DOI:\"10.18653/v1/2023.emnlp-main.741\"",
+    "lookup_only": true,
+    "doi": "10.18653/v1/2023.emnlp-main.741",
+    "pmid": "",
+    "title": "FActScore: Fine-grained Atomic Evaluation of Factual Precision in Long Form Text Generation"
+  },
+  {
+    "alias": "P38",
+    "query": "DOI:\"10.18653/v1/2024.acl-long.585\"",
+    "lookup_only": true,
+    "doi": "10.18653/v1/2024.acl-long.585",
+    "pmid": "",
+    "title": "RAGTruth: A Hallucination Corpus for Developing Trustworthy Retrieval-Augmented Language Models"
+  },
+  {
+    "alias": "P39",
+    "query": "DOI:\"10.18653/v1/2024.naacl-long.20\"",
+    "lookup_only": true,
+    "doi": "10.18653/v1/2024.naacl-long.20",
+    "pmid": "",
+    "title": "ARES: An Automated Evaluation Framework for Retrieval-Augmented Generation Systems"
+  },
+  {
+    "alias": "P40",
+    "query": "DOI:\"10.1162/tacl_a_00638\"",
+    "lookup_only": true,
+    "doi": "10.1162/tacl_a_00638",
+    "pmid": "",
+    "title": "Lost in the Middle: How Language Models Use Long Contexts"
+  },
+  {
+    "alias": "P41",
+    "query": "DOI:\"10.18653/v1/2024.emnlp-main.463\"",
+    "lookup_only": true,
+    "doi": "10.18653/v1/2024.emnlp-main.463",
+    "pmid": "",
+    "title": "Attribute or Abstain: Large Language Models as Long Document Assistants"
+  },
+  {
+    "alias": "P42",
+    "query": "(DOI:\"10.1038/s41591-024-02855-5\" OR EXT_ID:38413730)",
+    "lookup_only": true,
+    "doi": "10.1038/s41591-024-02855-5",
+    "pmid": "38413730",
+    "title": "Adapted large language models can outperform medical experts in clinical text summarization"
+  },
+  {
+    "alias": "P43",
+    "query": "DOI:\"10.1038/s41591-024-03097-1\"",
+    "lookup_only": true,
+    "doi": "10.1038/s41591-024-03097-1",
+    "pmid": "",
+    "title": "Evaluation and mitigation of the limitations of large language models in clinical decision-making"
+  },
+  {
+    "alias": "P44",
+    "query": "DOI:\"10.18653/v1/2025.bionlp-1.34\"",
+    "lookup_only": true,
+    "doi": "10.18653/v1/2025.bionlp-1.34",
+    "pmid": "",
+    "title": "Overview of the ArchEHR-QA 2025 Shared Task on Grounded Question Answering from Electronic Health Records"
+  },
+  {
+    "alias": "P45",
+    "query": "DOI:\"10.18653/v1/2025.findings-emnlp.214\"",
+    "lookup_only": true,
+    "doi": "10.18653/v1/2025.findings-emnlp.214",
+    "pmid": "",
+    "title": "RGAR: Recurrence Generation-augmented Retrieval for Factual-aware Medical Question Answering"
+  },
+  {
+    "alias": "P46",
+    "query": "DOI:\"10.18653/v1/2025.findings-acl.857\"",
+    "lookup_only": true,
+    "doi": "10.18653/v1/2025.findings-acl.857",
+    "pmid": "",
+    "title": "ASTRID - An Automated and Scalable TRIaD for the Evaluation of RAG-based Clinical Question Answering Systems"
+  },
+  {
+    "alias": "P47",
+    "query": "DOI:\"10.1016/j.knosys.2025.114184\"",
+    "lookup_only": true,
+    "doi": "10.1016/j.knosys.2025.114184",
+    "pmid": "",
+    "title": "Identifier and full reference:"
+  },
+  {
+    "alias": "P48",
+    "query": "(DOI:\"10.1038/s41597-026-06639-z\" OR EXT_ID:41741485)",
+    "lookup_only": true,
+    "doi": "10.1038/s41597-026-06639-z",
+    "pmid": "41741485",
+    "title": "A Dataset for Addressing Patient’s Information Needs related to Clinical Course of Hospitalization"
+  },
+  {
+    "alias": "P49",
+    "query": "DOI:\"10.1038/s41746-026-02727-x\"",
+    "lookup_only": true,
+    "doi": "10.1038/s41746-026-02727-x",
+    "pmid": "",
+    "title": "Automated evaluation can distinguish the good and bad AI responses to patient questions about hospitalization"
+  },
+  {
+    "alias": "P50",
+    "query": "DOI:\"10.1016/j.xcrm.2025.102323\"",
+    "lookup_only": true,
+    "doi": "10.1016/j.xcrm.2025.102323",
+    "pmid": "",
+    "title": "Large language model as clinical decision support system augments medication safety in 16 clinical specialties."
+  },
+  {
+    "alias": "P51",
+    "query": "DOI:\"10.18653/v1/2025.ijcnlp-long.166\"",
+    "lookup_only": true,
+    "doi": "10.18653/v1/2025.ijcnlp-long.166",
+    "pmid": "",
+    "title": "RASTeR: Robust, Agentic, and Structured Temporal Reasoning"
+  },
+  {
+    "alias": "P52",
+    "query": "DOI:\"10.64898/2026.05.23.26353939\"",
+    "lookup_only": true,
+    "doi": "10.64898/2026.05.23.26353939",
+    "pmid": "",
+    "title": "Frontier Large Language Models for Comprehensive Medication Review in CKD Patients with Polypharmacy: A Trap-Embedded Synthetic Benchmark"
+  },
+  {
+    "alias": "P53",
+    "query": "DOI:\"10.48550/arxiv.2609.30027\"",
+    "lookup_only": true,
+    "doi": "10.48550/arxiv.2609.30027",
+    "pmid": "",
+    "title": "Synthetic Hospital: An Open, Verifiable, Physician-Validated Longitudinal EHR Benchmark"
+  },
+  {
+    "alias": "P54",
+    "query": "DOI:\"10.48550/arxiv.2607.09322\"",
+    "lookup_only": true,
+    "doi": "10.48550/arxiv.2607.09322",
+    "pmid": "",
+    "title": "LongMedBench: Benchmarking Medical Agents for Long-Horizon Clinical Decision-Making"
+  },
+  {
+    "alias": "P55",
+    "query": "(DOI:\"10.1016/j.jclinepi.2025.112049\" OR EXT_ID:41232578)",
+    "lookup_only": true,
+    "doi": "10.1016/j.jclinepi.2025.112049",
+    "pmid": "41232578",
+    "title": "Scalable Medication Extraction and Discontinuation Identification from Electronic Health Records Using Large Language Models"
+  },
+  {
+    "alias": "P56",
+    "query": "(DOI:\"10.1093/jamia/ocag139\" OR EXT_ID:42710003)",
+    "lookup_only": true,
+    "doi": "10.1093/jamia/ocag139",
+    "pmid": "42710003",
+    "title": "Identifier and full reference:"
+  },
+  {
+    "alias": "P57",
+    "query": "DOI:\"10.48550/arxiv.2609.13454\"",
+    "lookup_only": true,
+    "doi": "10.48550/arxiv.2609.13454",
+    "pmid": "",
+    "title": "Hindsight Bias in Clinical Temporal Reasoning: How Future Data Exposure Affects Large Language Model Judgment"
+  },
+  {
+    "alias": "P58",
+    "query": "DOI:\"10.18653/v1/2025.clinicalnlp-1.6\"",
+    "lookup_only": true,
+    "doi": "10.18653/v1/2025.clinicalnlp-1.6",
+    "pmid": "",
+    "title": "UW-BioNLP at ChemoTimelines 2025: Thinking, Fine-Tuning, and Dictionary-Enhanced LLM Systems for Chemotherapy Timeline Extraction"
+  },
+  {
+    "alias": "P59",
+    "query": "DOI:\"10.18653/v1/2026.acl-long.1073\"",
+    "lookup_only": true,
+    "doi": "10.18653/v1/2026.acl-long.1073",
+    "pmid": "",
+    "title": "Experience Retrieval-Augmentation with Electronic Health Records Enables Accurate Discharge QA"
+  },
+  {
+    "alias": "P60",
+    "query": "DOI:\"10.48550/arxiv.2608.29528\"",
+    "lookup_only": true,
+    "doi": "10.48550/arxiv.2608.29528",
+    "pmid": "",
+    "title": "MedCache: Efficient and Temporally Valid Memory for Longitudinal Clinical Agents"
+  },
+  {
+    "alias": "P61",
+    "query": "DOI:\"10.1056/aidbp2500144\"",
+    "lookup_only": true,
+    "doi": "10.1056/aidbp2500144",
+    "pmid": "",
+    "title": "Identifier and full reference:"
+  },
+  {
+    "alias": "P62",
+    "query": "DOI:\"10.48550/arxiv.2509.19319\"",
+    "lookup_only": true,
+    "doi": "10.48550/arxiv.2509.19319",
+    "pmid": "",
+    "title": "FHIR-AgentBench: Benchmarking LLM Agents for Realistic Interoperable EHR Question Answering"
+  },
+  {
+    "alias": "P63",
+    "query": "DOI:\"10.48550/arxiv.2604.27045\"",
+    "lookup_only": true,
+    "doi": "10.48550/arxiv.2604.27045",
+    "pmid": "",
+    "title": "Detecting Clinical Discrepancies in Health Coaching Agents: A Dual-Stream Memory and Reconciliation Architecture"
+  },
+  {
+    "alias": "P64",
+    "query": "DOI:\"10.1101/2025.06.16.25329719\"",
+    "lookup_only": true,
+    "doi": "10.1101/2025.06.16.25329719",
+    "pmid": "",
+    "title": "Identifier and full reference:"
+  },
+  {
+    "alias": "S01",
+    "query": "DOI:\"10.48550/arxiv.2606.26879\"",
+    "lookup_only": true,
+    "doi": "10.48550/arxiv.2606.26879",
+    "pmid": "",
+    "title": "A Pipeline for Generating Longitudinal Synthetic Clinical Notes Using Large Language Models"
+  },
+  {
+    "alias": "S02",
+    "query": "DOI:\"10.18653/v1/2024.eacl-demo.16\"",
+    "lookup_only": true,
+    "doi": "10.18653/v1/2024.eacl-demo.16",
+    "pmid": "",
+    "title": "RAGAs: Automated Evaluation of Retrieval Augmented Generation"
+  },
+  {
+    "alias": "INV004-SAFE",
+    "query": "(DOI:\"10.1371/journal.pdig.0001174\" OR EXT_ID:42752617)",
+    "lookup_only": true,
+    "doi": "10.1371/journal.pdig.0001174",
+    "pmid": "42752617",
+    "title": "A medically grounded LLM agent–based tool to detect patient safety events in medical records"
+  },
+  {
+    "alias": "INV004-MIRA",
+    "query": "(DOI:\"10.1038/s41586-026-10675-5\" OR EXT_ID:42310457)",
+    "lookup_only": true,
+    "doi": "10.1038/s41586-026-10675-5",
+    "pmid": "42310457",
+    "title": "Towards autonomous medical artificial intelligence agents"
+  },
+  {
+    "alias": "INV004-PAUSE",
+    "query": "(DOI:\"10.64898/2026.07.10.26357759\" OR EXT_ID:42528499)",
+    "lookup_only": true,
+    "doi": "10.64898/2026.07.10.26357759",
+    "pmid": "42528499",
+    "title": "PAUSE-Agents: A Clinician-in-the-Loop Multi-Agent AI Pipeline for ICU-to-Ward Handoff Briefs"
+  },
+  {
+    "alias": "INV004-JOURNEYS",
+    "query": "(DOI:\"10.1038/s41591-026-04695-x\" OR EXT_ID:42742184)",
+    "lookup_only": true,
+    "doi": "10.1038/s41591-026-04695-x",
+    "pmid": "42742184",
+    "title": "Computable longitudinal patient journeys from structured and unstructured EHR data"
+  },
+  {
+    "alias": "INV004-TEMPORAL",
+    "query": "DOI:\"10.48550/arxiv.2605.15168\"",
+    "lookup_only": true,
+    "doi": "10.48550/arxiv.2605.15168",
+    "pmid": "",
+    "title": "An Evidence-Grounded Clinical Agent for Longitudinal Record Review and Medication Safety Using Synthetic Data"
+  },
+  {
+    "alias": "PUBMED-42875467",
+    "query": "(DOI:\"10.1038/s41698-026-01733-2\" OR EXT_ID:42875467)",
+    "lookup_only": true,
+    "doi": "10.1038/s41698-026-01733-2",
+    "pmid": "42875467",
+    "title": "Skill-guided agentic reasoning enables longitudinal synthesis of myeloma records at expert-level concordance."
+  },
+  {
+    "alias": "PUBMED-42857748",
+    "query": "(DOI:\"10.1093/jamiaopen/ooag167\" OR EXT_ID:42857748)",
+    "lookup_only": true,
+    "doi": "10.1093/jamiaopen/ooag167",
+    "pmid": "42857748",
+    "title": "RxReduce: a medication deprescribing agent framework leveraging large language models to optimize proton pump inhibitor use."
+  },
+  {
+    "alias": "PUBMED-42784988",
+    "query": "(DOI:\"10.1016/j.ijmedinf.2026.106727\" OR EXT_ID:42784988)",
+    "lookup_only": true,
+    "doi": "10.1016/j.ijmedinf.2026.106727",
+    "pmid": "42784988",
+    "title": "ProMem-agent: Procedural memory-augmented large language model agents for clinical trajectory reasoning."
+  },
+  {
+    "alias": "PUBMED-42761240",
+    "query": "(DOI:\"10.3389/frai.2026.1883853\" OR EXT_ID:42761240)",
+    "lookup_only": true,
+    "doi": "10.3389/frai.2026.1883853",
+    "pmid": "42761240",
+    "title": "An agentic AI framework connecting language models to electronic health records and a biomedical knowledge graph for real-world evidence."
+  },
+  {
+    "alias": "PUBMED-42759594",
+    "query": "(DOI:\"10.1055/a-2962-8004\" OR EXT_ID:42759594)",
+    "lookup_only": true,
+    "doi": "10.1055/a-2962-8004",
+    "pmid": "42759594",
+    "title": "Evaluation of a Large Language Model Discharge Summary Hospital Course Tool: Improved Quality but Longer Documentation Time."
+  },
+  {
+    "alias": "PUBMED-42709992",
+    "query": "(DOI:\"10.2196/95644\" OR EXT_ID:42709992)",
+    "lookup_only": true,
+    "doi": "10.2196/95644",
+    "pmid": "42709992",
+    "title": "Sentence-Level Provenance for AI Medical Record Summarization in a Click-to-Inspect Interface: Formative Usability Evaluation."
+  },
+  {
+    "alias": "PUBMED-42691437",
+    "query": "(DOI:\"10.1200/cci-26-00160\" OR EXT_ID:42691437)",
+    "lookup_only": true,
+    "doi": "10.1200/cci-26-00160",
+    "pmid": "42691437",
+    "title": "Accuracy of Retrieval-Augmented Large Language Model-Generated Preconsult Summaries in Breast Surgical Oncology."
+  },
+  {
+    "alias": "PUBMED-42393985",
+    "query": "(DOI:\"10.3233/shti260823\" OR EXT_ID:42393985)",
+    "lookup_only": true,
+    "doi": "10.3233/shti260823",
+    "pmid": "42393985",
+    "title": "A Clinician-Supervised Pipeline for Detecting and Communicating Drug-Drug Interactions in Orthopedic Surgery Discharge Prescriptions."
+  },
+  {
+    "alias": "PUBMED-42369494",
+    "query": "(DOI:\"10.64898/2026.06.12.26355525\" OR EXT_ID:42369494)",
+    "lookup_only": true,
+    "doi": "10.64898/2026.06.12.26355525",
+    "pmid": "42369494",
+    "title": "GLLaucoMed: A Secure LLM-Powered Agentic Workflow for Automated Medication Extraction from Free-Text Glaucoma Clinical Notes."
+  },
+  {
+    "alias": "PUBMED-42217263",
+    "query": "(DOI:\"10.1016/j.ijmedinf.2026.106514\" OR EXT_ID:42217263)",
+    "lookup_only": true,
+    "doi": "10.1016/j.ijmedinf.2026.106514",
+    "pmid": "42217263",
+    "title": "Clinical agents fail silently on patient identity."
+  },
+  {
+    "alias": "PUBMED-42101844",
+    "query": "(DOI:\"10.1001/jamanetworkopen.2026.16556\" OR EXT_ID:42101844)",
+    "lookup_only": true,
+    "doi": "10.1001/jamanetworkopen.2026.16556",
+    "pmid": "42101844",
+    "title": "Physician-Reported Safety Outcomes of AI-Generated Hospital Course Summaries."
+  },
+  {
+    "alias": "PUBMED-41758155",
+    "query": "(DOI:\"10.1142/9789819824755_0027\" OR EXT_ID:41758155)",
+    "lookup_only": true,
+    "doi": "10.1142/9789819824755_0027",
+    "pmid": "41758155",
+    "title": "MedFactEval and MedAgentBrief: A Framework and Workflow for Generating and Evaluating Factual Clinical Summaries."
+  },
+  {
+    "alias": "INV003-HPO",
+    "query": "(DOI:\"10.64898/2026.05.23.26353963\" OR EXT_ID:42245026)",
+    "lookup_only": true,
+    "doi": "10.64898/2026.05.23.26353963",
+    "pmid": "42245026",
+    "title": "Extraction of Human Phenotype Ontology (HPO) Concepts from Clinical Notes Utilizing Large Language Models (LLM) with Model Context Protocol (MCP)."
+  }
+]

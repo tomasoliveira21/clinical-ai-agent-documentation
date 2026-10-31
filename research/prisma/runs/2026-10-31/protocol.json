@@ -1,0 +1,61 @@
+{
+  "frozen_utc": "2026-10-31T19:04:56.964428+00:00",
+  "cutoff": "2026-10-31",
+  "start": "2018-01-01",
+  "purpose": "Complete multi-source identification, deduplication and assisted title/abstract screening; approximately 150 records for student review, NOT a target number of included studies.",
+  "amendment": "Adopts FOCUSED_E task scope developed 2026-10-20; adds complementary indexes/preprints and extends cutoff. Not preregistered. Prior runs remain unchanged.",
+  "sources": {
+    "PubMed": {
+      "query": "((\"large language model*\"[tiab] OR \"language model*\"[tiab] OR LLM[tiab] OR LLMs[tiab] OR \"retrieval augmented generation\"[tiab] OR \"retrieval-augmented generation\"[tiab] OR \"question answering\"[tiab] OR \"text-to-SQL\"[tiab] OR \"text to SQL\"[tiab] OR \"information retrieval\"[tiab] OR \"text summar*\"[tiab] OR \"clinical summar*\"[tiab] OR \"tool use\"[tiab] OR \"tool-use\"[tiab] OR \"code generation\"[tiab]) AND (\"Electronic Health Records\"[Mesh] OR \"electronic health record*\"[tiab] OR \"electronic medical record*\"[tiab] OR EHR[tiab] OR EHRs[tiab] OR EMR[tiab] OR EMRs[tiab] OR \"clinical record*\"[tiab] OR \"clinical note*\"[tiab] OR \"patient record*\"[tiab] OR \"patient histor*\"[tiab] OR \"clinical document*\"[tiab] OR \"discharge summar*\"[tiab]) AND ((\"question answering\"[tiab] OR \"text-to-SQL\"[tiab] OR \"text to SQL\"[tiab] OR \"natural language quer*\"[tiab]) OR (\"medication reconciliation\"[tiab] OR \"drug reconciliation\"[tiab]) OR ((temporal[tiab] AND reasoning[tiab]) OR (longitudinal[tiab] AND summar*[tiab]) OR (timeline*[tiab] AND summar*[tiab])) OR (\"medication safety\"[tiab] OR \"drug interaction*\"[tiab] OR \"allergy verification\"[tiab]) OR ((tabular[tiab] AND reasoning[tiab]) OR \"medication error*\"[tiab] OR handoff[tiab] OR reconcil*[tiab] OR (longitudinal[tiab] AND (\"knowledge graph*\"[tiab] OR \"patient journey*\"[tiab])) OR (agent*[tiab] AND (medication*[tiab] OR prescrib*[tiab] OR allerg*[tiab])))) OR ((\"Electronic Health Records\"[Mesh] OR \"electronic health record*\"[tiab] OR \"electronic medical record*\"[tiab] OR EHR[tiab] OR EHRs[tiab] OR EMR[tiab] OR EMRs[tiab] OR \"clinical record*\"[tiab] OR \"clinical note*\"[tiab] OR \"patient record*\"[tiab] OR \"patient histor*\"[tiab] OR \"clinical document*\"[tiab] OR \"discharge summar*\"[tiab]) AND (\"natural language processing\"[tiab] OR \"rule based\"[tiab] OR ontolog*[tiab]) AND reconcil*[tiab] AND (allerg*[tiab] OR medication*[tiab]))) AND (\"2018/01/01\"[Date - Publication] : \"2026/10/31\"[Date - Publication])",
+      "fields": "title/abstract plus EHR MeSH",
+      "date_field": "publication date"
+    },
+    "EuropePMC": {
+      "query": "((TITLE_ABS:\"large language model*\" OR TITLE_ABS:\"language model*\" OR TITLE_ABS:LLM OR TITLE_ABS:LLMs OR TITLE_ABS:\"retrieval augmented generation\" OR TITLE_ABS:\"retrieval-augmented generation\" OR TITLE_ABS:\"question answering\" OR TITLE_ABS:\"text-to-SQL\" OR TITLE_ABS:\"text to SQL\" OR TITLE_ABS:\"information retrieval\" OR TITLE_ABS:\"text summar*\" OR TITLE_ABS:\"clinical summar*\" OR TITLE_ABS:\"tool use\" OR TITLE_ABS:\"tool-use\" OR TITLE_ABS:\"code generation\") AND (TITLE_ABS:\"electronic health records\" OR TITLE_ABS:\"electronic health record*\" OR TITLE_ABS:\"electronic medical record*\" OR TITLE_ABS:EHR OR TITLE_ABS:EHRs OR TITLE_ABS:EMR OR TITLE_ABS:EMRs OR TITLE_ABS:\"clinical record*\" OR TITLE_ABS:\"clinical note*\" OR TITLE_ABS:\"patient record*\" OR TITLE_ABS:\"patient histor*\" OR TITLE_ABS:\"clinical document*\" OR TITLE_ABS:\"discharge summar*\") AND ((TITLE_ABS:\"question answering\" OR TITLE_ABS:\"text-to-SQL\" OR TITLE_ABS:\"text to SQL\" OR TITLE_ABS:\"natural language quer*\") OR (TITLE_ABS:\"medication reconciliation\" OR TITLE_ABS:\"drug reconciliation\") OR ((TITLE_ABS:temporal AND TITLE_ABS:reasoning) OR (TITLE_ABS:longitudinal AND TITLE_ABS:summar*) OR (TITLE_ABS:timeline* AND TITLE_ABS:summar*)) OR (TITLE_ABS:\"medication safety\" OR TITLE_ABS:\"drug interaction*\" OR TITLE_ABS:\"allergy verification\") OR ((TITLE_ABS:tabular AND TITLE_ABS:reasoning) OR TITLE_ABS:\"medication error*\" OR TITLE_ABS:handoff OR TITLE_ABS:reconcil* OR (TITLE_ABS:longitudinal AND (TITLE_ABS:\"knowledge graph*\" OR TITLE_ABS:\"patient journey*\")) OR (TITLE_ABS:agent* AND (TITLE_ABS:medication* OR TITLE_ABS:prescrib* OR TITLE_ABS:allerg*)))) OR ((TITLE_ABS:\"electronic health records\" OR TITLE_ABS:\"electronic health record*\" OR TITLE_ABS:\"electronic medical record*\" OR TITLE_ABS:EHR OR TITLE_ABS:EHRs OR TITLE_ABS:EMR OR TITLE_ABS:EMRs OR TITLE_ABS:\"clinical record*\" OR TITLE_ABS:\"clinical note*\" OR TITLE_ABS:\"patient record*\" OR TITLE_ABS:\"patient histor*\" OR TITLE_ABS:\"clinical document*\" OR TITLE_ABS:\"discharge summar*\") AND (TITLE_ABS:\"natural language processing\" OR TITLE_ABS:\"rule based\" OR TITLE_ABS:ontolog*) AND TITLE_ABS:reconcil* AND (TITLE_ABS:allerg* OR TITLE_ABS:medication*))) AND FIRST_PDATE:[2018-01-01 TO 2026-10-31]",
+      "fields": "TITLE_ABS",
+      "date_field": "first publication"
+    },
+    "OpenAlex": {
+      "query": "(\"electronic health record\" OR \"electronic medical record\" OR EHR OR \"clinical notes\" OR \"patient records\" OR \"discharge summaries\") AND (\"language model\" OR \"question answering\" OR \"text-to-SQL\" OR \"retrieval augmented\" OR \"natural language processing\") AND (\"question answering\" OR \"medication reconciliation\" OR \"allergy reconciliation\" OR \"temporal reasoning\" OR \"longitudinal summarization\" OR \"medication safety\" OR \"drug interactions\" OR \"tabular reasoning\" OR \"medication errors\" OR handoff OR \"patient journeys\")",
+      "fields": "default search (title/abstract/other indexed text); not equivalent to PubMed tiab",
+      "filter": "from_publication_date:2018-01-01,to_publication_date:2026-10-31",
+      "date_field": "publication date"
+    },
+    "arXiv": {
+      "query": "((ti:\"electronic health record\" OR abs:\"electronic health record\") OR (ti:\"electronic medical record\" OR abs:\"electronic medical record\") OR (ti:EHR OR abs:EHR) OR (ti:\"clinical notes\" OR abs:\"clinical notes\") OR (ti:\"patient records\" OR abs:\"patient records\") OR (ti:\"discharge summaries\" OR abs:\"discharge summaries\")) AND ((ti:\"language model\" OR abs:\"language model\") OR (ti:\"question answering\" OR abs:\"question answering\") OR (ti:\"text-to-SQL\" OR abs:\"text-to-SQL\") OR (ti:\"retrieval augmented\" OR abs:\"retrieval augmented\") OR (ti:\"natural language processing\" OR abs:\"natural language processing\")) AND ((ti:\"question answering\" OR abs:\"question answering\") OR (ti:\"medication reconciliation\" OR abs:\"medication reconciliation\") OR (ti:\"allergy reconciliation\" OR abs:\"allergy reconciliation\") OR (ti:\"temporal reasoning\" OR abs:\"temporal reasoning\") OR (ti:\"longitudinal summarization\" OR abs:\"longitudinal summarization\") OR (ti:\"medication safety\" OR abs:\"medication safety\") OR (ti:\"drug interactions\" OR abs:\"drug interactions\") OR (ti:\"tabular reasoning\" OR abs:\"tabular reasoning\") OR (ti:\"medication errors\" OR abs:\"medication errors\") OR (ti:handoff OR abs:handoff) OR (ti:\"patient journeys\" OR abs:\"patient journeys\")) AND submittedDate:[201801010000 TO 202610312359]",
+      "fields": "title OR abstract",
+      "date_field": "first submission"
+    }
+  },
+  "criteria": {
+    "C1": "Patient-record QA, retrieval, synthesis, temporal reasoning, medication/allergy reconciliation or bounded medication safety based on individual records.",
+    "C2": "Evaluated computational method or empirically evaluated benchmark; no requirement that all thesis components coexist.",
+    "C3": "Full report sufficient to assess task, data, method and evaluation; determined at later full-text stage.",
+    "C4": "Substantive journal/conference/workshop research or identifiable preprint (labelled). Reviews/editorials/background kept separately.",
+    "C5": "2018-01-01 to 2026-10-31; older foundations background.",
+    "C6": "English/Portuguese full text. Abstract language is not proof of full-text language."
+  },
+  "exclusion_order": {
+    "E1": "Outside period (unambiguous publication year)",
+    "E2": "Ineligible language, only with explicit metadata evidence",
+    "E3": "Ineligible publication type (review, editorial, protocol without empirical results)",
+    "E4": "No eligible patient-record task",
+    "E5": "No eligible evaluated computational method or benchmark",
+    "E6": "Insufficient method/evaluation after full-text assessment; NOT assigned from missing abstract"
+  },
+  "screening": "Assistant-assisted proposals, not independent dual-human screening. Missing/ambiguous abstracts retained. No full-text exclusions or final inclusions inferred. Every record has a human decision column left blank.",
+  "workload": "Retain all 84 known candidates in human worklist, including 66 P/S references. Rank additional retained records by thesis task relevance and uncertainty; aim about 150 total. Capacity selection is prioritisation, NOT an eligibility exclusion. Any retained overflow remains explicit.",
+  "dedup": "Exact normalized DOI, PMID, arXiv identifier or normalized exact title with compatible year; cross-source provenance retained. Version relationships separate from report identity. No fuzzy-title automatic collapse.",
+  "not_filters": [
+    "open access",
+    "citation count",
+    "positive results",
+    "Portuguese patient population",
+    "synthetic-only literature"
+  ],
+  "limitations": [
+    "PubMed/EuropePMC overlap; OpenAlex also indexes both and preprints. Four interfaces are not four independent sets.",
+    "Scopus, IEEE and ACM database searches not executed in this run.",
+    "No exhaustive backward/forward citation chasing. Known-reference recovery is a separately labelled supplementary route."
+  ]
+}

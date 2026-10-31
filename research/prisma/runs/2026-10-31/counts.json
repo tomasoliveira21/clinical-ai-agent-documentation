@@ -1,0 +1,46 @@
+{
+  "search_date": "2026-10-31",
+  "completed_sources": {
+    "PubMed": 225,
+    "EuropePMC": 1389,
+    "arXiv": 159
+  },
+  "database_entries": 1773,
+  "repository_entries": 84,
+  "identified_entries_total": 1857,
+  "duplicate_entries_removed": 146,
+  "unique_reports_screened": 1711,
+  "assistant_exclusion_proposals": 1361,
+  "assistant_exclusion_reasons": {
+    "E4": 1158,
+    "E3": 197,
+    "E1": 6
+  },
+  "background_only_preserved": 28,
+  "retained_for_eligibility": 322,
+  "priority_worklist": 150,
+  "priority_existing_references": 84,
+  "priority_original_PS_references": 66,
+  "priority_new_references": 66,
+  "priority_retained": 117,
+  "priority_background": 28,
+  "priority_proposed_exclusions_preserved": 5,
+  "retained_outside_priority": 205,
+  "known_thematic_hits": 26,
+  "known_directed_metadata_matches": 59,
+  "known_preserved_without_index_match": 25,
+  "known_current_primary_metadata_verified": 84,
+  "known_directed_queries_executed": 84,
+  "version_relationships": 106,
+  "human_screening_decisions_recorded": 0,
+  "fulltext_sought_this_run": null,
+  "fulltext_not_retrieved_this_run": null,
+  "fulltext_eligibility_exclusions": null,
+  "final_included_studies": null,
+  "OpenAlex_pilot": {
+    "query_results_reported": 18370,
+    "partial_records_downloaded": 200,
+    "status": "incomplete; cursor pagination returned HTTP 401; broad default search was not adopted as a completed source; separate pilot evidence, excluded from the three-source review counts"
+  },
+  "status": "Identification and assisted title/abstract screening completed. Human eligibility and final study inclusion not performed."
+}

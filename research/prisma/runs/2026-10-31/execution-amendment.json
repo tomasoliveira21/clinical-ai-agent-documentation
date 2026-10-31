@@ -1,0 +1,15 @@
+{
+  "original_protocol_file": "protocol.json",
+  "change": "OpenAlex not adopted as a completed source after HTTP 401 at cursor pagination; three complete sources remain. Broad partial output retained as pilot. No thematic query changed to obtain 150.",
+  "partial_source": "OpenAlex",
+  "reported_hits": 18370,
+  "downloaded_pilot_records": 200,
+  "completed_sources": [
+    "PubMed",
+    "EuropePMC",
+    "arXiv"
+  ],
+  "prioritisation": "84 known candidates + 66 new references; other retained candidates remain explicit.",
+  "screening_calibration": "Expanded record-context, medication-status and adverse-event terminology after boundary audit; missing method wording defaults to uncertainty, not exclusion. Calibration-v1 snapshots preserved.",
+  "final_eligibility": "Human full-text decisions not performed; included-study count not determined."
+}

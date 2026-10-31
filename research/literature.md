@@ -2,6 +2,10 @@
 
 Initial selection checked on 22 September 2026; AI-assisted first-pass reading notes for P01–P64 prepared through 1 October 2026. This selection provides a starting point for reading. “Assisted source consultation” describes the assisted screening performed; it does not mean the student has read the paper. The bibliography includes methodological studies, benchmarks, resource papers, and work combining reviews with empirical evaluation; these serve different roles in the state of the art. Tool documentation appears in other files and does not replace papers.
 
+## Current review package — 31 October 2026
+
+All **66 P/S references in this catalogue remain in the new 150-reference priority worklist**, together with 18 other previously documented candidates and 66 new references. See the [search package](prisma/runs/2026-10-31/README.md), [Excel review list](prisma/runs/2026-10-31/outputs/prisma-2026-10-31/revisao-literatura-150.xlsx) and [per-reference query coverage](prisma/runs/2026-10-31/cobertura-referencias-existentes.csv). Existing notes and personal-reading records are preserved. The 150 are working references with distinct roles, not 150 finally included studies; the retained annex remains explicit.
+
 ## Role in the active direct-search review
 
 This catalogue preserves **P01-P64 plus S01-S02**, identified during earlier exploratory work. AI-assisted first-pass notes exist for all 66 references, with different depths and stated source-access limits. It is not the list of studies included through PRISMA. The [seed register](prisma/README.md#paper-route-register) gives provisional roles; the [review protocol](prisma/README.md#review-protocol), [queries](prisma/README.md#search-strategy) and [screening log](prisma/README.md#screening-log) govern subsequent selection. P02-P04 are provisional core candidates; P01 and P05-P08 are background-method/data candidates. Notes alone do not establish inclusion, query retrieval or student approval; the direct pilot separately records its verified retrieval matches.

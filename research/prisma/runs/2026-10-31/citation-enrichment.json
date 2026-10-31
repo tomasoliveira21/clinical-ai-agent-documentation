@@ -1,0 +1,448 @@
+{
+  "R1654": {
+    "doi": "10.18653/v1/2024.findings-acl.372",
+    "title": [
+      "Benchmarking Retrieval-Augmented Generation for Medicine"
+    ],
+    "authors": [
+      "Guangzhi Xiong",
+      "Qiao Jin",
+      "Zhiyong Lu",
+      "Aidong Zhang"
+    ],
+    "year": "2024",
+    "title_similarity": 1.0,
+    "accepted_for_metadata": true
+  },
+  "R1655": {
+    "doi": "10.18653/v1/2023.emnlp-main.398",
+    "title": [
+      "Enabling Large Language Models to Generate Text with Citations"
+    ],
+    "authors": [
+      "Tianyu Gao",
+      "Howard Yen",
+      "Jiatong Yu",
+      "Danqi Chen"
+    ],
+    "year": "2023",
+    "title_similarity": 1.0,
+    "accepted_for_metadata": true
+  },
+  "R1662": {
+    "doi": "10.18653/v1/2025.acl-long.1381",
+    "title": [
+      "Medical Graph RAG: Evidence-based Medical Large Language Model via Graph Retrieval-Augmented Generation"
+    ],
+    "authors": [
+      "Junde Wu",
+      "Jiayuan Zhu",
+      "Yunli Qi",
+      "Jingkun Chen",
+      "Min Xu",
+      "Filippo Menolascina",
+      "Yueming Jin",
+      "Vicente Grau"
+    ],
+    "year": "2025",
+    "title_similarity": 1.0,
+    "accepted_for_metadata": true
+  },
+  "R1665": {
+    "title": [
+      "DrugEHRQA: A Question Answering Dataset on Structured and Unstructured Electronic Health Records For Medicine Related Queries"
+    ],
+    "authors": [
+      "Jayetri Bardhan",
+      "Anthony Colas",
+      "Kirk Roberts",
+      "Daisy Zhe Wang"
+    ],
+    "year": "2022",
+    "accepted_for_metadata": true,
+    "source": "Official publication page citation meta tags; title and original source URL checked",
+    "source_url": "https://aclanthology.org/2022.lrec-1.117/",
+    "doi": ""
+  },
+  "R1666": {
+    "doi": "10.52202/068431-1134",
+    "title": [
+      "EHRSQL: A Practical Text-To-SQL Benchmark for Electronic Health Records"
+    ],
+    "authors": [
+      "Gyubok Lee",
+      "Hyeonji Hwang",
+      "Seongsu Bae",
+      "Yeonsu Kwon",
+      "Woncheol Shin",
+      "Seongjun Yang",
+      "Minjoon Seo",
+      "Jong-Yeup Kim",
+      "Edward Choi"
+    ],
+    "year": "2022",
+    "title_similarity": 1.0,
+    "accepted_for_metadata": true
+  },
+  "R1667": {
+    "doi": "10.52202/079017-3958",
+    "title": [
+      "EHRNoteQA: An LLM Benchmark for Real-World Clinical Practice Using Discharge Summaries"
+    ],
+    "authors": [
+      "Sunjun Kweon",
+      "Jiyoun Kim",
+      "Heeyoung Kwak",
+      "Dongchul Cha",
+      "Hangyul Yoon",
+      "Kwanghyun Kim",
+      "Jeewon Yang",
+      "Seunghyun Won",
+      "Edward Choi"
+    ],
+    "year": "2024",
+    "title_similarity": 1.0,
+    "accepted_for_metadata": true
+  },
+  "R1668": {
+    "doi": "10.52202/079017-2835",
+    "title": [
+      "EHRCon: Dataset for Checking Consistency between Unstructured Notes and Structured Tables in Electronic Health Records"
+    ],
+    "authors": [
+      "Yeonsu Kwon",
+      "Jiho Kim",
+      "Gyubok Lee",
+      "Seongsu Bae",
+      "Daeun Kyung",
+      "Wonchul Cha",
+      "Tom Pollard",
+      "Alistair Johnson",
+      "Edward Choi"
+    ],
+    "year": "2024",
+    "title_similarity": 1.0,
+    "accepted_for_metadata": true
+  },
+  "R1669": {
+    "doi": "10.18653/v1/d18-1258",
+    "title": [
+      "emrQA: A Large Corpus for Question Answering on Electronic Medical Records"
+    ],
+    "authors": [
+      "Anusri Pampari",
+      "Preethi Raghavan",
+      "Jennifer Liang",
+      "Jian Peng"
+    ],
+    "year": "2018",
+    "title_similarity": 1.0,
+    "accepted_for_metadata": true
+  },
+  "R1679": {
+    "doi": "10.18653/v1/2024.findings-acl.305",
+    "title": [
+      "Publicly Shareable Clinical Large Language Model Built on Synthetic Clinical Notes"
+    ],
+    "authors": [
+      "Sunjun Kweon",
+      "Junu Kim",
+      "Jiyoun Kim",
+      "Sujeong Im",
+      "Eunbyeol Cho",
+      "Seongsu Bae",
+      "Jungwoo Oh",
+      "Gyubok Lee",
+      "Jong Hak Moon",
+      "Seng Chan You",
+      "Seungjin Baek",
+      "Chang Hoon Han",
+      "Yoon Bin Jung",
+      "Yohan Jo",
+      "Edward Choi"
+    ],
+    "year": "2024",
+    "title_similarity": 1.0,
+    "accepted_for_metadata": true
+  },
+  "R1683": {
+    "doi": "10.18653/v1/2023.emnlp-main.741",
+    "title": [
+      "FActScore: Fine-grained Atomic Evaluation of Factual Precision in Long Form Text Generation"
+    ],
+    "authors": [
+      "Sewon Min",
+      "Kalpesh Krishna",
+      "Xinxi Lyu",
+      "Mike Lewis",
+      "Wen-tau Yih",
+      "Pang Koh",
+      "Mohit Iyyer",
+      "Luke Zettlemoyer",
+      "Hannaneh Hajishirzi"
+    ],
+    "year": "2023",
+    "title_similarity": 1.0,
+    "accepted_for_metadata": true
+  },
+  "R1684": {
+    "doi": "10.18653/v1/2024.acl-long.585",
+    "title": [
+      "RAGTruth: A Hallucination Corpus for Developing Trustworthy Retrieval-Augmented Language Models"
+    ],
+    "authors": [
+      "Cheng Niu",
+      "Yuanhao Wu",
+      "Juno Zhu",
+      "Siliang Xu",
+      "KaShun Shum",
+      "Randy Zhong",
+      "Juntong Song",
+      "Tong Zhang"
+    ],
+    "year": "2024",
+    "title_similarity": 1.0,
+    "accepted_for_metadata": true
+  },
+  "R1685": {
+    "doi": "10.18653/v1/2024.naacl-long.20",
+    "title": [
+      "ARES: An Automated Evaluation Framework for Retrieval-Augmented Generation Systems"
+    ],
+    "authors": [
+      "Jon Saad-Falcon",
+      "Omar Khattab",
+      "Christopher Potts",
+      "Matei Zaharia"
+    ],
+    "year": "2024",
+    "title_similarity": 1.0,
+    "accepted_for_metadata": true
+  },
+  "R1686": {
+    "doi": "10.1162/tacl_a_00638",
+    "title": [
+      "Lost in the Middle: How Language Models Use Long Contexts"
+    ],
+    "authors": [
+      "Nelson F. Liu",
+      "Kevin Lin",
+      "John Hewitt",
+      "Ashwin Paranjape",
+      "Michele Bevilacqua",
+      "Fabio Petroni",
+      "Percy Liang"
+    ],
+    "year": "2024",
+    "title_similarity": 1.0,
+    "accepted_for_metadata": true
+  },
+  "R1687": {
+    "doi": "10.18653/v1/2024.emnlp-main.463",
+    "title": [
+      "Attribute or Abstain: Large Language Models as Long Document Assistants"
+    ],
+    "authors": [
+      "Jan Buchmann",
+      "Xiao Liu",
+      "Iryna Gurevych"
+    ],
+    "year": "2024",
+    "title_similarity": 1.0,
+    "accepted_for_metadata": true
+  },
+  "R1689": {
+    "doi": "10.18653/v1/2025.bionlp-1.34",
+    "title": [
+      "Overview of the ArchEHR-QA 2025 Shared Task on Grounded Question Answering from Electronic Health Records"
+    ],
+    "authors": [
+      "Sarvesh Soni",
+      "Soumya Gayen",
+      "Dina Demner-Fushman"
+    ],
+    "year": "2025",
+    "title_similarity": 1.0,
+    "accepted_for_metadata": true
+  },
+  "R1690": {
+    "doi": "10.18653/v1/2025.findings-emnlp.214",
+    "title": [
+      "RGAR: Recurrence Generation-augmented Retrieval for Factual-aware Medical Question Answering"
+    ],
+    "authors": [
+      "Sichu Liang",
+      "Linhai Zhang",
+      "Hongyu Zhu",
+      "Wenwen Wang",
+      "Yulan He",
+      "Deyu Zhou"
+    ],
+    "year": "2025",
+    "title_similarity": 1.0,
+    "accepted_for_metadata": true
+  },
+  "R1691": {
+    "doi": "10.18653/v1/2025.findings-acl.857",
+    "title": [
+      "ASTRID - An Automated and Scalable TRIaD for the Evaluation of RAG-based Clinical Question Answering Systems"
+    ],
+    "authors": [
+      "Yajie Vera He",
+      "Mohita Chowdhury",
+      "Jared Joselowitz",
+      "Aisling Higham",
+      "Ernest Lim"
+    ],
+    "year": "2025",
+    "title_similarity": 1.0,
+    "accepted_for_metadata": true
+  },
+  "R1692": {
+    "doi": "10.1016/j.knosys.2025.114184",
+    "title": [
+      "HELIOT: LLM-Based CDSS for adverse drug reaction management"
+    ],
+    "authors": [
+      "Gabriele De Vito",
+      "Filomena Ferrucci",
+      "Athanasios Angelakis"
+    ],
+    "year": "2025",
+    "title_similarity": 1.0,
+    "accepted_for_metadata": true
+  },
+  "R1695": {
+    "doi": "10.18653/v1/2025.ijcnlp-long.166",
+    "title": [
+      "RASTeR: Robust, Agentic, and Structured Temporal Reasoning"
+    ],
+    "authors": [
+      "Dan Schumacher",
+      "Fatemeh Haji",
+      "Tara Grey",
+      "Niharika Bandlamudi",
+      "Nupoor Karnik",
+      "Gagana Uday Kumar",
+      "Cho-Yu Jason Chiang",
+      "Peyman Najafirad",
+      "Nishant Vishwamitra",
+      "Anthony Rios"
+    ],
+    "year": "2025",
+    "title_similarity": 1.0,
+    "accepted_for_metadata": true
+  },
+  "R1701": {
+    "doi": "10.18653/v1/2025.clinicalnlp-1.6",
+    "title": [
+      "UW-BioNLP at ChemoTimelines 2025: Thinking, Fine-Tuning, and Dictionary-Enhanced LLM Systems for Chemotherapy Timeline Extraction"
+    ],
+    "authors": [
+      "Tianmai M. Zhang",
+      "Zhaoyi Sun",
+      "Sihang Zeng",
+      "Chenxi Li",
+      "Neil F. Abernethy",
+      "Barbara D. Lam",
+      "Fei Xia",
+      "Meliha Yetisgen-Yildiz"
+    ],
+    "year": "2025",
+    "accepted_for_metadata": true,
+    "source": "ACL Anthology primary citation meta tags"
+  },
+  "R1702": {
+    "doi": "10.18653/v1/2026.acl-long.1073",
+    "title": [
+      "Experience Retrieval-Augmentation with Electronic Health Records Enables Accurate Discharge QA"
+    ],
+    "authors": [
+      "Justice Ou",
+      "Tinglin Huang",
+      "Yilun Zhao",
+      "Ziyang Yu",
+      "Peiqing Lu",
+      "Yifei Shen",
+      "Rex Ying"
+    ],
+    "year": "2026",
+    "title_similarity": 1.0,
+    "accepted_for_metadata": true
+  },
+  "R1706": {
+    "doi": "10.18653/v1/2024.eacl-demo.16",
+    "title": [
+      "RAGAs: Automated Evaluation of Retrieval Augmented Generation"
+    ],
+    "authors": [
+      "Shahul Es",
+      "Jithin James",
+      "Luis Espinosa Anke",
+      "Steven Schockaert"
+    ],
+    "year": "2024",
+    "title_similarity": 1.0,
+    "accepted_for_metadata": true
+  },
+  "R1659": {
+    "title": [
+      "Retrieval-Augmented Generation for Knowledge-Intensive NLP Tasks"
+    ],
+    "authors": [
+      "Lewis, Patrick",
+      "Perez, Ethan",
+      "Piktus, Aleksandra",
+      "Petroni, Fabio",
+      "Karpukhin, Vladimir",
+      "Goyal, Naman",
+      "Küttler, Heinrich",
+      "Lewis, Mike",
+      "Yih, Wen-tau",
+      "Rocktäschel, Tim",
+      "Riedel, Sebastian",
+      "Kiela, Douwe"
+    ],
+    "year": "2020",
+    "accepted_for_metadata": true,
+    "source": "Official publication page citation meta tags; title and original source URL checked",
+    "source_url": "https://proceedings.neurips.cc/paper/2020/hash/6b493230205f780e1bc26945df7481e5-Abstract.html",
+    "doi": ""
+  },
+  "R1663": {
+    "title": [
+      "Self-RAG: Learning to Retrieve, Generate, and Critique through Self-Reflection"
+    ],
+    "authors": [
+      "Asai, Akari",
+      "Wu, Zeqiu",
+      "Wang, Yizhong",
+      "Sil, Avi",
+      "Hajishirzi, Hannaneh "
+    ],
+    "year": "2024",
+    "accepted_for_metadata": true,
+    "source": "Official publication page citation meta tags; title and original source URL checked",
+    "source_url": "https://proceedings.iclr.cc/paper_files/paper/2024/hash/25f7be9694d7b32d5cc670927b8091e1-Abstract-Conference.html",
+    "doi": ""
+  },
+  "R1672": {
+    "title": [
+      "MALADE: Orchestration of LLM-powered Agents with Retrieval Augmented Generation for Pharmacovigilance"
+    ],
+    "authors": [
+      "Jihye Choi",
+      "Nils Palumbo",
+      "Prasad Chalasani",
+      "Matthew M. Engelhard",
+      "Somesh Jha",
+      "Anivarya Kumar",
+      "David Page"
+    ],
+    "year": "2024",
+    "accepted_for_metadata": true,
+    "source": "Official publication page citation meta tags; title and original source URL checked",
+    "source_url": "https://proceedings.mlr.press/v252/choi24a.html",
+    "doi": ""
+  }
+}
