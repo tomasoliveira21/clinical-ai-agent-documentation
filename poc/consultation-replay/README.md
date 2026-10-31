@@ -20,12 +20,15 @@ python3 poc/consultation-replay/server.py
 
 Abrir **http://127.0.0.1:8765**. O servidor aceita apenas loopback, mantém uma sessão por browser e não envia dados para serviços externos. Terminar com `Ctrl+C`. Se necessário, usar `--port 8766` e abrir a porta escolhida.
 
-1. Escolher «V01: retirar a proposta».
-2. Primeiro segmento: toma atual relatada; falta uma proposta para avaliar R01.
-3. Segundo: claritromicina em discussão; surge um alerta provisório, com fontes.
-4. Terceiro: o médico retira a proposta; o alerta é retirado e ambas as revisões ficam no rasto.
+1. Manter o guião recomendado «Comece aqui: alerta e correção do médico».
+2. Clicar em «Começar consulta»: surge a primeira frase, com a toma relatada. Ainda não há uma proposta para avaliar.
+3. Clicar em «Ler próxima frase»: o médico considera claritromicina e aparece o alerta provisório à direita (abaixo da conversa no telemóvel).
+4. Avançar novamente: o médico retira a proposta e o alerta é retirado. O ecrã explica o que mudou; as duas revisões ficam no rasto.
+5. Usar «Repetir este guião» ou escolher outra história. Mudar de opção reinicia a conversa.
 
-Outras variantes: toma positiva, recuperação da toma relatada no histórico, correção da toma, última toma histórica, toma desconhecida e plano negado. São **sete variantes de uma família de desenvolvimento**, não seis doentes ou casos independentes de teste. As horas são sintéticas e em UTC; não são tempos medidos de uma consulta.
+O painel identifica a PoC como módulo 2 e apresenta instruções, descrições dos guiões e a explicação de cada atualização. «Explorar o histórico e as fontes» revela os registos e as notas; a ligação no alerta abre a fonte exata que o sustenta. Os detalhes técnicos continuam disponíveis. Ver [percurso guiado e verificações](results/usability.md).
+
+Outras variantes: toma positiva, recuperação da toma relatada no histórico, correção da toma, última toma histórica, toma desconhecida e plano negado. São **sete variantes de uma família de desenvolvimento**, não sete doentes ou casos independentes de teste. As horas são sintéticas e em UTC; não são tempos medidos de uma consulta.
 
 Sem browser:
 

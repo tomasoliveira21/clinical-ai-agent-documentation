@@ -1,0 +1,13 @@
+{
+  "checks": [
+    "initial guidance and seven selectable scripts",
+    "first phrase explained, no future proposal",
+    "alert link opens exact supporting record",
+    "withdrawal explained, previous statement marked corrected",
+    "repeat clears conversation and sources",
+    "all seven scripts reset and complete; unknown and non-trigger controls",
+    "request failure preserves state and permits retry",
+    "mobile controls, evaluation link, no overflow at 320 and 390 pixels"
+  ],
+  "pageErrors": []
+}
