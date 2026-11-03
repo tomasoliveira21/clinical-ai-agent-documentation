@@ -1,0 +1,44 @@
+[
+  {
+    "record_ids": [
+      "R1563",
+      "R1692"
+    ],
+    "source_url": "https://arxiv.org/abs/2409.16395",
+    "inspected": "arXiv abstract page, title, authors, submission history and Related DOI",
+    "supporting_quote": "Related DOI (Digital Object Identifier): https://doi.org/10.1016/j.knosys.2025.114184",
+    "source_result": "Explicit author-deposited final DOI; publisher HTTP403; final fulltext not inspected.",
+    "consulted_date": "2026-11-03"
+  },
+  {
+    "record_ids": [
+      "R1699"
+    ],
+    "external_source_ids": [
+      "arXiv:2508.14817v2"
+    ],
+    "source_url": "https://arxiv.org/abs/2508.14817v2",
+    "inspected": "Title, all nine authors, abstract, submission dates and Related DOI",
+    "supporting_quote": "Related DOI (Digital Object Identifier): https://doi.org/10.1093/jamia/ocag139",
+    "consulted_date": "2026-11-03"
+  },
+  {
+    "record_ids": [
+      "R0756"
+    ],
+    "external_source_ids": [
+      "arXiv:2501.14654v2"
+    ],
+    "source_url": "https://arxiv.org/html/2501.14654v2",
+    "source_paths": [
+      "/Users/tomasoliveira21/Documents/ChatGPT/Tese/output/prisma-deep-audit-2026-11-02/fulltext-adjudications.json",
+      "/Users/tomasoliveira21/Documents/ChatGPT/Tese/output/prisma-deep-audit-2026-11-02/fulltext-protected-nr-sources/R0756-arxiv-author-v2.txt",
+      "/Users/tomasoliveira21/Documents/ChatGPT/Tese/output/prisma-deep-audit-2026-11-02/fulltext-protected-nr-sources/R0756-arxiv-author-v2.json",
+      "/Users/tomasoliveira21/Documents/ChatGPT/Tese/output/prisma-deep-audit-2026-11-02/fulltext-protected-nr-sources/R0756-epmc-metadata.json"
+    ],
+    "inspected": "Printed version/date, title, all seven authors, abstract/data/method/results; directed appraisal in root override",
+    "supporting_quote": "realistic profiles of 100 patients with over 700,000 data elements",
+    "consulted_date": "2026-11-03",
+    "editorial_fulltext_retrieved": false
+  }
+]

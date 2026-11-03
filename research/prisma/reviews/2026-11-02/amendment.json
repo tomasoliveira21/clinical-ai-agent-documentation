@@ -1,0 +1,27 @@
+{
+  "date": "2026-11-02",
+  "change": "Presentation, first-delivery comparison and task-based worklist expansion",
+  "search_cutoff": "2026-10-31",
+  "new_database_search": false,
+  "worklist": 192,
+  "additions": 42,
+  "all_known_preserved": true,
+  "eligibility_cap": null,
+  "reason": "Broaden reading of temporal/structured access, reconciliation, evidence/uncertainty evaluation and language/context after comparison with example theses.",
+  "final_included_studies": null,
+  "new_version_relationship": {
+    "records": [
+      "R0050",
+      "R0481"
+    ],
+    "status": "same named cohort/method/results and first authors in abstracts; prefer published R0050 for reading, preserve R0481 in annex; full-version comparison pending"
+  },
+  "reference_retention_clarification": {
+    "preserved": 192,
+    "older_foundations_retained_as_background": 5,
+    "current_other_exclusion_proposals": 1356,
+    "other_pending": 163,
+    "historical_queries_and_screening_unchanged": true,
+    "final_eligibility_not_inferred": true
+  }
+}

@@ -2,13 +2,19 @@
 
 Initial selection checked on 22 September 2026; AI-assisted first-pass reading notes for P01–P64 prepared through 1 October 2026. This selection provides a starting point for reading. “Assisted source consultation” describes the assisted screening performed; it does not mean the student has read the paper. The bibliography includes methodological studies, benchmarks, resource papers, and work combining reviews with empirical evaluation; these serve different roles in the state of the art. Tool documentation appears in other files and does not replace papers.
 
-## Current review package — 31 October 2026
+## Current review revision — 3 November 2026
+
+The active [PRISMA analysis](prisma/reviews/2026-11-03/analise-prisma.md) consolidates assisted eligibility decisions for all 1711 merged records. The core contains **340 bibliographic records in 313 contribution groups** after confirmed version grouping; **225 records have no retrieved full version**. Appraisal used directed inspection of task, data, methods and evaluation, with supplements where needed. It is not a claim of 340 final published texts read in full or independent human screening.
+
+The **192-reference worklist is preserved**, including all 84 previously curated candidates and every P01–P64/S01–S02 note: 131 core, 42 background and 19 not retrieved. It was not imposed as an inclusion quota. See the [per-record reasons](prisma/reviews/2026-11-03/decisoes-todos-registos.csv), [updated workbook](prisma/reviews/2026-11-03/outputs/review-2026-11-03/referencias-revisao.xlsx), [chapter draft](state-of-art/capitulo-estado-da-arte.md) and [comparative matrix](state-of-art/matriz-comparativa.md). Personal-reading fields and the 66 reported readings remain unchanged. Eligibility consolidation does not complete the critical manuscript or reproduce the experiments.
+
+## Historical review package — 31 October 2026
 
 All **66 P/S references in this catalogue remain in the new 150-reference priority worklist**, together with 18 other previously documented candidates and 66 new references. See the [search package](prisma/runs/2026-10-31/README.md), [Excel review list](prisma/runs/2026-10-31/outputs/prisma-2026-10-31/revisao-literatura-150.xlsx) and [per-reference query coverage](prisma/runs/2026-10-31/cobertura-referencias-existentes.csv). Existing notes and personal-reading records are preserved. The 150 are working references with distinct roles, not 150 finally included studies; the retained annex remains explicit.
 
 ## Role in the active direct-search review
 
-This catalogue preserves **P01-P64 plus S01-S02**, identified during earlier exploratory work. AI-assisted first-pass notes exist for all 66 references, with different depths and stated source-access limits. It is not the list of studies included through PRISMA. The [seed register](prisma/README.md#paper-route-register) gives provisional roles; the [review protocol](prisma/README.md#review-protocol), [queries](prisma/README.md#search-strategy) and [screening log](prisma/README.md#screening-log) govern subsequent selection. P02-P04 are provisional core candidates; P01 and P05-P08 are background-method/data candidates. Notes alone do not establish inclusion, query retrieval or student approval; the direct pilot separately records its verified retrieval matches.
+This catalogue preserves **P01–P64 plus S01–S02**, identified during earlier exploratory work. Its dated first-pass notes retain their original access qualifications and are not the final PRISMA ledger. Current roles and the subsequently consulted versions are in the [consolidated catalogue](prisma/reviews/2026-11-03/decisoes-todos-registos.csv). P02–P04 qualify for the core; P01 and P05–P08 serve as background. The [protocol and criteria](prisma/README.md#review-protocol), [queries](prisma/README.md#search-strategy) and [decision log](prisma/README.md#screening-log) document selection. Assisted consultation does not imply student approval or personal reading.
 
 ## Número de referências e registo de leitura
 

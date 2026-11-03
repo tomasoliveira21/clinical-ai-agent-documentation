@@ -1,0 +1,25 @@
+[
+  {
+    "record_id": "R0714",
+    "decision": "EXCLUDE_FULLTEXT",
+    "criterion": "E4",
+    "reason_pt": "A inspeção primária resolve a ambiguidade de note identification: §2.5.1 define positivos como 2278 notas que reportam malnutrição e negativos como 15000 notas com estado nutricional normal. O alvo é presença de malnutrição, não relevância documental para leitura; o segundo endpoint prevê malnutrição futura. Não há QA, síntese, cronologia/estado terapêutico ou segurança independente avaliada.",
+    "source_path": "/Users/tomasoliveira21/Documents/ChatGPT/Tese/output/prisma-deep-audit-2026-11-02/fulltext/R0714.txt",
+    "source_url": "https://doi.org/10.3390/healthcare13202614",
+    "sections_inspected": [
+      "Primary JATS identity: PMID41154298/DOI10.3390/healthcare13202614",
+      "Methods2.1: aged-care EHR source",
+      "Methods2.5.1–2.5.2: note-label definition and classification",
+      "Methods2.6–2.7: prospective malnutrition prediction/evaluation",
+      "Results3 and Discussion4: separate task scores"
+    ],
+    "supporting_quote": "2278 notes reporting malnutrition",
+    "evidence_char_offsets": [
+      11615,
+      11648
+    ],
+    "report_identity_status": "primary JATS PMID and DOI match; substantive body",
+    "version_note": "Publicado em17-10-2025; relacionado com R0869. Candidato tardio fora dos224 originais; resgate core não confirmado.",
+    "inspection_scope": "targeted task/data/method/results sections; no full-read or human-reading claim"
+  }
+]

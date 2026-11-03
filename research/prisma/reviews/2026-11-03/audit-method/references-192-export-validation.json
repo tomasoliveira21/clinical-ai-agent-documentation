@@ -1,0 +1,31 @@
+{
+  "passed": true,
+  "record_count": 192,
+  "original_citation_metadata_preserved_exactly": true,
+  "ordered_record_ids_unchanged": true,
+  "original_UR_url_preserved": true,
+  "known_original_references": 84,
+  "human_fields_modified": false,
+  "assistant_notes_added": 192,
+  "identified_consulted_author_version_notes": [
+    "R1699",
+    "R0756"
+  ],
+  "no_new_records_or_query_hits": true,
+  "P15_P58_unverified_DOI_absent": true,
+  "sources": {
+    "/Users/tomasoliveira21/Documents/ChatGPT/Tese/output/prisma-retention-fix-2026-11-02/referencias.ris": "4b351590d4114cf67acd00db5f351cd107e5b264dcf06ebfc5eb0513f33f260d",
+    "/Users/tomasoliveira21/Documents/ChatGPT/Tese/output/prisma-retention-fix-2026-11-02/referencias.bib": "93e6c9a86f50e6e56852b51c92fb42dbb3c3ad67ee336276202af0111c006a4f",
+    "/Users/tomasoliveira21/Documents/ChatGPT/Tese/output/prisma-deep-audit-2026-11-02/final-release-2026-11-03/referencias-192.json": "0aa2a34092bbb17112fb49bff9b25cb63b83bd9ffda31fa658d585578d8ced1b"
+  },
+  "outputs": {
+    "/Users/tomasoliveira21/Documents/ChatGPT/Tese/output/prisma-deep-audit-2026-11-02/final-release-2026-11-03/referencias-192.ris": {
+      "sha256": "def9935231e5f7e7efef92665dbefc583cffe78c56311c01098503bc31d479e3",
+      "bytes": 406440
+    },
+    "/Users/tomasoliveira21/Documents/ChatGPT/Tese/output/prisma-deep-audit-2026-11-02/final-release-2026-11-03/referencias-192.bib": {
+      "sha256": "94b31d592a22f3c30723f5a9da8428a927aea5bfcd8909c157411580a1ab3ac5",
+      "bytes": 109375
+    }
+  }
+}

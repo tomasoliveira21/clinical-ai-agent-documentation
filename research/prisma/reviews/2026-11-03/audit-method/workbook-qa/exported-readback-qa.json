@@ -1,0 +1,33 @@
+{
+  "checks": {
+    "final_json_hash_matches_authored_snapshot": true,
+    "original_file_hash_unchanged": true,
+    "exported_192_decisions_match_final_json": true,
+    "R1699_author_version_and_editorial_limit_explicit": true,
+    "R0756_author_version_and_editorial_limit_explicit": true
+  },
+  "special": [
+    {
+      "id": "R1699",
+      "row": 63,
+      "doi": "10.1093/jamia/ocag139",
+      "sourceUrl": "https://arxiv.org/html/2508.14817",
+      "status": "Versão de autor avaliada; editorial não consultado",
+      "reason": "Versão de autor avalia recuperação versus contexto longo sobre internamentos, com timelines de antibióticos anotadas por especialistas e métricas de nomes/intervalos. §§3.1/3.4/4 confirmam tarefa C1/C2. O corpo editorial JAMIA não foi recuperado; conclusão baseia-se na versão arXiv explicitamente identificada.\n\nVersão: arXiv2508.14817v2 09Jul2026; Related DOI10.1093/jamia/ocag139 confirmado na fonte primária; nove autores correspondentes. Corpo editorial não recuperado. Elegibilidade e resultados referem-se à versão de autor consultada, não a leitura da versão editorial."
+    },
+    {
+      "id": "R0756",
+      "row": 68,
+      "doi": "10.1056/aidbp2500144",
+      "sourceUrl": "https://arxiv.org/html/2501.14654v2",
+      "status": "Versão de autor avaliada; editorial não consultado",
+      "reason": "A versão de autor identificada avalia300tarefas clínicas emFHIR sobre100perfisSTARR, incluindo recuperação de resultados atuais e agregação temporal individual. §§2.1–2.5 definem dados, soluções de referência e métricas de sucesso por consulta/ação. C1/C2/C3 verificados nesta versão. O texto editorialNEJM não foi obtido; não se transfere leitura ao preprintQeiosR0959, que permaneceNR.\n\nVersão: Elegibilidade sustentada na versão de autor arXiv2501.14654v2 de12Feb2025. Citação catalogada DOI10.1056/aidbp2500144 preservada. Corpo editorial não recuperado. R0959 é outro registo/preprintQeios DOI10.32388/vn3yh7 cujo texto continua não recuperado; a antiga alegação de ficheiroR0959.txt disponível foi corrigida."
+    }
+  ],
+  "counterValues": {
+    "B4": 192,
+    "F4": 84,
+    "I4": 0
+  },
+  "outputSha256": "41c53fac88731842800a26673302289f0a8370b5534c67036235560ed032c9c1"
+}

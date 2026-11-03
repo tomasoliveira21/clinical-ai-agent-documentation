@@ -1,0 +1,100 @@
+{
+  "date": "2026-11-03",
+  "query_cutoff_unchanged": "2026-10-31",
+  "catalog_report_count": 1711,
+  "assessed_catalog_pairs": 153,
+  "frozen_candidate_pairs": 106,
+  "frozen_candidate_pairs_covered": 106,
+  "additional_candidate_pairs": 47,
+  "external_consulted_version_relations": 2,
+  "adjudication_rows": 155,
+  "relation_counts": {
+    "SAME_STUDY_VERSION": 129,
+    "DISTINCT_STUDIES": 26
+  },
+  "same_study_catalog_edges": 127,
+  "distinct_study_catalog_edges": 26,
+  "unresolved_catalog_edges": 0,
+  "confirmed_multi_report_families": 114,
+  "catalog_reports_in_confirmed_multi_report_families": 235,
+  "catalog_singletons": 1476,
+  "all_catalog_contribution_components": 1590,
+  "catalog_report_to_component_reduction": 121,
+  "protected_references_preserved": 192,
+  "eligible_report_or_study_count": "NOT_COMPUTED; root will apply final eligibility decisions to family map. All-catalog components are not PRISMA included studies.",
+  "external_arxiv_counting": "R1699 uses arXiv2508.14817v2 and R0756 uses arXiv2501.14654v2 as identified consulted author sources only; neither adds a catalog record, query hit or extra report to1711.",
+  "metadata_caveats": [
+    {
+      "record_ids": [
+        "R0081",
+        "R1601"
+      ],
+      "issue": "R1601 indexed date2025-11-27 conflicts with arXiv2602 identifier; identity strong throughauthors/methods/results; preserve discrepancy."
+    },
+    {
+      "record_ids": [
+        "R0941",
+        "R1602"
+      ],
+      "issue": "arXiv2601.04195 contrasts with catalogdate2025-12-02; same MedPI contribution; dates require provenance."
+    },
+    {
+      "record_ids": [
+        "R0575",
+        "R0944"
+      ],
+      "issue": "Preprint initialdateAugust2024 but available abstract search endsNovember2024, consistent with updatedversionabstract; do not infer publicationdate fromabstract."
+    },
+    {
+      "record_ids": [
+        "R1699"
+      ],
+      "issue": "Catalogindexeddate2026-11-01 differs from known finalonline8September2026 and consultedpreprintv2July2026; relation does not alter frozenquerycutoff."
+    }
+  ],
+  "primary_explicit_links": [
+    {
+      "record_ids": [
+        "R1563",
+        "R1692"
+      ],
+      "url": "https://arxiv.org/abs/2409.16395",
+      "related_doi": "10.1016/j.knosys.2025.114184",
+      "final_fulltext": "NOT_RETRIEVED remains unchanged"
+    },
+    {
+      "record_ids": [
+        "R1699"
+      ],
+      "external_source_id": "arXiv:2508.14817v2",
+      "url": "https://arxiv.org/abs/2508.14817v2",
+      "related_doi": "10.1093/jamia/ocag139",
+      "authors_corresponding": 9,
+      "final_fulltext": "consulted author manuscript is not final fulltext"
+    }
+  ],
+  "validation": {
+    "unique_adjudication_keys": true,
+    "frozen_json_csv_pairs_equal": true,
+    "all153candidate_pairs_covered": true,
+    "all1711records_mapped_once": true,
+    "no_distinct_edge_inside_same_study_component": true,
+    "all_quotes_at_most20words": true,
+    "all_quotes_exactly_located_in_local_evidence": true
+  },
+  "source_paths": [
+    "/Users/tomasoliveira21/Desktop/Tese/clinical-ai-agent/research/prisma/runs/2026-10-31/report-version-links.json",
+    "/Users/tomasoliveira21/Desktop/Tese/clinical-ai-agent/research/prisma/runs/2026-10-31/versoes-relacionadas.csv",
+    "/Users/tomasoliveira21/Documents/ChatGPT/Tese/output/prisma-deep-audit-2026-11-02/study-version-candidates-working.json",
+    "/Users/tomasoliveira21/Documents/ChatGPT/Tese/output/prisma-deep-audit-2026-11-02/all-records.json"
+  ],
+  "associated_author_version_medagent": {
+    "record_id": "R0756",
+    "consulted_version": "arXiv:2501.14654v2",
+    "same_contribution_family": "SVF-R0756",
+    "authors_corresponding": 7,
+    "editorial_fulltext_retrieved": false,
+    "Qeios_R0959_status": "NOT_RETRIEVED",
+    "eligibility_source": "fulltext-adjudications.json"
+  }
+}

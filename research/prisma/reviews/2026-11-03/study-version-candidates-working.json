@@ -1,0 +1,2718 @@
+[
+  {
+    "record_ids": [
+      "R0003",
+      "R0522"
+    ],
+    "candidate_source_paths": [
+      "/Users/tomasoliveira21/Desktop/Tese/clinical-ai-agent/research/prisma/runs/2026-10-31/report-version-links.json",
+      "/Users/tomasoliveira21/Documents/ChatGPT/Tese/output/prisma-deep-audit-2026-11-02/fulltext-related-reports-1.json"
+    ],
+    "candidate_basis": [
+      "possible_version_same_title"
+    ],
+    "priority": true,
+    "core_record_ids": [
+      "R0003",
+      "R0522"
+    ],
+    "protected_record_ids": []
+  },
+  {
+    "record_ids": [
+      "R0004",
+      "R0053"
+    ],
+    "candidate_source_paths": [
+      "/Users/tomasoliveira21/Desktop/Tese/clinical-ai-agent/research/prisma/runs/2026-10-31/report-version-links.json",
+      "/Users/tomasoliveira21/Documents/ChatGPT/Tese/output/prisma-deep-audit-2026-11-02/fulltext-audit-protected.json"
+    ],
+    "candidate_basis": [
+      "possible_version_supported_by_abstract",
+      "PDF medRxiv DOI10.64898/2026.06.12.26355525 v1 15Jun2026,32p; cabeçalho/título/autores confirmados. Versão publicada relacionadaR0004 não tratada como leitura destePDF."
+    ],
+    "priority": true,
+    "core_record_ids": [
+      "R0004",
+      "R0053"
+    ],
+    "protected_record_ids": [
+      "R0053"
+    ]
+  },
+  {
+    "record_ids": [
+      "R0020",
+      "R0098"
+    ],
+    "candidate_source_paths": [
+      "/Users/tomasoliveira21/Desktop/Tese/clinical-ai-agent/research/prisma/runs/2026-10-31/report-version-links.json"
+    ],
+    "candidate_basis": [
+      "possible_version_supported_by_abstract"
+    ],
+    "priority": true,
+    "core_record_ids": [
+      "R0020",
+      "R0098"
+    ],
+    "protected_record_ids": [
+      "R0020"
+    ]
+  },
+  {
+    "record_ids": [
+      "R0021",
+      "R1584"
+    ],
+    "candidate_source_paths": [
+      "/Users/tomasoliveira21/Desktop/Tese/clinical-ai-agent/research/prisma/runs/2026-10-31/report-version-links.json",
+      "/Users/tomasoliveira21/Documents/ChatGPT/Tese/output/prisma-deep-audit-2026-11-02/audit-pending-related-report-candidates.json"
+    ],
+    "candidate_basis": [
+      "possible_version_same_title",
+      "same normalized title; confirm bibliographic version/DOI before merge"
+    ],
+    "priority": true,
+    "core_record_ids": [
+      "R0021",
+      "R1584"
+    ],
+    "protected_record_ids": [
+      "R0021"
+    ]
+  },
+  {
+    "record_ids": [
+      "R0061",
+      "R0150"
+    ],
+    "candidate_source_paths": [
+      "/Users/tomasoliveira21/Documents/ChatGPT/Tese/output/prisma-deep-audit-2026-11-02/fulltext-audit-1.json"
+    ],
+    "candidate_basis": [
+      "Versão preprint/JATS,relacionada com publicaçãoR0061; ambas foram inspecionadas separadamente."
+    ],
+    "priority": false,
+    "core_record_ids": [],
+    "protected_record_ids": []
+  },
+  {
+    "record_ids": [
+      "R0073",
+      "R1557"
+    ],
+    "candidate_source_paths": [
+      "/Users/tomasoliveira21/Documents/ChatGPT/Tese/output/prisma-deep-audit-2026-11-02/fulltext-audit-2.json"
+    ],
+    "candidate_basis": [
+      "Relacionado com R0073 publicado; ambos excluídos pela tarefa, sem deduplicação por E-code."
+    ],
+    "priority": false,
+    "core_record_ids": [],
+    "protected_record_ids": []
+  },
+  {
+    "record_ids": [
+      "R0081",
+      "R1601"
+    ],
+    "candidate_source_paths": [
+      "/Users/tomasoliveira21/Desktop/Tese/clinical-ai-agent/research/prisma/runs/2026-10-31/report-version-links.json",
+      "/Users/tomasoliveira21/Documents/ChatGPT/Tese/output/prisma-deep-audit-2026-11-02/audit-pending-related-report-candidates.json"
+    ],
+    "candidate_basis": [
+      "possible_version_same_title",
+      "same normalized title; confirm bibliographic version/DOI before merge"
+    ],
+    "priority": true,
+    "core_record_ids": [
+      "R0081",
+      "R1601"
+    ],
+    "protected_record_ids": [
+      "R0081"
+    ]
+  },
+  {
+    "record_ids": [
+      "R0084",
+      "R0128"
+    ],
+    "candidate_source_paths": [
+      "/Users/tomasoliveira21/Desktop/Tese/clinical-ai-agent/research/prisma/runs/2026-10-31/report-version-links.json",
+      "/Users/tomasoliveira21/Documents/ChatGPT/Tese/output/prisma-deep-audit-2026-11-02/audit-pending-related-report-candidates.json"
+    ],
+    "candidate_basis": [
+      "possible_version_same_title",
+      "same normalized title; confirm bibliographic version/DOI before merge"
+    ],
+    "priority": true,
+    "core_record_ids": [
+      "R0084",
+      "R0128"
+    ],
+    "protected_record_ids": [
+      "R0084"
+    ]
+  },
+  {
+    "record_ids": [
+      "R0095",
+      "R0126"
+    ],
+    "candidate_source_paths": [
+      "/Users/tomasoliveira21/Documents/ChatGPT/Tese/output/prisma-deep-audit-2026-11-02/fulltext-related-reports-1.json",
+      "/Users/tomasoliveira21/Documents/ChatGPT/Tese/output/prisma-deep-audit-2026-11-02/fulltext-audit-1.json"
+    ],
+    "candidate_basis": [
+      "Preprint/JATS de2025; relacionado com R0126(arXiv2505.00827), a agrupar como relatórios do mesmo estudo após identidade/versão.",
+      "Fonte arXiv2505.00827 sem sufixo de versão naURL; título coincide e conteúdo relacionado comR0095. Decisão suporta esteHTML,sem provar leitura de versão publicada."
+    ],
+    "priority": true,
+    "core_record_ids": [
+      "R0095",
+      "R0126"
+    ],
+    "protected_record_ids": []
+  },
+  {
+    "record_ids": [
+      "R0099",
+      "R1564"
+    ],
+    "candidate_source_paths": [
+      "/Users/tomasoliveira21/Desktop/Tese/clinical-ai-agent/research/prisma/runs/2026-10-31/report-version-links.json",
+      "/Users/tomasoliveira21/Documents/ChatGPT/Tese/output/prisma-deep-audit-2026-11-02/fulltext-audit-3-version-relations.json"
+    ],
+    "candidate_basis": [
+      "possible_version_same_title",
+      "Título normalizado idêntico no catálogo global; candidato a versões, confirmar DOI/autores."
+    ],
+    "priority": true,
+    "core_record_ids": [
+      "R0099",
+      "R1564"
+    ],
+    "protected_record_ids": []
+  },
+  {
+    "record_ids": [
+      "R0101",
+      "R1543"
+    ],
+    "candidate_source_paths": [
+      "/Users/tomasoliveira21/Desktop/Tese/clinical-ai-agent/research/prisma/runs/2026-10-31/report-version-links.json",
+      "/Users/tomasoliveira21/Documents/ChatGPT/Tese/output/prisma-deep-audit-2026-11-02/audit-pending-related-report-candidates.json"
+    ],
+    "candidate_basis": [
+      "possible_version_same_title",
+      "same normalized title; confirm bibliographic version/DOI before merge"
+    ],
+    "priority": true,
+    "core_record_ids": [
+      "R1543"
+    ],
+    "protected_record_ids": []
+  },
+  {
+    "record_ids": [
+      "R0102",
+      "R0258"
+    ],
+    "candidate_source_paths": [
+      "/Users/tomasoliveira21/Desktop/Tese/clinical-ai-agent/research/prisma/runs/2026-10-31/report-version-links.json"
+    ],
+    "candidate_basis": [
+      "possible_version_supported_by_abstract"
+    ],
+    "priority": true,
+    "core_record_ids": [
+      "R0102"
+    ],
+    "protected_record_ids": [
+      "R0102"
+    ]
+  },
+  {
+    "record_ids": [
+      "R0102",
+      "R1572"
+    ],
+    "candidate_source_paths": [
+      "/Users/tomasoliveira21/Desktop/Tese/clinical-ai-agent/research/prisma/runs/2026-10-31/report-version-links.json",
+      "/Users/tomasoliveira21/Documents/ChatGPT/Tese/output/prisma-deep-audit-2026-11-02/audit-pending-related-report-candidates.json"
+    ],
+    "candidate_basis": [
+      "possible_version_same_title",
+      "same normalized title; confirm bibliographic version/DOI before merge"
+    ],
+    "priority": true,
+    "core_record_ids": [
+      "R0102",
+      "R1572"
+    ],
+    "protected_record_ids": [
+      "R0102"
+    ]
+  },
+  {
+    "record_ids": [
+      "R0109",
+      "R0991"
+    ],
+    "candidate_source_paths": [
+      "/Users/tomasoliveira21/Desktop/Tese/clinical-ai-agent/research/prisma/runs/2026-10-31/report-version-links.json"
+    ],
+    "candidate_basis": [
+      "possible_version_same_title"
+    ],
+    "priority": false,
+    "core_record_ids": [],
+    "protected_record_ids": []
+  },
+  {
+    "record_ids": [
+      "R0116",
+      "R1578"
+    ],
+    "candidate_source_paths": [
+      "/Users/tomasoliveira21/Desktop/Tese/clinical-ai-agent/research/prisma/runs/2026-10-31/report-version-links.json",
+      "/Users/tomasoliveira21/Documents/ChatGPT/Tese/output/prisma-deep-audit-2026-11-02/audit-pending-related-report-candidates.json"
+    ],
+    "candidate_basis": [
+      "possible_version_same_title",
+      "same normalized title; confirm bibliographic version/DOI before merge"
+    ],
+    "priority": true,
+    "core_record_ids": [
+      "R0116",
+      "R1578"
+    ],
+    "protected_record_ids": [
+      "R0116"
+    ]
+  },
+  {
+    "record_ids": [
+      "R0130",
+      "R1542"
+    ],
+    "candidate_source_paths": [
+      "/Users/tomasoliveira21/Desktop/Tese/clinical-ai-agent/research/prisma/runs/2026-10-31/report-version-links.json",
+      "/Users/tomasoliveira21/Documents/ChatGPT/Tese/output/prisma-deep-audit-2026-11-02/audit-pending-related-report-candidates.json",
+      "parent_task_instruction"
+    ],
+    "candidate_basis": [
+      "possible_version_same_title",
+      "same normalized title; confirm bibliographic version/DOI before merge",
+      "named version-family candidate"
+    ],
+    "priority": true,
+    "core_record_ids": [
+      "R0130",
+      "R1542"
+    ],
+    "protected_record_ids": [
+      "R0130"
+    ]
+  },
+  {
+    "record_ids": [
+      "R0135",
+      "R1577"
+    ],
+    "candidate_source_paths": [
+      "/Users/tomasoliveira21/Desktop/Tese/clinical-ai-agent/research/prisma/runs/2026-10-31/report-version-links.json",
+      "/Users/tomasoliveira21/Documents/ChatGPT/Tese/output/prisma-deep-audit-2026-11-02/fulltext-audit-3-version-relations.json"
+    ],
+    "candidate_basis": [
+      "possible_version_same_title",
+      "Título normalizado idêntico no catálogo global; candidato a versões, confirmar DOI/autores.",
+      "Página arXiv primária deR1577 liga explicitamente DOI publicado10.1186/s13040-025-00458-5."
+    ],
+    "priority": true,
+    "core_record_ids": [
+      "R0135",
+      "R1577"
+    ],
+    "protected_record_ids": []
+  },
+  {
+    "record_ids": [
+      "R0145",
+      "R1539"
+    ],
+    "candidate_source_paths": [
+      "/Users/tomasoliveira21/Desktop/Tese/clinical-ai-agent/research/prisma/runs/2026-10-31/report-version-links.json",
+      "/Users/tomasoliveira21/Documents/ChatGPT/Tese/output/prisma-deep-audit-2026-11-02/audit-pending-related-report-candidates.json"
+    ],
+    "candidate_basis": [
+      "possible_version_same_title",
+      "same normalized title; confirm bibliographic version/DOI before merge"
+    ],
+    "priority": true,
+    "core_record_ids": [
+      "R0145",
+      "R1539"
+    ],
+    "protected_record_ids": [
+      "R0145"
+    ]
+  },
+  {
+    "record_ids": [
+      "R0151",
+      "R1530"
+    ],
+    "candidate_source_paths": [
+      "/Users/tomasoliveira21/Desktop/Tese/clinical-ai-agent/research/prisma/runs/2026-10-31/report-version-links.json",
+      "/Users/tomasoliveira21/Documents/ChatGPT/Tese/output/prisma-deep-audit-2026-11-02/fulltext-audit-3-version-relations.json"
+    ],
+    "candidate_basis": [
+      "possible_version_same_title",
+      "Título normalizado idêntico no catálogo global; candidato a versões, confirmar DOI/autores."
+    ],
+    "priority": false,
+    "core_record_ids": [],
+    "protected_record_ids": []
+  },
+  {
+    "record_ids": [
+      "R0160",
+      "R0829"
+    ],
+    "candidate_source_paths": [
+      "/Users/tomasoliveira21/Desktop/Tese/clinical-ai-agent/research/prisma/runs/2026-10-31/report-version-links.json"
+    ],
+    "candidate_basis": [
+      "possible_version_same_title"
+    ],
+    "priority": false,
+    "core_record_ids": [],
+    "protected_record_ids": []
+  },
+  {
+    "record_ids": [
+      "R0166",
+      "R0176"
+    ],
+    "candidate_source_paths": [
+      "/Users/tomasoliveira21/Documents/ChatGPT/Tese/output/prisma-deep-audit-2026-11-02/fulltext-related-reports-1.json",
+      "/Users/tomasoliveira21/Documents/ChatGPT/Tese/output/prisma-deep-audit-2026-11-02/fulltext-audit-1.json"
+    ],
+    "candidate_basis": [
+      "Relatório publicado identificado; integral desta versão não recuperado. Existe relatório relacionado R0176 para avaliação separada; a sua leitura não prova leitura desta versão.",
+      "Preprint identificável do RECTIFIER; publicado relacionadoR0166 não recuperado. A presente inclusão é suportada apenas pelo preprint inspecionado."
+    ],
+    "priority": true,
+    "core_record_ids": [
+      "R0176"
+    ],
+    "protected_record_ids": []
+  },
+  {
+    "record_ids": [
+      "R0168",
+      "R1516"
+    ],
+    "candidate_source_paths": [
+      "/Users/tomasoliveira21/Desktop/Tese/clinical-ai-agent/research/prisma/runs/2026-10-31/report-version-links.json"
+    ],
+    "candidate_basis": [
+      "preprint_links_journal_doi"
+    ],
+    "priority": true,
+    "core_record_ids": [
+      "R0168",
+      "R1516"
+    ],
+    "protected_record_ids": [
+      "R0168"
+    ]
+  },
+  {
+    "record_ids": [
+      "R0170",
+      "R1526"
+    ],
+    "candidate_source_paths": [
+      "/Users/tomasoliveira21/Desktop/Tese/clinical-ai-agent/research/prisma/runs/2026-10-31/report-version-links.json",
+      "/Users/tomasoliveira21/Documents/ChatGPT/Tese/output/prisma-deep-audit-2026-11-02/audit-pending-related-report-candidates.json",
+      "/Users/tomasoliveira21/Documents/ChatGPT/Tese/output/prisma-deep-audit-2026-11-02/fulltext-audit-2.json"
+    ],
+    "candidate_basis": [
+      "possible_version_same_title",
+      "same normalized title; confirm bibliographic version/DOI before merge",
+      "Relacionado com R0170 publicado; fonte lida é v2, não prova leitura de final (R0170 foi inspecionado separadamente)."
+    ],
+    "priority": true,
+    "core_record_ids": [
+      "R0170",
+      "R1526"
+    ],
+    "protected_record_ids": []
+  },
+  {
+    "record_ids": [
+      "R0172",
+      "R1532"
+    ],
+    "candidate_source_paths": [
+      "/Users/tomasoliveira21/Desktop/Tese/clinical-ai-agent/research/prisma/runs/2026-10-31/report-version-links.json",
+      "/Users/tomasoliveira21/Documents/ChatGPT/Tese/output/prisma-deep-audit-2026-11-02/fulltext-audit-3-version-relations.json",
+      "/Users/tomasoliveira21/Documents/ChatGPT/Tese/output/prisma-deep-audit-2026-11-02/fulltext-audit-protected.json",
+      "parent_task_instruction"
+    ],
+    "candidate_basis": [
+      "possible_version_same_title",
+      "Título normalizado idêntico no catálogo global; candidato a versões, confirmar DOI/autores.",
+      "PDF primário AAAI2024 obtido noOJS (30205/32141),10p, título/autores e cabeçalhoAAAI-24 verificados; R1532 é preprint relacionado, não estudo adicional por mera versão.",
+      "named version-family candidate"
+    ],
+    "priority": true,
+    "core_record_ids": [
+      "R0172",
+      "R1532"
+    ],
+    "protected_record_ids": [
+      "R0172"
+    ]
+  },
+  {
+    "record_ids": [
+      "R0173",
+      "R0183"
+    ],
+    "candidate_source_paths": [
+      "/Users/tomasoliveira21/Desktop/Tese/clinical-ai-agent/research/prisma/runs/2026-10-31/report-version-links.json",
+      "/Users/tomasoliveira21/Documents/ChatGPT/Tese/output/prisma-deep-audit-2026-11-02/fulltext-related-reports-1.json",
+      "/Users/tomasoliveira21/Documents/ChatGPT/Tese/output/prisma-deep-audit-2026-11-02/fulltext-audit-1.json"
+    ],
+    "candidate_basis": [
+      "possible_version_same_title",
+      "Preprint de2023 relacionado com publicaçãoR0173; ambos os relatórios foram inspecionados,sem contar como estudos independentes."
+    ],
+    "priority": true,
+    "core_record_ids": [
+      "R0173",
+      "R0183"
+    ],
+    "protected_record_ids": []
+  },
+  {
+    "record_ids": [
+      "R0193",
+      "R0863"
+    ],
+    "candidate_source_paths": [
+      "/Users/tomasoliveira21/Documents/ChatGPT/Tese/output/prisma-deep-audit-2026-11-02/audit-pending-related-report-candidates.json"
+    ],
+    "candidate_basis": [
+      "Title/abstract and shared methods/dataset suggest related reports; confirm bibliographic version/DOI before merge"
+    ],
+    "priority": true,
+    "core_record_ids": [
+      "R0193"
+    ],
+    "protected_record_ids": []
+  },
+  {
+    "record_ids": [
+      "R0194",
+      "R1524"
+    ],
+    "candidate_source_paths": [
+      "/Users/tomasoliveira21/Desktop/Tese/clinical-ai-agent/research/prisma/runs/2026-10-31/report-version-links.json",
+      "/Users/tomasoliveira21/Documents/ChatGPT/Tese/output/prisma-deep-audit-2026-11-02/audit-pending-related-report-candidates.json",
+      "/Users/tomasoliveira21/Documents/ChatGPT/Tese/output/prisma-deep-audit-2026-11-02/fulltext-audit-2.json"
+    ],
+    "candidate_basis": [
+      "possible_version_same_title",
+      "same normalized title; confirm bibliographic version/DOI before merge",
+      "Preprint relacionado com R0194; manter ligação de versão, sem remover por E-code nem presumir mesma versão editorial."
+    ],
+    "priority": true,
+    "core_record_ids": [
+      "R0194",
+      "R1524"
+    ],
+    "protected_record_ids": []
+  },
+  {
+    "record_ids": [
+      "R0209",
+      "R1504"
+    ],
+    "candidate_source_paths": [
+      "/Users/tomasoliveira21/Desktop/Tese/clinical-ai-agent/research/prisma/runs/2026-10-31/report-version-links.json",
+      "/Users/tomasoliveira21/Documents/ChatGPT/Tese/output/prisma-deep-audit-2026-11-02/audit-pending-related-report-candidates.json"
+    ],
+    "candidate_basis": [
+      "possible_version_same_title",
+      "same normalized title; confirm bibliographic version/DOI before merge"
+    ],
+    "priority": true,
+    "core_record_ids": [
+      "R0209",
+      "R1504"
+    ],
+    "protected_record_ids": [
+      "R0209"
+    ]
+  },
+  {
+    "record_ids": [
+      "R0213",
+      "R0214"
+    ],
+    "candidate_source_paths": [
+      "/Users/tomasoliveira21/Documents/ChatGPT/Tese/output/prisma-deep-audit-2026-11-02/fulltext-audit-2.json"
+    ],
+    "candidate_basis": [
+      "Relacionado com R0214, modelo Naranjo; preservar ambos como relatórios relacionados até adjudicação de versão/estudo.",
+      "Manuscrito de autor da publicação KDD2019; relacionado com R0213 sem excluir versão por E-code."
+    ],
+    "priority": true,
+    "core_record_ids": [
+      "R0213",
+      "R0214"
+    ],
+    "protected_record_ids": []
+  },
+  {
+    "record_ids": [
+      "R0242",
+      "R0272"
+    ],
+    "candidate_source_paths": [
+      "/Users/tomasoliveira21/Desktop/Tese/clinical-ai-agent/research/prisma/runs/2026-10-31/report-version-links.json"
+    ],
+    "candidate_basis": [
+      "possible_version_same_title"
+    ],
+    "priority": false,
+    "core_record_ids": [],
+    "protected_record_ids": []
+  },
+  {
+    "record_ids": [
+      "R0243",
+      "R0266"
+    ],
+    "candidate_source_paths": [
+      "/Users/tomasoliveira21/Desktop/Tese/clinical-ai-agent/research/prisma/runs/2026-10-31/report-version-links.json"
+    ],
+    "candidate_basis": [
+      "possible_version_same_title"
+    ],
+    "priority": false,
+    "core_record_ids": [],
+    "protected_record_ids": []
+  },
+  {
+    "record_ids": [
+      "R0258",
+      "R1572"
+    ],
+    "candidate_source_paths": [
+      "/Users/tomasoliveira21/Documents/ChatGPT/Tese/output/prisma-deep-audit-2026-11-02/audit-pending-related-report-candidates.json"
+    ],
+    "candidate_basis": [
+      "Title/abstract and shared methods/dataset suggest related reports; confirm bibliographic version/DOI before merge"
+    ],
+    "priority": true,
+    "core_record_ids": [
+      "R1572"
+    ],
+    "protected_record_ids": []
+  },
+  {
+    "record_ids": [
+      "R0268",
+      "R0346"
+    ],
+    "candidate_source_paths": [
+      "/Users/tomasoliveira21/Desktop/Tese/clinical-ai-agent/research/prisma/runs/2026-10-31/report-version-links.json",
+      "/Users/tomasoliveira21/Documents/ChatGPT/Tese/output/prisma-deep-audit-2026-11-02/fulltext-related-reports-1.json",
+      "/Users/tomasoliveira21/Documents/ChatGPT/Tese/output/prisma-deep-audit-2026-11-02/fulltext-audit-1.json"
+    ],
+    "candidate_basis": [
+      "possible_version_same_title",
+      "Preprint identificado, mas integral desta versão não foi recuperado. Existe relatório relacionado R0268 para avaliação separada; a sua leitura não prova leitura desta versão."
+    ],
+    "priority": false,
+    "core_record_ids": [],
+    "protected_record_ids": []
+  },
+  {
+    "record_ids": [
+      "R0290",
+      "R0294"
+    ],
+    "candidate_source_paths": [
+      "/Users/tomasoliveira21/Desktop/Tese/clinical-ai-agent/research/prisma/runs/2026-10-31/report-version-links.json",
+      "/Users/tomasoliveira21/Documents/ChatGPT/Tese/output/prisma-deep-audit-2026-11-02/fulltext-audit-1.json"
+    ],
+    "candidate_basis": [
+      "possible_version_same_title",
+      "Resumos IJPDS com mesmo título/conteúdo e DOIs distintos v11i5.3811(R0290)/v11i4.3811(R0294); verificar duplicação/versões sem contar dois estudos."
+    ],
+    "priority": false,
+    "core_record_ids": [],
+    "protected_record_ids": []
+  },
+  {
+    "record_ids": [
+      "R0325",
+      "R0493"
+    ],
+    "candidate_source_paths": [
+      "/Users/tomasoliveira21/Desktop/Tese/clinical-ai-agent/research/prisma/runs/2026-10-31/report-version-links.json"
+    ],
+    "candidate_basis": [
+      "possible_version_same_title"
+    ],
+    "priority": false,
+    "core_record_ids": [],
+    "protected_record_ids": []
+  },
+  {
+    "record_ids": [
+      "R0336",
+      "R0439"
+    ],
+    "candidate_source_paths": [
+      "/Users/tomasoliveira21/Desktop/Tese/clinical-ai-agent/research/prisma/runs/2026-10-31/report-version-links.json"
+    ],
+    "candidate_basis": [
+      "possible_version_same_title"
+    ],
+    "priority": false,
+    "core_record_ids": [],
+    "protected_record_ids": []
+  },
+  {
+    "record_ids": [
+      "R0343",
+      "R0528"
+    ],
+    "candidate_source_paths": [
+      "/Users/tomasoliveira21/Desktop/Tese/clinical-ai-agent/research/prisma/runs/2026-10-31/report-version-links.json",
+      "/Users/tomasoliveira21/Documents/ChatGPT/Tese/output/prisma-deep-audit-2026-11-02/audit-pending-related-report-candidates.json"
+    ],
+    "candidate_basis": [
+      "possible_version_same_title",
+      "same normalized title; confirm bibliographic version/DOI before merge"
+    ],
+    "priority": true,
+    "core_record_ids": [
+      "R0343",
+      "R0528"
+    ],
+    "protected_record_ids": []
+  },
+  {
+    "record_ids": [
+      "R0348",
+      "R0545"
+    ],
+    "candidate_source_paths": [
+      "/Users/tomasoliveira21/Desktop/Tese/clinical-ai-agent/research/prisma/runs/2026-10-31/report-version-links.json",
+      "/Users/tomasoliveira21/Documents/ChatGPT/Tese/output/prisma-deep-audit-2026-11-02/fulltext-related-reports-1.json"
+    ],
+    "candidate_basis": [
+      "possible_version_same_title"
+    ],
+    "priority": false,
+    "core_record_ids": [],
+    "protected_record_ids": []
+  },
+  {
+    "record_ids": [
+      "R0366",
+      "R0384"
+    ],
+    "candidate_source_paths": [
+      "/Users/tomasoliveira21/Desktop/Tese/clinical-ai-agent/research/prisma/runs/2026-10-31/report-version-links.json"
+    ],
+    "candidate_basis": [
+      "possible_version_same_title"
+    ],
+    "priority": false,
+    "core_record_ids": [],
+    "protected_record_ids": []
+  },
+  {
+    "record_ids": [
+      "R0366",
+      "R0734"
+    ],
+    "candidate_source_paths": [
+      "/Users/tomasoliveira21/Desktop/Tese/clinical-ai-agent/research/prisma/runs/2026-10-31/report-version-links.json"
+    ],
+    "candidate_basis": [
+      "possible_version_same_title"
+    ],
+    "priority": false,
+    "core_record_ids": [],
+    "protected_record_ids": []
+  },
+  {
+    "record_ids": [
+      "R0367",
+      "R0568"
+    ],
+    "candidate_source_paths": [
+      "/Users/tomasoliveira21/Desktop/Tese/clinical-ai-agent/research/prisma/runs/2026-10-31/report-version-links.json"
+    ],
+    "candidate_basis": [
+      "possible_version_supported_by_abstract"
+    ],
+    "priority": true,
+    "core_record_ids": [
+      "R0367"
+    ],
+    "protected_record_ids": [
+      "R0367"
+    ]
+  },
+  {
+    "record_ids": [
+      "R0374",
+      "R0495"
+    ],
+    "candidate_source_paths": [
+      "/Users/tomasoliveira21/Desktop/Tese/clinical-ai-agent/research/prisma/runs/2026-10-31/report-version-links.json"
+    ],
+    "candidate_basis": [
+      "possible_version_same_title"
+    ],
+    "priority": false,
+    "core_record_ids": [],
+    "protected_record_ids": []
+  },
+  {
+    "record_ids": [
+      "R0384",
+      "R0734"
+    ],
+    "candidate_source_paths": [
+      "/Users/tomasoliveira21/Desktop/Tese/clinical-ai-agent/research/prisma/runs/2026-10-31/report-version-links.json"
+    ],
+    "candidate_basis": [
+      "possible_version_same_title"
+    ],
+    "priority": false,
+    "core_record_ids": [],
+    "protected_record_ids": []
+  },
+  {
+    "record_ids": [
+      "R0404",
+      "R0864"
+    ],
+    "candidate_source_paths": [
+      "/Users/tomasoliveira21/Desktop/Tese/clinical-ai-agent/research/prisma/runs/2026-10-31/report-version-links.json"
+    ],
+    "candidate_basis": [
+      "possible_version_same_title"
+    ],
+    "priority": false,
+    "core_record_ids": [],
+    "protected_record_ids": []
+  },
+  {
+    "record_ids": [
+      "R0423",
+      "R0435"
+    ],
+    "candidate_source_paths": [
+      "/Users/tomasoliveira21/Desktop/Tese/clinical-ai-agent/research/prisma/runs/2026-10-31/report-version-links.json"
+    ],
+    "candidate_basis": [
+      "possible_version_same_title"
+    ],
+    "priority": false,
+    "core_record_ids": [],
+    "protected_record_ids": []
+  },
+  {
+    "record_ids": [
+      "R0425",
+      "R0594"
+    ],
+    "candidate_source_paths": [
+      "/Users/tomasoliveira21/Desktop/Tese/clinical-ai-agent/research/prisma/runs/2026-10-31/report-version-links.json"
+    ],
+    "candidate_basis": [
+      "possible_version_same_title"
+    ],
+    "priority": false,
+    "core_record_ids": [],
+    "protected_record_ids": []
+  },
+  {
+    "record_ids": [
+      "R0441",
+      "R0478"
+    ],
+    "candidate_source_paths": [
+      "/Users/tomasoliveira21/Desktop/Tese/clinical-ai-agent/research/prisma/runs/2026-10-31/report-version-links.json"
+    ],
+    "candidate_basis": [
+      "possible_version_same_title"
+    ],
+    "priority": false,
+    "core_record_ids": [],
+    "protected_record_ids": []
+  },
+  {
+    "record_ids": [
+      "R0450",
+      "R0494"
+    ],
+    "candidate_source_paths": [
+      "/Users/tomasoliveira21/Desktop/Tese/clinical-ai-agent/research/prisma/runs/2026-10-31/report-version-links.json"
+    ],
+    "candidate_basis": [
+      "possible_version_same_title"
+    ],
+    "priority": false,
+    "core_record_ids": [],
+    "protected_record_ids": []
+  },
+  {
+    "record_ids": [
+      "R0465",
+      "R0716"
+    ],
+    "candidate_source_paths": [
+      "/Users/tomasoliveira21/Desktop/Tese/clinical-ai-agent/research/prisma/runs/2026-10-31/report-version-links.json"
+    ],
+    "candidate_basis": [
+      "possible_version_same_title"
+    ],
+    "priority": false,
+    "core_record_ids": [],
+    "protected_record_ids": []
+  },
+  {
+    "record_ids": [
+      "R0480",
+      "R0579"
+    ],
+    "candidate_source_paths": [
+      "/Users/tomasoliveira21/Desktop/Tese/clinical-ai-agent/research/prisma/runs/2026-10-31/report-version-links.json"
+    ],
+    "candidate_basis": [
+      "possible_version_same_title"
+    ],
+    "priority": false,
+    "core_record_ids": [],
+    "protected_record_ids": []
+  },
+  {
+    "record_ids": [
+      "R0498",
+      "R0595"
+    ],
+    "candidate_source_paths": [
+      "/Users/tomasoliveira21/Desktop/Tese/clinical-ai-agent/research/prisma/runs/2026-10-31/report-version-links.json"
+    ],
+    "candidate_basis": [
+      "possible_version_same_title"
+    ],
+    "priority": false,
+    "core_record_ids": [],
+    "protected_record_ids": []
+  },
+  {
+    "record_ids": [
+      "R0513",
+      "R0647"
+    ],
+    "candidate_source_paths": [
+      "/Users/tomasoliveira21/Desktop/Tese/clinical-ai-agent/research/prisma/runs/2026-10-31/report-version-links.json"
+    ],
+    "candidate_basis": [
+      "possible_version_same_title"
+    ],
+    "priority": false,
+    "core_record_ids": [],
+    "protected_record_ids": []
+  },
+  {
+    "record_ids": [
+      "R0532",
+      "R0590"
+    ],
+    "candidate_source_paths": [
+      "/Users/tomasoliveira21/Desktop/Tese/clinical-ai-agent/research/prisma/runs/2026-10-31/report-version-links.json"
+    ],
+    "candidate_basis": [
+      "possible_version_same_title"
+    ],
+    "priority": false,
+    "core_record_ids": [],
+    "protected_record_ids": []
+  },
+  {
+    "record_ids": [
+      "R0540",
+      "R0542"
+    ],
+    "candidate_source_paths": [
+      "/Users/tomasoliveira21/Documents/ChatGPT/Tese/output/prisma-deep-audit-2026-11-02/fulltext-related-reports-1.json"
+    ],
+    "candidate_basis": [],
+    "priority": true,
+    "core_record_ids": [
+      "R0540"
+    ],
+    "protected_record_ids": []
+  },
+  {
+    "record_ids": [
+      "R0575",
+      "R0944"
+    ],
+    "candidate_source_paths": [
+      "/Users/tomasoliveira21/Desktop/Tese/clinical-ai-agent/research/prisma/runs/2026-10-31/report-version-links.json"
+    ],
+    "candidate_basis": [
+      "possible_version_same_title"
+    ],
+    "priority": false,
+    "core_record_ids": [],
+    "protected_record_ids": []
+  },
+  {
+    "record_ids": [
+      "R0646",
+      "R0693"
+    ],
+    "candidate_source_paths": [
+      "/Users/tomasoliveira21/Desktop/Tese/clinical-ai-agent/research/prisma/runs/2026-10-31/report-version-links.json"
+    ],
+    "candidate_basis": [
+      "possible_version_same_title"
+    ],
+    "priority": false,
+    "core_record_ids": [],
+    "protected_record_ids": []
+  },
+  {
+    "record_ids": [
+      "R0653",
+      "R1043"
+    ],
+    "candidate_source_paths": [
+      "/Users/tomasoliveira21/Desktop/Tese/clinical-ai-agent/research/prisma/runs/2026-10-31/report-version-links.json",
+      "/Users/tomasoliveira21/Documents/ChatGPT/Tese/output/prisma-deep-audit-2026-11-02/fulltext-audit-2.json"
+    ],
+    "candidate_basis": [
+      "possible_version_same_title",
+      "Versão publicada2025; relacionar com preprint R1043, sem contagem dupla do estudo."
+    ],
+    "priority": false,
+    "core_record_ids": [],
+    "protected_record_ids": []
+  },
+  {
+    "record_ids": [
+      "R0656",
+      "R0776"
+    ],
+    "candidate_source_paths": [
+      "/Users/tomasoliveira21/Desktop/Tese/clinical-ai-agent/research/prisma/runs/2026-10-31/report-version-links.json"
+    ],
+    "candidate_basis": [
+      "possible_version_same_title"
+    ],
+    "priority": false,
+    "core_record_ids": [],
+    "protected_record_ids": []
+  },
+  {
+    "record_ids": [
+      "R0661",
+      "R0862"
+    ],
+    "candidate_source_paths": [
+      "/Users/tomasoliveira21/Desktop/Tese/clinical-ai-agent/research/prisma/runs/2026-10-31/report-version-links.json",
+      "/Users/tomasoliveira21/Documents/ChatGPT/Tese/output/prisma-deep-audit-2026-11-02/fulltext-audit-2.json"
+    ],
+    "candidate_basis": [
+      "possible_version_same_title",
+      "Versão publicada2026; preprint R0862 é relatório relacionado, não evidência independente."
+    ],
+    "priority": true,
+    "core_record_ids": [
+      "R0661"
+    ],
+    "protected_record_ids": []
+  },
+  {
+    "record_ids": [
+      "R0680",
+      "R0758"
+    ],
+    "candidate_source_paths": [
+      "/Users/tomasoliveira21/Desktop/Tese/clinical-ai-agent/research/prisma/runs/2026-10-31/report-version-links.json"
+    ],
+    "candidate_basis": [
+      "possible_version_same_title"
+    ],
+    "priority": false,
+    "core_record_ids": [],
+    "protected_record_ids": []
+  },
+  {
+    "record_ids": [
+      "R0682",
+      "R0787"
+    ],
+    "candidate_source_paths": [
+      "/Users/tomasoliveira21/Desktop/Tese/clinical-ai-agent/research/prisma/runs/2026-10-31/report-version-links.json"
+    ],
+    "candidate_basis": [
+      "possible_version_same_title"
+    ],
+    "priority": false,
+    "core_record_ids": [],
+    "protected_record_ids": []
+  },
+  {
+    "record_ids": [
+      "R0682",
+      "R0788"
+    ],
+    "candidate_source_paths": [
+      "/Users/tomasoliveira21/Desktop/Tese/clinical-ai-agent/research/prisma/runs/2026-10-31/report-version-links.json"
+    ],
+    "candidate_basis": [
+      "possible_version_same_title"
+    ],
+    "priority": false,
+    "core_record_ids": [],
+    "protected_record_ids": []
+  },
+  {
+    "record_ids": [
+      "R0704",
+      "R0768"
+    ],
+    "candidate_source_paths": [
+      "/Users/tomasoliveira21/Desktop/Tese/clinical-ai-agent/research/prisma/runs/2026-10-31/report-version-links.json",
+      "/Users/tomasoliveira21/Documents/ChatGPT/Tese/output/prisma-deep-audit-2026-11-02/audit-pending-related-report-candidates.json"
+    ],
+    "candidate_basis": [
+      "possible_version_same_title",
+      "same normalized title; confirm bibliographic version/DOI before merge"
+    ],
+    "priority": false,
+    "core_record_ids": [],
+    "protected_record_ids": []
+  },
+  {
+    "record_ids": [
+      "R0714",
+      "R0869"
+    ],
+    "candidate_source_paths": [
+      "/Users/tomasoliveira21/Desktop/Tese/clinical-ai-agent/research/prisma/runs/2026-10-31/report-version-links.json",
+      "/Users/tomasoliveira21/Documents/ChatGPT/Tese/output/prisma-deep-audit-2026-11-02/fulltext-audit-2-additional.json"
+    ],
+    "candidate_basis": [
+      "possible_version_same_title",
+      "Publicado em17-10-2025; relacionado com R0869. Candidato tardio fora dos224 originais; resgate core não confirmado."
+    ],
+    "priority": false,
+    "core_record_ids": [],
+    "protected_record_ids": []
+  },
+  {
+    "record_ids": [
+      "R0722",
+      "R1132"
+    ],
+    "candidate_source_paths": [
+      "/Users/tomasoliveira21/Desktop/Tese/clinical-ai-agent/research/prisma/runs/2026-10-31/report-version-links.json"
+    ],
+    "candidate_basis": [
+      "possible_version_same_title"
+    ],
+    "priority": false,
+    "core_record_ids": [],
+    "protected_record_ids": []
+  },
+  {
+    "record_ids": [
+      "R0729",
+      "R0939"
+    ],
+    "candidate_source_paths": [
+      "/Users/tomasoliveira21/Documents/ChatGPT/Tese/output/prisma-deep-audit-2026-11-02/fulltext-audit-2.json"
+    ],
+    "candidate_basis": [
+      "Versão publicada2026; coorte musculoesquelética distinta de estudo anterior R0939 segundo Methods."
+    ],
+    "priority": true,
+    "core_record_ids": [
+      "R0729"
+    ],
+    "protected_record_ids": []
+  },
+  {
+    "record_ids": [
+      "R0756",
+      "R0959"
+    ],
+    "candidate_source_paths": [
+      "parent_task_instruction"
+    ],
+    "candidate_basis": [
+      "named version-family candidate"
+    ],
+    "priority": true,
+    "core_record_ids": [],
+    "protected_record_ids": [
+      "R0756"
+    ]
+  },
+  {
+    "record_ids": [
+      "R0767",
+      "R1007"
+    ],
+    "candidate_source_paths": [
+      "/Users/tomasoliveira21/Desktop/Tese/clinical-ai-agent/research/prisma/runs/2026-10-31/report-version-links.json",
+      "/Users/tomasoliveira21/Documents/ChatGPT/Tese/output/prisma-deep-audit-2026-11-02/audit-pending-related-report-candidates.json"
+    ],
+    "candidate_basis": [
+      "possible_version_same_title",
+      "same normalized title; confirm bibliographic version/DOI before merge"
+    ],
+    "priority": false,
+    "core_record_ids": [],
+    "protected_record_ids": []
+  },
+  {
+    "record_ids": [
+      "R0787",
+      "R0788"
+    ],
+    "candidate_source_paths": [
+      "/Users/tomasoliveira21/Desktop/Tese/clinical-ai-agent/research/prisma/runs/2026-10-31/report-version-links.json"
+    ],
+    "candidate_basis": [
+      "possible_version_same_title"
+    ],
+    "priority": false,
+    "core_record_ids": [],
+    "protected_record_ids": []
+  },
+  {
+    "record_ids": [
+      "R0792",
+      "R0826"
+    ],
+    "candidate_source_paths": [
+      "/Users/tomasoliveira21/Desktop/Tese/clinical-ai-agent/research/prisma/runs/2026-10-31/report-version-links.json"
+    ],
+    "candidate_basis": [
+      "possible_version_same_title"
+    ],
+    "priority": false,
+    "core_record_ids": [],
+    "protected_record_ids": []
+  },
+  {
+    "record_ids": [
+      "R0792",
+      "R1011"
+    ],
+    "candidate_source_paths": [
+      "/Users/tomasoliveira21/Desktop/Tese/clinical-ai-agent/research/prisma/runs/2026-10-31/report-version-links.json"
+    ],
+    "candidate_basis": [
+      "possible_version_same_title"
+    ],
+    "priority": false,
+    "core_record_ids": [],
+    "protected_record_ids": []
+  },
+  {
+    "record_ids": [
+      "R0792",
+      "R1353"
+    ],
+    "candidate_source_paths": [
+      "/Users/tomasoliveira21/Desktop/Tese/clinical-ai-agent/research/prisma/runs/2026-10-31/report-version-links.json"
+    ],
+    "candidate_basis": [
+      "possible_version_same_title"
+    ],
+    "priority": false,
+    "core_record_ids": [],
+    "protected_record_ids": []
+  },
+  {
+    "record_ids": [
+      "R0793",
+      "R0852"
+    ],
+    "candidate_source_paths": [
+      "/Users/tomasoliveira21/Documents/ChatGPT/Tese/output/prisma-deep-audit-2026-11-02/fulltext-audit-2.json"
+    ],
+    "candidate_basis": [
+      "Publicação2026; relacionado com preprint R0852. Não confundir classificação de relevância documental com fenótipo do doente."
+    ],
+    "priority": true,
+    "core_record_ids": [
+      "R0793"
+    ],
+    "protected_record_ids": []
+  },
+  {
+    "record_ids": [
+      "R0800",
+      "R0958"
+    ],
+    "candidate_source_paths": [
+      "/Users/tomasoliveira21/Desktop/Tese/clinical-ai-agent/research/prisma/runs/2026-10-31/report-version-links.json"
+    ],
+    "candidate_basis": [
+      "possible_version_same_title"
+    ],
+    "priority": false,
+    "core_record_ids": [],
+    "protected_record_ids": []
+  },
+  {
+    "record_ids": [
+      "R0821",
+      "R1082"
+    ],
+    "candidate_source_paths": [
+      "/Users/tomasoliveira21/Desktop/Tese/clinical-ai-agent/research/prisma/runs/2026-10-31/report-version-links.json",
+      "/Users/tomasoliveira21/Documents/ChatGPT/Tese/output/prisma-deep-audit-2026-11-02/fulltext-audit-3-version-relations.json"
+    ],
+    "candidate_basis": [
+      "possible_version_same_title",
+      "Título normalizado idêntico no catálogo global; candidato a versões, confirmar DOI/autores."
+    ],
+    "priority": true,
+    "core_record_ids": [
+      "R0821",
+      "R1082"
+    ],
+    "protected_record_ids": []
+  },
+  {
+    "record_ids": [
+      "R0826",
+      "R1011"
+    ],
+    "candidate_source_paths": [
+      "/Users/tomasoliveira21/Desktop/Tese/clinical-ai-agent/research/prisma/runs/2026-10-31/report-version-links.json"
+    ],
+    "candidate_basis": [
+      "possible_version_same_title"
+    ],
+    "priority": false,
+    "core_record_ids": [],
+    "protected_record_ids": []
+  },
+  {
+    "record_ids": [
+      "R0826",
+      "R1353"
+    ],
+    "candidate_source_paths": [
+      "/Users/tomasoliveira21/Desktop/Tese/clinical-ai-agent/research/prisma/runs/2026-10-31/report-version-links.json"
+    ],
+    "candidate_basis": [
+      "possible_version_same_title"
+    ],
+    "priority": false,
+    "core_record_ids": [],
+    "protected_record_ids": []
+  },
+  {
+    "record_ids": [
+      "R0841",
+      "R1217"
+    ],
+    "candidate_source_paths": [
+      "/Users/tomasoliveira21/Desktop/Tese/clinical-ai-agent/research/prisma/runs/2026-10-31/report-version-links.json"
+    ],
+    "candidate_basis": [
+      "possible_version_same_title"
+    ],
+    "priority": false,
+    "core_record_ids": [],
+    "protected_record_ids": []
+  },
+  {
+    "record_ids": [
+      "R0857",
+      "R0909"
+    ],
+    "candidate_source_paths": [
+      "/Users/tomasoliveira21/Desktop/Tese/clinical-ai-agent/research/prisma/runs/2026-10-31/report-version-links.json"
+    ],
+    "candidate_basis": [
+      "possible_version_same_title"
+    ],
+    "priority": false,
+    "core_record_ids": [],
+    "protected_record_ids": []
+  },
+  {
+    "record_ids": [
+      "R0870",
+      "R1098"
+    ],
+    "candidate_source_paths": [
+      "/Users/tomasoliveira21/Desktop/Tese/clinical-ai-agent/research/prisma/runs/2026-10-31/report-version-links.json"
+    ],
+    "candidate_basis": [
+      "possible_version_same_title"
+    ],
+    "priority": false,
+    "core_record_ids": [],
+    "protected_record_ids": []
+  },
+  {
+    "record_ids": [
+      "R0877",
+      "R0987"
+    ],
+    "candidate_source_paths": [
+      "/Users/tomasoliveira21/Desktop/Tese/clinical-ai-agent/research/prisma/runs/2026-10-31/report-version-links.json"
+    ],
+    "candidate_basis": [
+      "possible_version_same_title"
+    ],
+    "priority": false,
+    "core_record_ids": [],
+    "protected_record_ids": []
+  },
+  {
+    "record_ids": [
+      "R0879",
+      "R0988"
+    ],
+    "candidate_source_paths": [
+      "/Users/tomasoliveira21/Desktop/Tese/clinical-ai-agent/research/prisma/runs/2026-10-31/report-version-links.json"
+    ],
+    "candidate_basis": [
+      "possible_version_same_title"
+    ],
+    "priority": false,
+    "core_record_ids": [],
+    "protected_record_ids": []
+  },
+  {
+    "record_ids": [
+      "R0880",
+      "R0993"
+    ],
+    "candidate_source_paths": [
+      "/Users/tomasoliveira21/Desktop/Tese/clinical-ai-agent/research/prisma/runs/2026-10-31/report-version-links.json",
+      "/Users/tomasoliveira21/Documents/ChatGPT/Tese/output/prisma-deep-audit-2026-11-02/audit-pending-related-report-candidates.json",
+      "/Users/tomasoliveira21/Documents/ChatGPT/Tese/output/prisma-deep-audit-2026-11-02/fulltext-audit-2.json"
+    ],
+    "candidate_basis": [
+      "possible_version_same_title",
+      "same normalized title; confirm bibliographic version/DOI before merge",
+      "Relacionado com R0993 (CREOLA, preprint); ambos mantidos como relatórios relacionados, sem deduplicação por E-code."
+    ],
+    "priority": false,
+    "core_record_ids": [],
+    "protected_record_ids": []
+  },
+  {
+    "record_ids": [
+      "R0889",
+      "R1153"
+    ],
+    "candidate_source_paths": [
+      "/Users/tomasoliveira21/Desktop/Tese/clinical-ai-agent/research/prisma/runs/2026-10-31/report-version-links.json"
+    ],
+    "candidate_basis": [
+      "possible_version_same_title"
+    ],
+    "priority": false,
+    "core_record_ids": [],
+    "protected_record_ids": []
+  },
+  {
+    "record_ids": [
+      "R0922",
+      "R1058"
+    ],
+    "candidate_source_paths": [
+      "/Users/tomasoliveira21/Desktop/Tese/clinical-ai-agent/research/prisma/runs/2026-10-31/report-version-links.json"
+    ],
+    "candidate_basis": [
+      "possible_version_same_title"
+    ],
+    "priority": false,
+    "core_record_ids": [],
+    "protected_record_ids": []
+  },
+  {
+    "record_ids": [
+      "R0924",
+      "R1148"
+    ],
+    "candidate_source_paths": [
+      "/Users/tomasoliveira21/Desktop/Tese/clinical-ai-agent/research/prisma/runs/2026-10-31/report-version-links.json"
+    ],
+    "candidate_basis": [
+      "possible_version_same_title"
+    ],
+    "priority": false,
+    "core_record_ids": [],
+    "protected_record_ids": []
+  },
+  {
+    "record_ids": [
+      "R0938",
+      "R1108"
+    ],
+    "candidate_source_paths": [
+      "/Users/tomasoliveira21/Desktop/Tese/clinical-ai-agent/research/prisma/runs/2026-10-31/report-version-links.json",
+      "/Users/tomasoliveira21/Documents/ChatGPT/Tese/output/prisma-deep-audit-2026-11-02/fulltext-audit-3-version-relations.json"
+    ],
+    "candidate_basis": [
+      "possible_version_same_title",
+      "Título normalizado idêntico no catálogo global; candidato a versões, confirmar DOI/autores."
+    ],
+    "priority": false,
+    "core_record_ids": [],
+    "protected_record_ids": []
+  },
+  {
+    "record_ids": [
+      "R0941",
+      "R1602"
+    ],
+    "candidate_source_paths": [
+      "/Users/tomasoliveira21/Desktop/Tese/clinical-ai-agent/research/prisma/runs/2026-10-31/report-version-links.json",
+      "/Users/tomasoliveira21/Documents/ChatGPT/Tese/output/prisma-deep-audit-2026-11-02/audit-pending-related-report-candidates.json"
+    ],
+    "candidate_basis": [
+      "possible_version_same_title",
+      "same normalized title; confirm bibliographic version/DOI before merge"
+    ],
+    "priority": true,
+    "core_record_ids": [
+      "R1602"
+    ],
+    "protected_record_ids": []
+  },
+  {
+    "record_ids": [
+      "R1001",
+      "R1015"
+    ],
+    "candidate_source_paths": [
+      "/Users/tomasoliveira21/Documents/ChatGPT/Tese/output/prisma-deep-audit-2026-11-02/audit-pending-related-report-candidates.json"
+    ],
+    "candidate_basis": [
+      "Title/abstract and shared methods/dataset suggest related reports; confirm bibliographic version/DOI before merge"
+    ],
+    "priority": false,
+    "core_record_ids": [],
+    "protected_record_ids": []
+  },
+  {
+    "record_ids": [
+      "R1009",
+      "R1053"
+    ],
+    "candidate_source_paths": [
+      "/Users/tomasoliveira21/Desktop/Tese/clinical-ai-agent/research/prisma/runs/2026-10-31/report-version-links.json"
+    ],
+    "candidate_basis": [
+      "possible_version_same_title"
+    ],
+    "priority": false,
+    "core_record_ids": [],
+    "protected_record_ids": []
+  },
+  {
+    "record_ids": [
+      "R1011",
+      "R1353"
+    ],
+    "candidate_source_paths": [
+      "/Users/tomasoliveira21/Desktop/Tese/clinical-ai-agent/research/prisma/runs/2026-10-31/report-version-links.json"
+    ],
+    "candidate_basis": [
+      "possible_version_same_title"
+    ],
+    "priority": false,
+    "core_record_ids": [],
+    "protected_record_ids": []
+  },
+  {
+    "record_ids": [
+      "R1023",
+      "R1101"
+    ],
+    "candidate_source_paths": [
+      "/Users/tomasoliveira21/Desktop/Tese/clinical-ai-agent/research/prisma/runs/2026-10-31/report-version-links.json"
+    ],
+    "candidate_basis": [
+      "possible_version_same_title"
+    ],
+    "priority": false,
+    "core_record_ids": [],
+    "protected_record_ids": []
+  },
+  {
+    "record_ids": [
+      "R1067",
+      "R1188"
+    ],
+    "candidate_source_paths": [
+      "/Users/tomasoliveira21/Desktop/Tese/clinical-ai-agent/research/prisma/runs/2026-10-31/report-version-links.json"
+    ],
+    "candidate_basis": [
+      "possible_version_same_title"
+    ],
+    "priority": false,
+    "core_record_ids": [],
+    "protected_record_ids": []
+  },
+  {
+    "record_ids": [
+      "R1078",
+      "R1238"
+    ],
+    "candidate_source_paths": [
+      "/Users/tomasoliveira21/Documents/ChatGPT/Tese/output/prisma-deep-audit-2026-11-02/audit-exclusions-3-version-candidates.json"
+    ],
+    "candidate_basis": [
+      "Provável versão preprint/publicada: título alterado e tarefa/corpus/resultados correspondentes no resumo; confirmar autores/DOI."
+    ],
+    "priority": false,
+    "core_record_ids": [],
+    "protected_record_ids": []
+  },
+  {
+    "record_ids": [
+      "R1094",
+      "R1231"
+    ],
+    "candidate_source_paths": [
+      "/Users/tomasoliveira21/Documents/ChatGPT/Tese/output/prisma-deep-audit-2026-11-02/fulltext-audit-3-version-relations.json",
+      "/Users/tomasoliveira21/Documents/ChatGPT/Tese/output/prisma-deep-audit-2026-11-02/audit-exclusions-3-version-candidates.json",
+      "/Users/tomasoliveira21/Documents/ChatGPT/Tese/output/prisma-deep-audit-2026-11-02/fulltext-audit-3.json"
+    ],
+    "candidate_basis": [
+      "ResearchSquareR1094 aponta versão publicada11/09/2024; resultados/corpus correspondem aR1231.",
+      "Provável versão preprint/publicada: título alterado e tarefa/corpus/resultados correspondentes no resumo; confirmar autores/DOI.",
+      "Página primária aponta publicação11/09/2024; provável mesmo estudo que R1231, disponível para avaliação separada.",
+      "Publicação de R1094; página ResearchSquare indica publicação11/09/2024 e resultados/corpus coincidem."
+    ],
+    "priority": true,
+    "core_record_ids": [
+      "R1231"
+    ],
+    "protected_record_ids": []
+  },
+  {
+    "record_ids": [
+      "R1098",
+      "R1132"
+    ],
+    "candidate_source_paths": [
+      "/Users/tomasoliveira21/Documents/ChatGPT/Tese/output/prisma-deep-audit-2026-11-02/audit-exclusions-3-version-candidates.json"
+    ],
+    "candidate_basis": [
+      "Mesmo corpus de4949/1996 segmentos e objetivo de declínio cognitivo; podem ser estudos relacionados, não assumir duplicação."
+    ],
+    "priority": false,
+    "core_record_ids": [],
+    "protected_record_ids": []
+  },
+  {
+    "record_ids": [
+      "R1125",
+      "R1205"
+    ],
+    "candidate_source_paths": [
+      "/Users/tomasoliveira21/Desktop/Tese/clinical-ai-agent/research/prisma/runs/2026-10-31/report-version-links.json",
+      "/Users/tomasoliveira21/Documents/ChatGPT/Tese/output/prisma-deep-audit-2026-11-02/audit-exclusions-3-version-candidates.json"
+    ],
+    "candidate_basis": [
+      "possible_version_same_title",
+      "Título normalizado idêntico; confirmar versões e datas, sem remover na triagem."
+    ],
+    "priority": false,
+    "core_record_ids": [],
+    "protected_record_ids": []
+  },
+  {
+    "record_ids": [
+      "R1126",
+      "R1167"
+    ],
+    "candidate_source_paths": [
+      "/Users/tomasoliveira21/Desktop/Tese/clinical-ai-agent/research/prisma/runs/2026-10-31/report-version-links.json",
+      "/Users/tomasoliveira21/Documents/ChatGPT/Tese/output/prisma-deep-audit-2026-11-02/audit-exclusions-3-version-candidates.json"
+    ],
+    "candidate_basis": [
+      "possible_version_same_title",
+      "Título normalizado idêntico; confirmar versões e datas, sem remover na triagem."
+    ],
+    "priority": false,
+    "core_record_ids": [],
+    "protected_record_ids": []
+  },
+  {
+    "record_ids": [
+      "R1127",
+      "R1208"
+    ],
+    "candidate_source_paths": [
+      "/Users/tomasoliveira21/Documents/ChatGPT/Tese/output/prisma-deep-audit-2026-11-02/audit-exclusions-3-version-candidates.json"
+    ],
+    "candidate_basis": [
+      "Provável versão preprint/publicada: título alterado e tarefa/corpus/resultados correspondentes no resumo; confirmar autores/DOI."
+    ],
+    "priority": false,
+    "core_record_ids": [],
+    "protected_record_ids": []
+  },
+  {
+    "record_ids": [
+      "R1131",
+      "R1230"
+    ],
+    "candidate_source_paths": [
+      "/Users/tomasoliveira21/Documents/ChatGPT/Tese/output/prisma-deep-audit-2026-11-02/audit-exclusions-3-version-candidates.json"
+    ],
+    "candidate_basis": [
+      "Provável versão preprint/publicada: título alterado e tarefa/corpus/resultados correspondentes no resumo; confirmar autores/DOI."
+    ],
+    "priority": false,
+    "core_record_ids": [],
+    "protected_record_ids": []
+  },
+  {
+    "record_ids": [
+      "R1142",
+      "R1213"
+    ],
+    "candidate_source_paths": [
+      "/Users/tomasoliveira21/Desktop/Tese/clinical-ai-agent/research/prisma/runs/2026-10-31/report-version-links.json",
+      "/Users/tomasoliveira21/Documents/ChatGPT/Tese/output/prisma-deep-audit-2026-11-02/audit-exclusions-3-version-candidates.json"
+    ],
+    "candidate_basis": [
+      "possible_version_same_title",
+      "Título normalizado idêntico; confirmar versões e datas, sem remover na triagem."
+    ],
+    "priority": false,
+    "core_record_ids": [],
+    "protected_record_ids": []
+  },
+  {
+    "record_ids": [
+      "R1149",
+      "R1196"
+    ],
+    "candidate_source_paths": [
+      "/Users/tomasoliveira21/Documents/ChatGPT/Tese/output/prisma-deep-audit-2026-11-02/audit-exclusions-3-version-candidates.json"
+    ],
+    "candidate_basis": [
+      "Provável versão preprint/publicada: título alterado e tarefa/corpus/resultados correspondentes no resumo; confirmar autores/DOI."
+    ],
+    "priority": false,
+    "core_record_ids": [],
+    "protected_record_ids": []
+  },
+  {
+    "record_ids": [
+      "R1188",
+      "R1265"
+    ],
+    "candidate_source_paths": [
+      "/Users/tomasoliveira21/Documents/ChatGPT/Tese/output/prisma-deep-audit-2026-11-02/audit-exclusions-3-version-candidates.json"
+    ],
+    "candidate_basis": [
+      "Provável versão preprint/publicada: título alterado e tarefa/corpus/resultados correspondentes no resumo; confirmar autores/DOI."
+    ],
+    "priority": false,
+    "core_record_ids": [],
+    "protected_record_ids": []
+  },
+  {
+    "record_ids": [
+      "R1189",
+      "R1243"
+    ],
+    "candidate_source_paths": [
+      "/Users/tomasoliveira21/Desktop/Tese/clinical-ai-agent/research/prisma/runs/2026-10-31/report-version-links.json",
+      "/Users/tomasoliveira21/Documents/ChatGPT/Tese/output/prisma-deep-audit-2026-11-02/audit-exclusions-3-version-candidates.json"
+    ],
+    "candidate_basis": [
+      "possible_version_same_title",
+      "Título normalizado idêntico; confirmar versões e datas, sem remover na triagem."
+    ],
+    "priority": false,
+    "core_record_ids": [],
+    "protected_record_ids": []
+  },
+  {
+    "record_ids": [
+      "R1207",
+      "R1257"
+    ],
+    "candidate_source_paths": [
+      "/Users/tomasoliveira21/Desktop/Tese/clinical-ai-agent/research/prisma/runs/2026-10-31/report-version-links.json",
+      "/Users/tomasoliveira21/Documents/ChatGPT/Tese/output/prisma-deep-audit-2026-11-02/fulltext-audit-3-version-relations.json",
+      "/Users/tomasoliveira21/Documents/ChatGPT/Tese/output/prisma-deep-audit-2026-11-02/audit-exclusions-3-version-candidates.json",
+      "/Users/tomasoliveira21/Documents/ChatGPT/Tese/output/prisma-deep-audit-2026-11-02/fulltext-audit-3.json"
+    ],
+    "candidate_basis": [
+      "possible_version_same_title",
+      "Título normalizado idêntico no catálogo global; candidato a versões, confirmar DOI/autores.",
+      "Título normalizado idêntico; confirmar versões e datas, sem remover na triagem.",
+      "Versão publicada de estudo relacionado ao preprint R1257."
+    ],
+    "priority": true,
+    "core_record_ids": [
+      "R1207"
+    ],
+    "protected_record_ids": []
+  },
+  {
+    "record_ids": [
+      "R1222",
+      "R1236"
+    ],
+    "candidate_source_paths": [
+      "/Users/tomasoliveira21/Desktop/Tese/clinical-ai-agent/research/prisma/runs/2026-10-31/report-version-links.json",
+      "/Users/tomasoliveira21/Documents/ChatGPT/Tese/output/prisma-deep-audit-2026-11-02/fulltext-audit-3-version-relations.json",
+      "/Users/tomasoliveira21/Documents/ChatGPT/Tese/output/prisma-deep-audit-2026-11-02/audit-exclusions-3-version-candidates.json",
+      "/Users/tomasoliveira21/Documents/ChatGPT/Tese/output/prisma-deep-audit-2026-11-02/fulltext-audit-3.json"
+    ],
+    "candidate_basis": [
+      "possible_version_same_title",
+      "Título normalizado idêntico no catálogo global; candidato a versões, confirmar DOI/autores.",
+      "Título normalizado idêntico; confirmar versões e datas, sem remover na triagem.",
+      "Mesma linha de estudo de R1236; esta fonte é ResearchSquare v1."
+    ],
+    "priority": false,
+    "core_record_ids": [],
+    "protected_record_ids": []
+  },
+  {
+    "record_ids": [
+      "R1224",
+      "R1280"
+    ],
+    "candidate_source_paths": [
+      "/Users/tomasoliveira21/Desktop/Tese/clinical-ai-agent/research/prisma/runs/2026-10-31/report-version-links.json",
+      "/Users/tomasoliveira21/Documents/ChatGPT/Tese/output/prisma-deep-audit-2026-11-02/fulltext-audit-2.json"
+    ],
+    "candidate_basis": [
+      "possible_version_supported_by_abstract",
+      "Preprint v1 de 30-10-2023 lido; relacionado com R1280 (Nature Medicine2024), não prova leitura dessa versão publicada."
+    ],
+    "priority": true,
+    "core_record_ids": [
+      "R1224",
+      "R1280"
+    ],
+    "protected_record_ids": [
+      "R1280"
+    ]
+  },
+  {
+    "record_ids": [
+      "R1253",
+      "R1414"
+    ],
+    "candidate_source_paths": [
+      "/Users/tomasoliveira21/Desktop/Tese/clinical-ai-agent/research/prisma/runs/2026-10-31/report-version-links.json",
+      "/Users/tomasoliveira21/Documents/ChatGPT/Tese/output/prisma-deep-audit-2026-11-02/audit-pending-related-report-candidates.json"
+    ],
+    "candidate_basis": [
+      "possible_version_same_title",
+      "same normalized title; confirm bibliographic version/DOI before merge"
+    ],
+    "priority": false,
+    "core_record_ids": [],
+    "protected_record_ids": []
+  },
+  {
+    "record_ids": [
+      "R1259",
+      "R1311"
+    ],
+    "candidate_source_paths": [
+      "/Users/tomasoliveira21/Desktop/Tese/clinical-ai-agent/research/prisma/runs/2026-10-31/report-version-links.json",
+      "/Users/tomasoliveira21/Documents/ChatGPT/Tese/output/prisma-deep-audit-2026-11-02/audit-exclusions-3-version-candidates.json"
+    ],
+    "candidate_basis": [
+      "possible_version_same_title",
+      "Título normalizado idêntico; confirmar versões e datas, sem remover na triagem."
+    ],
+    "priority": false,
+    "core_record_ids": [],
+    "protected_record_ids": []
+  },
+  {
+    "record_ids": [
+      "R1269",
+      "R1436"
+    ],
+    "candidate_source_paths": [
+      "/Users/tomasoliveira21/Documents/ChatGPT/Tese/output/prisma-deep-audit-2026-11-02/fulltext-audit-3-version-relations.json",
+      "/Users/tomasoliveira21/Documents/ChatGPT/Tese/output/prisma-deep-audit-2026-11-02/audit-exclusions-3-version-candidates.json",
+      "/Users/tomasoliveira21/Documents/ChatGPT/Tese/output/prisma-deep-audit-2026-11-02/fulltext-audit-3.json"
+    ],
+    "candidate_basis": [
+      "Provávelpreprint/publicação pelo título,autores,ULUMIT/MedMLLM; preprint integral ausente, confirmar vínculo.",
+      "Provável versão preprint/publicada: título alterado e tarefa/corpus/resultados correspondentes no resumo; confirmar autores/DOI.",
+      "Possível versão publicada do preprintULUMITR1436, cuja página recebida só tem resumo.",
+      "Provável preprint de R1269, cujo corpo foi avaliado separadamente; confirmar ligação bibliográfica antes de agrupar."
+    ],
+    "priority": false,
+    "core_record_ids": [],
+    "protected_record_ids": []
+  },
+  {
+    "record_ids": [
+      "R1273",
+      "R1653"
+    ],
+    "candidate_source_paths": [
+      "/Users/tomasoliveira21/Documents/ChatGPT/Tese/output/prisma-deep-audit-2026-11-02/fulltext-audit-3.json"
+    ],
+    "candidate_basis": [
+      "MIMIC-IV apixaban usa recurso associado a R1273; benchmark comum não implica estudo duplicado. Versão no cabeçalho primário: arXiv:2610.35721v1 [cs.LG] 26 Oct 2026."
+    ],
+    "priority": true,
+    "core_record_ids": [
+      "R1273",
+      "R1653"
+    ],
+    "protected_record_ids": []
+  },
+  {
+    "record_ids": [
+      "R1276",
+      "R1305"
+    ],
+    "candidate_source_paths": [
+      "/Users/tomasoliveira21/Desktop/Tese/clinical-ai-agent/research/prisma/runs/2026-10-31/report-version-links.json",
+      "/Users/tomasoliveira21/Documents/ChatGPT/Tese/output/prisma-deep-audit-2026-11-02/fulltext-audit-3-version-relations.json",
+      "/Users/tomasoliveira21/Documents/ChatGPT/Tese/output/prisma-deep-audit-2026-11-02/audit-exclusions-3-version-candidates.json",
+      "/Users/tomasoliveira21/Documents/ChatGPT/Tese/output/prisma-deep-audit-2026-11-02/fulltext-audit-3.json"
+    ],
+    "candidate_basis": [
+      "possible_version_same_title",
+      "Título normalizado idêntico no catálogo global; candidato a versões, confirmar DOI/autores.",
+      "Título normalizado idêntico; confirmar versões e datas, sem remover na triagem.",
+      "Publicação do preprint R1305."
+    ],
+    "priority": true,
+    "core_record_ids": [
+      "R1276"
+    ],
+    "protected_record_ids": []
+  },
+  {
+    "record_ids": [
+      "R1283",
+      "R1326"
+    ],
+    "candidate_source_paths": [
+      "/Users/tomasoliveira21/Desktop/Tese/clinical-ai-agent/research/prisma/runs/2026-10-31/report-version-links.json",
+      "/Users/tomasoliveira21/Documents/ChatGPT/Tese/output/prisma-deep-audit-2026-11-02/audit-exclusions-3-version-candidates.json"
+    ],
+    "candidate_basis": [
+      "possible_version_same_title",
+      "Título normalizado idêntico; confirmar versões e datas, sem remover na triagem."
+    ],
+    "priority": false,
+    "core_record_ids": [],
+    "protected_record_ids": []
+  },
+  {
+    "record_ids": [
+      "R1284",
+      "R1325"
+    ],
+    "candidate_source_paths": [
+      "/Users/tomasoliveira21/Desktop/Tese/clinical-ai-agent/research/prisma/runs/2026-10-31/report-version-links.json",
+      "/Users/tomasoliveira21/Documents/ChatGPT/Tese/output/prisma-deep-audit-2026-11-02/audit-exclusions-3-version-candidates.json"
+    ],
+    "candidate_basis": [
+      "possible_version_same_title",
+      "Título normalizado idêntico; confirmar versões e datas, sem remover na triagem."
+    ],
+    "priority": false,
+    "core_record_ids": [],
+    "protected_record_ids": []
+  },
+  {
+    "record_ids": [
+      "R1291",
+      "R1327"
+    ],
+    "candidate_source_paths": [
+      "/Users/tomasoliveira21/Desktop/Tese/clinical-ai-agent/research/prisma/runs/2026-10-31/report-version-links.json",
+      "/Users/tomasoliveira21/Documents/ChatGPT/Tese/output/prisma-deep-audit-2026-11-02/audit-exclusions-3-version-candidates.json"
+    ],
+    "candidate_basis": [
+      "possible_version_same_title",
+      "Título normalizado idêntico; confirmar versões e datas, sem remover na triagem."
+    ],
+    "priority": false,
+    "core_record_ids": [],
+    "protected_record_ids": []
+  },
+  {
+    "record_ids": [
+      "R1298",
+      "R1357"
+    ],
+    "candidate_source_paths": [
+      "/Users/tomasoliveira21/Documents/ChatGPT/Tese/output/prisma-deep-audit-2026-11-02/audit-exclusions-3-version-candidates.json"
+    ],
+    "candidate_basis": [
+      "Provável versão preprint/publicada: título alterado e tarefa/corpus/resultados correspondentes no resumo; confirmar autores/DOI."
+    ],
+    "priority": false,
+    "core_record_ids": [],
+    "protected_record_ids": []
+  },
+  {
+    "record_ids": [
+      "R1303",
+      "R1313"
+    ],
+    "candidate_source_paths": [
+      "/Users/tomasoliveira21/Desktop/Tese/clinical-ai-agent/research/prisma/runs/2026-10-31/report-version-links.json",
+      "/Users/tomasoliveira21/Documents/ChatGPT/Tese/output/prisma-deep-audit-2026-11-02/audit-exclusions-3-version-candidates.json"
+    ],
+    "candidate_basis": [
+      "possible_version_same_title",
+      "Título normalizado idêntico; confirmar versões e datas, sem remover na triagem."
+    ],
+    "priority": false,
+    "core_record_ids": [],
+    "protected_record_ids": []
+  },
+  {
+    "record_ids": [
+      "R1312",
+      "R1341"
+    ],
+    "candidate_source_paths": [
+      "/Users/tomasoliveira21/Documents/ChatGPT/Tese/output/prisma-deep-audit-2026-11-02/audit-exclusions-3-version-candidates.json"
+    ],
+    "candidate_basis": [
+      "Provável versão preprint/publicada: título alterado e tarefa/corpus/resultados correspondentes no resumo; confirmar autores/DOI."
+    ],
+    "priority": false,
+    "core_record_ids": [],
+    "protected_record_ids": []
+  },
+  {
+    "record_ids": [
+      "R1331",
+      "R1361"
+    ],
+    "candidate_source_paths": [
+      "/Users/tomasoliveira21/Desktop/Tese/clinical-ai-agent/research/prisma/runs/2026-10-31/report-version-links.json",
+      "/Users/tomasoliveira21/Documents/ChatGPT/Tese/output/prisma-deep-audit-2026-11-02/audit-exclusions-3-version-candidates.json"
+    ],
+    "candidate_basis": [
+      "possible_version_same_title",
+      "Título normalizado idêntico; confirmar versões e datas, sem remover na triagem."
+    ],
+    "priority": false,
+    "core_record_ids": [],
+    "protected_record_ids": []
+  },
+  {
+    "record_ids": [
+      "R1353",
+      "R1374"
+    ],
+    "candidate_source_paths": [
+      "/Users/tomasoliveira21/Documents/ChatGPT/Tese/output/prisma-deep-audit-2026-11-02/audit-exclusions-3-version-candidates.json"
+    ],
+    "candidate_basis": [
+      "Provável versão preprint/publicada: título alterado e tarefa/corpus/resultados correspondentes no resumo; confirmar autores/DOI."
+    ],
+    "priority": false,
+    "core_record_ids": [],
+    "protected_record_ids": []
+  },
+  {
+    "record_ids": [
+      "R1375",
+      "R1379"
+    ],
+    "candidate_source_paths": [
+      "/Users/tomasoliveira21/Desktop/Tese/clinical-ai-agent/research/prisma/runs/2026-10-31/report-version-links.json",
+      "/Users/tomasoliveira21/Documents/ChatGPT/Tese/output/prisma-deep-audit-2026-11-02/audit-exclusions-3-version-candidates.json"
+    ],
+    "candidate_basis": [
+      "possible_version_same_title",
+      "Título normalizado idêntico; confirmar versões e datas, sem remover na triagem."
+    ],
+    "priority": false,
+    "core_record_ids": [],
+    "protected_record_ids": []
+  },
+  {
+    "record_ids": [
+      "R1402",
+      "R1427"
+    ],
+    "candidate_source_paths": [
+      "/Users/tomasoliveira21/Documents/ChatGPT/Tese/output/prisma-deep-audit-2026-11-02/fulltext-audit-3.json"
+    ],
+    "candidate_basis": [
+      "Versão publicada relacionada com preprint R1427; R1402 analisa taxonomia sobre mesmo corpus, pode ser estudo distinto."
+    ],
+    "priority": false,
+    "core_record_ids": [],
+    "protected_record_ids": []
+  },
+  {
+    "record_ids": [
+      "R1402",
+      "R1434"
+    ],
+    "candidate_source_paths": [
+      "/Users/tomasoliveira21/Documents/ChatGPT/Tese/output/prisma-deep-audit-2026-11-02/fulltext-audit-3.json"
+    ],
+    "candidate_basis": [
+      "Versão publicada relacionada com preprint R1427; R1402 analisa taxonomia sobre mesmo corpus, pode ser estudo distinto."
+    ],
+    "priority": true,
+    "core_record_ids": [
+      "R1434"
+    ],
+    "protected_record_ids": []
+  },
+  {
+    "record_ids": [
+      "R1403",
+      "R1460"
+    ],
+    "candidate_source_paths": [
+      "/Users/tomasoliveira21/Documents/ChatGPT/Tese/output/prisma-deep-audit-2026-11-02/audit-exclusions-3-version-candidates.json"
+    ],
+    "candidate_basis": [
+      "Provável versão preprint/publicada: título alterado e tarefa/corpus/resultados correspondentes no resumo; confirmar autores/DOI."
+    ],
+    "priority": false,
+    "core_record_ids": [],
+    "protected_record_ids": []
+  },
+  {
+    "record_ids": [
+      "R1404",
+      "R1423"
+    ],
+    "candidate_source_paths": [
+      "/Users/tomasoliveira21/Desktop/Tese/clinical-ai-agent/research/prisma/runs/2026-10-31/report-version-links.json",
+      "/Users/tomasoliveira21/Documents/ChatGPT/Tese/output/prisma-deep-audit-2026-11-02/audit-exclusions-3-version-candidates.json"
+    ],
+    "candidate_basis": [
+      "possible_version_same_title",
+      "Título normalizado idêntico; confirmar versões e datas, sem remover na triagem."
+    ],
+    "priority": false,
+    "core_record_ids": [],
+    "protected_record_ids": []
+  },
+  {
+    "record_ids": [
+      "R1405",
+      "R1406"
+    ],
+    "candidate_source_paths": [
+      "/Users/tomasoliveira21/Desktop/Tese/clinical-ai-agent/research/prisma/runs/2026-10-31/report-version-links.json",
+      "/Users/tomasoliveira21/Documents/ChatGPT/Tese/output/prisma-deep-audit-2026-11-02/fulltext-audit-3-version-relations.json",
+      "/Users/tomasoliveira21/Documents/ChatGPT/Tese/output/prisma-deep-audit-2026-11-02/audit-exclusions-3-version-candidates.json",
+      "/Users/tomasoliveira21/Documents/ChatGPT/Tese/output/prisma-deep-audit-2026-11-02/fulltext-audit-3.json"
+    ],
+    "candidate_basis": [
+      "possible_version_same_title",
+      "Título normalizado idêntico no catálogo global; candidato a versões, confirmar DOI/autores.",
+      "Primeira página do PDFR1406 liga explicitamente DOI10.1186/s12911-020-1091-6 deR1405.",
+      "Título normalizado idêntico; confirmar versões e datas, sem remover na triagem.",
+      "Mesmo estudo do preprint R1406.",
+      "Mesmo estudo R1405; primeira página remete explicitamente DOI10.1186/s12911-020-1091-6 publicado19/04/2020."
+    ],
+    "priority": true,
+    "core_record_ids": [
+      "R1405",
+      "R1406"
+    ],
+    "protected_record_ids": []
+  },
+  {
+    "record_ids": [
+      "R1422",
+      "R1440"
+    ],
+    "candidate_source_paths": [
+      "/Users/tomasoliveira21/Documents/ChatGPT/Tese/output/prisma-deep-audit-2026-11-02/fulltext-audit-protected-tail.json"
+    ],
+    "candidate_basis": [
+      "DOI10.1093/jamiaopen/ooz016,2019. Coleção compartilhada comR1440, masR1440avalia outrométodo/contextualização; não duplicarestudo. Referência protegida preservada."
+    ],
+    "priority": true,
+    "core_record_ids": [
+      "R1422",
+      "R1440"
+    ],
+    "protected_record_ids": [
+      "R1422",
+      "R1440"
+    ]
+  },
+  {
+    "record_ids": [
+      "R1427",
+      "R1434"
+    ],
+    "candidate_source_paths": [
+      "/Users/tomasoliveira21/Desktop/Tese/clinical-ai-agent/research/prisma/runs/2026-10-31/report-version-links.json",
+      "/Users/tomasoliveira21/Documents/ChatGPT/Tese/output/prisma-deep-audit-2026-11-02/fulltext-audit-3-version-relations.json",
+      "/Users/tomasoliveira21/Documents/ChatGPT/Tese/output/prisma-deep-audit-2026-11-02/audit-exclusions-3-version-candidates.json",
+      "/Users/tomasoliveira21/Documents/ChatGPT/Tese/output/prisma-deep-audit-2026-11-02/fulltext-audit-3.json"
+    ],
+    "candidate_basis": [
+      "possible_version_same_title",
+      "Título normalizado idêntico no catálogo global; candidato a versões, confirmar DOI/autores.",
+      "Título normalizado idêntico; confirmar versões e datas, sem remover na triagem.",
+      "Versão publicada relacionada com preprint R1427; R1402 analisa taxonomia sobre mesmo corpus, pode ser estudo distinto."
+    ],
+    "priority": true,
+    "core_record_ids": [
+      "R1434"
+    ],
+    "protected_record_ids": []
+  },
+  {
+    "record_ids": [
+      "R1483",
+      "R1489"
+    ],
+    "candidate_source_paths": [
+      "/Users/tomasoliveira21/Desktop/Tese/clinical-ai-agent/research/prisma/runs/2026-10-31/report-version-links.json",
+      "/Users/tomasoliveira21/Documents/ChatGPT/Tese/output/prisma-deep-audit-2026-11-02/audit-exclusions-3-version-candidates.json"
+    ],
+    "candidate_basis": [
+      "possible_version_same_title",
+      "Título normalizado idêntico; confirmar versões e datas, sem remover na triagem."
+    ],
+    "priority": false,
+    "core_record_ids": [],
+    "protected_record_ids": []
+  },
+  {
+    "record_ids": [
+      "R1500",
+      "R1669"
+    ],
+    "candidate_source_paths": [
+      "/Users/tomasoliveira21/Desktop/Tese/clinical-ai-agent/research/prisma/runs/2026-10-31/report-version-links.json",
+      "/Users/tomasoliveira21/Documents/ChatGPT/Tese/output/prisma-deep-audit-2026-11-02/audit-pending-related-report-candidates.json"
+    ],
+    "candidate_basis": [
+      "possible_version_same_title",
+      "same normalized title; confirm bibliographic version/DOI before merge"
+    ],
+    "priority": true,
+    "core_record_ids": [
+      "R1500",
+      "R1669"
+    ],
+    "protected_record_ids": [
+      "R1669"
+    ]
+  },
+  {
+    "record_ids": [
+      "R1520",
+      "R1665"
+    ],
+    "candidate_source_paths": [
+      "/Users/tomasoliveira21/Desktop/Tese/clinical-ai-agent/research/prisma/runs/2026-10-31/report-version-links.json",
+      "/Users/tomasoliveira21/Documents/ChatGPT/Tese/output/prisma-deep-audit-2026-11-02/audit-pending-related-report-candidates.json"
+    ],
+    "candidate_basis": [
+      "possible_version_same_title",
+      "same normalized title; confirm bibliographic version/DOI before merge"
+    ],
+    "priority": true,
+    "core_record_ids": [
+      "R1520",
+      "R1665"
+    ],
+    "protected_record_ids": [
+      "R1665"
+    ]
+  },
+  {
+    "record_ids": [
+      "R1546",
+      "R1667"
+    ],
+    "candidate_source_paths": [
+      "/Users/tomasoliveira21/Desktop/Tese/clinical-ai-agent/research/prisma/runs/2026-10-31/report-version-links.json",
+      "/Users/tomasoliveira21/Documents/ChatGPT/Tese/output/prisma-deep-audit-2026-11-02/audit-pending-related-report-candidates.json"
+    ],
+    "candidate_basis": [
+      "possible_version_same_title",
+      "same normalized title; confirm bibliographic version/DOI before merge"
+    ],
+    "priority": true,
+    "core_record_ids": [
+      "R1546",
+      "R1667"
+    ],
+    "protected_record_ids": [
+      "R1667"
+    ]
+  },
+  {
+    "record_ids": [
+      "R1553",
+      "R1554"
+    ],
+    "candidate_source_paths": [
+      "/Users/tomasoliveira21/Documents/ChatGPT/Tese/output/prisma-deep-audit-2026-11-02/fulltext-audit-protected-tail.json"
+    ],
+    "candidate_basis": [
+      "MesmoMEDIQA-CORR2024 queR1554/R1555/R1558/R1560, masmétodoWangLabdistinto, não duplicadodeestudo. C1sobchecagemdelimitadadenotas; seprotocoloexigirsafetymed específica, adjudicarfamíliaconjunta. Referência protegida preservada."
+    ],
+    "priority": true,
+    "core_record_ids": [
+      "R1553",
+      "R1554"
+    ],
+    "protected_record_ids": [
+      "R1553"
+    ]
+  },
+  {
+    "record_ids": [
+      "R1553",
+      "R1555"
+    ],
+    "candidate_source_paths": [
+      "/Users/tomasoliveira21/Documents/ChatGPT/Tese/output/prisma-deep-audit-2026-11-02/fulltext-audit-protected-tail.json"
+    ],
+    "candidate_basis": [
+      "MesmoMEDIQA-CORR2024 queR1554/R1555/R1558/R1560, masmétodoWangLabdistinto, não duplicadodeestudo. C1sobchecagemdelimitadadenotas; seprotocoloexigirsafetymed específica, adjudicarfamíliaconjunta. Referência protegida preservada."
+    ],
+    "priority": true,
+    "core_record_ids": [
+      "R1553",
+      "R1555"
+    ],
+    "protected_record_ids": [
+      "R1553",
+      "R1555"
+    ]
+  },
+  {
+    "record_ids": [
+      "R1553",
+      "R1558"
+    ],
+    "candidate_source_paths": [
+      "/Users/tomasoliveira21/Documents/ChatGPT/Tese/output/prisma-deep-audit-2026-11-02/fulltext-audit-protected-tail.json"
+    ],
+    "candidate_basis": [
+      "MesmoMEDIQA-CORR2024 queR1554/R1555/R1558/R1560, masmétodoWangLabdistinto, não duplicadodeestudo. C1sobchecagemdelimitadadenotas; seprotocoloexigirsafetymed específica, adjudicarfamíliaconjunta. Referência protegida preservada."
+    ],
+    "priority": true,
+    "core_record_ids": [
+      "R1553",
+      "R1558"
+    ],
+    "protected_record_ids": [
+      "R1553"
+    ]
+  },
+  {
+    "record_ids": [
+      "R1553",
+      "R1560"
+    ],
+    "candidate_source_paths": [
+      "/Users/tomasoliveira21/Documents/ChatGPT/Tese/output/prisma-deep-audit-2026-11-02/fulltext-audit-protected-tail.json"
+    ],
+    "candidate_basis": [
+      "MesmoMEDIQA-CORR2024 queR1554/R1555/R1558/R1560, masmétodoWangLabdistinto, não duplicadodeestudo. C1sobchecagemdelimitadadenotas; seprotocoloexigirsafetymed específica, adjudicarfamíliaconjunta. Referência protegida preservada."
+    ],
+    "priority": true,
+    "core_record_ids": [
+      "R1553",
+      "R1560"
+    ],
+    "protected_record_ids": [
+      "R1553"
+    ]
+  },
+  {
+    "record_ids": [
+      "R1554",
+      "R1555"
+    ],
+    "candidate_source_paths": [
+      "/Users/tomasoliveira21/Documents/ChatGPT/Tese/output/prisma-deep-audit-2026-11-02/fulltext-audit-protected-tail.json"
+    ],
+    "candidate_basis": [
+      "MesmoMEDIQA-CORR2024 queR1554/R1555/R1558/R1560, masmétodoWangLabdistinto, não duplicadodeestudo. C1sobchecagemdelimitadadenotas; seprotocoloexigirsafetymed específica, adjudicarfamíliaconjunta. Referência protegida preservada."
+    ],
+    "priority": true,
+    "core_record_ids": [
+      "R1554",
+      "R1555"
+    ],
+    "protected_record_ids": [
+      "R1555"
+    ]
+  },
+  {
+    "record_ids": [
+      "R1554",
+      "R1558"
+    ],
+    "candidate_source_paths": [
+      "/Users/tomasoliveira21/Documents/ChatGPT/Tese/output/prisma-deep-audit-2026-11-02/fulltext-audit-3-version-relations.json",
+      "/Users/tomasoliveira21/Documents/ChatGPT/Tese/output/prisma-deep-audit-2026-11-02/fulltext-audit-3.json",
+      "/Users/tomasoliveira21/Documents/ChatGPT/Tese/output/prisma-deep-audit-2026-11-02/fulltext-audit-protected-tail.json"
+    ],
+    "candidate_basis": [
+      "Compartilham MEDEC/MEDIQA-CORR como benchmark, mas são sistemas/estudos diferentes.",
+      "Mesmo benchmark de R1558/R1560/MEDEC, mas método/equipa diferentes, não duplicar estudo pelo corpus. Versão no cabeçalho primário: arXiv:2404.15488v1 [cs.CL] 23 Apr 2024.",
+      "MesmoMEDIQA-CORR2024 queR1554/R1555/R1558/R1560, masmétodoWangLabdistinto, não duplicadodeestudo. C1sobchecagemdelimitadadenotas; seprotocoloexigirsafetymed específica, adjudicarfamíliaconjunta. Referência protegida preservada."
+    ],
+    "priority": true,
+    "core_record_ids": [
+      "R1554",
+      "R1558"
+    ],
+    "protected_record_ids": []
+  },
+  {
+    "record_ids": [
+      "R1554",
+      "R1560"
+    ],
+    "candidate_source_paths": [
+      "/Users/tomasoliveira21/Documents/ChatGPT/Tese/output/prisma-deep-audit-2026-11-02/fulltext-audit-3-version-relations.json",
+      "/Users/tomasoliveira21/Documents/ChatGPT/Tese/output/prisma-deep-audit-2026-11-02/fulltext-audit-3.json",
+      "/Users/tomasoliveira21/Documents/ChatGPT/Tese/output/prisma-deep-audit-2026-11-02/fulltext-audit-protected-tail.json"
+    ],
+    "candidate_basis": [
+      "Compartilham MEDEC/MEDIQA-CORR como benchmark, mas são sistemas/estudos diferentes.",
+      "Mesmo benchmark de R1558/R1560/MEDEC, mas método/equipa diferentes, não duplicar estudo pelo corpus. Versão no cabeçalho primário: arXiv:2404.15488v1 [cs.CL] 23 Apr 2024.",
+      "MesmoMEDIQA-CORR2024 queR1554/R1555/R1558/R1560, masmétodoWangLabdistinto, não duplicadodeestudo. C1sobchecagemdelimitadadenotas; seprotocoloexigirsafetymed específica, adjudicarfamíliaconjunta. Referência protegida preservada."
+    ],
+    "priority": true,
+    "core_record_ids": [
+      "R1554",
+      "R1560"
+    ],
+    "protected_record_ids": []
+  },
+  {
+    "record_ids": [
+      "R1554",
+      "R1570"
+    ],
+    "candidate_source_paths": [
+      "/Users/tomasoliveira21/Documents/ChatGPT/Tese/output/prisma-deep-audit-2026-11-02/fulltext-audit-3-version-relations.json"
+    ],
+    "candidate_basis": [
+      "Compartilham MEDEC/MEDIQA-CORR como benchmark, mas são sistemas/estudos diferentes."
+    ],
+    "priority": true,
+    "core_record_ids": [
+      "R1554",
+      "R1570"
+    ],
+    "protected_record_ids": []
+  },
+  {
+    "record_ids": [
+      "R1554",
+      "R1636"
+    ],
+    "candidate_source_paths": [
+      "/Users/tomasoliveira21/Documents/ChatGPT/Tese/output/prisma-deep-audit-2026-11-02/fulltext-audit-3-version-relations.json"
+    ],
+    "candidate_basis": [
+      "Compartilham MEDEC/MEDIQA-CORR como benchmark, mas são sistemas/estudos diferentes."
+    ],
+    "priority": true,
+    "core_record_ids": [
+      "R1554",
+      "R1636"
+    ],
+    "protected_record_ids": []
+  },
+  {
+    "record_ids": [
+      "R1555",
+      "R1558"
+    ],
+    "candidate_source_paths": [
+      "/Users/tomasoliveira21/Documents/ChatGPT/Tese/output/prisma-deep-audit-2026-11-02/fulltext-audit-protected-tail.json"
+    ],
+    "candidate_basis": [
+      "MesmoMEDIQA-CORR2024 queR1554/R1555/R1558/R1560, masmétodoWangLabdistinto, não duplicadodeestudo. C1sobchecagemdelimitadadenotas; seprotocoloexigirsafetymed específica, adjudicarfamíliaconjunta. Referência protegida preservada."
+    ],
+    "priority": true,
+    "core_record_ids": [
+      "R1555",
+      "R1558"
+    ],
+    "protected_record_ids": [
+      "R1555"
+    ]
+  },
+  {
+    "record_ids": [
+      "R1555",
+      "R1560"
+    ],
+    "candidate_source_paths": [
+      "/Users/tomasoliveira21/Documents/ChatGPT/Tese/output/prisma-deep-audit-2026-11-02/fulltext-audit-protected-tail.json"
+    ],
+    "candidate_basis": [
+      "MesmoMEDIQA-CORR2024 queR1554/R1555/R1558/R1560, masmétodoWangLabdistinto, não duplicadodeestudo. C1sobchecagemdelimitadadenotas; seprotocoloexigirsafetymed específica, adjudicarfamíliaconjunta. Referência protegida preservada."
+    ],
+    "priority": true,
+    "core_record_ids": [
+      "R1555",
+      "R1560"
+    ],
+    "protected_record_ids": [
+      "R1555"
+    ]
+  },
+  {
+    "record_ids": [
+      "R1558",
+      "R1560"
+    ],
+    "candidate_source_paths": [
+      "/Users/tomasoliveira21/Documents/ChatGPT/Tese/output/prisma-deep-audit-2026-11-02/fulltext-audit-3-version-relations.json",
+      "/Users/tomasoliveira21/Documents/ChatGPT/Tese/output/prisma-deep-audit-2026-11-02/fulltext-audit-3.json",
+      "/Users/tomasoliveira21/Documents/ChatGPT/Tese/output/prisma-deep-audit-2026-11-02/fulltext-audit-protected-tail.json"
+    ],
+    "candidate_basis": [
+      "Compartilham MEDEC/MEDIQA-CORR como benchmark, mas são sistemas/estudos diferentes.",
+      "Mesmo benchmark de R1558/R1560/MEDEC, mas método/equipa diferentes, não duplicar estudo pelo corpus. Versão no cabeçalho primário: arXiv:2404.15488v1 [cs.CL] 23 Apr 2024.",
+      "MesmoMEDIQA-CORR2024 queR1554/R1555/R1558/R1560, masmétodoWangLabdistinto, não duplicadodeestudo. C1sobchecagemdelimitadadenotas; seprotocoloexigirsafetymed específica, adjudicarfamíliaconjunta. Referência protegida preservada."
+    ],
+    "priority": true,
+    "core_record_ids": [
+      "R1558",
+      "R1560"
+    ],
+    "protected_record_ids": []
+  },
+  {
+    "record_ids": [
+      "R1558",
+      "R1570"
+    ],
+    "candidate_source_paths": [
+      "/Users/tomasoliveira21/Documents/ChatGPT/Tese/output/prisma-deep-audit-2026-11-02/fulltext-audit-3-version-relations.json"
+    ],
+    "candidate_basis": [
+      "Compartilham MEDEC/MEDIQA-CORR como benchmark, mas são sistemas/estudos diferentes."
+    ],
+    "priority": true,
+    "core_record_ids": [
+      "R1558",
+      "R1570"
+    ],
+    "protected_record_ids": []
+  },
+  {
+    "record_ids": [
+      "R1558",
+      "R1636"
+    ],
+    "candidate_source_paths": [
+      "/Users/tomasoliveira21/Documents/ChatGPT/Tese/output/prisma-deep-audit-2026-11-02/fulltext-audit-3-version-relations.json"
+    ],
+    "candidate_basis": [
+      "Compartilham MEDEC/MEDIQA-CORR como benchmark, mas são sistemas/estudos diferentes."
+    ],
+    "priority": true,
+    "core_record_ids": [
+      "R1558",
+      "R1636"
+    ],
+    "protected_record_ids": []
+  },
+  {
+    "record_ids": [
+      "R1560",
+      "R1570"
+    ],
+    "candidate_source_paths": [
+      "/Users/tomasoliveira21/Documents/ChatGPT/Tese/output/prisma-deep-audit-2026-11-02/fulltext-audit-3-version-relations.json"
+    ],
+    "candidate_basis": [
+      "Compartilham MEDEC/MEDIQA-CORR como benchmark, mas são sistemas/estudos diferentes."
+    ],
+    "priority": true,
+    "core_record_ids": [
+      "R1560",
+      "R1570"
+    ],
+    "protected_record_ids": []
+  },
+  {
+    "record_ids": [
+      "R1560",
+      "R1636"
+    ],
+    "candidate_source_paths": [
+      "/Users/tomasoliveira21/Documents/ChatGPT/Tese/output/prisma-deep-audit-2026-11-02/fulltext-audit-3-version-relations.json"
+    ],
+    "candidate_basis": [
+      "Compartilham MEDEC/MEDIQA-CORR como benchmark, mas são sistemas/estudos diferentes."
+    ],
+    "priority": true,
+    "core_record_ids": [
+      "R1560",
+      "R1636"
+    ],
+    "protected_record_ids": []
+  },
+  {
+    "record_ids": [
+      "R1563",
+      "R1692"
+    ],
+    "candidate_source_paths": [
+      "/Users/tomasoliveira21/Desktop/Tese/clinical-ai-agent/research/prisma/runs/2026-10-31/report-version-links.json",
+      "/Users/tomasoliveira21/Documents/ChatGPT/Tese/output/prisma-deep-audit-2026-11-02/audit-pending-related-report-candidates.json",
+      "parent_task_instruction"
+    ],
+    "candidate_basis": [
+      "possible_version_same_title",
+      "same normalized title; confirm bibliographic version/DOI before merge",
+      "named version-family candidate"
+    ],
+    "priority": true,
+    "core_record_ids": [
+      "R1563"
+    ],
+    "protected_record_ids": [
+      "R1692"
+    ]
+  },
+  {
+    "record_ids": [
+      "R1570",
+      "R1636"
+    ],
+    "candidate_source_paths": [
+      "/Users/tomasoliveira21/Documents/ChatGPT/Tese/output/prisma-deep-audit-2026-11-02/fulltext-audit-3-version-relations.json"
+    ],
+    "candidate_basis": [
+      "Compartilham MEDEC/MEDIQA-CORR como benchmark, mas são sistemas/estudos diferentes."
+    ],
+    "priority": true,
+    "core_record_ids": [
+      "R1570",
+      "R1636"
+    ],
+    "protected_record_ids": []
+  },
+  {
+    "record_ids": [
+      "R1576",
+      "R1690"
+    ],
+    "candidate_source_paths": [
+      "/Users/tomasoliveira21/Desktop/Tese/clinical-ai-agent/research/prisma/runs/2026-10-31/report-version-links.json",
+      "/Users/tomasoliveira21/Documents/ChatGPT/Tese/output/prisma-deep-audit-2026-11-02/audit-pending-related-report-candidates.json",
+      "/Users/tomasoliveira21/Documents/ChatGPT/Tese/output/prisma-deep-audit-2026-11-02/fulltext-audit-2.json"
+    ],
+    "candidate_basis": [
+      "possible_version_same_title",
+      "same normalized title; confirm bibliographic version/DOI before merge",
+      "Preprint relacionado com R1690 protegido; preservar ligação, sem alegar inspeção editorial pela leitura deste preprint."
+    ],
+    "priority": true,
+    "core_record_ids": [
+      "R1576",
+      "R1690"
+    ],
+    "protected_record_ids": [
+      "R1690"
+    ]
+  },
+  {
+    "record_ids": [
+      "R1583",
+      "R1623"
+    ],
+    "candidate_source_paths": [
+      "/Users/tomasoliveira21/Documents/ChatGPT/Tese/output/prisma-deep-audit-2026-11-02/fulltext-audit-protected-tail.json"
+    ],
+    "candidate_basis": [
+      "Neural2026(arxiv2605.10877) amplia tarefas/novo benchmark; Neural2025R1583(arxiv2506.10751) é relatório/experimento distinto, embora método relacionado. Referência protegida preservada."
+    ],
+    "priority": true,
+    "core_record_ids": [
+      "R1583",
+      "R1623"
+    ],
+    "protected_record_ids": [
+      "R1583",
+      "R1623"
+    ]
+  },
+  {
+    "record_ids": [
+      "R1593",
+      "R1626"
+    ],
+    "candidate_source_paths": [
+      "/Users/tomasoliveira21/Documents/ChatGPT/Tese/output/prisma-deep-audit-2026-11-02/fulltext-audit-3-version-relations.json",
+      "/Users/tomasoliveira21/Documents/ChatGPT/Tese/output/prisma-deep-audit-2026-11-02/fulltext-audit-3.json"
+    ],
+    "candidate_basis": [
+      "Estudos relacionados Traj-CoA/Traj-Evolve, mas métodos/avaliações diferentes: não duplicar automaticamente.",
+      "Extensão relacionada comTraj-CoAR1593; aqui há avaliação separada de qualidade/retrieval, enquanto R1593 só analisa saliência preditiva. Versão no cabeçalho primário: arXiv:2606.02812v1 [cs.AI] 01 Jun 2026."
+    ],
+    "priority": true,
+    "core_record_ids": [
+      "R1626"
+    ],
+    "protected_record_ids": []
+  }
+]

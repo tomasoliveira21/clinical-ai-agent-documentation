@@ -1,0 +1,13 @@
+# R0529 — suplemento e limiar C3
+
+**Recomendação: EXCLUDE_FULLTEXT / E6**, sujeita à adjudicação final do root. Nenhum snapshot de elegibilidade ou override foi alterado.
+
+A [página primária](https://www.researchsquare.com/article/rs-8935515/v1) e o `__NEXT_DATA__` público expõem **um ficheiro visível**, com papel `manuscript-pdf`; não contêm ligação de suplemento/anexo. Segui apenas o URL observado da página e o `citation_pdf_url`. Este último devolveu exatamente o mesmo PDF de **14 páginas, 269442 bytes**, SHA-256 `2305639d606e0492ea0bfa432116d03466cacd3a3184cb793acfdec97dfb4a8c`. Não encontrei um suplemento público ligado; isto não prova inexistência de material privado ou sem ligação.
+
+O manuscrito identifica uma tarefa C1 plausível de recuperação de trajetórias/coortes, modalidades de EHR e um método computacional. A Tabela4 afirma resultados de piloto com adjudicação clínica e define coerência clínica como critério. Porém, §4–4.1 não identificam o corpus/coorte efetivamente utilizado, o conjunto de consultas avaliado, a unidade/amostra de propostas julgadas ou os denominadores dos resultados. A inspeção visual das tabelas nas páginas6–7 confirmou que esses elementos não estavam apenas ausentes da extração de texto. A referência a material suplementar não resolve essas lacunas na fonte pública disponível.
+
+O fundamento E6 é a insuficiência para identificar **os dados e a avaliação concreta do componente elegível** após inspeção do relatório. Não exige gold independente, dados/código abertos ou replicabilidade perfeita; falta de N de clínicos, isoladamente, seria apenas qualidade de reporte. Também não é uma exclusão por acesso ao suplemento: o manuscrito foi recuperado e inspecionado. Não se afirma que os resultados sejam inventados.
+
+Se C3 for interpretado como mera identificação do **tipo** de dados/tarefa/métrica, pode admitir-se INCLUDE_CORE com limitações. A recomendação distingue esse limiar da identificação da amostra e avaliação que sustentam os números apresentados.
+
+Fontes: [§4 e tabelas](/Users/tomasoliveira21/Documents/ChatGPT/Tese/output/prisma-deep-audit-2026-11-02/fulltext-alternatives-1/R0529.txt:247), [§4.1](/Users/tomasoliveira21/Documents/ChatGPT/Tese/output/prisma-deep-audit-2026-11-02/fulltext-alternatives-1/R0529.txt:330), [metadados públicos dos ficheiros](/Users/tomasoliveira21/Documents/ChatGPT/Tese/output/prisma-deep-audit-2026-11-02/R0529-supplement-evidence/researchsquare-public-file-metadata.json), [tentativas](/Users/tomasoliveira21/Documents/ChatGPT/Tese/output/prisma-deep-audit-2026-11-02/R0529-supplement-evidence/attempt-result.json). O JSON complementar inclui excertos curtos e offsets exatos.

@@ -1,0 +1,19 @@
+flowchart TB
+ Q["Thematic query outputs: 1773<br/>PubMed 225 · Europe PMC 1389 · arXiv 159"]
+ K["Known references: 84<br/>Separate supplementary lookup route"]
+ U["Merged source entries: 1857"]
+ D["Duplicate entries removed: 146<br/>120 cross-query and 26 known overlaps"]
+ R["Distinct reports screened: 1711"]
+ KEEP["Preserved bibliography: 192<br/>159 candidates and 33 background references"]
+ EX["Other proposed exclusions: 1356<br/>E1 1 · E3 197 · E4 1158"]
+ WAIT["Other pending candidates: 163"]
+ F["Full-text eligibility not yet confirmed<br/>Final included studies undetermined"]
+ Q --> U
+ K --> U
+ U --> D
+ U --> R
+ R --> KEEP
+ R --> EX
+ R --> WAIT
+ KEEP --> F
+ WAIT --> F

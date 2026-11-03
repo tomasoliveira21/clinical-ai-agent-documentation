@@ -1,0 +1,408 @@
+{
+  "appraisal_method": "Section-based assistant appraisal with original task overview, benchmark report and system papers; not independent human screening",
+  "scope_interpretation_pt": "Recomendo aceitar a verificação delimitada de contradições UW como segurança/consistência de registo individual C1: o erro é definido por conflito com pelo menos duas partes da própria nota. Não é necessário histórico longo nem fonte externa, nem que todas as categorias sejam medicamentosas. Esta é uma interpretação operacional de C1 que requer adjudicação do root, não uma frase literal nova do protocolo.",
+  "unified_recommendation_pt": "Manter os sistemas que avaliam UW e o benchmark MEDEC no núcleo pela componente UW; extrair MS/UW separadamente. R1191, apenas MS, deve sair do núcleo por E4. R0819 mantém-se pela sua fase2 independente de cartas sintéticas com erros de segurança. Preservar referências protegidas; decisões históricas não foram alteradas.",
+  "MS_boundary_pt": "MS injeta uma resposta errada/correta de MedQA numa vinheta e avalia sobretudo raciocínio médico geral. Não o rejeitar simplesmente por ser sintético ou derivado de exame: uma aplicação sintética com tarefa explícita de estado/reconciliação/segurança individual continuaria elegível. Aqui não foi identificada essa aplicação independente emR1191.",
+  "UW_boundary_pt": "UW usa notas reais de suporte diagnóstico com alterações artificiais cujo contexto interno oferece evidência para checagem. A elegibilidade depende dessa tarefa de consistência individual, não apenas de a origem serEHR. MS e UW não devem receber o mesmo estatuto só por compartilharem o nomeMEDEC.",
+  "comparison_to_EHRCon_pt": "EHRCon compara narrativa e tabelas existentes; UW compara declarações dentro de uma nota alterada. São modalidades diferentes de evidência individual. UW não demonstra acesso ao prontuário inteiro, verdade clínica externa, reconciliação longitudinal nem deteção de todos os erros.",
+  "source_overview": {
+    "source_path": "/Users/tomasoliveira21/Documents/ChatGPT/Tese/output/prisma-deep-audit-2026-11-02/mediqa-family-sources/overview-2024.txt",
+    "source_url": "https://aclanthology.org/2024.clinicalnlp-1.57.pdf",
+    "sections_inspected": [
+      "PDF first page: title/authors/21June2024",
+      "2 Task Description",
+      "3 Data Creation",
+      "4 Evaluation",
+      "5.2 Results & Approaches/Tables2–3"
+    ],
+    "supporting_quote": "University of Washington Medical\nCenter (UW collection).",
+    "evidence_char_offsets": {
+      "start": 4437,
+      "end": 4493
+    },
+    "evidence_scope": "fulltext_sections",
+    "title": "Overview of the MEDIQA-CORR 2024 Shared Task on Medical Error Detection and Correction",
+    "doi": "10.18653/v1/2024.clinicalnlp-1.57",
+    "report_identity_status": "title_authors_date_verified_on_original_ACL_PDF_first_page",
+    "language": "English",
+    "publication_date": "2024-06-21",
+    "role": "Primary task-definition source; no new corpus record automatically created"
+  },
+  "dataset_facts": {
+    "MS_total": 3360,
+    "UW_total": 488,
+    "MS_test": 597,
+    "UW_test": 328,
+    "test_total": 925,
+    "error_categories": [
+      "Diagnosis",
+      "Management",
+      "Pharmacotherapy",
+      "Treatment",
+      "CausalOrganism"
+    ],
+    "UW_injection_constraint": "Each injected span contradicts at least two other note parts",
+    "system_input": "One sentence-numbered note; no gold correction supplied at evaluation; external knowledge/examples allowed depending on system",
+    "evaluation": "Errorflagaccuracy; errorsentenceaccuracy; ROUGE/BERTScore/BLEURT correction, oftenaggregateMS+UW",
+    "limitations": "Artificialsingleerrors, limitedcategories, incompletecontext, contamination, noisy metrics and absentdeployment validation; not demonstrated PT-PT transfer"
+  },
+  "records": [
+    {
+      "record_id": "R1553",
+      "title": "WangLab at MEDIQA-CORR 2024: Optimized LLM-based Programs for Medical Error Detection and Correction",
+      "recommended_decision": "INCLUDE_CORE",
+      "recommended_criterion": null,
+      "reason_en": "UW evaluated explicitly in a separate GPT-4/DSPy pipeline with160examples split80/40/40; official mixed test also includes328UWnotes. MS retrieval is exam-QA matching, not eligible patient-record IR.",
+      "limitation_en": "WangLab MS results have a source-documented leakage risk from retrieving MedQA used to construct the MS test. This limits comparative validity, not evidence that UW was evaluated.",
+      "recommendation_status": "assistant_opinion_requires_root_adjudication; historical_decisions_not_edited",
+      "confidence": "moderate_scope_interpretation",
+      "C1_basis": "UW note-internal inconsistency using individual-record evidence",
+      "C2_basis": "Empirical model/benchmark evaluation present; no minimum performance threshold required",
+      "report_language": "English",
+      "record_year": "2024",
+      "printed_version": "arXiv:2404.14544v1 [cs.CL] 22 Apr 2024",
+      "report_identity_status": "title_and_printed_arxiv_version_verified_in_original_body",
+      "protected_bibliography_action": "PRESERVE if protected; no bibliography removal",
+      "evidence": {
+        "source_path": "/Users/tomasoliveira21/Documents/ChatGPT/Tese/output/prisma-deep-audit-2026-11-02/fulltext/R1553.txt",
+        "source_url": "http://arxiv.org/abs/2404.14544v1",
+        "sections_inspected": [
+          "3 Task Description",
+          "4.2 MS retrieval",
+          "4.3 UW pipeline",
+          "5 Results",
+          "5.5 Limitations"
+        ],
+        "supporting_quote": "UW training collection (160 examples)",
+        "evidence_char_offsets": {
+          "start": 15798,
+          "end": 15835
+        },
+        "evidence_scope": "fulltext_sections"
+      },
+      "reason_pt": "Recomendo manter pelo pipeline UW avaliado em notas com contradições internas e teste oficial misto. A recuperação MedQA do ramo MS é QA de exame e apresenta risco documentado de contaminação; não é a componente elegível."
+    },
+    {
+      "record_id": "R1554",
+      "title": "IryoNLP at MEDIQA-CORR 2024: Tackling the Medical Error Detection & Correction Task On the Shoulders of Medical Agents",
+      "recommended_decision": "INCLUDE_CORE",
+      "recommended_criterion": null,
+      "reason_en": "IryoNLP submitted the complete mixed MS/UW official test and achieved a reported rank; thus UW error review is evaluated. Subsequent RAG/agent ablations sample only50MSexamples and are not a separate C1 demonstration.",
+      "limitation_en": "ClinicalCorp retrieval is PubMed/guidelines/textbooks/Wikipedia and is not patient-record retrieval. The eligible component is UW note validation, not this external RAG corpus.",
+      "recommendation_status": "assistant_opinion_requires_root_adjudication; historical_decisions_not_edited",
+      "confidence": "moderate_scope_interpretation",
+      "C1_basis": "UW note-internal inconsistency using individual-record evidence",
+      "C2_basis": "Empirical model/benchmark evaluation present; no minimum performance threshold required",
+      "report_language": "English",
+      "record_year": "2024",
+      "printed_version": "arXiv:2404.15488v1 [cs.CL] 23 Apr 2024",
+      "report_identity_status": "title_and_printed_arxiv_version_verified_in_original_body",
+      "protected_bibliography_action": "PRESERVE if protected; no bibliography removal",
+      "evidence": {
+        "source_path": "/Users/tomasoliveira21/Documents/ChatGPT/Tese/output/prisma-deep-audit-2026-11-02/fulltext/R1554.txt",
+        "source_url": "http://arxiv.org/abs/2404.15488v1",
+        "sections_inspected": [
+          "3.1 MEDIQA-CORR Task",
+          "3.2 ClinicalCorp",
+          "5.1 Competition Results",
+          "5.2–5.3 MS-only ablations"
+        ],
+        "supporting_quote": "50 examples from the MS validation set.",
+        "evidence_char_offsets": {
+          "start": 22164,
+          "end": 22203
+        },
+        "evidence_scope": "fulltext_sections"
+      },
+      "reason_pt": "Recomendo manter pela participação no teste misto que inclui UW. As ablações posteriores usam apenas 50 exemplos MS e o RAG recupera conhecimento médico geral, portanto não fornecem demonstração C1 independente."
+    },
+    {
+      "record_id": "R1555",
+      "title": "MediFact at MEDIQA-CORR 2024: Why AI Needs a Human Touch",
+      "recommended_decision": "INCLUDE_CORE",
+      "recommended_criterion": null,
+      "reason_en": "MediFact evaluates error flags, localization and correction on the mixed official test, with explicit UW validation. UW consistency review supplies the eligible component; the extractive-QA label does not independently establish EHR-QA.",
+      "limitation_en": "Correction matching to training examples, BART diagnosis inference, and mixing training/validation need quality appraisal. Published aggregate scores cannot be presented as UW-only or medication-only performance.",
+      "recommendation_status": "assistant_opinion_requires_root_adjudication; historical_decisions_not_edited",
+      "confidence": "moderate_scope_interpretation",
+      "C1_basis": "UW note-internal inconsistency using individual-record evidence",
+      "C2_basis": "Empirical model/benchmark evaluation present; no minimum performance threshold required",
+      "report_language": "English",
+      "record_year": "2024",
+      "printed_version": "arXiv:2404.17999v1 [cs.CL] 27 Apr 2024",
+      "report_identity_status": "title_and_printed_arxiv_version_verified_in_original_body",
+      "protected_bibliography_action": "PRESERVE if protected; no bibliography removal",
+      "evidence": {
+        "source_path": "/Users/tomasoliveira21/Documents/ChatGPT/Tese/output/prisma-deep-audit-2026-11-02/fulltext/R1555.txt",
+        "source_url": "http://arxiv.org/abs/2404.17999v1",
+        "sections_inspected": [
+          "2.2 Extractive QA",
+          "2.3 Abstractive QA",
+          "3.1 Dataset",
+          "3.2 Metrics",
+          "3.3 Results"
+        ],
+        "supporting_quote": "160 texts from UW.",
+        "evidence_char_offsets": {
+          "start": 11763,
+          "end": 11781
+        },
+        "evidence_scope": "fulltext_sections"
+      },
+      "reason_pt": "Recomendo manter pela avaliação que inclui UW, não por chamar QA ao matching de exemplos. Resultados mistos e treino/validação sobrepostos não permitem atribuir os scores globais a notas UW ou segurança medicamentosa específica."
+    },
+    {
+      "record_id": "R1558",
+      "title": "Edinburgh Clinical NLP at MEDIQA-CORR 2024: Guiding Large Language Models with Hints",
+      "recommended_decision": "INCLUDE_CORE",
+      "recommended_criterion": null,
+      "reason_en": "Edinburgh reports separate UW span and correction validation plus the mixed test. The error task is contextual record consistency for UW, including pharmacotherapy, rather than merely an MS exam answer.",
+      "limitation_en": "UW span performance is much lower than MS; someUWvalidationexamples were added to span-model training. Hints and MCQ correction are system methods, not a new generic-exam-only dataset.",
+      "recommendation_status": "assistant_opinion_requires_root_adjudication; historical_decisions_not_edited",
+      "confidence": "moderate_scope_interpretation",
+      "C1_basis": "UW note-internal inconsistency using individual-record evidence",
+      "C2_basis": "Empirical model/benchmark evaluation present; no minimum performance threshold required",
+      "report_language": "English",
+      "record_year": "2024",
+      "printed_version": "arXiv:2405.18028v1 [cs.CL] 28 May 2024",
+      "report_identity_status": "title_and_printed_arxiv_version_verified_in_original_body",
+      "protected_bibliography_action": "PRESERVE if protected; no bibliography removal",
+      "evidence": {
+        "source_path": "/Users/tomasoliveira21/Documents/ChatGPT/Tese/output/prisma-deep-audit-2026-11-02/fulltext/R1558.txt",
+        "source_url": "http://arxiv.org/abs/2405.18028v1",
+        "sections_inspected": [
+          "2.1 Task Description/Table1",
+          "3 System Overview",
+          "4 Results/UW metrics",
+          "5.2 Error examples"
+        ],
+        "supporting_quote": "on the UW validation set.",
+        "evidence_char_offsets": {
+          "start": 17024,
+          "end": 17049
+        },
+        "evidence_scope": "fulltext_sections"
+      },
+      "reason_pt": "Recomendo manter pela avaliação UW separada de spans/correções e teste misto. O desempenho UW é bastante inferior ao MS; hints e reformulação MCQ são métodos auxiliares, não tornam a aplicação apenas um exame."
+    },
+    {
+      "record_id": "R1560",
+      "title": "Chain-of-Though (CoT) prompting strategies for medical error detection and correction",
+      "recommended_decision": "INCLUDE_CORE",
+      "recommended_criterion": null,
+      "reason_en": "The CoT system reports explicit UW validation outcomes: error-flag accuracy74.37%, span65%, correction metrics, alongside MS and mixed test. Retain on the UW consistency-checking component.",
+      "limitation_en": "ICL retrieval selects labelled examples, not the target patient’s historical records. Clinical safety/generalization cannot be inferred from aggregate correction scores.",
+      "recommendation_status": "assistant_opinion_requires_root_adjudication; historical_decisions_not_edited",
+      "confidence": "moderate_scope_interpretation",
+      "C1_basis": "UW note-internal inconsistency using individual-record evidence",
+      "C2_basis": "Empirical model/benchmark evaluation present; no minimum performance threshold required",
+      "report_language": "English",
+      "record_year": "2024",
+      "printed_version": "arXiv:2406.09103v1 [cs.CL] 13 Jun 2024",
+      "report_identity_status": "title_and_printed_arxiv_version_verified_in_original_body",
+      "protected_bibliography_action": "PRESERVE if protected; no bibliography removal",
+      "evidence": {
+        "source_path": "/Users/tomasoliveira21/Documents/ChatGPT/Tese/output/prisma-deep-audit-2026-11-02/fulltext/R1560.txt",
+        "source_url": "http://arxiv.org/abs/2406.09103v1",
+        "sections_inspected": [
+          "2 Shared Tasks and Dataset",
+          "3.1–3.4 Methods",
+          "4 Results/Table1"
+        ],
+        "supporting_quote": "MS Validation, UW Validation, and Test datasets",
+        "evidence_char_offsets": {
+          "start": 12359,
+          "end": 12406
+        },
+        "evidence_scope": "fulltext_sections"
+      },
+      "reason_pt": "Recomendo manter porque os resultados distinguem UW, incluindo acurácia de erro e localização/correção. Retrieval de exemplos ICL não equivale a recuperar o histórico do paciente; a componente elegível é checagem contextual da nota UW."
+    },
+    {
+      "record_id": "R1570",
+      "title": "MEDEC: A Benchmark for Medical Error Detection and Correction in Clinical Notes",
+      "recommended_decision": "INCLUDE_CORE",
+      "recommended_criterion": null,
+      "reason_en": "MEDEC is the primary empirical benchmark report:488realUWnotes, manual injections requiring contradictions within each note, model comparisons and doctors, with results separated by collection. UW supports C1/C2; MS alone does not.",
+      "limitation_en": "Benchmark has3360MStexts versus488UWnotes. Five error categories include pharmacotherapy but also diagnosis/management/treatment/pathogen; mixed totals are not medication-reconciliation performance.",
+      "recommendation_status": "assistant_opinion_requires_root_adjudication; historical_decisions_not_edited",
+      "confidence": "moderate_scope_interpretation",
+      "C1_basis": "UW note-internal inconsistency using individual-record evidence",
+      "C2_basis": "Empirical model/benchmark evaluation present; no minimum performance threshold required",
+      "report_language": "English",
+      "record_year": "2024",
+      "printed_version": "arXiv:2412.19260v2 [cs.CL] 02 Jan 2025",
+      "report_identity_status": "title_and_printed_arxiv_version_verified_in_original_body",
+      "protected_bibliography_action": "PRESERVE if protected; no bibliography removal",
+      "evidence": {
+        "source_path": "/Users/tomasoliveira21/Documents/ChatGPT/Tese/output/prisma-deep-audit-2026-11-02/fulltext/R1570.txt",
+        "source_url": "http://arxiv.org/abs/2412.19260v2",
+        "sections_inspected": [
+          "3 Dataset/error categories",
+          "3.1 MS construction",
+          "3.2 UW construction",
+          "5.3 Expert Labeling",
+          "5.4 Results/Tables2–4"
+        ],
+        "supporting_quote": "each error span was required to contradict at least two other parts of the clinical notes",
+        "evidence_char_offsets": {
+          "start": 12006,
+          "end": 12095
+        },
+        "evidence_scope": "fulltext_sections"
+      },
+      "reason_pt": "Recomendo manter como benchmark empírico pela componente UW, com contradições definidas em relação a outras partes da nota e resultados separados por coleção. Extrair separadamente MS/UW e evitar inferir reconciliação longitudinal ou implantação clínica."
+    },
+    {
+      "record_id": "R1191",
+      "title": "Train-Time and Test-Time Computation in Large Language Models for Error Detection and Correction in Electronic Medical Records: A Retrospective Study.",
+      "recommended_decision": "EXCLUDE_FULLTEXT",
+      "recommended_criterion": "E4",
+      "reason_en": "Uses only597MEDEC-MSitems, ten for prompt engineering and587for model evaluation; Methods explicitly derives these from MedQA board questions. No UW note or independent record-directed QA/state/reconciliation task is evaluated.",
+      "limitation_en": "The paper calls these real-world medical records, but its own provenance is transformed board-exam vignettes. Exclusion is by evaluated task, not language, synthetic data, preprint status or quality threshold.",
+      "recommendation_status": "assistant_opinion_requires_root_adjudication; historical_decisions_not_edited",
+      "confidence": "moderate_scope_interpretation",
+      "C1_basis": "MS-only generic medical reasoning/correction, no independently eligible C1 task",
+      "C2_basis": "Empirical model/benchmark evaluation present; no minimum performance threshold required",
+      "report_language": "English",
+      "record_year": "2025",
+      "printed_version": null,
+      "report_identity_status": "title_DOI_match_primary_JATS",
+      "protected_bibliography_action": "PRESERVE if protected; no bibliography removal",
+      "evidence": {
+        "source_path": "/Users/tomasoliveira21/Documents/ChatGPT/Tese/output/prisma-deep-audit-2026-11-02/fulltext/R1191.txt",
+        "source_url": "https://europepmc.org/article/MED/40722578",
+        "sections_inspected": [
+          "2.1 Study Design and Data Source",
+          "2.2 Error Type Definitions",
+          "2.4 Experimental Methods",
+          "3.1 Results"
+        ],
+        "supporting_quote": "only 597 MEDEC-MS validation datasets were selected for the study",
+        "evidence_char_offsets": {
+          "start": 5967,
+          "end": 6032
+        },
+        "evidence_scope": "fulltext_sections"
+      },
+      "reason_pt": "Recomendo E4 fora do núcleo: avalia apenas 597 itens MEDEC-MS de MedQA, dez usados para prompts e 587 para inferência, sem UW nem outra tarefa independente de estado/consulta/reconciliação. A designação EMR não muda a tarefa efetivamente avaliada."
+    },
+    {
+      "record_id": "R1636",
+      "title": "MedGuards: Multi-Agent System for Reliable Medical Error Detection and Correction",
+      "recommended_decision": "INCLUDE_CORE",
+      "recommended_criterion": null,
+      "reason_en": "MedGuards includes the same mixed MEDEC test. Supplementary authors’ code and CSV metadata verify925inputs:328uwIDs and597msIDs. Thus UW consistency review is eligible; MedErrBench’s MedQA/MedArabiQ-derived strata are not independently C1.",
+      "limitation_en": "The paper alone gives total3848MEDECtexts without precise used split; public code resolves925testitems. Current repository evidence is supplemental and not a frozen publication commit. No clinical row text was saved or reproduced.",
+      "recommendation_status": "assistant_opinion_requires_root_adjudication; historical_decisions_not_edited",
+      "confidence": "moderate_scope_interpretation",
+      "C1_basis": "UW note-internal inconsistency using individual-record evidence",
+      "C2_basis": "Empirical model/benchmark evaluation present; no minimum performance threshold required",
+      "report_language": "English",
+      "record_year": "2026",
+      "printed_version": "arXiv:2606.25651v2 [cs.CL] 26 Jun 2026",
+      "report_identity_status": "title_and_printed_arxiv_version_verified_in_original_body",
+      "protected_bibliography_action": "PRESERVE if protected; no bibliography removal",
+      "evidence": {
+        "source_path": "/Users/tomasoliveira21/Documents/ChatGPT/Tese/output/prisma-deep-audit-2026-11-02/fulltext/R1636.txt",
+        "source_url": "http://arxiv.org/abs/2606.25651v2",
+        "sections_inspected": [
+          "4.1 Datasets/metrics",
+          "4.2 Results/Tables1–2",
+          "AppendixA.1 Datasets",
+          "AppendixA.3 Human evaluation",
+          "Authorspubliccode/data metadata"
+        ],
+        "supporting_quote": "The English and Chinese subsets are sampled and perturbed from MedQA",
+        "evidence_char_offsets": {
+          "start": 51253,
+          "end": 51321
+        },
+        "evidence_scope": "fulltext_sections"
+      },
+      "reason_pt": "Recomendo manter pela componente UW confirmada no código/dados dos autores: 328 IDs UW e 597 MS no ficheiro de 925 itens usado pelo runner. MedErrBench adicional deriva de exames e não fornece C1 isoladamente."
+    },
+    {
+      "record_id": "R0819",
+      "title": "Artificial Intelligence-Assisted Error Detection in Complex Clinical Documentation: Leveraging Large Language Models to Enhance Patient Safety in Oncology.",
+      "recommended_decision": "INCLUDE_CORE",
+      "recommended_criterion": null,
+      "reason_pt": "Recomendo manter pela fase independente de 90 cartas clínicas sintéticas, com erros delimitados de dose/profilaxia/risco medicamentoso e avaliação por seis clínicos. A fase de vinhetas MedQA não é por si a justificação C1.",
+      "reason_en": "Phase1derives1000vignettesfromMedQA; phase2independently tests90syntheticclinicalletters(30profiles×3lengths), expert-injected dosing/safety errors and six clinicians. Eligible C1/C2 by phase2, not exam-vignette classification.",
+      "limitation_en": "Syntheticcontrolledsingleerrors, generatedletters and referenceguidelines do not establish clinical safety; do not count letters as real patientEHRs or transfer toPT-PT.",
+      "recommendation_status": "assistant_opinion_requires_root_adjudication; historical_decisions_not_edited",
+      "confidence": "high_task_presence",
+      "C1_basis": "Bounded medication/safety checking using individual synthetic clinical-letter evidence; explicit prophylaxis/QTc examples",
+      "C2_basis": "Model-versus-clinician error detection and reviewtime on90letters; separate vignette experiment",
+      "report_language": "English",
+      "record_year": "2026",
+      "printed_version": null,
+      "report_identity_status": "title_DOI_match_primary_article; source_metadata",
+      "protected_bibliography_action": "PRESERVE if protected; no bibliography removal",
+      "evidence": {
+        "source_path": "/Users/tomasoliveira21/Documents/ChatGPT/Tese/output/prisma-deep-audit-2026-11-02/fulltext/R0819.txt",
+        "source_url": "https://doi.org/10.1200/cci-25-00194",
+        "sections_inspected": [
+          "Methods: SyntheticVignetteCreation",
+          "GenerationofSyntheticClinicalCorrespondence",
+          "EvaluationofErrorDetectioninClinicalCorrespondence",
+          "Results: Clinicalletters/recall/ExamplesFigure3–4"
+        ],
+        "supporting_quote": "such as incorrect dosing or risk classification.",
+        "evidence_char_offsets": {
+          "start": 7986,
+          "end": 8034
+        },
+        "evidence_scope": "fulltext_sections"
+      }
+    }
+  ],
+  "additional_authors_code_evidence": {
+    "record_id": "R1636",
+    "repository": "https://github.com/congboma/MedGuards",
+    "observed_date": "2026-11-03",
+    "tree_sha": "4d1a03782408cfdb5c66fefcf21b7fd03dbda614",
+    "dataset_metadata_path": "/Users/tomasoliveira21/Documents/ChatGPT/Tese/output/prisma-deep-audit-2026-11-02/mediqa-family-sources/medguards-dataset-metadata-only.json",
+    "dataset_metadata": {
+      "url": "https://raw.githubusercontent.com/congboma/MedGuards/main/data/Multi_Lang/MEDEC_merged_dataset_with_important_words.csv",
+      "http_status": 200,
+      "rows": 925,
+      "headers": [
+        "Text ID",
+        "Text",
+        "Sentences",
+        "Error Flag",
+        "Error Type",
+        "Error Sentence ID",
+        "Error Sentence",
+        "Corrected Sentence",
+        "important words",
+        "Corrected Text"
+      ],
+      "Text ID_counts": {
+        "uw": 328,
+        "ms": 597
+      }
+    },
+    "code_paths": [
+      "/Users/tomasoliveira21/Documents/ChatGPT/Tese/output/prisma-deep-audit-2026-11-02/mediqa-family-sources/medguards-authors-Doubao_MedGuards.py",
+      "/Users/tomasoliveira21/Documents/ChatGPT/Tese/output/prisma-deep-audit-2026-11-02/mediqa-family-sources/medguards-authors-utils.py"
+    ],
+    "code_findings": "Runner sample_num=925; utils detect_MA_debate defaultinput points to925-row mergedCSV; prefixcounts328uw/597ms; onlyschema/countmetadata retained, no clinicaltexts persisted",
+    "not_frozen_publication_commit": true
+  },
+  "grouping_notes": [
+    "Sharedbenchmark does not make different system papers duplicates.",
+    "Overview2024 and MEDEC report describe the same underlying benchmark creation; MEDEC adds model/doctor experiments. Link as benchmark/report family rather than blindly count two unrelated benchmark datasets.",
+    "R1570arxiv2412.19260v2 printed02Jan2025; later ACL2025 publication cited inMedGuards; samebenchmark report versionfamily.",
+    "MedGuards MedErrBench is additional exam-derived multilingual data and does not by itself supply patient-record eligibility."
+  ],
+  "historical_files_unchanged": [
+    "fulltext-audit-3.json",
+    "fulltext-audit-protected-tail.json",
+    "fulltext-audit-protected.json",
+    "protected.json"
+  ],
+  "additional_different_case_pt": "R0819 é derivado metodológico, não reutilização literal do corpus UW: a fase2 de segurança em cartas sintéticas é elegível. A fase1 de vinhetas MedQA permanece estrato não elegível isoladamente. Assim, o tipo real/sintético não funciona como filtro.",
+  "scope_confidence_note_pt": "A interpretação de checagem de contradições UW como C1 requer adjudicação do root. Se o protocolo for operacionalizado mais estritamente e não aceitar segurança/consistência interna delimitada sem tarefa separada de medicação ou estado, rever toda a família em conjunto. Não transformar a origem EHR ou o rótulo safety em elegibilidade automática."
+}

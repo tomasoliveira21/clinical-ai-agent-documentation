@@ -1,0 +1,45 @@
+[
+  {
+    "record_id": "R0397",
+    "decision": "EXCLUDE_FULLTEXT",
+    "criterion": "E4",
+    "reason_pt": "Verificação do original confirma que o método imputa componentes em falta de um índice alostático através de diagnósticos auxiliares. O alvo é recuperação de valores desconhecidos, sem consulta/síntese ou reconstrução de factos observados no processoC1.",
+    "source_path": "/Users/tomasoliveira21/Documents/ChatGPT/Tese/output/prisma-deep-audit-2026-11-02/fulltext/R0397.txt",
+    "source_url": "https://doi.org/10.1093/jamiaopen/ooag080",
+    "sections_inspected": [
+      "Background/Objective",
+      "Materials and methods/missing-data recovery"
+    ],
+    "supporting_quote": "impute variables based on a prespecified roadmap.",
+    "evidence_char_offsets": {
+      "start": 5788,
+      "end": 5837
+    },
+    "report_identity_status": "identifier_match",
+    "version_note": "Verificação dirigida do original durante auditoria da triagem; estágio normalizado para texto integral. Não se afirma leitura completa.",
+    "appraisal_method": "integrator directed source verification",
+    "stage_normalization": "initial EXCLUDE_TITLE_ABSTRACT relied on primary sections; report counted as sought/assessed",
+    "source_origin_path": "/Users/tomasoliveira21/Documents/ChatGPT/Tese/research-run-2026-10-17/source-cache/42237983.xml"
+  },
+  {
+    "record_id": "R1613",
+    "decision": "EXCLUDE_FULLTEXT",
+    "criterion": "E4",
+    "reason_pt": "BioGen2025 avalia recuperação/grounding de respostas sobre documentosPubMed. §2Tasks e§4Data estabelecem corpus de literatura biomédica, sem tarefa de registos individuaisC1. O tipo Overview não é a razão de exclusão.",
+    "source_path": "/Users/tomasoliveira21/Documents/ChatGPT/Tese/output/prisma-deep-audit-2026-11-02/fulltext/R1613.txt",
+    "source_url": "https://arxiv.org/html/2603.21582",
+    "sections_inspected": [
+      "2 Tasks",
+      "4 Data"
+    ],
+    "supporting_quote": "PubMed documents",
+    "evidence_char_offsets": {
+      "start": 3861,
+      "end": 3877
+    },
+    "report_identity_status": "title_and_arxiv_identifier_verified_in_primary_report_front_and_Sections2/4",
+    "version_note": "Verificação dirigida do original durante auditoria da triagem; estágio normalizado para texto integral. Não se afirma leitura completa.",
+    "appraisal_method": "integrator directed source verification",
+    "stage_normalization": "initial EXCLUDE_TITLE_ABSTRACT relied on primary sections; report counted as sought/assessed"
+  }
+]

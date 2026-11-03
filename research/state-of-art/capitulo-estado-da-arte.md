@@ -1,0 +1,65 @@
+# Estado da arte
+
+**Texto-base para redação crítica, 03/11/2026.** A formalização mantém-se. A seleção assistida está consolidada na análise PRISMA ligada abaixo. O capítulo continua a ser um rascunho de síntese: conferir a versão consultada, desenvolver a apreciação crítica e substituir as referências Pxx pela bibliografia final antes da entrega. A auditoria não preencheu decisões ou leituras pessoais.
+
+## 1. Problema e perguntas da revisão
+
+A informação de um doente pode estar distribuída por prescrições, resultados, listas de alergias e narrativa de vários encontros. Consultar uma dessas fontes não garante que a resposta represente o estado atual do doente. Uma ordem de prescrição pode coexistir com uma nota de interrupção; uma reação anteriormente suspeita pode ter sido esclarecida posteriormente. A revisão centra-se em métodos para recuperar, relacionar e justificar informação de histórias individuais, incluindo preocupações delimitadas de medicação e alergias.
+
+As perguntas são: **RQ1**, como se comparam consulta narrativa, estruturada e combinada? **RQ2**, como são tratados tempo, mudanças de estado e contradições? **RQ3**, como podem semântica, terminologias e regras apoiar respostas e preocupações verificáveis? **RQ4**, como são avaliados correção, suporte por evidência, omissões, abstenção e transferência para dados sintéticos com notas PT-PT? Estas perguntas sistematizam os objetivos aceites; não alteram o tema para geração de pareceres farmacológicos gerais.
+
+## 2. Método da pesquisa e seleção
+
+Em 31/10/2026 foram executadas pesquisas no PubMed, Europe PMC e arXiv, complementadas por referências previamente identificadas. As estratégias, campos e diferenças de data constam do [registo de métodos](../prisma/runs/2026-10-31/metodos-pesquisa.md). O período foi de 01/01/2018 a 31/10/2026. O núcleo admite métodos ou benchmarks empíricos de consulta/QA, recuperação, síntese e raciocínio temporal sobre registos, ou reconciliação/segurança delimitada de medicação e alergias com contexto individual. Não exige que cada artigo realize todas estas tarefas. Regras, NLP e ontologias podem ser elegíveis sem LLM. Aceitam-se relatórios em inglês/português e preprints substantivos identificáveis; a língua do corpus é uma variável distinta. A literatura pode usar dados reais desidentificados, embora o protótipo use histórias inteiramente sintéticas.
+
+As pesquisas devolveram 225 entradas PubMed, 1389 Europe PMC e 159 arXiv: 1773 entradas temáticas, correspondentes a 1653 registos distintos. A rota suplementar incluiu as 84 referências anteriores nas estratégias dirigidas; 26 já estavam na união e 58 foram acrescentadas. Assim, **1857 entradas − 146 sobreposições = 1711 registos únicos**. Nem todas as referências anteriores foram hits das queries temáticas. A [auditoria de proveniência](../prisma/reviews/2026-11-03/search-provenance-audit.md) distingue pedidos executados, correspondências e confirmações bibliográficas. OpenAlex teve um piloto incompleto, sem importação nesta união; Scopus, IEEE Xplore e ACM não tiveram pesquisa de base executada.
+
+A auditoria de 02–03/11 aplicou os [critérios C1–C6/E1–E6](../prisma/runs/2026-10-31/criterios-e-avaliacao.md) aos resultados: período, língua do relatório, tipo, tarefa, avaliação empírica e suficiência metodológica. Na triagem, 1012 ficaram fora do núcleo: 1005 exclusões e sete referências de contexto preservadas. Procurou-se relatório ou versão primária para 699 registos. Destes, **225 não foram recuperados**, sem atribuição de E6 por falta de acesso; 474 tiveram versão identificada apreciada por elegibilidade. Após essa apreciação, 99 foram excluídos e 35 mantidos como contexto, resultando em **340 registos no núcleo**. O [diagrama](../prisma/reviews/2026-11-03/fluxo-prisma.png) e as [razões por artigo](../prisma/reviews/2026-11-03/decisoes-todos-registos.csv) documentam este fluxo.
+
+As sobreposições entre índices foram removidas antes da triagem. As relações entre versões foram verificadas separadamente: os 340 registos elegíveis correspondem a **313 grupos de contribuição**. Partilhar benchmark ou coorte não basta para agrupar publicações. Os grupos não são amostras estatisticamente independentes. Quando a versão consultada foi um manuscrito de autor associado ao registo editorial, como P56 e P61, essa relação e a indisponibilidade do corpo editorial estão explícitas. Não se afirma leitura integral de 340 versões editoriais finais.
+
+A lista pedida de **192 referências permanece intacta**, incluindo os 84 candidatos anteriores e as 66 fichas P/S: 131 são do núcleo, 42 de contexto e 19 não recuperadas. O número 192 não foi um critério para excluir estudos elegíveis fora dessa lista. A reconciliação completa é 1711 = 1104 exclusões fora da lista + 42 de contexto preservadas + 225 não recuperados + 340 elegíveis.
+
+A seleção assistida não tem adjudicações pendentes para os originais disponíveis. A apreciação foi dirigida às secções necessárias para verificar tarefa, dados, método e resultados, incluindo suplementos nos casos que o exigiram. Não houve dupla triagem humana independente, reprodução experimental ou preenchimento de campos pessoais; as 66 leituras anteriormente comunicadas mantêm-se separadas. A disponibilidade de fontes, os preprints e as diferenças entre referências de verdade, populações e tarefas limitam a revisão. A síntese abaixo é expositiva e não agrega métricas heterogéneas. A [análise consolidada](../prisma/reviews/2026-11-03/analise-prisma.md) contém contagens, limites e rastreabilidade.
+
+## 3. Consulta de narrativa e dados estruturados
+
+[DrugEHRQA](https://aclanthology.org/2022.lrec-1.117/) torna explícito o interesse de perguntas de medicação que exigem notas e tabelas. Isso motiva uma comparação entre fontes, mas não transforma a política de rótulos do dataset numa regra universal de verdade clínica. A representação deve distinguir a existência de uma prescrição do uso referido ou de uma interrupção documentada.
+
+[EHRAgent](https://aclanthology.org/2024.emnlp-main.1245/) mostra outra via: gerar e executar operações sobre tabelas para responder a perguntas. Esta família de métodos fornece um baseline estruturado pertinente. A sua avaliação deve separar a execução bem-sucedida do programa da correção da resposta e da interpretação clínica. Já EHRCon, incluído na [matriz comparativa](matriz-comparativa.md), trata consistência entre notas e tabelas, reforçando que conflitos documentais podem constituir uma tarefa explícita de avaliação.
+
+A escolha entre recuperação narrativa, contexto longo e consultas estruturadas deve corresponder às perguntas e ao acesso à evidência. O trabalho P56 sobre RAG versus contexto longo ajuda a formular essa comparação; não permite concluir que uma opção é universalmente superior. Um teste útil mantém os mesmos casos, o modelo e condições de orçamento comparáveis, verificando quando cada fonte contém ou não a informação necessária.
+
+## 4. Temporalidade, reconciliação e disponibilidade de evidência
+
+[TIMER](https://www.nature.com/articles/s41746-025-01965-9) e o trabalho P02 sobre síntese longitudinal estudam capacidades temporais em registos. A questão da tese é mais específica do que recuperar uma frase com uma data: determinar o estado de uma medicação ou alergia num instante de referência e respeitar a informação que já estava disponível nesse instante.
+
+[Text Knows What, Tables Know When](https://arxiv.org/html/2605.15168v2) investiga o alinhamento entre eventos narrativos e dados estruturados. A sua proximidade temática justifica uma comparação crítica, preservando o estatuto de preprint e a diferença entre localizar um evento no tempo e estabelecer um estado clínico. Estudos de extração de medicação/descontinuação, como P55, e de reconciliação de alergias, como P26, permitem decompor erros de menção, estado, tempo e interpretação.
+
+Por isso, uma síntese útil compara três aspetos: representação do evento e das suas fontes, regra de atualização do estado e fronteira de evidência em T. A avaliação deve ainda distinguir conflito verdadeiro, ambiguidade e ausência de dados. Considerar uma informação não encontrada como negativa seria uma decisão adicional que exige justificação.
+
+## 5. Semântica, ferramentas e preocupações de medicação
+
+[SAFE-AI](https://journals.plos.org/digitalhealth/article?id=10.1371/journal.pdig.0001174) é um comparador próximo por combinar extração de informação clínica com representação computacional e regras para eventos definidos de segurança. A contribuição transferível é a separação entre factos extraídos e verificações executáveis. O desempenho num domínio delimitado não estabelece a segurança geral de um assistente.
+
+[MIRA](https://www.nature.com/articles/s41586-026-10675-5) demonstra que agentes com ferramentas e capacidades de reconciliação já constituem trabalho relacionado relevante. Assim, a novidade da tese não deve ser formulada como a simples existência de um agente de medicação. Deve resultar da combinação e avaliação controlada das capacidades no recorte aceite.
+
+RDF/OWL, SPARQL e terminologias devem ser discutidos pela sua capacidade de representar identidades, relações, incerteza e proveniência, e comparados com estruturas convencionais sobre os mesmos factos. Adotar uma ontologia ou mais agentes não garante melhores respostas. São necessários comparadores que isolem representação, acesso a ferramentas e modelação temporal. A exportação FHIR é um componente de interoperabilidade; não prova raciocínio semântico ou validade clínica da resposta exportada.
+
+## 6. Dados sintéticos, língua e avaliação
+
+[Synthea](https://doi.org/10.1093/jamia/ocx079) oferece uma base de eventos sintéticos. A sua utilização não elimina a necessidade de rever datas, estados, coerência narrativa e respostas de referência dos casos. No desenho previsto, os factos derivam dos eventos sintéticos, as notas portuguesas descrevem esses factos e a referência documental de estilo não se transforma numa fonte de factos sobre o doente.
+
+LongHealth fornece perguntas sobre documentação clínica extensa, incluindo distratores e informação em falta. Isso é útil para testar recuperação, isolamento do doente e abstenção, mas não substitui uma referência de segurança de medicação. Benchmarks portugueses de extração, como P36, também não equivalem à tarefa longitudinal da tese. Dados PT-BR e PT-PT, tarefas de entidades e respostas clínicas completas devem manter-se distinguíveis na interpretação dos resultados.
+
+A avaliação deve separar recuperação de evidência, correção factual da resposta, estado temporal, qualidade de citações, omissões, respostas indevidas e preocupações de medicação. Trabalhos de síntese como P42 e de QA fundamentada como ArchEHR-QA ajudam a definir estas componentes. Métricas de semelhança textual, sozinhas, não estabelecem que um estado de medicação está correto ou que um alerta tem fundamento. As definições, denominadores, unidades (doente/pergunta/evento) e métodos de referência devem ser extraídos de cada artigo antes de comparar valores.
+
+## 7. Comparação crítica e lacuna investigada
+
+A [matriz de 16 trabalhos próximos](matriz-comparativa.md) relaciona tarefas, representações e limites com as escolhas da tese. Não é uma classificação global de arquiteturas: os artigos usam fontes, perguntas, línguas, modelos e métricas diferentes. A auditoria apreciou originais e suplementos disponíveis e manteve os não recuperados em estado próprio. A matriz é uma seleção expositiva; não substitui uma síntese crítica de todos os 313 grupos de contribuição. Cada comparação quantitativa exige verificar denominadores, referência de verdade, versão, acesso à evidência e condições experimentais.
+
+A literatura reunida justifica investigar a complementaridade de narrativa e estrutura, a necessidade de avaliar tempo e estado e o interesse de regras rastreáveis. **Não demonstra ainda uma lacuna universal nem superioridade do sistema proposto.** A pergunta de investigação é se, em histórias inteiramente sintéticas com notas PT-PT e preocupações delimitadas de medicação/alergias, a combinação melhora correção, consistência temporal e suporte por evidência face a condições narrativa e estruturada adequadas à tarefa.
+
+As comparações planeadas devem, por isso, testar acesso combinado versus isolado, com/sem modelação temporal e representação convencional versus semântica quando aplicável. Seleção dinâmica de ferramentas é uma comparação adicional se viável. A contribuição pretendida é uma avaliação reprodutível dessas escolhas no recorte definido, preservando também resultados que não favoreçam a abordagem combinada.
+
+Antes de submeter este capítulo, substituir as referências abreviadas Pxx pelas referências bibliográficas finais e conferir as afirmações na versão selecionada de cada publicação. A seleção consolidada documenta elegibilidade; a escrita crítica e a interpretação dos resultados devem continuar a distinguir o núcleo, o enquadramento e as fontes não recuperadas.

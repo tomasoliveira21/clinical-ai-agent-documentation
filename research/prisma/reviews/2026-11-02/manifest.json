@@ -1,0 +1,107 @@
+{
+  "created_utc": "2026-11-02T17:14:39.819400+00:00",
+  "files": [
+    {
+      "file": "README.md",
+      "bytes": 3116,
+      "sha256": "0ff3097f7cc74fa4413bb5e5c0cd458ea04848064cd165dcc8dcc60d89105ac9"
+    },
+    {
+      "file": "alteracoes-de-selecao.csv",
+      "bytes": 6111,
+      "sha256": "c5f13a16926d7020a718fb09064022cee7b61afb24b3a22e9c313d4900518c8c"
+    },
+    {
+      "file": "amendment.json",
+      "bytes": 1035,
+      "sha256": "317295fa79823d7eb894b8dd00c81e7a5af62b19dd64d8baf4e7ca7c6613cf33"
+    },
+    {
+      "file": "counts.json",
+      "bytes": 1528,
+      "sha256": "aaf66fa9139348c0f0c8eaedd230eb2d99dd08bf46e5c58b887bc952fdab497d"
+    },
+    {
+      "file": "exclusoes-propostas-fora-da-lista.csv",
+      "bytes": 3395102,
+      "sha256": "ecbe582f0156d3c2e6595547a8fa53520c90b5bc8c5d41334d01ebefc2d20a6d"
+    },
+    {
+      "file": "extracao-e-avaliacao.csv",
+      "bytes": 24395,
+      "sha256": "1ecd2d3106a96b312e3139141bed63695f4323c2d6f43755b991b2e20b1857d4"
+    },
+    {
+      "file": "fluxo-prisma.mmd",
+      "bytes": 686,
+      "sha256": "0a8e61631b53e2738e1be8a75e9cf4d4bd792da3dec3bf21657d997668f0954c"
+    },
+    {
+      "file": "fluxo-prisma.png",
+      "bytes": 130918,
+      "sha256": "add9b565be39e5637ffea8446d20f37333dfef1629f1474432e929b785ec8520"
+    },
+    {
+      "file": "outputs/review-2026-11-02/referencias-revisao.xlsx",
+      "bytes": 32434,
+      "sha256": "af5ea10d2f2fb24780d393facb9dd41588efab96283c370c57e772e151a32b12"
+    },
+    {
+      "file": "outros-retidos.csv",
+      "bytes": 355908,
+      "sha256": "789d9c49fb599f9ae4f8557f567cc563ba4513be6b183d74d0a20fe08b97e6d0"
+    },
+    {
+      "file": "primeira-entrega.md",
+      "bytes": 3785,
+      "sha256": "0b1337ad56f5c4a2e2465ca5cd6585172df3aef80d86880a443cb24dbbc004cf"
+    },
+    {
+      "file": "protected-inputs.json",
+      "bytes": 11784,
+      "sha256": "efb3cb80d6f12521ee8db704a67a3d47deffc3d81337e561420ae798bc36dc70"
+    },
+    {
+      "file": "referencias-revisao.csv",
+      "bytes": 400748,
+      "sha256": "f1855a90a238b0624175eeb5cf1917ac85d2ff8056184f1f067a6b0a0e822356"
+    },
+    {
+      "file": "referencias.bib",
+      "bytes": 77297,
+      "sha256": "93e6c9a86f50e6e56852b51c92fb42dbb3c3ad67ee336276202af0111c006a4f"
+    },
+    {
+      "file": "referencias.json",
+      "bytes": 1256085,
+      "sha256": "9296d9d37b8959c744831ee6c698432c2b74d4c4e325812aecae28dea91ccb6f"
+    },
+    {
+      "file": "referencias.ris",
+      "bytes": 373389,
+      "sha256": "4b351590d4114cf67acd00db5f351cd107e5b264dcf06ebfc5eb0513f33f260d"
+    },
+    {
+      "file": "teses-comparadas.json",
+      "bytes": 1293,
+      "sha256": "c2d9cd9fa676207a9dc0fc8f28f37df990eafb7a96989eac5e89edce48981b5a"
+    },
+    {
+      "file": "validate.py",
+      "bytes": 4970,
+      "sha256": "cd47627284596b8efe5cf2e69bc5aa2b9c3dbdacd4f2bf71c5244f6be5d6f850"
+    },
+    {
+      "file": "validation.txt",
+      "bytes": 368,
+      "sha256": "b26d4584e32fef1ad23c793e5ef17186222ae884e863676b7a32cedcf9504304"
+    },
+    {
+      "file": "verificacao-entrega.md",
+      "bytes": 2532,
+      "sha256": "d87008e59d1d4d57131313c476534503a0e309aafb5ebcd8bbf5abb2fa8f9d47"
+    }
+  ],
+  "revision_note": "Standalone thesis comparison document removed at the student request; chapter and research improvements retained.",
+  "retention_note": "All 192 working references retained; historical E1 labels for five background references clarified. Current exclusion register is disjoint from the working bibliography."
+}

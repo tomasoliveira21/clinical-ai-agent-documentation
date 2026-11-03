@@ -1,0 +1,40 @@
+{
+  "date_client": "2026-11-02",
+  "search_cutoff": "2026-10-31",
+  "audit_started_utc": "2026-11-02T17:54:34.661910+00:00",
+  "purpose": "Reassess all 1356 proposed exclusions and163pending individually; preserve192bibliographic references; close assistant selection/accounting as evidence permits, with no fixed inclusion quota.",
+  "universe": 1711,
+  "protected_bibliography": 192,
+  "proposed_exclusions_to_reaudit": 1356,
+  "pending_to_resolve": 163,
+  "accepted_scope_source": "docs/proposal/accepted-formalization.md",
+  "criteria_source": "research/prisma/runs/2026-10-31/criterios-e-avaliacao.md",
+  "core_tasks": [
+    "QA and natural-language/structured querying over individual patient records or evaluated transferable EHR query benchmarks",
+    "Retrieval and synthesis of existing clinical records with empirical evaluation",
+    "Temporal event/state reconstruction or reconciliation with separate evaluation, not prediction-only chronology as a feature",
+    "Medication/allergy reconciliation or bounded safety reasoning based on individual records"
+  ],
+  "not_automatically_eligible": [
+    "literature/exam/guideline QA",
+    "diagnosis/risk prediction or phenotype classification alone",
+    "isolated NER/variable extraction without eligible QA/retrieval/temporal/reconciliation task",
+    "generation from doctor-patient dialogue only",
+    "governance/adoption/UI use without eligible method evaluation",
+    "drug/molecule interaction knowledge without patient-record context"
+  ],
+  "case_handling": "Ambiguous secondary eligible task retained for original-report assessment. Study need not implement all thesis components. Conventional rules/ontologies and benchmarks eligible without LLM. Preprints allowed and labelled. No OA/citation/positive-result restriction.",
+  "exclusion_order": [
+    "E1 period",
+    "E2 report language only",
+    "E3 publication/report type",
+    "E4 no eligible record task",
+    "E5 no empirical method/benchmark",
+    "E6 insufficient report after inspecting fulltext; never use for unavailable text"
+  ],
+  "evidence_policy": "Every decision has record-specific reason and short evidence excerpt/source. Abstract suffices to reject unambiguously unrelated work; ambiguity requires original report. Retrieved XML/PDF is not automatically inspected or final-version verified. Human reading/independent screening never inferred.",
+  "agent_roles": "Three AI-assisted reviewers audit disjoint452recordpartitions; parent audits163pending, reconciles evidence/identity and final accounting. Not independent dual-human screening.",
+  "preservation_policy": "Never delete/replace any192 reference ID. Core-ineligible protected items remain bibliography/context, not falsely labelled eligible studies. Any genuinely eligible additional report is retained and reported; it cannot be excluded to force192.",
+  "completion_policy": "An unavailable original report is reported NOT_RETRIEVED, not E6. A difficult judgment remains an explicit uncertainty with evidence and a terminal appraisal disposition; never fabricate closure. Final core study count reflects actual decisions/version grouping, not protected-bibliography size.",
+  "amendments": "Interpretation/calibration clarifies clinical state vs pure prediction and full empirical benchmarks hidden by metadata labels; no new thematic query or retroactive search-date change."
+}

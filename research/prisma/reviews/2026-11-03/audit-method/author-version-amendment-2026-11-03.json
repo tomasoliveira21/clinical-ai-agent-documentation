@@ -1,0 +1,12 @@
+{
+  "date_client": "2026-11-03",
+  "record_id": "R0756",
+  "change": "NOT_RETRIEVED to INCLUDE_CORE based on newly recovered and inspected identified author version",
+  "same_catalog_universe": 1711,
+  "new_query_hit": false,
+  "published_fulltext_reading_claim": false,
+  "Qeios_R0959_fulltext_retrieved": false,
+  "reason": "C4 permits identified preprints; C3 appraised on explicit primary author version linked to the same contribution. Counts refer to catalog records with identified consulted versions; study families group related reports. No transfer of final-version reading or human appraisal.",
+  "source_path": "/Users/tomasoliveira21/Documents/ChatGPT/Tese/output/prisma-deep-audit-2026-11-02/fulltext-protected-nr-sources/R0756-arxiv-author-v2.txt",
+  "source_url": "https://arxiv.org/html/2501.14654v2"
+}

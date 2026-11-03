@@ -1,0 +1,817 @@
+{
+  "schema_version": 1,
+  "release": "PRISMA assistant audit 2026-11-03",
+  "created_utc": "2026-11-03T00:58:34.851514+00:00",
+  "client_release_date": "2026-11-03",
+  "query_cutoff": "2026-10-31",
+  "freeze_authorization": "Root CONGELAR followed by PRONTO after readable exclusion export and document review",
+  "scope": "Final eligibility/accounting, preserved192bibliography and confirmed contribution families; assistant directed appraisal, not independent human screening or whole-paper human reading.",
+  "hash_algorithm": "SHA-256",
+  "manifest_self_excluded": true,
+  "file_count_excluding_manifest": 47,
+  "total_bytes_excluding_manifest": 40774128,
+  "files": [
+    {
+      "path": "README.md",
+      "bytes": 1232,
+      "sha256": "27e78b086657cbf666fd9da15b906bca45838c5bf9b8ff631d4f41066f4639c7"
+    },
+    {
+      "path": "analise-prisma.md",
+      "bytes": 9178,
+      "sha256": "79baa6460b16462c89fd7ef3f2f529e9e9761b82bf97649ce2c3df0f173b7679"
+    },
+    {
+      "path": "audit-method/R0529-supplement-check.json",
+      "bytes": 10022,
+      "sha256": "635f2df23ecffcada8db119e2f89f4d1db45c34a91df0b37ad7297013eba2826"
+    },
+    {
+      "path": "audit-method/R0529-supplement-check.md",
+      "bytes": 2765,
+      "sha256": "84819d72e158c3ab64ecc8660d8ce03dea87d1a86079b8d9984340720da08efb"
+    },
+    {
+      "path": "audit-method/README.md",
+      "bytes": 968,
+      "sha256": "35fc0e4bb24c0767932ac08b438a268e4712623bc9e4e5161d4577ef2df34b45"
+    },
+    {
+      "path": "audit-method/adjudication-supplement-checks-c.json",
+      "bytes": 19679,
+      "sha256": "ed9985e461217074b998c1659104286d37fa929a2082b9962c336c42f1696ac8"
+    },
+    {
+      "path": "audit-method/adverse-event-boundary-appraisal.json",
+      "bytes": 22928,
+      "sha256": "087c82b1d6f1cce50bd87585fe8b64a07bdca7744a5aa4deea7f5f255a15f416"
+    },
+    {
+      "path": "audit-method/audit-protocol.json",
+      "bytes": 3387,
+      "sha256": "eb04260b5db0b97509db7f65d9467fb41edca776d18aec460bd93f81670ed044"
+    },
+    {
+      "path": "audit-method/author-version-amendment-2026-11-03.json",
+      "bytes": 820,
+      "sha256": "667872d8675aea539099ee0d828a19dc71680332aea51f9a8322168acf838cef"
+    },
+    {
+      "path": "audit-method/calibration-notes.md",
+      "bytes": 3887,
+      "sha256": "fee321d903cb6dc47dd6cf12750a332ecc37735f0db00fdccabd8d4e7fc52231"
+    },
+    {
+      "path": "audit-method/fulltext-adjudications.json",
+      "bytes": 46062,
+      "sha256": "e10d3a3e60f71881156ed79c1c9651f5cd932a708aa0f240c6ba79cb882fbeb0"
+    },
+    {
+      "path": "audit-method/fulltext-audit-2-additional.json",
+      "bytes": 1525,
+      "sha256": "75c747cc20c0e47f727a6ba82017738232b34762ab6146a7d9a986cb842a7428"
+    },
+    {
+      "path": "audit-method/mediqa-corr-family-appraisal.json",
+      "bytes": 27252,
+      "sha256": "d779b5c4cdf1f503a65c1c191cb8524ab659bc4cc7cb6736b7f73094c4415b61"
+    },
+    {
+      "path": "audit-method/references-192-export-validation.json",
+      "bytes": 1529,
+      "sha256": "cb1180ef104f01cfcd103c06176f7fac05d0a46bbe23bf2c3604e83e256134ad"
+    },
+    {
+      "path": "audit-method/triage-fulltext-verifications.json",
+      "bytes": 2536,
+      "sha256": "3b75fd0b346db80632aae672b42c0af952256b04bc0c7526f40ad822317eca5a"
+    },
+    {
+      "path": "audit-method/workbook-qa/QA-summary.json",
+      "bytes": 1593,
+      "sha256": "dd76942fe7fab3db6dc904e74553df1b92bd0605eb54d1205eefdfd0706b8820"
+    },
+    {
+      "path": "audit-method/workbook-qa/QA.md",
+      "bytes": 2971,
+      "sha256": "44f9a11b8e82c72dac732e9018fc07eaf8224d5e1bfadcca0260587fe6d463a3"
+    },
+    {
+      "path": "audit-method/workbook-qa/exported-readback-qa.json",
+      "bytes": 2282,
+      "sha256": "ad76c62605862569b239b5ad87c62734114d3f04a02881fc798972a94111cf4a"
+    },
+    {
+      "path": "audit-method/workbook-qa/native-qa.json",
+      "bytes": 3861,
+      "sha256": "df87337f240d6dae78a474564cffbdd83604bf22579aa06c19bbfe5c2470df4c"
+    },
+    {
+      "path": "counts.json",
+      "bytes": 8949,
+      "sha256": "6f8681431932012038feabbfb00b6550f381e22ab3762f0673c43591d089a140"
+    },
+    {
+      "path": "decisoes-todos-registos.csv",
+      "bytes": 2240286,
+      "sha256": "ce67005ab581de4fea21f0d1fe3afbaf86f02befbcb2bd71bf5f1cca2fde8da8"
+    },
+    {
+      "path": "decisoes-todos-registos.json",
+      "bytes": 17586142,
+      "sha256": "66a84b2a4ae7e60265798609c7f8db5b23c78755d690889b18e52e4490638b69"
+    },
+    {
+      "path": "enquadramento-preservado.csv",
+      "bytes": 71485,
+      "sha256": "3b2b552ceb092e3dca886d7705607d5f1c6d163f88f55312653c3c6bba7b04bf"
+    },
+    {
+      "path": "evidence/title-abstract-metadata.txt",
+      "bytes": 3705447,
+      "sha256": "e0815f924721fc9992c73c997fd1fb0d9a52a2d2202f6ad4be18cb07141f8cd3"
+    },
+    {
+      "path": "evidence-index.json",
+      "bytes": 4026488,
+      "sha256": "601ed8456859655904c60536d790c4b887640061ccb035abce8e7c0aefe0e965"
+    },
+    {
+      "path": "exclusoes-auditadas-fora-da-lista.csv",
+      "bytes": 1298579,
+      "sha256": "08561b595ec90d4bcfd860e428b94e5bc0f23e304e28a99de3eaec0950693258"
+    },
+    {
+      "path": "exclusoes-resumo.csv",
+      "bytes": 384053,
+      "sha256": "995ff91f48baa56feb073aedc13ff81f665d1fe5ade8dce7e30113a4c88dc88e"
+    },
+    {
+      "path": "fluxo-prisma.mmd",
+      "bytes": 660,
+      "sha256": "ab0ec5339315e03f17ff9ef1cb15f7f1f5bf7283ea13a69f55ae4f6920135f16"
+    },
+    {
+      "path": "fluxo-prisma.png",
+      "bytes": 171649,
+      "sha256": "394a924c39e213f6ad4fd315c37b9ad57a40f1120b82ae2c64a7f4d70f50f7ac"
+    },
+    {
+      "path": "incluidos-nucleo.csv",
+      "bytes": 556687,
+      "sha256": "790d960c541c421e8302f12a3c1b5fe5376b79a8bc0bfbc2a4bb2fed4541d1c2"
+    },
+    {
+      "path": "nao-recuperados.csv",
+      "bytes": 315770,
+      "sha256": "1a6e7fcce80d224043d7f0c9fb3ec6772575a22b80eb811b2b6ede8f28678116"
+    },
+    {
+      "path": "outputs/review-2026-11-03/referencias-revisao.xlsx",
+      "bytes": 58301,
+      "sha256": "41c53fac88731842800a26673302289f0a8370b5534c67036235560ed032c9c1"
+    },
+    {
+      "path": "outputs/review-2026-11-03/referencias-revisao.xlsx.inspect.ndjson",
+      "bytes": 667116,
+      "sha256": "04053c9367c525af49d78612d6309e4196c14a3696bb8cb2fa5066958b1ea1ee"
+    },
+    {
+      "path": "referencias-192.bib",
+      "bytes": 109375,
+      "sha256": "94b31d592a22f3c30723f5a9da8428a927aea5bfcd8909c157411580a1ab3ac5"
+    },
+    {
+      "path": "referencias-192.csv",
+      "bytes": 317893,
+      "sha256": "6a4171dde4782d9fb14fef2d6e0f82dd80895d7a8b21fc391ccd5c18a0df79f2"
+    },
+    {
+      "path": "referencias-192.json",
+      "bytes": 2291882,
+      "sha256": "0aa2a34092bbb17112fb49bff9b25cb63b83bd9ffda31fa658d585578d8ced1b"
+    },
+    {
+      "path": "referencias-192.ris",
+      "bytes": 406440,
+      "sha256": "def9935231e5f7e7efef92665dbefc583cffe78c56311c01098503bc31d479e3"
+    },
+    {
+      "path": "search-provenance-audit.json",
+      "bytes": 310993,
+      "sha256": "6569ab43345f18cbaae6b58f5c6897dfdc97f1f117498972c6b0782e3e17f729"
+    },
+    {
+      "path": "search-provenance-audit.md",
+      "bytes": 4337,
+      "sha256": "91288a5d14168b5b0c3c8f574877bdea3dc2af93e11ff5fb75b80ec68b6b9d13"
+    },
+    {
+      "path": "study-version-adjudication.json",
+      "bytes": 449762,
+      "sha256": "7f9901adf97969aa4ded8f2b56ba9e68af9de5cc6e742da6c4fcfc1f78d02c36"
+    },
+    {
+      "path": "study-version-candidates-working.json",
+      "bytes": 85577,
+      "sha256": "5d1af1be7d84b6dd31cdb4eb0a028fabd0dd4c14ca60228e385aa62f6d47b149"
+    },
+    {
+      "path": "study-version-families.json",
+      "bytes": 771546,
+      "sha256": "8ba895dffae4faa734d3a2998d52a81fbf6614c7091cb0bf57232b01411b4324"
+    },
+    {
+      "path": "study-version-family-map.json",
+      "bytes": 41066,
+      "sha256": "62ab73ec6283198628bddc48d5b63586f58f0dd0d87a77ed3e95a6ff5dfbb5b1"
+    },
+    {
+      "path": "study-version-primary-evidence.json",
+      "bytes": 1934,
+      "sha256": "c058cf2ffab753dc7e7d2a81db45fc1012f5245d6788d98fd9e3ad43832f634b"
+    },
+    {
+      "path": "study-version-summary.json",
+      "bytes": 3850,
+      "sha256": "09e63b557233bb573a45c51fd19df153ac2ccf45bd7f69b75a26aa528ba23c97"
+    },
+    {
+      "path": "study-version-summary.md",
+      "bytes": 3671,
+      "sha256": "661f72ca63b898bc5bd572883d776c3e620cdc712b9bda9338ff95863491af86"
+    },
+    {
+      "path": "validation.json",
+      "bytes": 4719713,
+      "sha256": "9fe1437123e0f2604579c39d5842032c8eeb02e9b394e8157bb6fbb76496bbda"
+    }
+  ],
+  "derived_counts": {
+    "thematic_source_entries": {
+      "pubmed": 225,
+      "europepmc": 1389,
+      "arxiv": 159
+    },
+    "thematic_entries": 1773,
+    "supplemental_existing_references": 84,
+    "entries_before_dedup": 1857,
+    "overlapping_entries_removed": 146,
+    "unique_records_screened": 1711,
+    "protected_references": 192,
+    "known_original_references": 84,
+    "outside_core_in_triage": 1012,
+    "reports_sought": 699,
+    "not_retrieved": 225,
+    "assessed": 474,
+    "included_core_records": 340,
+    "included_core_contribution_families": 313,
+    "preserved_background": 42,
+    "exclusions_outside_protected": 1104,
+    "protected_roles": {
+      "BACKGROUND_PROTECTED": 42,
+      "INCLUDE_CORE": 131,
+      "NOT_RETRIEVED": 19
+    },
+    "pending_adjudications": 0,
+    "version_adjudications": 155,
+    "catalog_version_candidate_pairs": 153,
+    "associated_external_consulted_versions": 2
+  },
+  "invariants": {
+    "all1711record_ids_unique_and_mapped_once": true,
+    "all192protected_ids_and_order_preserved": true,
+    "all84known_originals_in_protected_bibliography": true,
+    "protected_citation_metadata_and_human_fields_preserved": true,
+    "no_protected_reference_labelled_EXCLUDE": true,
+    "zero_pending_adjudications": true,
+    "core_family_count_derived_from_core_records_only": true,
+    "no_new_query_hit_or_catalog_id_from_external_author_versions": true,
+    "R0756_author_version_appraised_editorial_text_not_retrieved": true,
+    "R0959_Qeios_remains_NOT_RETRIEVED": true,
+    "R1692_final_NR_separate_from_R1563_core": true,
+    "readable_exclusions1104_match_full_ledger_exactly": true,
+    "all_packaged_files_stable_during_freeze": true,
+    "all_local_markdown_targets_and_source_line_anchors_valid": true
+  },
+  "protected_ordered_ids_sha256": "a60a87e844616c5cd180578fff6e91147c0937b9fab41f28deff5c7bc3196041",
+  "known_original_id_set_sha256": "834b25eaca90167c8116b4bac2ca1148a74c6c059f0679e630b0e214a331edc2",
+  "workbook_qa": {
+    "path": "outputs/review-2026-11-03/referencias-revisao.xlsx",
+    "sha256": "41c53fac88731842800a26673302289f0a8370b5534c67036235560ed032c9c1",
+    "size_bytes": 58301,
+    "qa_summary": "audit-method/workbook-qa/QA-summary.json",
+    "native_checks_passed": 18,
+    "native_checks_total": 18,
+    "readback_checks_passed": 5,
+    "readback_checks_total": 5,
+    "counters_192_84_human_decisions": {
+      "B4": 192,
+      "F4": 84,
+      "I4": 0
+    },
+    "visual_review_scope": {
+      "ranges": [
+        "A1:I12",
+        "E98:I103",
+        "E194:I199",
+        "J164:O169",
+        "I63:O63",
+        "I68:O68"
+      ],
+      "clipping_observed": false,
+      "human_review_claimed": false
+    },
+    "Microsoft_Excel_invoked_by_checker": false
+  },
+  "link_validation": {
+    "documents_checked": 8,
+    "links_checked": 56,
+    "checks": [
+      {
+        "document": "README.md",
+        "line": 3,
+        "target": "analise-prisma.md",
+        "kind": "release_file",
+        "resolved_path": "/Users/tomasoliveira21/Documents/ChatGPT/Tese/output/prisma-deep-audit-2026-11-02/final-release-2026-11-03/analise-prisma.md",
+        "exists": true
+      },
+      {
+        "document": "README.md",
+        "line": 5,
+        "target": "outputs/review-2026-11-03/referencias-revisao.xlsx",
+        "kind": "release_file",
+        "resolved_path": "/Users/tomasoliveira21/Documents/ChatGPT/Tese/output/prisma-deep-audit-2026-11-02/final-release-2026-11-03/outputs/review-2026-11-03/referencias-revisao.xlsx",
+        "exists": true
+      },
+      {
+        "document": "README.md",
+        "line": 6,
+        "target": "exclusoes-resumo.csv",
+        "kind": "release_file",
+        "resolved_path": "/Users/tomasoliveira21/Documents/ChatGPT/Tese/output/prisma-deep-audit-2026-11-02/final-release-2026-11-03/exclusoes-resumo.csv",
+        "exists": true
+      },
+      {
+        "document": "README.md",
+        "line": 6,
+        "target": "exclusoes-auditadas-fora-da-lista.csv",
+        "kind": "release_file",
+        "resolved_path": "/Users/tomasoliveira21/Documents/ChatGPT/Tese/output/prisma-deep-audit-2026-11-02/final-release-2026-11-03/exclusoes-auditadas-fora-da-lista.csv",
+        "exists": true
+      },
+      {
+        "document": "README.md",
+        "line": 7,
+        "target": "decisoes-todos-registos.csv",
+        "kind": "release_file",
+        "resolved_path": "/Users/tomasoliveira21/Documents/ChatGPT/Tese/output/prisma-deep-audit-2026-11-02/final-release-2026-11-03/decisoes-todos-registos.csv",
+        "exists": true
+      },
+      {
+        "document": "README.md",
+        "line": 7,
+        "target": "incluidos-nucleo.csv",
+        "kind": "release_file",
+        "resolved_path": "/Users/tomasoliveira21/Documents/ChatGPT/Tese/output/prisma-deep-audit-2026-11-02/final-release-2026-11-03/incluidos-nucleo.csv",
+        "exists": true
+      },
+      {
+        "document": "README.md",
+        "line": 7,
+        "target": "nao-recuperados.csv",
+        "kind": "release_file",
+        "resolved_path": "/Users/tomasoliveira21/Documents/ChatGPT/Tese/output/prisma-deep-audit-2026-11-02/final-release-2026-11-03/nao-recuperados.csv",
+        "exists": true
+      },
+      {
+        "document": "README.md",
+        "line": 8,
+        "target": "referencias-192.ris",
+        "kind": "release_file",
+        "resolved_path": "/Users/tomasoliveira21/Documents/ChatGPT/Tese/output/prisma-deep-audit-2026-11-02/final-release-2026-11-03/referencias-192.ris",
+        "exists": true
+      },
+      {
+        "document": "README.md",
+        "line": 8,
+        "target": "referencias-192.bib",
+        "kind": "release_file",
+        "resolved_path": "/Users/tomasoliveira21/Documents/ChatGPT/Tese/output/prisma-deep-audit-2026-11-02/final-release-2026-11-03/referencias-192.bib",
+        "exists": true
+      },
+      {
+        "document": "README.md",
+        "line": 10,
+        "target": "../2026-11-02/README.md",
+        "kind": "existing_repository_source",
+        "resolved_path": "/Users/tomasoliveira21/Desktop/Tese/clinical-ai-agent/research/prisma/reviews/2026-11-02/README.md",
+        "exists": true
+      },
+      {
+        "document": "README.md",
+        "line": 10,
+        "target": "../../runs/2026-10-31/README.md",
+        "kind": "existing_repository_source",
+        "resolved_path": "/Users/tomasoliveira21/Desktop/Tese/clinical-ai-agent/research/prisma/runs/2026-10-31/README.md",
+        "exists": true
+      },
+      {
+        "document": "analise-prisma.md",
+        "line": 5,
+        "target": "outputs/review-2026-11-03/referencias-revisao.xlsx",
+        "kind": "release_file",
+        "resolved_path": "/Users/tomasoliveira21/Documents/ChatGPT/Tese/output/prisma-deep-audit-2026-11-02/final-release-2026-11-03/outputs/review-2026-11-03/referencias-revisao.xlsx",
+        "exists": true
+      },
+      {
+        "document": "analise-prisma.md",
+        "line": 5,
+        "target": "exclusoes-resumo.csv",
+        "kind": "release_file",
+        "resolved_path": "/Users/tomasoliveira21/Documents/ChatGPT/Tese/output/prisma-deep-audit-2026-11-02/final-release-2026-11-03/exclusoes-resumo.csv",
+        "exists": true
+      },
+      {
+        "document": "analise-prisma.md",
+        "line": 5,
+        "target": "decisoes-todos-registos.csv",
+        "kind": "release_file",
+        "resolved_path": "/Users/tomasoliveira21/Documents/ChatGPT/Tese/output/prisma-deep-audit-2026-11-02/final-release-2026-11-03/decisoes-todos-registos.csv",
+        "exists": true
+      },
+      {
+        "document": "analise-prisma.md",
+        "line": 24,
+        "target": "fluxo-prisma.png",
+        "kind": "release_file",
+        "resolved_path": "/Users/tomasoliveira21/Documents/ChatGPT/Tese/output/prisma-deep-audit-2026-11-02/final-release-2026-11-03/fluxo-prisma.png",
+        "exists": true
+      },
+      {
+        "document": "analise-prisma.md",
+        "line": 26,
+        "target": "study-version-family-map.json",
+        "kind": "release_file",
+        "resolved_path": "/Users/tomasoliveira21/Documents/ChatGPT/Tese/output/prisma-deep-audit-2026-11-02/final-release-2026-11-03/study-version-family-map.json",
+        "exists": true
+      },
+      {
+        "document": "analise-prisma.md",
+        "line": 32,
+        "target": "../../runs/2026-10-31/pubmed-query.txt",
+        "kind": "existing_repository_source",
+        "resolved_path": "/Users/tomasoliveira21/Desktop/Tese/clinical-ai-agent/research/prisma/runs/2026-10-31/pubmed-query.txt",
+        "exists": true
+      },
+      {
+        "document": "analise-prisma.md",
+        "line": 32,
+        "target": "../../runs/2026-10-31/europepmc-query.txt",
+        "kind": "existing_repository_source",
+        "resolved_path": "/Users/tomasoliveira21/Desktop/Tese/clinical-ai-agent/research/prisma/runs/2026-10-31/europepmc-query.txt",
+        "exists": true
+      },
+      {
+        "document": "analise-prisma.md",
+        "line": 32,
+        "target": "../../runs/2026-10-31/arxiv-query.txt",
+        "kind": "existing_repository_source",
+        "resolved_path": "/Users/tomasoliveira21/Desktop/Tese/clinical-ai-agent/research/prisma/runs/2026-10-31/arxiv-query.txt",
+        "exists": true
+      },
+      {
+        "document": "analise-prisma.md",
+        "line": 32,
+        "target": "../../runs/2026-10-31/requests.jsonl",
+        "kind": "existing_repository_source",
+        "resolved_path": "/Users/tomasoliveira21/Desktop/Tese/clinical-ai-agent/research/prisma/runs/2026-10-31/requests.jsonl",
+        "exists": true
+      },
+      {
+        "document": "analise-prisma.md",
+        "line": 34,
+        "target": "search-provenance-audit.md",
+        "kind": "release_file",
+        "resolved_path": "/Users/tomasoliveira21/Documents/ChatGPT/Tese/output/prisma-deep-audit-2026-11-02/final-release-2026-11-03/search-provenance-audit.md",
+        "exists": true
+      },
+      {
+        "document": "analise-prisma.md",
+        "line": 34,
+        "target": "../../runs/2026-10-31/cobertura-referencias-existentes.csv",
+        "kind": "existing_repository_source",
+        "resolved_path": "/Users/tomasoliveira21/Desktop/Tese/clinical-ai-agent/research/prisma/runs/2026-10-31/cobertura-referencias-existentes.csv",
+        "exists": true
+      },
+      {
+        "document": "analise-prisma.md",
+        "line": 35,
+        "target": "../../runs/2026-10-31/criterios-e-avaliacao.md",
+        "kind": "existing_repository_source",
+        "resolved_path": "/Users/tomasoliveira21/Desktop/Tese/clinical-ai-agent/research/prisma/runs/2026-10-31/criterios-e-avaliacao.md",
+        "exists": true
+      },
+      {
+        "document": "analise-prisma.md",
+        "line": 37,
+        "target": "../../../../docs/proposal/accepted-formalization.md",
+        "kind": "existing_repository_source",
+        "resolved_path": "/Users/tomasoliveira21/Desktop/Tese/clinical-ai-agent/docs/proposal/accepted-formalization.md",
+        "exists": true
+      },
+      {
+        "document": "analise-prisma.md",
+        "line": 52,
+        "target": "exclusoes-resumo.csv",
+        "kind": "release_file",
+        "resolved_path": "/Users/tomasoliveira21/Documents/ChatGPT/Tese/output/prisma-deep-audit-2026-11-02/final-release-2026-11-03/exclusoes-resumo.csv",
+        "exists": true
+      },
+      {
+        "document": "analise-prisma.md",
+        "line": 52,
+        "target": "exclusoes-auditadas-fora-da-lista.csv",
+        "kind": "release_file",
+        "resolved_path": "/Users/tomasoliveira21/Documents/ChatGPT/Tese/output/prisma-deep-audit-2026-11-02/final-release-2026-11-03/exclusoes-auditadas-fora-da-lista.csv",
+        "exists": true
+      },
+      {
+        "document": "analise-prisma.md",
+        "line": 52,
+        "target": "enquadramento-preservado.csv",
+        "kind": "release_file",
+        "resolved_path": "/Users/tomasoliveira21/Documents/ChatGPT/Tese/output/prisma-deep-audit-2026-11-02/final-release-2026-11-03/enquadramento-preservado.csv",
+        "exists": true
+      },
+      {
+        "document": "analise-prisma.md",
+        "line": 52,
+        "target": "nao-recuperados.csv",
+        "kind": "release_file",
+        "resolved_path": "/Users/tomasoliveira21/Documents/ChatGPT/Tese/output/prisma-deep-audit-2026-11-02/final-release-2026-11-03/nao-recuperados.csv",
+        "exists": true
+      },
+      {
+        "document": "analise-prisma.md",
+        "line": 54,
+        "target": "evidence-index.json",
+        "kind": "release_file",
+        "resolved_path": "/Users/tomasoliveira21/Documents/ChatGPT/Tese/output/prisma-deep-audit-2026-11-02/final-release-2026-11-03/evidence-index.json",
+        "exists": true
+      },
+      {
+        "document": "analise-prisma.md",
+        "line": 58,
+        "target": "incluidos-nucleo.csv",
+        "kind": "release_file",
+        "resolved_path": "/Users/tomasoliveira21/Documents/ChatGPT/Tese/output/prisma-deep-audit-2026-11-02/final-release-2026-11-03/incluidos-nucleo.csv",
+        "exists": true
+      },
+      {
+        "document": "analise-prisma.md",
+        "line": 60,
+        "target": "../../../state-of-art/capitulo-estado-da-arte.md",
+        "kind": "existing_repository_source",
+        "resolved_path": "/Users/tomasoliveira21/Desktop/Tese/clinical-ai-agent/research/state-of-art/capitulo-estado-da-arte.md",
+        "exists": true
+      },
+      {
+        "document": "analise-prisma.md",
+        "line": 60,
+        "target": "../../../state-of-art/matriz-comparativa.md",
+        "kind": "existing_repository_source",
+        "resolved_path": "/Users/tomasoliveira21/Desktop/Tese/clinical-ai-agent/research/state-of-art/matriz-comparativa.md",
+        "exists": true
+      },
+      {
+        "document": "analise-prisma.md",
+        "line": 64,
+        "target": "../../../papers/reading-register.md",
+        "kind": "existing_repository_source",
+        "resolved_path": "/Users/tomasoliveira21/Desktop/Tese/clinical-ai-agent/research/papers/reading-register.md",
+        "exists": true
+      },
+      {
+        "document": "analise-prisma.md",
+        "line": 68,
+        "target": "https://www.prisma-statement.org/prisma-2020-flow-diagram",
+        "kind": "external_url",
+        "check": "URL syntax; primary retrieval provenance is in evidence index"
+      },
+      {
+        "document": "analise-prisma.md",
+        "line": 68,
+        "target": "counts.json",
+        "kind": "release_file",
+        "resolved_path": "/Users/tomasoliveira21/Documents/ChatGPT/Tese/output/prisma-deep-audit-2026-11-02/final-release-2026-11-03/counts.json",
+        "exists": true
+      },
+      {
+        "document": "analise-prisma.md",
+        "line": 68,
+        "target": "validation.json",
+        "kind": "release_file",
+        "resolved_path": "/Users/tomasoliveira21/Documents/ChatGPT/Tese/output/prisma-deep-audit-2026-11-02/final-release-2026-11-03/validation.json",
+        "exists": true
+      },
+      {
+        "document": "analise-prisma.md",
+        "line": 68,
+        "target": "manifest.json",
+        "kind": "manifest_self_reference",
+        "check": "generated by this freeze"
+      },
+      {
+        "document": "analise-prisma.md",
+        "line": 68,
+        "target": "audit-method/README.md",
+        "kind": "release_file",
+        "resolved_path": "/Users/tomasoliveira21/Documents/ChatGPT/Tese/output/prisma-deep-audit-2026-11-02/final-release-2026-11-03/audit-method/README.md",
+        "exists": true
+      },
+      {
+        "document": "audit-method/R0529-supplement-check.md",
+        "line": 5,
+        "target": "https://www.researchsquare.com/article/rs-8935515/v1",
+        "kind": "external_url",
+        "check": "URL syntax; primary retrieval provenance is in evidence index"
+      },
+      {
+        "document": "audit-method/R0529-supplement-check.md",
+        "line": 13,
+        "target": "/Users/tomasoliveira21/Documents/ChatGPT/Tese/output/prisma-deep-audit-2026-11-02/fulltext-alternatives-1/R0529.txt:247",
+        "kind": "absolute_external_evidence_or_frozen_source",
+        "resolved_path": "/Users/tomasoliveira21/Documents/ChatGPT/Tese/output/prisma-deep-audit-2026-11-02/fulltext-alternatives-1/R0529.txt",
+        "exists": true,
+        "source_line": 247,
+        "source_line_exists": true
+      },
+      {
+        "document": "audit-method/R0529-supplement-check.md",
+        "line": 13,
+        "target": "/Users/tomasoliveira21/Documents/ChatGPT/Tese/output/prisma-deep-audit-2026-11-02/fulltext-alternatives-1/R0529.txt:330",
+        "kind": "absolute_external_evidence_or_frozen_source",
+        "resolved_path": "/Users/tomasoliveira21/Documents/ChatGPT/Tese/output/prisma-deep-audit-2026-11-02/fulltext-alternatives-1/R0529.txt",
+        "exists": true,
+        "source_line": 330,
+        "source_line_exists": true
+      },
+      {
+        "document": "audit-method/R0529-supplement-check.md",
+        "line": 13,
+        "target": "/Users/tomasoliveira21/Documents/ChatGPT/Tese/output/prisma-deep-audit-2026-11-02/R0529-supplement-evidence/researchsquare-public-file-metadata.json",
+        "kind": "absolute_external_evidence_or_frozen_source",
+        "resolved_path": "/Users/tomasoliveira21/Documents/ChatGPT/Tese/output/prisma-deep-audit-2026-11-02/R0529-supplement-evidence/researchsquare-public-file-metadata.json",
+        "exists": true
+      },
+      {
+        "document": "audit-method/R0529-supplement-check.md",
+        "line": 13,
+        "target": "/Users/tomasoliveira21/Documents/ChatGPT/Tese/output/prisma-deep-audit-2026-11-02/R0529-supplement-evidence/attempt-result.json",
+        "kind": "absolute_external_evidence_or_frozen_source",
+        "resolved_path": "/Users/tomasoliveira21/Documents/ChatGPT/Tese/output/prisma-deep-audit-2026-11-02/R0529-supplement-evidence/attempt-result.json",
+        "exists": true
+      },
+      {
+        "document": "search-provenance-audit.md",
+        "line": 3,
+        "target": "/Users/tomasoliveira21/Desktop/Tese/clinical-ai-agent/research/prisma/runs/2026-10-31/normalise.py:29",
+        "kind": "absolute_external_evidence_or_frozen_source",
+        "resolved_path": "/Users/tomasoliveira21/Desktop/Tese/clinical-ai-agent/research/prisma/runs/2026-10-31/normalise.py",
+        "exists": true,
+        "source_line": 29,
+        "source_line_exists": true
+      },
+      {
+        "document": "search-provenance-audit.md",
+        "line": 7,
+        "target": "/Users/tomasoliveira21/Desktop/Tese/clinical-ai-agent/research/prisma/runs/2026-10-31/pubmed-query.txt:1",
+        "kind": "absolute_external_evidence_or_frozen_source",
+        "resolved_path": "/Users/tomasoliveira21/Desktop/Tese/clinical-ai-agent/research/prisma/runs/2026-10-31/pubmed-query.txt",
+        "exists": true,
+        "source_line": 1,
+        "source_line_exists": true
+      },
+      {
+        "document": "search-provenance-audit.md",
+        "line": 8,
+        "target": "/Users/tomasoliveira21/Desktop/Tese/clinical-ai-agent/research/prisma/runs/2026-10-31/europepmc-query.txt:1",
+        "kind": "absolute_external_evidence_or_frozen_source",
+        "resolved_path": "/Users/tomasoliveira21/Desktop/Tese/clinical-ai-agent/research/prisma/runs/2026-10-31/europepmc-query.txt",
+        "exists": true,
+        "source_line": 1,
+        "source_line_exists": true
+      },
+      {
+        "document": "search-provenance-audit.md",
+        "line": 9,
+        "target": "/Users/tomasoliveira21/Desktop/Tese/clinical-ai-agent/research/prisma/runs/2026-10-31/arxiv-query.txt:1",
+        "kind": "absolute_external_evidence_or_frozen_source",
+        "resolved_path": "/Users/tomasoliveira21/Desktop/Tese/clinical-ai-agent/research/prisma/runs/2026-10-31/arxiv-query.txt",
+        "exists": true,
+        "source_line": 1,
+        "source_line_exists": true
+      },
+      {
+        "document": "search-provenance-audit.md",
+        "line": 11,
+        "target": "/Users/tomasoliveira21/Desktop/Tese/clinical-ai-agent/research/prisma/runs/2026-10-31/requests.jsonl:1",
+        "kind": "absolute_external_evidence_or_frozen_source",
+        "resolved_path": "/Users/tomasoliveira21/Desktop/Tese/clinical-ai-agent/research/prisma/runs/2026-10-31/requests.jsonl",
+        "exists": true,
+        "source_line": 1,
+        "source_line_exists": true
+      },
+      {
+        "document": "search-provenance-audit.md",
+        "line": 13,
+        "target": "/Users/tomasoliveira21/Desktop/Tese/clinical-ai-agent/research/prisma/runs/2026-10-31/recover_known.py:18",
+        "kind": "absolute_external_evidence_or_frozen_source",
+        "resolved_path": "/Users/tomasoliveira21/Desktop/Tese/clinical-ai-agent/research/prisma/runs/2026-10-31/recover_known.py",
+        "exists": true,
+        "source_line": 18,
+        "source_line_exists": true
+      },
+      {
+        "document": "search-provenance-audit.md",
+        "line": 13,
+        "target": "/Users/tomasoliveira21/Desktop/Tese/clinical-ai-agent/research/prisma/runs/2026-10-31/requests.jsonl:8",
+        "kind": "absolute_external_evidence_or_frozen_source",
+        "resolved_path": "/Users/tomasoliveira21/Desktop/Tese/clinical-ai-agent/research/prisma/runs/2026-10-31/requests.jsonl",
+        "exists": true,
+        "source_line": 8,
+        "source_line_exists": true
+      },
+      {
+        "document": "search-provenance-audit.md",
+        "line": 15,
+        "target": "/Users/tomasoliveira21/Desktop/Tese/clinical-ai-agent/research/prisma/runs/2026-10-31/correcoes-bibliograficas.md:7",
+        "kind": "absolute_external_evidence_or_frozen_source",
+        "resolved_path": "/Users/tomasoliveira21/Desktop/Tese/clinical-ai-agent/research/prisma/runs/2026-10-31/correcoes-bibliograficas.md",
+        "exists": true,
+        "source_line": 7,
+        "source_line_exists": true
+      },
+      {
+        "document": "search-provenance-audit.md",
+        "line": 15,
+        "target": "https://aclanthology.org/2022.lrec-1.117/",
+        "kind": "external_url",
+        "check": "URL syntax; primary retrieval provenance is in evidence index"
+      },
+      {
+        "document": "search-provenance-audit.md",
+        "line": 15,
+        "target": "/Users/tomasoliveira21/Desktop/Tese/clinical-ai-agent/research/prisma/runs/2026-10-31/correcoes-bibliograficas.md:8",
+        "kind": "absolute_external_evidence_or_frozen_source",
+        "resolved_path": "/Users/tomasoliveira21/Desktop/Tese/clinical-ai-agent/research/prisma/runs/2026-10-31/correcoes-bibliograficas.md",
+        "exists": true,
+        "source_line": 8,
+        "source_line_exists": true
+      },
+      {
+        "document": "search-provenance-audit.md",
+        "line": 15,
+        "target": "https://aclanthology.org/2025.clinicalnlp-1.6/",
+        "kind": "external_url",
+        "check": "URL syntax; primary retrieval provenance is in evidence index"
+      },
+      {
+        "document": "search-provenance-audit.md",
+        "line": 17,
+        "target": "/Users/tomasoliveira21/Desktop/Tese/clinical-ai-agent/research/prisma/runs/2026-10-31/execution-amendment.json:3",
+        "kind": "absolute_external_evidence_or_frozen_source",
+        "resolved_path": "/Users/tomasoliveira21/Desktop/Tese/clinical-ai-agent/research/prisma/runs/2026-10-31/execution-amendment.json",
+        "exists": true,
+        "source_line": 3,
+        "source_line_exists": true
+      },
+      {
+        "document": "search-provenance-audit.md",
+        "line": 17,
+        "target": "/Users/tomasoliveira21/Desktop/Tese/clinical-ai-agent/research/prisma/runs/2026-10-31/README.md:60",
+        "kind": "absolute_external_evidence_or_frozen_source",
+        "resolved_path": "/Users/tomasoliveira21/Desktop/Tese/clinical-ai-agent/research/prisma/runs/2026-10-31/README.md",
+        "exists": true,
+        "source_line": 60,
+        "source_line_exists": true
+      }
+    ],
+    "audit_method_frozen_run_relative_path": "../../../runs/2026-10-31/",
+    "audit_method_relative_path_resolves_to_prisma_runs": true,
+    "planned_installation_root": "/Users/tomasoliveira21/Desktop/Tese/clinical-ai-agent/research/prisma/reviews/2026-11-03",
+    "external_web_links_not_requeried": true
+  },
+  "reproducibility_and_access_limits": [
+    "Counts, subsets, contribution families and citation metadata can be recomputed from packaged JSON/CSV and version relations.",
+    "Full article bodies, publisher PDFs/HTML and local retrieval caches are not packaged. Evidence index preserves excerpts, source URLs, original local paths, offsets, hashes and consulted versions.",
+    "Rechecking all quotes against complete source bodies or repeating eligibility appraisal requires primary-source access or the retained local caches. A hash identifies an obtained copy; it does not supply unavailable text.",
+    "Absolute source paths remain original audit-workspace provenance locations and may require resolution outside this release after relocation.",
+    "340 is the number of catalog records appraised through an identified primary version, not340editorial final texts read. 313 contribution groups are not statistically independent populations or experiments.",
+    "No assistant appraisal or workbook recommendation is represented as independent human screening or whole-paper human reading.",
+    "Frozen31Oct and historical2Nov baseline comparison and repository installation are separate root responsibilities; this manifest does not claim to have performed that comparison."
+  ],
+  "no_CSV_JSON_data_or_workbook_modified_by_freeze": true,
+  "historical_baseline_comparison": "Deferred to root installation baseline; no historical file modified by this freeze."
+}

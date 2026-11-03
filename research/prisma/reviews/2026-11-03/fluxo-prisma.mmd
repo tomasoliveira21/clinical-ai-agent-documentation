@@ -1,0 +1,18 @@
+flowchart TD
+  Q["PubMed 225 + Europe PMC 1389 + arXiv 159 = 1773<br/>+ 84 prior references = 1857 entries"]
+  D["146 overlapping entries removed"]
+  S["Unique records screened: 1711"]
+  T["Outside core at screening: 1012<br/>1005 excluded + 7 preserved for background"]
+  R["Records: report/version sought: 699"]
+  N["No full version retrieved: 225"]
+  A["Identified primary version appraised: 474"]
+  E["Outside core after appraisal: 134<br/>99 excluded + 35 background preserved<br/>E3: 4; E4: 121; E5: 8; E6: 1"]
+  I["Core inclusion: 340 records<br/>313 contribution groups"]
+  Q --> S
+  Q --> D
+  S --> T
+  S --> R
+  R --> N
+  R --> A
+  A --> E
+  A --> I

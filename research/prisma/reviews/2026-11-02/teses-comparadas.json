@@ -1,0 +1,29 @@
+[
+  {
+    "alias": "domingos",
+    "file": "/Users/tomasoliveira21/Desktop/TeseDomingos.pdf",
+    "title": "Assessing the automatic generation of property-based tests using public domain LLMs",
+    "author": "Domingos Machado",
+    "year": 2026,
+    "pages_examined": "15–25 (PDF 31–41); Fig. 3.1 na p. 17 (PDF 33)",
+    "sha256": "fc657a6c15aa98f2580c7d75dba3e41c710172c22cc36d4816c396fd328d5c35"
+  },
+  {
+    "alias": "ribeiro",
+    "file": "/Users/tomasoliveira21/Downloads/content (2).pdf",
+    "title": "IA na Geração de Relatórios Técnico-Científicos de apoio à decisão em Farmacologia Clínica",
+    "author": "João Carlos Marques Ribeiro",
+    "year": 2025,
+    "pages_examined": "7–30 (PDF 22–45), capítulo 2",
+    "sha256": "c9222120562944c8c206dbe3280336a2717b698ae1a5dfe902e743df432cf995"
+  },
+  {
+    "alias": "sequeira",
+    "file": "/Users/tomasoliveira21/Downloads/786463.pdf",
+    "title": "Retrieval-Augmented Generation (RAG) Systems and Large Language Models (LLMs) in Clinical Pharmacology Decision-Making",
+    "author": "João Pedro Oliveira Sequeira",
+    "year": 2026,
+    "pages_examined": "5–10 (PDF 22–27), capítulo 2; 11–29 (PDF 28–46), capítulo 3",
+    "sha256": "0db0084bfdc02b27eafa6b78cbe5c38a3da68923a6284441ca81d6a9247e812b"
+  }
+]

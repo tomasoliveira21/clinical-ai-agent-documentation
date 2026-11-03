@@ -1,0 +1,45 @@
+﻿record_id,action,reason
+R0001,add_to_worklist,Combina triggers e LLM com referência por farmacêuticos; acrescenta avaliação de falsos positivos em eventos adversos.
+R0002,add_to_worklist,RAG temporal sobre trajetórias individuais; verificar se a avaliação de planos também avalia revisão da história.
+R0035,add_to_worklist,Consulta EHR em linguagem natural com referências aos registos e avaliação por clínicos.
+R0021,add_to_worklist,Acesso SQL por MCP com perguntas respondíveis/não respondíveis e análise de falhas temporais.
+R0040,add_to_worklist,Extrai eventos e expressões temporais e agrega curso clínico ao nível do doente.
+R0050,add_to_worklist,Avalia sínteses de história longitudinal no serviço de urgência; representante publicado em vez de R0481.
+R0060,add_to_worklist,"Avalia completude, omissões e fundamentação por campos em sumários neonatais; verificar independência do avaliador LLM."
+R0114,add_to_worklist,"Contexto português ObsCare/MedGPT. Work-in-progress; enquadramento local, sem assumir eficácia empírica."
+R0115,add_to_worklist,"Reconciliação com ontologia e colaboração médico/farmacêutico; verificar avaliação técnica C2, clínica ainda futura no resumo."
+R0127,add_to_worklist,Benchmark de localização temporal em relatos de caso; verificar a fronteira C1 entre relatos publicados e registos EHR.
+R0138,add_to_worklist,Síntese de dados estruturados em relatórios alemães; explicita omissões e limites de transferência linguística.
+R0152,add_to_worklist,Compara métricas automáticas e avaliação de segurança por médicos em handoffs produzidos a partir de registos.
+R0212,add_to_worklist,Reconcilia reações em entradas estruturadas e texto; comparador de NLP/regras sem exigir LLM.
+R0222,add_to_worklist,"Consulta de EHR por ontologia e XPath; comparador semântico, verificando a transferência de coortes para perguntas individuais."
+R0251,add_to_worklist,"Avaliação de erros, omissões e possível dano em sínteses integradas no EHR pediátrico."
+R0367,add_to_worklist,"Extrai eventos adversos, datas e intervenções de notas CAR-T; escolher este relatório face ao relacionado R0568."
+R0422,add_to_worklist,Síntese de documentos de referenciação e avaliação do esforço de revisão pelo clínico.
+R0440,add_to_worklist,Compara esforço de edição e qualidade factual de hospital course; distingue fluência de confabulação.
+R0775,add_to_worklist,Estuda variabilidade de resumos face a formulações de prompts; informa estabilidade de avaliação.
+R0847,add_to_worklist,Avalia seleção explícita de detalhes antes da síntese e efeitos em completude/correção.
+R0884,add_to_worklist,Recupera triplos data/valor/unidade de notas francesas; verificar o contributo temporal além da extração isolada.
+R0943,add_to_worklist,"Compara conversa isolada com conversa mais história EHR; contexto do fluxo clínico, sem tornar áudio obrigatório na tese."
+R0996,add_to_worklist,"Identifica anafilaxia em textos PT-BR; comparador de língua/segurança, sem equivalência automática a PT-PT ou reconciliação."
+R1008,add_to_worklist,Dataset e avaliação de hospital course com modelos e validação clínica; útil para escolher métricas e splits.
+R1422,add_to_worklist,Coleções de teste EHR com juízos de relevância humanos e baselines de IR; confirmar o limite entre descoberta de coortes e consulta individual.
+R1440,add_to_worklist,"Incorpora negação, temporalidade e experienciador em índices/queries de recuperação clínica."
+R1471,add_to_worklist,Expansão de queries adaptada ao contexto da revisão de registos; comparador de recuperação sem orquestração complexa.
+R1498,add_to_worklist,Dataset anotado de perguntas sobre registos individuais; referência de desenho e fiabilidade da anotação.
+R1505,add_to_worklist,Audita limitações de emrQA e generalização de perguntas; evita equiparar score alto a raciocínio clínico.
+R1528,add_to_worklist,"Avaliação de QA específica do doente; resumo curto, confirmar amostra e método no texto integral."
+R1540,add_to_worklist,Interface de perguntas sobre notas com comparação de embeddings/modelos e limitações de alucinação.
+R1553,add_to_worklist,"Deteção/localização/correção de erros em notas; comparação adjacente de avaliação factual, não prova de alertas de interação."
+R1555,add_to_worklist,Correção de erros pontuais em notas; enquadramento de factualidade e limites da intervenção humana.
+R1587,add_to_worklist,Confiança e compromisso entre responder corretamente e abster-se em agentes EHR.
+R1590,add_to_worklist,"Perguntas ambíguas, clarificação e resolução de valores em agentes de consulta de bases clínicas."
+R1612,add_to_worklist,QA fundamentada executada localmente; comparador de viabilidade e recursos sem presumir segurança clínica.
+R1614,add_to_worklist,QA sobre notas finlandesas com avaliação de variantes semânticas e erros clinicamente relevantes.
+R1623,add_to_worklist,"Pipeline por etapas para evidência, resposta e alinhamento de citações; comparar com alternativas fixas."
+R1624,add_to_worklist,"Treino de tool-calling em grafos FHIR; comparar correção e orçamento, sem exigir RL no nosso protótipo."
+R1639,add_to_worklist,Deteção de inconsistências com verificação contextual; inclui confusões temporais e convenções de prescrição.
+R1648,add_to_worklist,Benchmark longitudinal com fronteira de informação anterior à decisão e condições de acesso à evidência.
+R1649,add_to_worklist,Geração validada de QA a partir de EHR longitudinal; discute omissões e atualização do benchmark.
+R0481,not_added_related_report,"Same first four authors, 99 ED encounters, kNN prompting and matching summary ratings as published R0050; choose final report for first reading. Not a scientific exclusion."
+R0397,not_promoted,"Missing-value recovery/auxiliary diagnosis roadmap; lower direct relevance than status-at-T, evidence retrieval and reconciliation. Remains retained in annex; not excluded to meet a quota."

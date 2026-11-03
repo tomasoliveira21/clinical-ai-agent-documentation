@@ -1,0 +1,137 @@
+{
+  "record_id": "R0529",
+  "checked_utc": "2026-11-03T00:08:29.861228+00:00",
+  "scope": "Targeted primary supplement search using only links observed in Research Square raw HTML/public file metadata; reappraisal recommendation only. No FT snapshot or root override mutated.",
+  "report": {
+    "title": "Markovian Representation Learning for Longitudinal Electronic Health Records",
+    "doi": "10.21203/rs.3.rs-8935515/v1",
+    "version": "Research Square v1 posted February 24, 2026",
+    "source_path": "/Users/tomasoliveira21/Documents/ChatGPT/Tese/output/prisma-deep-audit-2026-11-02/fulltext-alternatives-1/R0529.txt",
+    "pdf_path": "/Users/tomasoliveira21/Documents/ChatGPT/Tese/output/prisma-deep-audit-2026-11-02/fulltext-alternatives-1/R0529.pdf",
+    "pages": 14,
+    "pdf_sha256": "2305639d606e0492ea0bfa432116d03466cacd3a3184cb793acfdec97dfb4a8c",
+    "identity_status": "title DOI version confirmed in PDF front and primary public metadata"
+  },
+  "supplement_check": {
+    "original_page_source": "https://doi.org/10.21203/rs.3.rs-8935515/v1",
+    "canonical_url_observed_and_requested": "https://www.researchsquare.com/article/rs-8935515/v1",
+    "primary_page_raw_path": "/Users/tomasoliveira21/Documents/ChatGPT/Tese/output/prisma-deep-audit-2026-11-02/R0529-supplement-evidence/researchsquare-v1.html",
+    "primary_page_sha256": "b2d42d8a140c4264a125caa73e9c2c69625fee22c936d4d47e120b7239f7c744",
+    "public_file_metadata_path": "/Users/tomasoliveira21/Documents/ChatGPT/Tese/output/prisma-deep-audit-2026-11-02/R0529-supplement-evidence/researchsquare-public-file-metadata.json",
+    "public_file_array_location": "props.pageProps.initialData.files",
+    "visible_file_count": 1,
+    "observed_files": [
+      {
+        "id": 103505463,
+        "role": "manuscript-pdf",
+        "title": "",
+        "display": "",
+        "filename": "20269HealthFM5.pdf",
+        "url": "https://assets-eu.researchsquare.com/files/rs-8935515/v1_covered_201d35de-ebc9-4d00-a1d7-d4f7cb0a8a4d.pdf",
+        "size": 269442,
+        "visible": true
+      }
+    ],
+    "supplement_or_attachment_link_found": false,
+    "supplement_retrieved": false,
+    "scope_limit": "No publicly linked supplement was found on this page and its embedded public file list; this does not establish that no private/unlinked supplement exists. No guessed endpoint, asset ID, alternate study or search query was used.",
+    "citation_download_attempt": {
+      "url": "https://www.researchsquare.com/article/rs-8935515/latest.pdf",
+      "url_basis": "citation_pdf_url observed in primary HTML",
+      "retrieved_bytes": 269442,
+      "is_pdf": true,
+      "sha256": "2305639d606e0492ea0bfa432116d03466cacd3a3184cb793acfdec97dfb4a8c",
+      "pages": 14
+    },
+    "citation_download_path": "/Users/tomasoliveira21/Documents/ChatGPT/Tese/output/prisma-deep-audit-2026-11-02/R0529-supplement-evidence/citation-download.pdf",
+    "citation_pdf_byte_identical_to_inspected_manuscript": true,
+    "appendix_in_main_pdf": "No appendix/supplement identified after Methods/Experiments/Discussion; references begin on PDF page8 and extend through page14.",
+    "attempt_log_path": "/Users/tomasoliveira21/Documents/ChatGPT/Tese/output/prisma-deep-audit-2026-11-02/R0529-supplement-evidence/attempt-result.json"
+  },
+  "sections_inspected": [
+    {
+      "section": "3 Methods: Problem Setup and latent representation method",
+      "source_path": "/Users/tomasoliveira21/Documents/ChatGPT/Tese/output/prisma-deep-audit-2026-11-02/fulltext-alternatives-1/R0529.txt",
+      "line_start": 124,
+      "line_end": 246,
+      "finding": "Mathematical cohort N is symbolic; representation/transition method is described."
+    },
+    {
+      "section": "4 Experiments; Tables1-3",
+      "source_path": "/Users/tomasoliveira21/Documents/ChatGPT/Tese/output/prisma-deep-audit-2026-11-02/fulltext-alternatives-1/R0529.txt",
+      "line_start": 247,
+      "line_end": 322,
+      "pdf_page": 6,
+      "visual_table_check": true,
+      "finding": "Input modalities and broad deidentified inpatient/primary-care populations are stated; no named dataset/hospital, cohort size, study dates or concrete cohort selection identifies the actual data used. Five random seeds describe model repetitions, not sample denominators."
+    },
+    {
+      "section": "4.1 Agentic Reasoning; Table4",
+      "source_path": "/Users/tomasoliveira21/Documents/ChatGPT/Tese/output/prisma-deep-audit-2026-11-02/fulltext-alternatives-1/R0529.txt",
+      "line_start": 323,
+      "line_end": 366,
+      "pdf_page": 7,
+      "visual_table_check": true,
+      "finding": "Claims clinician-adjudicated trajectory/cohort retrieval, with P@5, Likert usefulness and median time-to-cohort. Does not identify evaluated query/task set, number of queries, evaluated patient/cohort pool or judged proposal count."
+    },
+    {
+      "section": "5 Discussion and complete report structural check",
+      "source_path": "/Users/tomasoliveira21/Documents/ChatGPT/Tese/output/prisma-deep-audit-2026-11-02/fulltext-alternatives-1/R0529.txt",
+      "line_start": 373,
+      "line_end": 410,
+      "finding": "Acknowledges reliance on predictive benchmarks; no additional concrete pilot/data design was identified. Supplementary material is mentioned at end of section4.1 but not linked on the primary landing page."
+    }
+  ],
+  "c3_component_assessment": {
+    "task_identifiable": "Yes: trajectory search over patient latent trajectories, mode attribution and cohort proposition. Treats this as potentially eligible C1; does not reject because retrieval spans different patients.",
+    "data_modalities_identifiable": "Yes: longitudinal deidentified EHR events/notes, with inpatient and longitudinal primary-care populations described generically.",
+    "actual_evaluated_corpus_or_cohort_identifiable": "No: no dataset identity or source site/cohort definition, sample size or period ties the experiments/pilot to an identifiable set of records. This is more than absence of open data.",
+    "core_computational_method_identifiable": "Yes: latent Markov representations and three agentic capabilities are described.",
+    "pilot_relevance_rule_identifiable": "Partly: clinically coherent with intended latent mode is given as a judgment rule. An independently annotated gold standard is not mandatory for C2 and its absence alone is not an exclusion.",
+    "pilot_items_and_denominators_identifiable": "No: it remains unclear which/how many queries, records/cohorts or proposals were actually judged to produce P@5 and usefulness/time values.",
+    "clinician_number_and_profile": "Not stated; a reporting/quality limitation, not the sole exclusion ground.",
+    "numerical_result_status": "Results are explicitly reported; the audit does not infer fabricated/nonexistent experiments. It cannot identify the concrete empirical sample supporting the eligible component."
+  },
+  "evidence": [
+    {
+      "source_path": "/Users/tomasoliveira21/Documents/ChatGPT/Tese/output/prisma-deep-audit-2026-11-02/fulltext-alternatives-1/R0529.txt",
+      "source_url": "https://assets-eu.researchsquare.com/files/rs-8935515/v1_covered_201d35de-ebc9-4d00-a1d7-d4f7cb0a8a4d.pdf",
+      "pdf_page": 7,
+      "text_line": 352,
+      "supporting_quote": "Table 4 summarizes pilot evaluation with clinician adjudic ation.",
+      "evidence_char_offsets": {
+        "start": 23154,
+        "end": 23219
+      }
+    },
+    {
+      "source_path": "/Users/tomasoliveira21/Documents/ChatGPT/Tese/output/prisma-deep-audit-2026-11-02/fulltext-alternatives-1/R0529.txt",
+      "source_url": "https://assets-eu.researchsquare.com/files/rs-8935515/v1_covered_201d35de-ebc9-4d00-a1d7-d4f7cb0a8a4d.pdf",
+      "pdf_page": 7,
+      "text_line": 366,
+      "supporting_quote": "provided in the supplementary material.",
+      "evidence_char_offsets": {
+        "start": 24788,
+        "end": 24827
+      }
+    }
+  ],
+  "recommendation": {
+    "decision": "EXCLUDE_FULLTEXT",
+    "criterion": "E6",
+    "reason_pt": "A secção 4.1 afirma um piloto de recuperação de trajetórias/coortes com métricas próprias, mas o relatório não identifica o corpus/coorte efetivamente avaliado nem o conjunto e unidade de consultas/propostas julgadas que originaram a Tabela4. O critério genérico de coerência clínica é descrito; os dados e a composição da avaliação concreta permanecem indeterminados após inspeção de métodos, resultados e tabelas. C3 insuficiente para este componente C1.",
+    "boundary_rationale_pt": "Não é E4: há recuperação clínica declarada. Não é E5: o artigo afirma avaliação empírica e apresenta resultados. A recomendação E6 funda-se em impossibilidade de identificar os dados e a avaliação do componente elegível, não em falta de acesso ao suplemento, ausência de código público, N de clínicos isoladamente ou replicabilidade perfeita.",
+    "strongest_inclusion_argument_pt": "A descrição genérica das modalidades e das três métricas identifica o tipo de experimento. Se C3 for operacionalizado apenas como identificação desse tipo, INCLUDE_CORE com problemas de reporte seria coerente; a recomendação adota o limiar de identificar a avaliação concreta que sustenta os resultados, sem exigir dados abertos ou gold independente.",
+    "confidence": "high_on_documented_omissions; criterion_threshold_requires_root_adjudication",
+    "scope": "Recommendation only; existing NEEDS_ADJUDICATION row and root final overrides were not modified."
+  },
+  "mutations": {
+    "fulltext_audit_1_written": false,
+    "root_final_overrides_written": false,
+    "outputs_written": [
+      "/Users/tomasoliveira21/Documents/ChatGPT/Tese/output/prisma-deep-audit-2026-11-02/R0529-supplement-check.json",
+      "/Users/tomasoliveira21/Documents/ChatGPT/Tese/output/prisma-deep-audit-2026-11-02/R0529-supplement-check.md"
+    ],
+    "retrieval_evidence_directory": "/Users/tomasoliveira21/Documents/ChatGPT/Tese/output/prisma-deep-audit-2026-11-02/R0529-supplement-evidence"
+  }
+}

@@ -1,0 +1,183 @@
+{
+  "checks": {
+    "one_sheet_same_name": true,
+    "192_unique_ids_same_order": true,
+    "repo_codes_unchanged": true,
+    "84_known_repo_codes": true,
+    "human_values_and_formulas_preserved": true,
+    "counters_formulas_preserved": true,
+    "counter_values_192_84_human_count": true,
+    "freeze_two_columns_seven_rows": true,
+    "human_data_validation_preserved": true,
+    "native_table_identity_range_preserved": true,
+    "native_table_headers_match_sheet": true,
+    "native_table_style_preserved": true,
+    "no_native_formula_error_cells": true,
+    "native_table_filter_present": true,
+    "column_widths_hidden_preserved": true,
+    "original_title_header_heights_preserved": true,
+    "no_unapproved_value_formula_changes": true,
+    "cell_styles_preserved": true
+  },
+  "errors": [],
+  "unexpected_value_formula_changes": [],
+  "unexpected_style_changes": [],
+  "native_formula_errors": {},
+  "source_sha256": "af5ea10d2f2fb24780d393facb9dd41588efab96283c370c57e772e151a32b12",
+  "output_sha256": "41c53fac88731842800a26673302289f0a8370b5534c67036235560ed032c9c1",
+  "source_columns": {
+    "1": {
+      "width": "12",
+      "hidden": "0",
+      "customWidth": "1"
+    },
+    "2": {
+      "width": "24",
+      "hidden": "0",
+      "customWidth": "1"
+    },
+    "3": {
+      "width": "85",
+      "hidden": "0",
+      "customWidth": "1"
+    },
+    "4": {
+      "width": "31",
+      "hidden": "0",
+      "customWidth": "1"
+    },
+    "5": {
+      "width": "32",
+      "hidden": "0",
+      "customWidth": "1"
+    },
+    "6": {
+      "width": "24",
+      "hidden": "0",
+      "customWidth": "1"
+    },
+    "7": {
+      "width": "20",
+      "hidden": "0",
+      "customWidth": "1"
+    },
+    "8": {
+      "width": "55",
+      "hidden": "0",
+      "customWidth": "1"
+    },
+    "9": {
+      "width": "105",
+      "hidden": "0",
+      "customWidth": "1"
+    },
+    "10": {
+      "width": "9",
+      "hidden": "0",
+      "customWidth": "1"
+    },
+    "11": {
+      "width": "58",
+      "hidden": "0",
+      "customWidth": "1"
+    },
+    "12": {
+      "width": "105",
+      "hidden": "0",
+      "customWidth": "1"
+    },
+    "13": {
+      "width": "20",
+      "hidden": "0",
+      "customWidth": "1"
+    },
+    "14": {
+      "width": "36",
+      "hidden": "0",
+      "customWidth": "1"
+    },
+    "15": {
+      "width": "27",
+      "hidden": "0",
+      "customWidth": "1"
+    }
+  },
+  "output_columns": {
+    "1": {
+      "width": "12",
+      "hidden": "0",
+      "customWidth": "1"
+    },
+    "2": {
+      "width": "24",
+      "hidden": "0",
+      "customWidth": "1"
+    },
+    "3": {
+      "width": "85",
+      "hidden": "0",
+      "customWidth": "1"
+    },
+    "4": {
+      "width": "31",
+      "hidden": "0",
+      "customWidth": "1"
+    },
+    "5": {
+      "width": "32",
+      "hidden": "0",
+      "customWidth": "1"
+    },
+    "6": {
+      "width": "24",
+      "hidden": "0",
+      "customWidth": "1"
+    },
+    "7": {
+      "width": "20",
+      "hidden": "0",
+      "customWidth": "1"
+    },
+    "8": {
+      "width": "55",
+      "hidden": "0",
+      "customWidth": "1"
+    },
+    "9": {
+      "width": "105",
+      "hidden": "0",
+      "customWidth": "1"
+    },
+    "10": {
+      "width": "9",
+      "hidden": "0",
+      "customWidth": "1"
+    },
+    "11": {
+      "width": "58",
+      "hidden": "0",
+      "customWidth": "1"
+    },
+    "12": {
+      "width": "105",
+      "hidden": "0",
+      "customWidth": "1"
+    },
+    "13": {
+      "width": "20",
+      "hidden": "0",
+      "customWidth": "1"
+    },
+    "14": {
+      "width": "36",
+      "hidden": "0",
+      "customWidth": "1"
+    },
+    "15": {
+      "width": "27",
+      "hidden": "0",
+      "customWidth": "1"
+    }
+  },
+  "formula_validation_engine": "Artifact Tool recalculation and read-only OpenXML cached-result/formula checks; Microsoft Excel not invoked by this checker."
+}

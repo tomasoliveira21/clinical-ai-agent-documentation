@@ -1,0 +1,274 @@
+{
+  "created_at": "2026-11-03",
+  "purpose": "Directed supplement checks for root adjudication; historical audit files and protected bibliography unchanged.",
+  "appraiser": "assistant /root/audit_exclusions_c",
+  "decisions_are_recommendations_for_root": true,
+  "records": [
+    {
+      "record_id": "R0724",
+      "title": "Evaluation of Large Language Models for Structured Data Extraction From Interstitial Lung Disease Clinical Notes: Comparative Study",
+      "recommended_decision": "INCLUDE_CORE",
+      "criterion": null,
+      "confidence": "high",
+      "appraisal_method": "section-based assistant appraisal of original article and complete relevant appendices; not an independent human review",
+      "reason_pt": "Inclui subtarefas empiricamente avaliadas de consulta do estado clínico atual: os prompts 4 e 5 distinguem fármacos em uso nesta visita de início apenas planeado e uso anterior suspenso; o prompt 9 distingue agravamento atual de agravamento anterior, estabilidade ou melhoria. O apêndice 4 reporta resultados separados para estes prompts. A classificação do fenótipo ILD constitui outra componente e não é a razão de inclusão. A transferência é limitada a uma nota recente por doente, regras explícitas e respostas binárias, sem avaliação de reconciliação entre sistemas nem desfechos de segurança terapêutica.",
+      "report_identity_status": "VERIFIED_PRIMARY_REPORT_AND_MATCHING_PUBLISHER_APPENDICES",
+      "doi": "10.2196/90547",
+      "pmcid": "PMC13354945",
+      "publication_date": "2026-06-26",
+      "report_language": "English",
+      "within_cutoff": true,
+      "source_url": "https://www.jmir.org/2026/1/e90547",
+      "source_path": "/Users/tomasoliveira21/Documents/ChatGPT/Tese/output/prisma-deep-audit-2026-11-02/adjudication-supplement-sources-c/R0724-primary.xml",
+      "sections_inspected": [
+        "Primary JATS: cohort, prompt engineering, ground truth, model evaluation, results and supplementary-item identities",
+        "Multimedia Appendix 1: complete S1, all 10 binary prompts and multiclass prompt; S2 inspected for identity/context",
+        "Multimedia Appendix 4: workbook Tables S1–S5, with direct eligibility evidence in S3 (per-prompt accuracy) and S4 (per-prompt agreement)"
+      ],
+      "eligible_task_facts_pt": [
+        "Q4: estado atual de nintedanib/pirfenidona; início apenas recomendado ou planeado não conta, nem fármaco anterior suspenso sem reinício.",
+        "Q5: estado atual de imunossupressores listados; diferencia intenção de começar e suspensão sem reinício.",
+        "Q9: progressão respiratória nesta visita, incluindo comparação com necessidade prévia de oxigénio e saturação; agravamento passado com estado atual estável/melhorado não conta.",
+        "As restantes perguntas cobrem presença/tipo de ILD e hospitalização respiratória; não é necessário alargar C1 para aceitar fenotipagem isolada."
+      ],
+      "evaluation_facts": {
+        "data": "Most recent ILD clinic note from 100 validation patients; separate 10-patient prompt engineering cohort; reference consensus of 3 ILD physicians; 12 LLMs, 10 repeated runs.",
+        "table_S3_accuracy_percent": {
+          "Q4_current_antifibrotic": {
+            "LLM_range": [
+              76.8,
+              100.0
+            ],
+            "ILD_physicians": 98.0
+          },
+          "Q5_current_immunosuppression": {
+            "LLM_range": [
+              67.9,
+              99.0
+            ],
+            "ILD_physicians": 96.0
+          },
+          "Q9_current_progression": {
+            "LLM_range": [
+              80.5,
+              91.0
+            ],
+            "ILD_physicians": 89.0
+          }
+        },
+        "C2_interpretation": "Eligible medication/temporal-state questions have their own measured accuracy; this is not eligibility inferred solely from an example prompt or overall phenotype scores."
+      },
+      "section_char_ranges": [
+        {
+          "source_path": "/Users/tomasoliveira21/Documents/ChatGPT/Tese/output/prisma-deep-audit-2026-11-02/adjudication-supplement-sources-c/R0724-app1-primary.txt",
+          "start": 4501,
+          "end": 5215,
+          "offset_unit": "Unicode characters, zero based, end exclusive"
+        },
+        {
+          "source_path": "/Users/tomasoliveira21/Documents/ChatGPT/Tese/output/prisma-deep-audit-2026-11-02/adjudication-supplement-sources-c/R0724-app1-primary.txt",
+          "start": 5215,
+          "end": 6189,
+          "offset_unit": "Unicode characters, zero based, end exclusive"
+        },
+        {
+          "source_path": "/Users/tomasoliveira21/Documents/ChatGPT/Tese/output/prisma-deep-audit-2026-11-02/adjudication-supplement-sources-c/R0724-app1-primary.txt",
+          "start": 10663,
+          "end": 12005,
+          "offset_unit": "Unicode characters, zero based, end exclusive"
+        },
+        {
+          "source_path": "/Users/tomasoliveira21/Documents/ChatGPT/Tese/output/prisma-deep-audit-2026-11-02/adjudication-supplement-sources-c/R0724-app4-primary.txt",
+          "start": 9694,
+          "end": 11413,
+          "offset_unit": "Unicode characters, zero based, end exclusive"
+        }
+      ],
+      "supporting_quote": "previously on one of these medications, but they have been discontinued",
+      "word_count": 11,
+      "evidence_char_offsets": {
+        "source_path": "/Users/tomasoliveira21/Documents/ChatGPT/Tese/output/prisma-deep-audit-2026-11-02/adjudication-supplement-sources-c/R0724-app1-primary.txt",
+        "start": 5029,
+        "end": 5100,
+        "offset_unit": "Unicode characters, zero based, end exclusive"
+      },
+      "primary_sources": [
+        {
+          "path": "/Users/tomasoliveira21/Documents/ChatGPT/Tese/output/prisma-deep-audit-2026-11-02/adjudication-supplement-sources-c/R0724-primary.xml",
+          "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC13354945/fullTextXML",
+          "kind": "genuine primary JATS XML",
+          "sha256": "b74911fb567d735e3bc7dff361109af235f47827d66a3f8e7fb0df6b1e4bf00c",
+          "bytes": 107335
+        },
+        {
+          "path": "/Users/tomasoliveira21/Documents/ChatGPT/Tese/output/prisma-deep-audit-2026-11-02/adjudication-supplement-sources-c/R0724-app1-primary.docx",
+          "url": "https://www.jmir.org/api/download?alt_name=jmir_v28i1e90547_app1.docx&filename=8505b8115bc9babbb307b2b17672c6a1.docx",
+          "kind": "genuine publisher DOCX, ZIP signature verified",
+          "sha256": "be8601735fe809a11df9cce52f11f5a36f15808ed62736be5fb78eb94d948e95",
+          "bytes": 26200
+        },
+        {
+          "path": "/Users/tomasoliveira21/Documents/ChatGPT/Tese/output/prisma-deep-audit-2026-11-02/adjudication-supplement-sources-c/R0724-app1-primary.txt",
+          "url": "https://www.jmir.org/api/download?alt_name=jmir_v28i1e90547_app1.docx&filename=8505b8115bc9babbb307b2b17672c6a1.docx",
+          "kind": "plain-text extraction of publisher DOCX paragraphs",
+          "sha256": "c6f0c2814cd7b2baefbfdf64ed270512fef8af585a231ed977832567370f1253",
+          "bytes": 17403
+        },
+        {
+          "path": "/Users/tomasoliveira21/Documents/ChatGPT/Tese/output/prisma-deep-audit-2026-11-02/adjudication-supplement-sources-c/R0724-app4-primary.xlsx",
+          "url": "https://www.jmir.org/api/download?alt_name=jmir_v28i1e90547_app4.xlsx&filename=6eaf24413fbd2522d1672bd345832651.xlsx",
+          "kind": "genuine publisher XLSX, ZIP signature verified",
+          "sha256": "7ae9b80d26041f1c6075c47cf2b2ed24fc09cd0990ab7b334390fe957305208b",
+          "bytes": 20606
+        },
+        {
+          "path": "/Users/tomasoliveira21/Documents/ChatGPT/Tese/output/prisma-deep-audit-2026-11-02/adjudication-supplement-sources-c/R0724-app4-primary.txt",
+          "url": "https://www.jmir.org/api/download?alt_name=jmir_v28i1e90547_app4.xlsx&filename=6eaf24413fbd2522d1672bd345832651.xlsx",
+          "kind": "plain-text cell extraction, sheet names and coordinates preserved",
+          "sha256": "c7eeddbec4249638d785c24c4a7e4d4d290d2d3566dfbc98474d85ec2d1b5386",
+          "bytes": 14591
+        }
+      ],
+      "retrieval_notes_pt": [
+        "A primeira tentativa PMC /bin/...app1.docx devolveu HTML 404; a resposta de erro foi guardada como R0724-pmc-appendix-404.html e NÃO foi usada como apêndice.",
+        "A página JMIR via requests devolveu 202 sem conteúdo e a API Europe PMC de suplementos expirou; os links de download observados na página primária JMIR foram recuperados com HTTP 200 e assinatura ZIP."
+      ],
+      "version_note": "Final JMIR article and appendices published 26 June 2026; primary publisher page links earlier preprint first posted 30 December 2025. Same report family; do not count the preprint as a separate study.",
+      "historical_classifications_modified": false
+    },
+    {
+      "record_id": "R0628",
+      "title": "A large language model digital patient system enhances ophthalmology history taking skills",
+      "recommended_decision": "INCLUDE_CORE",
+      "criterion": null,
+      "confidence": "high",
+      "appraisal_method": "section-based assistant appraisal plus direct visual inspection of original Fig. 2d/e/g and Supplementary Fig. 2; not an independent human review",
+      "reason_pt": "A Figura 2d estabelece avaliação de respostas a perguntas do médico com a nota individual do doente como contexto: cinco LLMs geram respostas que são comparadas em pares por oftalmologistas; as Figuras 2e/g apresentam os resultados. Esta evidência sustenta QA sobre registos para além da implementação do doente virtual e dos resultados educativos. A avaliação mistura tarefas e não publica precisão factual ou resultados separados para QA, nem a lista completa das 50 instruções; estes limites reduzem a transferibilidade, mas C2 não exige um endpoint quantitativo separado por subtarefa.",
+      "report_identity_status": "VERIFIED_PRIMARY_REPORT_SUPPLEMENT_AND_FIGURE",
+      "doi": "10.1038/s41746-025-01841-6",
+      "pmcid": "PMC12322286",
+      "publication_date": "2025-08-04",
+      "report_language": "English",
+      "experiment_language": "Chinese",
+      "within_cutoff": true,
+      "source_url": "https://www.nature.com/articles/s41746-025-01841-6",
+      "source_path": "/Users/tomasoliveira21/Documents/ChatGPT/Tese/output/prisma-deep-audit-2026-11-02/fulltext/R0628.txt",
+      "sections_inspected": [
+        "Main Results: ophthalmic dataset construction, LLM selection and fine-tuning; Fig. 2 caption; knowledge base construction and LLMDP development",
+        "Main Methods: dataset construction, 50-task model comparison and system development",
+        "Original publisher Fig. 2: direct visual inspection of panels d, e and g (QA inputs and human pairwise comparison/results)",
+        "Supplementary Note 2 pp. 7–13: dataset construction and EHR/dialogue examples",
+        "Supplementary Note 3 pp. 14–15: LLM versions only, not task inventory",
+        "Supplementary Fig. 2 p. 16: direct visual inspection of note-grounded answering and fallback prompts",
+        "Supplementary Tables 6–7 pp. 17–25: patient note components and patient-profile structure",
+        "Authors public repository README, file inventory and implementation code: no separate 50-task inventory or benchmark evaluation file identified"
+      ],
+      "eligible_task_facts_pt": [
+        "O painel d da Figura 2 principal liga perguntas de um médico a uma nota do doente com queixa principal e doença atual; a instrução pede resposta usando essa nota, seguida de comparação em pares entre outputs de cinco modelos.",
+        "A legenda e Methods identificam 50 tarefas chinesas e dois oftalmologistas a comparar outputs anonimizados; a mistura inclui extração EHR, conhecimento e paráfrases. Não se assume que todas as 50 tarefas sejam QA elegível.",
+        "A Figura 2g mostra preferência humana agregada pelo modelo afinado: contra GPT-3.5 Turbo, win/tie/loss de 0.18/0.74/0.08. Estes valores não são métricas isoladas de fidelidade ao registo.",
+        "A implementação cria respostas e uma base de conhecimento a partir das notas; o suplemento mostra fallback para a nota completa. Implementação e exemplos de treino, isoladamente, não demonstrariam C2.",
+        "Os ensaios educativos avaliam estudantes; a recomendação de core assenta na comparação computacional de QA representada na Figura 2, não apenas na melhoria pedagógica."
+      ],
+      "resolved_question_pt": "Há avaliação de uma tarefa elegível: a Figura 2d mostra explicitamente QA com contexto da nota, dentro do processo de comparação empírica. Não foi recuperada uma lista individual das 50 tarefas, e o suplemento não a contém; não se deve alegar inspeção de tal lista.",
+      "visual_evidence": {
+        "source_path": "/Users/tomasoliveira21/Documents/ChatGPT/Tese/output/prisma-deep-audit-2026-11-02/adjudication-supplement-sources-c/R0628-main-Fig2.png",
+        "source_url": "https://media.springernature.com/lw1200/springer-static/image/art%3A10.1038%2Fs41746-025-01841-6/MediaObjects/41746_2025_1841_Fig2_HTML.png",
+        "panel": "2d, with results in 2e and 2g",
+        "inspection": "Direct image inspection; top-to-bottom diagram links doctor questions and individual patient note to answering prompt, five LLM outputs, then paired win/tie/loss. No OCR transcription or invented text offset assigned to image."
+      },
+      "supplement_visual_evidence": {
+        "source_path": "/Users/tomasoliveira21/Documents/ChatGPT/Tese/output/prisma-deep-audit-2026-11-02/adjudication-supplement-sources-c/R0628-supplement-page16-image0.png",
+        "original_pdf_path": "/Users/tomasoliveira21/Documents/ChatGPT/Tese/output/prisma-deep-audit-2026-11-02/adjudication-supplement-sources-c/R0628-supplement.pdf",
+        "page_1_based": 16,
+        "figure": "Supplementary Fig. 2",
+        "inspection": "Complete embedded image extracted with pypdf and visually inspected; patient-role QA and whole-note fallback are implementation evidence."
+      },
+      "section_char_ranges": [
+        {
+          "source_path": "/Users/tomasoliveira21/Documents/ChatGPT/Tese/output/prisma-deep-audit-2026-11-02/fulltext/R0628.txt",
+          "start": 8178,
+          "end": 11523,
+          "offset_unit": "Unicode characters, zero based, end exclusive"
+        },
+        {
+          "source_path": "/Users/tomasoliveira21/Documents/ChatGPT/Tese/output/prisma-deep-audit-2026-11-02/fulltext/R0628.txt",
+          "start": 40899,
+          "end": 44415,
+          "offset_unit": "Unicode characters, zero based, end exclusive"
+        },
+        {
+          "source_path": "/Users/tomasoliveira21/Documents/ChatGPT/Tese/output/prisma-deep-audit-2026-11-02/adjudication-supplement-sources-c/R0628-supplement.txt",
+          "start": 8322,
+          "end": 21263,
+          "offset_unit": "Unicode characters, zero based, end exclusive"
+        },
+        {
+          "source_path": "/Users/tomasoliveira21/Documents/ChatGPT/Tese/output/prisma-deep-audit-2026-11-02/adjudication-supplement-sources-c/R0628-supplement.txt",
+          "start": 21263,
+          "end": 24273,
+          "offset_unit": "Unicode characters, zero based, end exclusive"
+        }
+      ],
+      "supporting_quote": "Two ophthalmologists compared the output of the two anonymized LLMs.",
+      "word_count": 10,
+      "evidence_char_offsets": {
+        "source_path": "/Users/tomasoliveira21/Documents/ChatGPT/Tese/output/prisma-deep-audit-2026-11-02/fulltext/R0628.txt",
+        "start": 9140,
+        "end": 9208,
+        "offset_unit": "Unicode characters, zero based, end exclusive"
+      },
+      "primary_sources": [
+        {
+          "path": "/Users/tomasoliveira21/Documents/ChatGPT/Tese/output/prisma-deep-audit-2026-11-02/fulltext/R0628.txt",
+          "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC12322286/fullTextXML",
+          "kind": "canonical text of genuine primary article JATS",
+          "sha256": "4332e8a6df1b3fc88e7584d7bd53d166becb0f507914d10489d9ba4a45a77d51",
+          "bytes": 63272
+        },
+        {
+          "path": "/Users/tomasoliveira21/Documents/ChatGPT/Tese/output/prisma-deep-audit-2026-11-02/adjudication-supplement-sources-c/R0628-nature.html",
+          "url": "https://www.nature.com/articles/s41746-025-01841-6",
+          "kind": "primary publisher article HTML with observed supplement and figure URLs",
+          "sha256": "f4b03937cd6bfdf45b365de81c1f9001a70ce6ac356ee21f7f1abac7c6792c00",
+          "bytes": 525282
+        },
+        {
+          "path": "/Users/tomasoliveira21/Documents/ChatGPT/Tese/output/prisma-deep-audit-2026-11-02/adjudication-supplement-sources-c/R0628-supplement.pdf",
+          "url": "https://static-content.springer.com/esm/art%3A10.1038%2Fs41746-025-01841-6/MediaObjects/41746_2025_1841_MOESM1_ESM.pdf",
+          "kind": "genuine publisher PDF, 37 pages",
+          "sha256": "7f6a5da114ad64248d85a27a9fef6acdffd4f456c03d731969b387b30939d298",
+          "bytes": 1814707
+        },
+        {
+          "path": "/Users/tomasoliveira21/Documents/ChatGPT/Tese/output/prisma-deep-audit-2026-11-02/adjudication-supplement-sources-c/R0628-supplement.txt",
+          "url": "https://static-content.springer.com/esm/art%3A10.1038%2Fs41746-025-01841-6/MediaObjects/41746_2025_1841_MOESM1_ESM.pdf",
+          "kind": "pypdf extraction of complete supplement",
+          "sha256": "b47c8163105ef26b14a6b72f3dee5eeb21fccace64ea4814dc0efe63d9aa18d3",
+          "bytes": 55915
+        },
+        {
+          "path": "/Users/tomasoliveira21/Documents/ChatGPT/Tese/output/prisma-deep-audit-2026-11-02/adjudication-supplement-sources-c/R0628-main-Fig2.png",
+          "url": "https://media.springernature.com/lw1200/springer-static/image/art%3A10.1038%2Fs41746-025-01841-6/MediaObjects/41746_2025_1841_Fig2_HTML.png",
+          "kind": "original publisher figure, directly visually inspected",
+          "sha256": "64aba9c5b872580833370aee7b18ac1bcd17522ac46f233642de4fdc6c1189be",
+          "bytes": 544118
+        }
+      ],
+      "retrieval_notes_pt": [
+        "O URL PMC do suplemento tentado previamente pelo agente principal falhou. O HTML Nature expôs um URL Springer static-content e esse PDF foi recuperado com HTTP 200, assinatura PDF e 37 páginas.",
+        "O repositório público dos autores contém README, código da aplicação e ficheiro de casos, mas não uma lista dos 50 testes. Apenas README/código e inventário foram recuperados; a folha de casos não foi descarregada. Não se tratou este código atual como snapshot congelado da publicação."
+      ],
+      "author_repository": {
+        "url": "https://github.com/pangjianyu-sunivers/LLMDP",
+        "observed_at": "2026-11-03",
+        "inventory_path": "/Users/tomasoliveira21/Documents/ChatGPT/Tese/output/prisma-deep-audit-2026-11-02/adjudication-supplement-sources-c/R0628-authors-repository-tree.json",
+        "readme_path": "/Users/tomasoliveira21/Documents/ChatGPT/Tese/output/prisma-deep-audit-2026-11-02/adjudication-supplement-sources-c/R0628-author-README.md",
+        "implementation_path": "/Users/tomasoliveira21/Documents/ChatGPT/Tese/output/prisma-deep-audit-2026-11-02/adjudication-supplement-sources-c/R0628-author-new_DTP_exam.py",
+        "publication_commit_verified": false
+      },
+      "version_note": "English npj Digital Medicine article published 4 August 2025, within cutoff. Supplement and figure share article DOI and publisher file stem; no additional independent report or dataset version established.",
+      "historical_classifications_modified": false
+    }
+  ]
+}

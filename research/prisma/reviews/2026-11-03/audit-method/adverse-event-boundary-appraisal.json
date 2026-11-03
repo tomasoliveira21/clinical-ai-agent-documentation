@@ -1,0 +1,318 @@
+{
+  "created_at": "2026-11-03",
+  "purpose": "Directed C1 boundary appraisal of non-medication adverse-event classifiers, based only on already available primary originals. No new search queries or downloads.",
+  "appraiser": "assistant /root/audit_exclusions_c",
+  "decisions_are_recommendations_for_root": true,
+  "consistent_operational_boundary_pt": [
+    "A segurança delimitada C1 indicada no protocolo incide em medicação/alergias; não se alarga automaticamente a qualquer classificação de doença/evento adverso hospitalar.",
+    "Datas, janelas, negação, certeza e estado como critérios de gold/features não constituem por si uma tarefa independente de consulta temporal. Deve haver um alvo funcional de consulta/estado/cronologia efetivamente avaliado; não se exige necessariamente uma métrica quantitativa separada se houver avaliação qualitativa/funcional dessa tarefa.",
+    "A decisão não decorre de a saída ser binária. Em R0724, por exemplo, o estado atual vs planeado/suspenso dos medicamentos e a progressão atual são perguntas próprias avaliadas. Nos quatro aqui revistos, o endpoint é ocorrência/classificação do evento não farmacológico, e os contextos temporais integram essa definição ou a análise de erros.",
+    "R1233 e R1407 ambos contêm análise de erros históricos. Aceitar R1233 apenas por esse facto e rejeitar R1407 não seria consistente; R1233 permanece o caso de maior incerteza interpretativa, explicitamente registada.",
+    "C2 está demonstrado para os classificadores dos quatro relatórios; a recomendação E4 é de escopo C1, não E5 por ausência de avaliação nem E6 por falta de texto."
+  ],
+  "recommendation_summary": {
+    "R1233": "change prior INCLUDE_CORE to EXCLUDE_FULLTEXT/E4; temporal-annotation/error-analysis nuance retained for root adjudication",
+    "R1262": "change prior INCLUDE_CORE to EXCLUDE_FULLTEXT/E4",
+    "R1407": "resolve NEEDS_ADJUDICATION as EXCLUDE_FULLTEXT/E4",
+    "R0311": "maintain EXCLUDE_FULLTEXT/E4"
+  },
+  "records": [
+    {
+      "record_id": "R1233",
+      "title": "A Hybrid Model to Identify Fall Occurrence from Electronic Health Records",
+      "doi": "10.1016/j.ijmedinf.2022.104736",
+      "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9448825/",
+      "source_path": "/Users/tomasoliveira21/Documents/ChatGPT/Tese/output/prisma-deep-audit-2026-11-02/fulltext/R1233.txt",
+      "source_sha256": "78c113ad4de22c5a3b05f0351b031be5d269ed3eecf5d76288a582057328fc73",
+      "publication_date": "2022-03-07",
+      "report_language": "English",
+      "within_cutoff": true,
+      "historical_decision": "INCLUDE_CORE",
+      "recommended_decision": "EXCLUDE_FULLTEXT",
+      "criterion": "E4",
+      "appraisal_method": "targeted section-based assistant appraisal of cached primary article; no new network searches or retrievals",
+      "supporting_quote": "status based on presence or absence of sentence-level fall events.",
+      "evidence_char_offsets": {
+        "source_path": "/Users/tomasoliveira21/Documents/ChatGPT/Tese/output/prisma-deep-audit-2026-11-02/fulltext/R1233.txt",
+        "start": 16759,
+        "end": 16825,
+        "offset_unit": "Unicode characters, zero based, end exclusive"
+      },
+      "confidence": "uncertain",
+      "historical_classifications_modified": false,
+      "uncertainty_reason_pt": "A anotação e a análise de erros têm componente histórica explícita, tornando este o caso mais limítrofe. A recomendação E4 aplica a fronteira solicitada: contexto temporal para reconhecer ocorrência de um evento não equivale, por si, a tarefa própria de consulta do estado/cronologia.",
+      "reason_pt": "Classifica a ocorrência de quedas em frases e agrega o resultado binário ao documento e ao doente. Presente/seguimento/história são atributos do gold e critérios para definir uma queda positiva; os modelos não devolvem esses estados como resultado próprio. Há análise empírica de falsos positivos históricos, mas ela explica erros do classificador de ocorrência, sem avaliação de uma tarefa independente de estado ou cronologia. A segurança hospitalar geral não é automaticamente segurança de medicação/alergias C1. Recomenda-se corrigir a inclusão anterior, cujo motivo tratava o contexto anotado como se fosse endpoint temporal.",
+      "sections_inspected": [
+        "Materials and Methods: Study Cohort; Annotation and Data Set, including Table 1",
+        "Modeling; Rule-based Model; Context-aware Language Model; Hybrid Model",
+        "Evaluation, Table 2",
+        "Results: Concordance with Gold Standard, Table 3; Analysis of Semantic Categories of Incorrect Fall Detection and Fig. 2 caption; sentence-level error analysis Table 4"
+      ],
+      "report_identity_status": "VERIFIED_TITLE_DOI_IN_CACHED_PRIMARY_PMC_AUTHOR_MANUSCRIPT_AND_FINAL_REPORT_REFERENCE",
+      "data_and_output_pt": "Gold: 302 doentes, 5447 documentos, 308967 frases; teste 60 doentes. Saída inicial é frase com/sem queda; presença de frase positiva determina ocorrência no documento/doente.",
+      "temporal_annotation_and_error_analysis_pt": [
+        "Table 1 inclui status present/follow-up visit/history, certeza, experienciador e exclusão. Queda verdadeira exige certeza confirmada, estado presente ou seguimento, doente como experienciador e ausência de exclusão.",
+        "O IAA de 0.72 F1 é reportado ao nível do conceito, não como desempenho do modelo em classes de estado temporal.",
+        "Fig. 2 separa contagens de falsos positivos em Hx (queda histórica), entre outras categorias. O texto não oferece uma tabela de predição de present/follow-up/history nem denominadores/recall por estado. A figura em imagem não estava disponível localmente e não foi inspecionada visualmente nesta reavaliação.",
+        "A categoria T (Time) da análise de homónimos refere a palavra fall como época do ano; não é métrica de ordem ou relações temporais."
+      ],
+      "evaluation_facts": {
+        "targets": "binary fall occurrence at sentence, document and patient levels",
+        "reported_metrics": "sensitivity, specificity, PPV, NPV, F1",
+        "hybrid_Table3_F1": {
+          "sentence": 0.9711,
+          "document": 0.9849,
+          "patient": 0.9538
+        },
+        "temporal_state_endpoint_separately_evaluated": false,
+        "temporal_related_evidence_exists": true,
+        "evidence_limit": "Historical false-positive categories are a diagnostic error analysis of the binary event classifier; do not report that no temporal annotation/error evidence exists."
+      },
+      "section_char_ranges": [
+        {
+          "source_path": "/Users/tomasoliveira21/Documents/ChatGPT/Tese/output/prisma-deep-audit-2026-11-02/fulltext/R1233.txt",
+          "start": 13716,
+          "end": 16096,
+          "offset_unit": "Unicode characters, zero based, end exclusive"
+        },
+        {
+          "source_path": "/Users/tomasoliveira21/Documents/ChatGPT/Tese/output/prisma-deep-audit-2026-11-02/fulltext/R1233.txt",
+          "start": 16617,
+          "end": 16869,
+          "offset_unit": "Unicode characters, zero based, end exclusive"
+        },
+        {
+          "source_path": "/Users/tomasoliveira21/Documents/ChatGPT/Tese/output/prisma-deep-audit-2026-11-02/fulltext/R1233.txt",
+          "start": 21890,
+          "end": 23481,
+          "offset_unit": "Unicode characters, zero based, end exclusive"
+        },
+        {
+          "source_path": "/Users/tomasoliveira21/Documents/ChatGPT/Tese/output/prisma-deep-audit-2026-11-02/fulltext/R1233.txt",
+          "start": 23490,
+          "end": 27799,
+          "offset_unit": "Unicode characters, zero based, end exclusive"
+        }
+      ],
+      "version_note": "PMC displays author manuscript availability 7 September 2023 and final edited report 7 March 2022, June 2022 issue. These are versions of the same report, not separate studies. Cached body includes duplicate table renderings and an inconsistent patient F1 in narrative; use Table 3 value 0.9538, consistent with abstract 0.954, rather than narrative 0.981."
+    },
+    {
+      "record_id": "R1262",
+      "title": "Assessing the utility of deep neural networks in detecting superficial surgical site infections from free text electronic health record data",
+      "doi": "10.3389/fdgth.2023.1249835",
+      "source_url": "https://doi.org/10.3389/fdgth.2023.1249835",
+      "source_path": "/Users/tomasoliveira21/Documents/ChatGPT/Tese/output/prisma-deep-audit-2026-11-02/fulltext/R1262.txt",
+      "source_sha256": "97e2b3b9edf0029cb4784748fe7bd8153e45ea30815d664649511c3fa05d7ef5",
+      "publication_date": "2024-01-08",
+      "report_language": "English",
+      "within_cutoff": true,
+      "historical_decision": "INCLUDE_CORE",
+      "recommended_decision": "EXCLUDE_FULLTEXT",
+      "criterion": "E4",
+      "appraisal_method": "targeted section-based assistant appraisal of cached primary article; no new network searches or retrievals",
+      "supporting_quote": "a binary yes/no classification of an SSSI",
+      "evidence_char_offsets": {
+        "source_path": "/Users/tomasoliveira21/Documents/ChatGPT/Tese/output/prisma-deep-audit-2026-11-02/fulltext/R1262.txt",
+        "start": 20829,
+        "end": 20870,
+        "offset_unit": "Unicode characters, zero based, end exclusive"
+      },
+      "confidence": "high",
+      "historical_classifications_modified": false,
+      "reason_pt": "Deteta presença de infeção superficial do local cirúrgico em notas e casos operatórios; a janela de 30 dias seleciona documentos e integra a definição do evento. Os resultados avaliam classificação SSSI, não a identificação de datas, início/fim, estado passado/atual ou lacunas. A alegada maior precisão temporal é uma vantagem potencial por se poder extrair a data de uma nota positiva, sem validação dessa tarefa. Não é reconciliação nem segurança específica de medicação/alergias; a inclusão anterior por segurança hospitalar delimitada alargava C1 além do protocolo.",
+      "sections_inspected": [
+        "Methods: Data source; Administrative data; Manual curation; Rule-based labeling; SSSI definition",
+        "Training data; Validation and test data; Model architecture; Threshold selection; Performance",
+        "Results: Classification models, Table 1, Figs. 2–4 captions",
+        "Discussion: proposed temporal precision advantage; limitations; conclusion"
+      ],
+      "report_identity_status": "VERIFIED_PRIMARY_PUBLISHER_BODY_TITLE_DOI_AND_PUBLICATION_DATE",
+      "data_and_output_pt": "389865 casos operatórios; teste 2080 casos, incluindo 48 SSSI. Notas entre cirurgia e 30 dias são classificadas para presença de SSSI; qualquer nota acima do limiar torna o caso positivo. Notas nos dois primeiros dias recebem rótulo negativo por regra apenas no treino.",
+      "temporal_annotation_and_error_analysis_pt": [
+        "A janela pós-operatória de 30 dias é um critério de definição/seleção, não alvo temporal anotado e pontuado.",
+        "O split cronológico treino/validação/teste avalia generalização da classificação, não raciocínio temporal.",
+        "A extração da data de uma nota positiva é apresentada como possibilidade de precisão temporal acrescida, sem resultado de erro de data ou endpoint de estado."
+      ],
+      "evaluation_facts": {
+        "targets": "SSSI presence at note and surgical case levels",
+        "test_AUC": {
+          "note": 0.989,
+          "case": 0.98
+        },
+        "SAM_test_sensitivity": 0.604,
+        "HITL_before_human_review_test_sensitivity": 0.854,
+        "temporal_state_endpoint_separately_evaluated": false
+      },
+      "section_char_ranges": [
+        {
+          "source_path": "/Users/tomasoliveira21/Documents/ChatGPT/Tese/output/prisma-deep-audit-2026-11-02/fulltext/R1262.txt",
+          "start": 13619,
+          "end": 15442,
+          "offset_unit": "Unicode characters, zero based, end exclusive"
+        },
+        {
+          "source_path": "/Users/tomasoliveira21/Documents/ChatGPT/Tese/output/prisma-deep-audit-2026-11-02/fulltext/R1262.txt",
+          "start": 18373,
+          "end": 22340,
+          "offset_unit": "Unicode characters, zero based, end exclusive"
+        },
+        {
+          "source_path": "/Users/tomasoliveira21/Documents/ChatGPT/Tese/output/prisma-deep-audit-2026-11-02/fulltext/R1262.txt",
+          "start": 23913,
+          "end": 27830,
+          "offset_unit": "Unicode characters, zero based, end exclusive"
+        },
+        {
+          "source_path": "/Users/tomasoliveira21/Documents/ChatGPT/Tese/output/prisma-deep-audit-2026-11-02/fulltext/R1262.txt",
+          "start": 28337,
+          "end": 28469,
+          "offset_unit": "Unicode characters, zero based, end exclusive"
+        }
+      ],
+      "version_note": "Publisher explicitly dates the article 8 January 2024 although volume label is 5–2023 and DOI contains 2023; same report, within cutoff. No separate study version established."
+    },
+    {
+      "record_id": "R1407",
+      "title": "Enhancing Adverse Event Reporting With Clinical Language Models: Inpatient Falls",
+      "doi": "10.1111/jan.16812",
+      "source_url": "https://doi.org/10.1111/jan.16812",
+      "source_path": "/Users/tomasoliveira21/Documents/ChatGPT/Tese/output/prisma-deep-audit-2026-11-02/fulltext/R1407.txt",
+      "source_sha256": "f519e08d4f8655240c235c92c01199e533bb132879b8352f31b197ef2cf3eeec",
+      "publication_date": "2025-02-13",
+      "report_language": "English",
+      "within_cutoff": true,
+      "historical_decision": "NEEDS_ADJUDICATION",
+      "recommended_decision": "EXCLUDE_FULLTEXT",
+      "criterion": "E4",
+      "appraisal_method": "targeted section-based assistant appraisal of cached primary article; no new network searches or retrievals",
+      "supporting_quote": "classify events and non‐events",
+      "evidence_char_offsets": {
+        "source_path": "/Users/tomasoliveira21/Documents/ChatGPT/Tese/output/prisma-deep-audit-2026-11-02/fulltext/R1407.txt",
+        "start": 15694,
+        "end": 15724,
+        "offset_unit": "Unicode characters, zero based, end exclusive"
+      },
+      "confidence": "high",
+      "historical_classifications_modified": false,
+      "reason_pt": "Compara modelos BERT e GPT-4 para classificar notas/registos como queda hospitalar ou não queda. A referência manual usa código binário e os resultados são métricas desse evento. As 89 falsas classificações de história de queda são análise de erros do classificador, não avaliação própria de cronologia/estado. O objetivo de segurança hospitalar e a utilização de notas individuais não bastam para C1 sem consulta/recuperação/síntese, estado temporal como tarefa própria ou segurança de medicação/alergias.",
+      "sections_inspected": [
+        "Methods: Sample and Data Collection; Note-Level Labelling and Validation",
+        "Model Selection and Fine-Tuning; Experimental Setup using GPT-4 and Prompt Programming; Model Performance Evaluation and Error Analysis",
+        "Results: Performance Comparison, Table 2; Error Analysis, Table 3",
+        "Cached primary JATS table markup for Tables 2 and 3"
+      ],
+      "report_identity_status": "VERIFIED_PRIMARY_JATS_TITLE_DOI_PMCID_AND_DATE",
+      "source_origin_path": "/Users/tomasoliveira21/Documents/ChatGPT/Tese/research-run-2026-10-17/source-cache/39948219.xml",
+      "data_and_output_pt": "34480 notas/registos, incluindo notas de três hospitais e notificações nacionais KOPS; anotadores codificam evento/não evento. Notas são traduzidas coreano→inglês para comparação entre línguas, sem alterar a língua inglesa do relatório.",
+      "temporal_annotation_and_error_analysis_pt": [
+        "Table 3 identifica 89 falsos positivos de história de queda, 14.1% dos 633 falsos positivos GPT-4 coreanos. Há portanto evidência temporal descritiva, mas sem tarefa de saída temporal independente.",
+        "A descrição do contexto antes/depois da queda caracteriza as notas; não estabelece um endpoint de ordenação ou atualização de estado."
+      ],
+      "evaluation_facts": {
+        "targets": "binary inpatient fall event/non-event classification",
+        "manual_binary_agreement_100_records": 0.98,
+        "Table2_example_F1": {
+          "English_BioClinicalBERT": 0.983,
+          "Korean_KLUEBERT": 0.9828
+        },
+        "historical_fall_false_positives": 89,
+        "temporal_state_endpoint_separately_evaluated": false
+      },
+      "section_char_ranges": [
+        {
+          "source_path": "/Users/tomasoliveira21/Documents/ChatGPT/Tese/output/prisma-deep-audit-2026-11-02/fulltext/R1407.txt",
+          "start": 15415,
+          "end": 16896,
+          "offset_unit": "Unicode characters, zero based, end exclusive"
+        },
+        {
+          "source_path": "/Users/tomasoliveira21/Documents/ChatGPT/Tese/output/prisma-deep-audit-2026-11-02/fulltext/R1407.txt",
+          "start": 20390,
+          "end": 23241,
+          "offset_unit": "Unicode characters, zero based, end exclusive"
+        },
+        {
+          "source_path": "/Users/tomasoliveira21/Documents/ChatGPT/Tese/output/prisma-deep-audit-2026-11-02/fulltext/R1407.txt",
+          "start": 24737,
+          "end": 28423,
+          "offset_unit": "Unicode characters, zero based, end exclusive"
+        }
+      ],
+      "version_note": "English primary article dated 13 February 2025; translated data are an experimental factor, not an E2 language exclusion. No version equivalence beyond this report established."
+    },
+    {
+      "record_id": "R0311",
+      "title": "The Best of Both Worlds: How Combining a Large Language Model and a Rule-Based Algorithm Makes Catheter-Associated Urinary Tract Infection Surveillance More Efficient",
+      "doi": "10.1093/cid/ciag301",
+      "source_url": "https://doi.org/10.1093/cid/ciag301",
+      "source_path": "/Users/tomasoliveira21/Documents/ChatGPT/Tese/output/prisma-deep-audit-2026-11-02/fulltext/R0311.txt",
+      "source_sha256": "5f7cdbd0dfe1ebb691e4bd1e0f799889a718c6c76cee0fbaceaae892e2765467",
+      "publication_date": "2026-05-14",
+      "report_language": "English",
+      "within_cutoff": true,
+      "historical_decision": "EXCLUDE_FULLTEXT/E4",
+      "recommended_decision": "EXCLUDE_FULLTEXT",
+      "criterion": "E4",
+      "appraisal_method": "targeted section-based assistant appraisal of cached primary article; no new network searches or retrievals",
+      "supporting_quote": "Exact timing information was not considered in model development.",
+      "evidence_char_offsets": {
+        "source_path": "/Users/tomasoliveira21/Documents/ChatGPT/Tese/output/prisma-deep-audit-2026-11-02/fulltext/R0311.txt",
+        "start": 14163,
+        "end": 14228,
+        "offset_unit": "Unicode characters, zero based, end exclusive"
+      },
+      "confidence": "high",
+      "historical_classifications_modified": false,
+      "reason_pt": "Classifica CAUTI segundo regras NHSN, com sintomas extraídos das notas e datas estruturadas de cateter/cultura. Os episódios de cateter, janelas e datas são lógica/intermediários do classificador; Table 2 mede CAUTI global. CLEAR/RAG recuperam trechos para extração de sintomas e são comparados pelo resultado CAUTI, sem validação própria de recuperação, resposta temporal ou cronologia. A análise de seis erros ligados à hora exata mostra inclusive um fator temporal não modelado. Não é tarefa de segurança farmacológica/alergias; mantém-se E4.",
+      "sections_inspected": [
+        "Methods: Data and Data Processing; NHSN Definition Implementation; catheter episodes and date of event",
+        "CAUTI Symptom Extraction: Rules, naïve prompting, CLEAR and RAG; integration and final classification",
+        "Results: Table 2 comparison; Tables 3–4 error analysis",
+        "Cached primary JATS table markup for Tables 2–4"
+      ],
+      "report_identity_status": "VERIFIED_PRIMARY_JATS_TITLE_DOI_PMCID_AND_PUBLICATION_DATE",
+      "source_origin_path": "/Users/tomasoliveira21/Documents/ChatGPT/Tese/research-run-2026-10-17/source-cache/42132396.xml",
+      "data_and_output_pt": "919 potenciais casos, 291 CAUTI de referência. A data de evento usa cultura/primeiro sintoma; episódios de cateter e intervalos NHSN determinam associação. O LLM pode receber resumo com sintomas ordenados e timeline do cateter, mas devolve classificação CAUTI.",
+      "temporal_annotation_and_error_analysis_pt": [
+        "As datas de inserção/remoção e regras de continuidade definem episódios e elegibilidade CAUTI; não há gold/resultado publicado para reconstrução desses episódios ou estado do cateter como tarefa própria.",
+        "O prompt pergunta por sintomas numa data e CLEAR/RAG recuperam excertos; a avaliação apresentada mede a classificação CAUTI, não respostas data-sintoma nem ranking/recuperação como endpoint próprio.",
+        "Table 3 tem seis falsos negativos em que o cateter estava presente na data mas já removido à hora do sintoma; a nota de rodapé declara que a hora exata não foi considerada."
+      ],
+      "evaluation_facts": {
+        "target": "CAUTI versus non-CAUTI",
+        "Table2_F1": {
+          "Hybrid_CLEAR": 0.882,
+          "Hybrid_CLEAR_modified_reference": 0.951,
+          "Hybrid_RAG": 0.85,
+          "LLM_alone": 0.813
+        },
+        "Table3_exact_timing_false_negatives": 6,
+        "temporal_state_endpoint_separately_evaluated": false,
+        "separate_retrieval_endpoint": false,
+        "caution": "Downstream retrieval ablation is evidence of a useful intermediate for CAUTI detection; it does not by itself establish the separate record-consultation/retrieval task required under this directed boundary."
+      },
+      "section_char_ranges": [
+        {
+          "source_path": "/Users/tomasoliveira21/Documents/ChatGPT/Tese/output/prisma-deep-audit-2026-11-02/fulltext/R0311.txt",
+          "start": 5156,
+          "end": 7113,
+          "offset_unit": "Unicode characters, zero based, end exclusive"
+        },
+        {
+          "source_path": "/Users/tomasoliveira21/Documents/ChatGPT/Tese/output/prisma-deep-audit-2026-11-02/fulltext/R0311.txt",
+          "start": 7801,
+          "end": 12013,
+          "offset_unit": "Unicode characters, zero based, end exclusive"
+        },
+        {
+          "source_path": "/Users/tomasoliveira21/Documents/ChatGPT/Tese/output/prisma-deep-audit-2026-11-02/fulltext/R0311.txt",
+          "start": 12247,
+          "end": 15618,
+          "offset_unit": "Unicode characters, zero based, end exclusive"
+        }
+      ],
+      "version_note": "Primary JATS epub date 14 May 2026; collection date 15 July 2026. Same report, both within cutoff. Review/commentary dates or nested IDs were not used."
+    }
+  ],
+  "historical_classifications_modified": false
+}

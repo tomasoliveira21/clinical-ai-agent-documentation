@@ -1,0 +1,42 @@
+{
+  "status": "PASS",
+  "output": "/Users/tomasoliveira21/Documents/ChatGPT/Tese/output/prisma-deep-audit-2026-11-02/final-release-2026-11-03/outputs/review-2026-11-03/referencias-revisao.xlsx",
+  "size_bytes": 58301,
+  "recommendations": {
+    "BACKGROUND_PROTECTED": 42,
+    "INCLUDE_CORE": 131,
+    "NOT_RETRIEVED": 19
+  },
+  "counters": {
+    "B4": 192,
+    "F4": 84,
+    "I4": 0
+  },
+  "native_checks_passed": 18,
+  "native_checks_total": 18,
+  "native_errors": [],
+  "readback_checks": {
+    "final_json_hash_matches_authored_snapshot": true,
+    "original_file_hash_unchanged": true,
+    "exported_192_decisions_match_final_json": true,
+    "R1699_author_version_and_editorial_limit_explicit": true,
+    "R0756_author_version_and_editorial_limit_explicit": true
+  },
+  "source_sha256": "af5ea10d2f2fb24780d393facb9dd41588efab96283c370c57e772e151a32b12",
+  "output_sha256": "41c53fac88731842800a26673302289f0a8370b5534c67036235560ed032c9c1",
+  "input_json_sha256": "0aa2a34092bbb17112fb49bff9b25cb63b83bd9ffda31fa658d585578d8ced1b",
+  "assistant_visual_review": {
+    "ranges": [
+      "A1:I12",
+      "E98:I103",
+      "E194:I199",
+      "J164:O169",
+      "I63:O63",
+      "I68:O68"
+    ],
+    "clipping_observed": false,
+    "human_review_claimed": false
+  },
+  "header_note": "Original table column names retained to preserve synchronized native table metadata; the A5 note explicitly maps assistant vs student columns.",
+  "native_formula_engine_note": "Artifact Tool recalculation and read-only OpenXML cached-result/formula checks; Microsoft Excel not invoked by this checker."
+}

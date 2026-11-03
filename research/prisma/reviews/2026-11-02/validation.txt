@@ -1,0 +1,3 @@
+PASS: 192 references; all 84 known and 66 P/S preserved; 42 reasoned additions; 163 other retained records explicit.
+PASS: inherited search counts and 84 executed lookup queries; no invented human eligibility/full-text decisions; CSV/RIS/BibTeX and Excel counters, dropdowns and frozen panes verified.
+PASS: local documentation links and available manifest checksums.

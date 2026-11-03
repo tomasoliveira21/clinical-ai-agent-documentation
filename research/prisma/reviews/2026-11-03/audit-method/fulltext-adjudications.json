@@ -1,0 +1,768 @@
+[
+  {
+    "record_id": "R0002",
+    "decision": "BACKGROUND_PROTECTED",
+    "criterion": "E4",
+    "reason_pt": "IPF-RAG avalia planos diagnósticos/terapêuticos com rubricas gerais de segurança, precisão e utilidade. A1/A2 não definem endpoint delimitado de dose/interações/contraindicação nem avaliação de consulta, estado ou cronologia do registo. Alinhamento temporal/recuperação são componentes instrumentais sem avaliaçãoC1 própria. Mantido como contextoRAG clínico, preservado na lista.",
+    "source_path": "/Users/tomasoliveira21/Documents/ChatGPT/Tese/output/prisma-deep-audit-2026-11-02/fulltext/R0002.txt",
+    "source_url": "https://pubmed.ncbi.nlm.nih.gov/42952607/",
+    "sections_inspected": [
+      "Methods/knowledge base/Temporal Retrieval Module",
+      "Quality evaluation metrics",
+      "Automated/Human evaluation results",
+      "Top-k analysis"
+    ],
+    "supporting_quote": "A. Clinical Safety, which includes A1: Risk Minimization and A2: Warnings & Monitoring.",
+    "evidence_char_offsets": {
+      "start": 17764,
+      "end": 17851
+    },
+    "evidence_scope": "fulltext_sections",
+    "report_identity_status": "title_and_DOI_match_primary_JATS_header; cutoff_exact_online_date_not_verified",
+    "version_note": "Publicação14Oct2026 confirmada noJATS front/pub-date, dentro do corte. Relatório inglês; corpus chinês não motivaE2. DOI10.3389/fdgth.2026.1883739, PMC13713474. Registo2026 semdatadia; confirmar dataonline noheaderXML/edição ao adjudicar. Referência protegida preservada.",
+    "appraisal_method": "integrator directed primary-section adjudication; not human independent review",
+    "bibliography_action": "PRESERVE_PROTECTED_REFERENCE",
+    "retrieval_attempts": [],
+    "confidence": "uncertain",
+    "fulltext_needed": false,
+    "harvest_source": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC13713474/fullTextXML",
+    "reviewer_snapshot": "fulltext-audit-protected-tail.json",
+    "prior_decision": "NEEDS_ADJUDICATION",
+    "prior_reason_pt": "IPF-RAG alinha notas e ordens individuais, mas avalia planos por rubricas gerais de segurança/adequação, sem IR gold ou reconciliação temporal diretamente medida. C1 depende da adjudicação da rubrica farmacológica. Limites: 58 casos, juiz LLM e validação externa limitada; não comprova segurança/PT-PT. Referência protegida preservada.",
+    "section_char_ranges_inspected": [
+      [
+        16600,
+        19500
+      ]
+    ],
+    "adjudication_date_client": "2026-11-03",
+    "adjudication_final": true,
+    "publication_date_primary": "2026-10-14",
+    "C5_validated": true
+  },
+  {
+    "record_id": "R0212",
+    "decision": "BACKGROUND_PROTECTED",
+    "criterion": "E4",
+    "reason_pt": "O endpoint é sugerir/rankear reações a partir do nome do alergeno, avaliado comRecall@k de entradas agregadas. A normalização coded/free-text é preparação lexical, sem componente avaliado de revisão do contexto individual, estado alérgico ou discrepâncias entre fontes. Permanece enquadramento de documentação/terminologia, preservado nas192referências.",
+    "source_path": "/Users/tomasoliveira21/Documents/ChatGPT/Tese/output/prisma-deep-audit-2026-11-02/fulltext/R0212.txt",
+    "source_url": "https://pubmed.ncbi.nlm.nih.gov/32417930/",
+    "sections_inspected": [
+      "Materials and Methods/reaction reconciliation",
+      "Development/Evaluation of dynamic picklist",
+      "Results"
+    ],
+    "supporting_quote": "ranking reaction concepts with respect to a given allergen substance:",
+    "evidence_char_offsets": {
+      "start": 19677,
+      "end": 19746
+    },
+    "evidence_scope": "fulltext_sections",
+    "report_identity_status": "title_DOI_and_2020_publication_verified_in_primary_PMC_HTML",
+    "version_note": "Referência protegida preservada. Identidade e limitações descritas na apreciação.",
+    "appraisal_method": "integrator directed primary-section adjudication; not human independent review",
+    "bibliography_action": "PRESERVE_PROTECTED_REFERENCE",
+    "retrieval_attempts": [],
+    "confidence": "uncertain",
+    "fulltext_needed": false,
+    "harvest_source": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7309236/?report=xml",
+    "reviewer_snapshot": "fulltext-audit-protected-tail.json",
+    "prior_decision": "NEEDS_ADJUDICATION",
+    "prior_reason_pt": "Reações coded/free-text são reconciliadas por entrada, mas o endpoint avaliado é Recall@k de reações sugeridas por alergeno, com associações agregadas. Confirmar se isso avalia C1/C2 ou apenas preparação/documentação. Limites: recall não prova reconciliação clínica ou transferência PT-PT. Referência protegida preservada.",
+    "section_char_ranges_inspected": [
+      [
+        18000,
+        22500
+      ]
+    ],
+    "adjudication_date_client": "2026-11-03",
+    "adjudication_final": true
+  },
+  {
+    "record_id": "R0529",
+    "decision": "EXCLUDE_FULLTEXT",
+    "criterion": "E6",
+    "reason_pt": "O relato fornece números dePrecision@5/utilidade/tempo para um piloto de pesquisa de trajetórias/coortes, mas não identifica o corpus/coorte do piloto nem o conjunto/unidades julgadas e denominadores. Depois de inspecionar oPDF completo relevante e verificar os ficheiros públicos ligados, não é possível caracterizar os dados e a avaliação concreta do componenteC1 segundoC3. Não é exclusão por falta de acesso, gold independente, N de clínicos isolado ou impossibilidade de reprodução.",
+    "source_path": "/Users/tomasoliveira21/Documents/ChatGPT/Tese/output/prisma-deep-audit-2026-11-02/fulltext-alternatives-1/R0529.txt",
+    "source_url": "https://assets-eu.researchsquare.com/files/rs-8935515/v1_covered_201d35de-ebc9-4d00-a1d7-d4f7cb0a8a4d.pdf",
+    "sections_inspected": [
+      "3 Methods/data formulation",
+      "4 Experiments/datasets",
+      "4.1 Agentic reasoning/Table4/pilot definition",
+      "Discussion/linked public files and supplement check"
+    ],
+    "supporting_quote": "Table 4 summarizes pilot evaluation with clinician adjudic ation.",
+    "evidence_char_offsets": {
+      "start": 23154,
+      "end": 23219
+    },
+    "report_identity_status": "title_and_doi_verified_in_pdf_front",
+    "version_note": "Research Square preprint v1; identidade de título e DOI confirmada na capa do PDF. Apenas esta versão foi inspecionada.",
+    "appraisal_method": "integrator directed primary-section adjudication; not human independent review",
+    "reviewer_snapshot": "fulltext-audit-1.json",
+    "prior_decision": "NEEDS_ADJUDICATION",
+    "prior_reason_pt": "Predição longitudinal não basta para C1, mas a secção 4.1 relata avaliação clínica própria de pesquisa de trajetórias/coortes e resumos com Precision@5/utilidade/tempo. O relatório não identifica claramente amostra ou número/especialidade dos avaliadores desse piloto, nem os datasets de treino. Pergunta C2/C3: há informação primária suficiente para confirmar uma avaliação reproduzível de recuperação de registos, para além de ilustração de hipóteses latentes?",
+    "section_char_ranges_inspected": [
+      [
+        9500,
+        11500
+      ],
+      [
+        15935,
+        18100
+      ],
+      [
+        19800,
+        24400
+      ],
+      [
+        24400,
+        28100
+      ]
+    ],
+    "adjudication_date_client": "2026-11-03",
+    "adjudication_final": true,
+    "fulltext_needed": false,
+    "additional_source_paths": [
+      "/Users/tomasoliveira21/Documents/ChatGPT/Tese/output/prisma-deep-audit-2026-11-02/R0529-supplement-check.json"
+    ],
+    "confidence": "moderate; operational C3 boundary with inclusion counterargument documented"
+  },
+  {
+    "record_id": "R0613",
+    "decision": "INCLUDE_CORE",
+    "criterion": "",
+    "reason_pt": "O ensaio tem endpoints específicos de adequação de prescrição: uso correto de antibióticos e prescrição incorreta de antimaláricos, além da avaliação dos alertas. C1/C2 é satisfeito por esta avaliação delimitada de medicação em contextos individuais, não apenas por guidance diagnóstico geral. Os resultados destes endpoints não mostraram diferença entre grupos; não inferir eficácia para oPoC.",
+    "source_path": "/Users/tomasoliveira21/Documents/ChatGPT/Tese/output/prisma-deep-audit-2026-11-02/fulltext/R0613.txt",
+    "source_url": "https://europepmc.org/article/MED/42362867",
+    "sections_inspected": [
+      "Methods/Interventions/clinical secondary outcomes",
+      "Results/Clinical safety",
+      "Sentinel conditions/prescribing outcomes",
+      "Expert adjudication"
+    ],
+    "supporting_quote": "correct antibiotic use",
+    "evidence_char_offsets": {
+      "start": 15726,
+      "end": 15748
+    },
+    "report_identity_status": "JATS identifier/title match source metadata",
+    "version_note": "Ensaio publicado; requer delimitar alertas C1 na referência técnica26/suplementos, sem assumir que qualquer CDSS é elegível.",
+    "inspection_scope": "targeted sections; no complete-read or human-reading claim",
+    "reviewer_snapshot": "fulltext-audit-2.json",
+    "prior_decision": "NEEDS_ADJUDICATION",
+    "prior_reason_pt": "AI Consult analisa EHR e emite alertas de segurança, mas estudo avalia guidance diagnóstico/terapêutico geral. Questão: há tarefa definida de erro medicamentoso/reconciliação, ou só qualidade global das decisões?",
+    "section_char_ranges_inspected": [
+      [
+        14000,
+        16600
+      ],
+      [
+        38600,
+        41000
+      ]
+    ],
+    "adjudication_date_client": "2026-11-03",
+    "appraisal_method": "integrator directed primary-section adjudication; not human independent review",
+    "adjudication_final": true,
+    "fulltext_needed": false
+  },
+  {
+    "record_id": "R0628",
+    "decision": "INCLUDE_CORE",
+    "criterion": "",
+    "reason_pt": "Fig2d do original mostra pergunta médica+nota individual como entrada e comparação de respostas de cincoLLMs; Fig2e/g reportamavaliação por dois oftalmologistas. C1/C2 porQA baseada noEHR, para além dos resultados educativos. Os50testes misturam tarefas e não há desempenho factual separado por subtipo; não apresentar melhoria de aprendizagem como prova de segurança clínica.",
+    "source_path": "/Users/tomasoliveira21/Documents/ChatGPT/Tese/output/prisma-deep-audit-2026-11-02/fulltext/R0628.txt",
+    "source_url": "https://www.nature.com/articles/s41746-025-01841-6",
+    "sections_inspected": [
+      "Main Results: ophthalmic dataset construction, LLM selection and fine-tuning; Fig. 2 caption; knowledge base construction and LLMDP development",
+      "Main Methods: dataset construction, 50-task model comparison and system development",
+      "Original publisher Fig. 2: direct visual inspection of panels d, e and g (QA inputs and human pairwise comparison/results)",
+      "Supplementary Note 2 pp. 7–13: dataset construction and EHR/dialogue examples",
+      "Supplementary Note 3 pp. 14–15: LLM versions only, not task inventory",
+      "Supplementary Fig. 2 p. 16: direct visual inspection of note-grounded answering and fallback prompts",
+      "Supplementary Tables 6–7 pp. 17–25: patient note components and patient-profile structure",
+      "Authors public repository README, file inventory and implementation code: no separate 50-task inventory or benchmark evaluation file identified"
+    ],
+    "supporting_quote": "Two ophthalmologists compared the output of the two anonymized LLMs.",
+    "evidence_char_offsets": {
+      "start": 9140,
+      "end": 9208
+    },
+    "report_identity_status": "VERIFIED_PRIMARY_REPORT_SUPPLEMENT_AND_FIGURE",
+    "version_note": "Artigo publicado inspecionado; não contar melhoria de aprendizagem como prova de precisão de QA sem verificar conjunto de50tarefas/suplementos.",
+    "inspection_scope": "targeted sections; no complete-read or human-reading claim",
+    "reviewer_snapshot": "fulltext-audit-2.json",
+    "prior_decision": "NEEDS_ADJUDICATION",
+    "prior_reason_pt": "Digital patient responde com notas individuais, mas validação inspecionada mede competências dos alunos/scoring. Questão: os50instruction tasks ou suplementos avaliam especificamente correção de respostas de historial EHR, separada da aprendizagem?",
+    "section_char_ranges_inspected": [],
+    "adjudication_date_client": "2026-11-03",
+    "appraisal_method": "integrator directed primary-section adjudication; not human independent review",
+    "adjudication_final": true,
+    "fulltext_needed": false,
+    "additional_source_paths": [
+      "/Users/tomasoliveira21/Documents/ChatGPT/Tese/output/prisma-deep-audit-2026-11-02/fulltext/R0628.txt",
+      "/Users/tomasoliveira21/Documents/ChatGPT/Tese/output/prisma-deep-audit-2026-11-02/adjudication-supplement-sources-c/R0628-nature.html",
+      "/Users/tomasoliveira21/Documents/ChatGPT/Tese/output/prisma-deep-audit-2026-11-02/adjudication-supplement-sources-c/R0628-supplement.pdf",
+      "/Users/tomasoliveira21/Documents/ChatGPT/Tese/output/prisma-deep-audit-2026-11-02/adjudication-supplement-sources-c/R0628-supplement.txt",
+      "/Users/tomasoliveira21/Documents/ChatGPT/Tese/output/prisma-deep-audit-2026-11-02/adjudication-supplement-sources-c/R0628-main-Fig2.png"
+    ],
+    "supplement_appraisal_path": "/Users/tomasoliveira21/Documents/ChatGPT/Tese/output/prisma-deep-audit-2026-11-02/adjudication-supplement-checks-c.json",
+    "publication_date_primary": "2025-08-04",
+    "visual_evidence": {
+      "source_path": "/Users/tomasoliveira21/Documents/ChatGPT/Tese/output/prisma-deep-audit-2026-11-02/adjudication-supplement-sources-c/R0628-main-Fig2.png",
+      "source_url": "https://media.springernature.com/lw1200/springer-static/image/art%3A10.1038%2Fs41746-025-01841-6/MediaObjects/41746_2025_1841_Fig2_HTML.png",
+      "panel": "2d, with results in 2e and 2g",
+      "inspection": "Direct image inspection; top-to-bottom diagram links doctor questions and individual patient note to answering prompt, five LLM outputs, then paired win/tie/loss. No OCR transcription or invented text offset assigned to image."
+    }
+  },
+  {
+    "record_id": "R0724",
+    "decision": "INCLUDE_CORE",
+    "criterion": "",
+    "reason_pt": "Os apêndices esclarecem tarefas C1/C2 independentes: Q4/Q5 distinguem medicação em uso de início só planeado ou fármaco suspenso; Q9 distingue progressão atual de agravamento passado/estabilidade. TableS3 medeaccuracy por prompt eS4consistência. Incluído por estado atual/temporal de medicação, não pela classificaçãoILD isolada. Limites: uma nota recente e referência clínica, sem reconciliação entre sistemas.",
+    "source_path": "/Users/tomasoliveira21/Documents/ChatGPT/Tese/output/prisma-deep-audit-2026-11-02/adjudication-supplement-sources-c/R0724-app1-primary.txt",
+    "source_url": "https://www.jmir.org/2026/1/e90547",
+    "sections_inspected": [
+      "Primary JATS: cohort, prompt engineering, ground truth, model evaluation, results and supplementary-item identities",
+      "Multimedia Appendix 1: complete S1, all 10 binary prompts and multiclass prompt; S2 inspected for identity/context",
+      "Multimedia Appendix 4: workbook Tables S1–S5, with direct eligibility evidence in S3 (per-prompt accuracy) and S4 (per-prompt agreement)"
+    ],
+    "supporting_quote": "previously on one of these medications, but they have been discontinued",
+    "evidence_char_offsets": {
+      "start": 5029,
+      "end": 5100
+    },
+    "report_identity_status": "VERIFIED_PRIMARY_REPORT_AND_MATCHING_PUBLISHER_APPENDICES",
+    "version_note": "Versão publicada2026; não classificar automaticamente como QA elegível só pelo nome clinical questions.",
+    "inspection_scope": "targeted sections; no complete-read or human-reading claim",
+    "reviewer_snapshot": "fulltext-audit-2.json",
+    "prior_decision": "NEEDS_ADJUDICATION",
+    "prior_reason_pt": "Corpo descreve10prompts de classificação/tratamento/progressão, com exemplos de diagnóstico e hospitalização; avaliação principal é binária por nota. Questão: prompts completos/per-prompt métricas do Appendix1/4 incluem estado temporal/medicação C1 independente de fenotipagem?",
+    "section_char_ranges_inspected": [],
+    "adjudication_date_client": "2026-11-03",
+    "appraisal_method": "integrator directed primary-section adjudication; not human independent review",
+    "adjudication_final": true,
+    "fulltext_needed": false,
+    "additional_source_paths": [
+      "/Users/tomasoliveira21/Documents/ChatGPT/Tese/output/prisma-deep-audit-2026-11-02/adjudication-supplement-sources-c/R0724-primary.xml",
+      "/Users/tomasoliveira21/Documents/ChatGPT/Tese/output/prisma-deep-audit-2026-11-02/adjudication-supplement-sources-c/R0724-app1-primary.docx",
+      "/Users/tomasoliveira21/Documents/ChatGPT/Tese/output/prisma-deep-audit-2026-11-02/adjudication-supplement-sources-c/R0724-app1-primary.txt",
+      "/Users/tomasoliveira21/Documents/ChatGPT/Tese/output/prisma-deep-audit-2026-11-02/adjudication-supplement-sources-c/R0724-app4-primary.xlsx",
+      "/Users/tomasoliveira21/Documents/ChatGPT/Tese/output/prisma-deep-audit-2026-11-02/adjudication-supplement-sources-c/R0724-app4-primary.txt"
+    ],
+    "supplement_appraisal_path": "/Users/tomasoliveira21/Documents/ChatGPT/Tese/output/prisma-deep-audit-2026-11-02/adjudication-supplement-checks-c.json",
+    "publication_date_primary": "2026-06-26"
+  },
+  {
+    "record_id": "R0756",
+    "decision": "INCLUDE_CORE",
+    "criterion": "",
+    "reason_pt": "A versão de autor identificada avalia300tarefas clínicas emFHIR sobre100perfisSTARR, incluindo recuperação de resultados atuais e agregação temporal individual. §§2.1–2.5 definem dados, soluções de referência e métricas de sucesso por consulta/ação. C1/C2/C3 verificados nesta versão. O texto editorialNEJM não foi obtido; não se transfere leitura ao preprintQeiosR0959, que permaneceNR.",
+    "source_path": "/Users/tomasoliveira21/Documents/ChatGPT/Tese/output/prisma-deep-audit-2026-11-02/fulltext-protected-nr-sources/R0756-arxiv-author-v2.txt",
+    "source_url": "https://arxiv.org/html/2501.14654v2",
+    "sections_inspected": [
+      "arXiv v2 front/title/seven authors/date",
+      "2.1 Tasks/Table1",
+      "2.2 Patient profiles/STARR",
+      "2.4 Evaluation/Metrics",
+      "2.5 Main results/Table3"
+    ],
+    "supporting_quote": "we compare the responses from agents with the answers generated by the reference solutions.",
+    "evidence_char_offsets": {
+      "start": 19425,
+      "end": 19516
+    },
+    "report_identity_status": "arXiv version/title/seven authors verified; same contribution as NEJM metadata; editorial text not accessed",
+    "version_note": "Elegibilidade sustentada na versão de autor arXiv2501.14654v2 de12Feb2025. Citação catalogada DOI10.1056/aidbp2500144 preservada. Corpo editorial não recuperado. R0959 é outro registo/preprintQeios DOI10.32388/vn3yh7 cujo texto continua não recuperado; a antiga alegação de ficheiroR0959.txt disponível foi corrigida.",
+    "appraisal_method": "integrator directed primary-section adjudication; not human independent review",
+    "protected_reference": true,
+    "related_reports": [
+      {
+        "record_id": "R0959",
+        "relation": "same contribution, Qeios preprint record remains NOT_RETRIEVED; no fulltext reading transferred",
+        "source_path": "/Users/tomasoliveira21/Documents/ChatGPT/Tese/output/prisma-deep-audit-2026-11-02/fulltext/R0959.json",
+        "source_url": "https://doi.org/10.32388/vn3yh7",
+        "evidence_type": "retrieval metadata, not report body"
+      }
+    ],
+    "attempted_urls": [
+      "https://doi.org/10.1056/aidbp2500144",
+      "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID%3A42932685%20AND%20SRC%3AMED&format=json&resultType=core",
+      "https://ai.nejm.org/doi/pdf/10.1056/AIdbp2500144",
+      "https://ai.nejm.org/doi/full/10.1056/AIdbp2500144"
+    ],
+    "retrieval_log_path": "/Users/tomasoliveira21/Documents/ChatGPT/Tese/output/prisma-deep-audit-2026-11-02/protected-nr-attempts-audit.json",
+    "additional_evidence_paths": [
+      "/Users/tomasoliveira21/Documents/ChatGPT/Tese/output/prisma-deep-audit-2026-11-02/fulltext-protected-nr-sources/R0756-epmc-metadata.json"
+    ],
+    "reviewer_snapshot": "fulltext-audit-protected-nr.json",
+    "prior_decision": "NOT_RETRIEVED",
+    "prior_reason_pt": "Versão final NEJM AI não recuperada após DOI e endpoints editoriais HTML/PDF. O preprint de autor arXiv R0959 está disponível e é avaliado separadamente; a disponibilidade dessa versão não sustenta alegar leitura do final nem transportar os seus resultados sem comparação de versões. Tentativas agregadas e fontes parciais encontram-se em protected-nr-attempts-audit.json e additional_evidence_paths.",
+    "section_char_ranges_inspected": [
+      [
+        0,
+        2100
+      ],
+      [
+        10607,
+        12900
+      ],
+      [
+        14000,
+        15800
+      ],
+      [
+        18779,
+        21000
+      ],
+      [
+        22904,
+        24700
+      ]
+    ],
+    "adjudication_date_client": "2026-11-03",
+    "adjudication_final": true,
+    "fulltext_needed": false,
+    "editorial_fulltext_retrieved": false,
+    "consulted_version": {
+      "identifier": "arXiv:2501.14654v2",
+      "date": "2025-02-12",
+      "source_path": "/Users/tomasoliveira21/Documents/ChatGPT/Tese/output/prisma-deep-audit-2026-11-02/fulltext-protected-nr-sources/R0756-arxiv-author-v2.txt",
+      "source_url": "https://arxiv.org/html/2501.14654v2",
+      "sha256_raw": "92ab901a8b589ad14331c915c7ad141bc0ad8dc68835c1c072086826a02f3bc0",
+      "relation_to_catalog_report": "confirmed author version of same contribution; seven authors, title variant, 300 tasks/100 patients and abstract/results match; publisher text not retrieved"
+    },
+    "additional_source_paths": [
+      "/Users/tomasoliveira21/Documents/ChatGPT/Tese/output/prisma-deep-audit-2026-11-02/fulltext-protected-nr-sources/R0756-arxiv-author-v2.txt",
+      "/Users/tomasoliveira21/Documents/ChatGPT/Tese/output/prisma-deep-audit-2026-11-02/fulltext-protected-nr-sources/R0756-arxiv-author-v2.json"
+    ],
+    "evidence_scope": "fulltext_sections; identified author version, not publisher final",
+    "availability_claim_correction": "No R0959.txt existed; explicit primary author-version recovery and appraisal completed instead of propagating that claim."
+  },
+  {
+    "record_id": "R0839",
+    "decision": "INCLUDE_CORE",
+    "criterion": "",
+    "reason_pt": "Responde met/unmet/unknown a critérios explícitos sobre notas de doentes com referências à evidência e avaliação ao nível do critério. O estudo mede subdomínios de história/tratamentos prévios ou concomitantes e ablação de seleção de notas. C1/C2 por consulta de critérios/estado clínico no registo; não atribuir precisão temporal ouIRgold autónoma ao desempenho agregado de elegibilidade.",
+    "source_path": "/Users/tomasoliveira21/Documents/ChatGPT/Tese/output/prisma-deep-audit-2026-11-02/fulltext/R0839.txt",
+    "source_url": "https://europepmc.org/article/MED/41275042",
+    "sections_inspected": [
+      "Methods/Criterion assessment",
+      "Datasets/n2c2/real-world eligibility criteria",
+      "Results/criterion-level reports",
+      "Accuracy by criterion domain/retrieval ablation"
+    ],
+    "supporting_quote": "Prior or Concomitant Treatments",
+    "evidence_char_offsets": {
+      "start": 37740,
+      "end": 37771
+    },
+    "report_identity_status": "title/source JATS full body consistent",
+    "version_note": "Publicado; Supplementary Methods 5/7 e resultados temporais por critério ainda por verificar.",
+    "inspection_scope": "targeted sections; no complete-read or human-reading claim",
+    "reviewer_snapshot": "fulltext-audit-2.json",
+    "prior_decision": "NEEDS_ADJUDICATION",
+    "prior_reason_pt": "O pipeline recupera páginas de cada registo e responde a critérios de ensaio com citações; os resultados incluem ablação da recuperação e precisão por domínio. Porém a referência de recuperação não está anotada e as métricas visíveis agregam fenótipos/elegibilidade. Pergunta concreta: o suplemento fornece resultados próprios de critérios temporais/estado terapêutico (por exemplo MI-6 MOS/KETO-1 YR), separáveis da classificação global? Confirmar antes de incluir como C1.",
+    "section_char_ranges_inspected": [
+      [
+        19969,
+        22300
+      ],
+      [
+        24600,
+        26900
+      ],
+      [
+        28200,
+        29900
+      ],
+      [
+        33090,
+        35100
+      ],
+      [
+        36900,
+        38200
+      ]
+    ],
+    "adjudication_date_client": "2026-11-03",
+    "appraisal_method": "integrator directed primary-section adjudication; not human independent review",
+    "adjudication_final": true,
+    "fulltext_needed": false
+  },
+  {
+    "record_id": "R0938",
+    "decision": "INCLUDE_CORE",
+    "criterion": "",
+    "reason_pt": "A data de início da primeira linha terapêutica e a data de diagnóstico são endpoints temporais específicos: comparação com curadoria manual, correlação e janelas7–180dias. C1/C2 é satisfeito pelo componente de reconstrução de eventos clínicos/terapêuticos datados, para além dos restantes campos. A visualização longitudinal exploratória não é tratada como timeline validada.",
+    "source_path": "/Users/tomasoliveira21/Documents/ChatGPT/Tese/output/prisma-deep-audit-2026-11-02/fulltext/R0938.txt",
+    "source_url": "https://europepmc.org/article/MED/41606782",
+    "sections_inspected": [
+      "Methods/clinical concepts/manual curation",
+      "Evaluation of event dates",
+      "Results/Date concepts and buffer analysis"
+    ],
+    "supporting_quote": "MM diagnosis date and FLT start date",
+    "evidence_char_offsets": {
+      "start": 22200,
+      "end": 22236
+    },
+    "report_identity_status": "title/source full JATS body consistent",
+    "version_note": "Publicado; Supplementary Note 5 contém pormenores das datas, ainda sem inspeção direta do suplemento.",
+    "inspection_scope": "targeted sections; no complete-read or human-reading claim",
+    "reviewer_snapshot": "fulltext-audit-2.json",
+    "prior_decision": "NEEDS_ADJUDICATION",
+    "prior_reason_pt": "Extrai 12 campos de notas de mieloma, incluindo estado da doença, primeiro regime e data de início. A avaliação apresenta F1 por campo, correlação das datas e sensibilidade com janelas de 7–180 dias; a visualização longitudinal posterior usa timestamps sem referência própria. Pergunta concreta: os campos de primeira linha/data representam uma tarefa de cronologia terapêutica independente C1, ou são apenas atributos extraídos para RWD? Não atribuo validade temporal à visualização exploratória.",
+    "section_char_ranges_inspected": [
+      [
+        18674,
+        19821
+      ],
+      [
+        21100,
+        23900
+      ]
+    ],
+    "adjudication_date_client": "2026-11-03",
+    "appraisal_method": "integrator directed primary-section adjudication; not human independent review",
+    "adjudication_final": true,
+    "fulltext_needed": false
+  },
+  {
+    "record_id": "R1191",
+    "decision": "EXCLUDE_FULLTEXT",
+    "criterion": "E4",
+    "reason_pt": "Methods2.1 restringe o teste a597itensMEDEC-MS derivados de questõesMedQA, semUW. A correção/reasoning destes casos de exame não demonstra tarefaC1 independente de consulta/estado/reconciliação ou verificação contextual de registo. A decisão difere dos sistemas que avaliamUW, onde a alteração contradiz pelo menos duas partes da própria nota. Não é exclusão por usar dados sintéticos.",
+    "source_path": "/Users/tomasoliveira21/Documents/ChatGPT/Tese/output/prisma-deep-audit-2026-11-02/fulltext/R1191.txt",
+    "source_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC12293163/fullTextXML",
+    "sections_inspected": [
+      "2.1 Study Design and Data Source",
+      "2.2 Error Type Definitions",
+      "2.4 Experimental Methods",
+      "3.1 Results"
+    ],
+    "supporting_quote": "only 597 MEDEC-MS validation datasets were selected for the study",
+    "evidence_char_offsets": {
+      "start": 5967,
+      "end": 6032
+    },
+    "report_identity_status": "title_doi_identifiers_match_primary_jats",
+    "version_note": "",
+    "appraisal_method": "integrator directed primary-section adjudication; not human independent review",
+    "source_cache_path": "/Users/tomasoliveira21/Documents/ChatGPT/Tese/research-run-2026-10-17/source-cache/40722578.xml",
+    "reviewer_snapshot": "fulltext-audit-3.json",
+    "prior_decision": "INCLUDE_CORE",
+    "prior_reason_pt": "Compara modelos em 597 textos MEDEC-MS com cinco tipos de erros incluindo farmacoterapia e correção localizada; avaliação empírica de segurança individual.",
+    "section_char_ranges_inspected": [],
+    "adjudication_date_client": "2026-11-03",
+    "adjudication_final": true,
+    "fulltext_needed": false,
+    "family_appraisal_path": "/Users/tomasoliveira21/Documents/ChatGPT/Tese/output/prisma-deep-audit-2026-11-02/mediqa-corr-family-appraisal.json"
+  },
+  {
+    "record_id": "R1233",
+    "decision": "EXCLUDE_FULLTEXT",
+    "criterion": "E4",
+    "reason_pt": "Ogold inclui certeza/experienciador e status presente/seguimento/história, mas a saída e as métricas avaliam ocorrência binária de queda por sentença/documento/doente. Erros históricos são analisados sem endpoint temporal/estado independente; não basta paraC1 de reconstrução temporal nem avaliação de medicação. O caso limítrofe e a evidência contextual são preservados para permitir reapreciação.",
+    "source_path": "/Users/tomasoliveira21/Documents/ChatGPT/Tese/output/prisma-deep-audit-2026-11-02/fulltext/R1233.txt",
+    "source_url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9448825/?report=xml",
+    "sections_inspected": [
+      "Methods/Annotation/dataset and context-aware model",
+      "Table1/status annotations",
+      "Results/Fig2/context error categories"
+    ],
+    "supporting_quote": "confirmed certainty, present status or follow-up visit",
+    "evidence_char_offsets": {
+      "start": 14806,
+      "end": 14860
+    },
+    "report_identity_status": "title_doi_in_primary_pmc_page_verified",
+    "version_note": "",
+    "appraisal_method": "integrator directed primary-section adjudication; not human independent review",
+    "reviewer_snapshot": "fulltext-audit-3.json",
+    "prior_decision": "INCLUDE_CORE",
+    "prior_reason_pt": "Deteta quedas reais distinguindo negação, história versus estado presente e experienciador, agregando notas/documentos por doente; regras e BERT comparados com referência clínica.",
+    "section_char_ranges_inspected": [],
+    "adjudication_date_client": "2026-11-03",
+    "adjudication_final": true,
+    "fulltext_needed": false,
+    "boundary_appraisal_path": "/Users/tomasoliveira21/Documents/ChatGPT/Tese/output/prisma-deep-audit-2026-11-02/adverse-event-boundary-appraisal.json",
+    "confidence": "moderate; explicit operational boundary between event phenotyping and separately evaluated temporal-state task"
+  },
+  {
+    "record_id": "R1253",
+    "decision": "INCLUDE_CORE",
+    "criterion": "",
+    "reason_pt": "Transforma componentes narrativas de patologia em relatório sinótico clínico padronizado, com relatórios de patologistas já usados no cuidado como referência, partição por doente e validação externa. C1/C2 pela síntese estruturada de documento clínico. A avaliação é por elemento e não valida cronologia, raciocínio clínico novo ou reconciliação de fontes. Não se usa o número22como limiar de elegibilidade.",
+    "source_path": "/Users/tomasoliveira21/Documents/ChatGPT/Tese/output/prisma-deep-audit-2026-11-02/fulltext/R1253.txt",
+    "source_url": "https://europepmc.org/article/MED/41623418",
+    "sections_inspected": [
+      "Results/Data/reference reports",
+      "Methods/Data processing/Data splitting",
+      "Evaluation strategy/manual calibration"
+    ],
+    "supporting_quote": "These synoptic reports are in use for patient care at the Mayo Clinic",
+    "evidence_char_offsets": {
+      "start": 7037,
+      "end": 7106
+    },
+    "report_identity_status": "title/source full JATS body consistent",
+    "version_note": "Publicado; não equiparar automaticamente o título summarizing a síntese C1.",
+    "inspection_scope": "targeted sections; no complete-read or human-reading claim",
+    "reviewer_snapshot": "fulltext-audit-2.json",
+    "prior_decision": "NEEDS_ADJUDICATION",
+    "prior_reason_pt": "Converte patologia narrativa em relatório sinótico de 22 elementos CAP (tamanho, histologia, margem, gânglios, etc.), comparado com sinótico clínico de referência e validação externa. Pergunta concreta: esta transformação multicomponente para documento clínico estruturado conta como síntese C1, ou é extração de campos/atributos sem síntese elegível? Não há cronologia/reconciliação independente; a dúvida é fronteira síntese estruturada versus IE.",
+    "section_char_ranges_inspected": [
+      [
+        4800,
+        8500
+      ],
+      [
+        24500,
+        26200
+      ],
+      [
+        46373,
+        48500
+      ],
+      [
+        51822,
+        53700
+      ]
+    ],
+    "adjudication_date_client": "2026-11-03",
+    "appraisal_method": "integrator directed primary-section adjudication; not human independent review",
+    "adjudication_final": true,
+    "fulltext_needed": false
+  },
+  {
+    "record_id": "R1262",
+    "decision": "EXCLUDE_FULLTEXT",
+    "criterion": "E4",
+    "reason_pt": "Classifica infeção cirúrgica superficial documentada e compara com curadoria/códigos. A janela30dias delimita a definição/seleção; não é uma tarefa avaliada de cronologia/estado. Não há componente próprio deQA, síntese/reconciliação ou segurança de medicação. O estudo pode informar vigilância hospitalar, mas a classificação diagnóstica isolada fica foraC1.",
+    "source_path": "/Users/tomasoliveira21/Documents/ChatGPT/Tese/output/prisma-deep-audit-2026-11-02/fulltext/R1262.txt",
+    "source_url": "https://doi.org/10.3389/fdgth.2023.1249835",
+    "sections_inspected": [
+      "Methods/Manual curation/SSSI definition",
+      "Model performance",
+      "Results/time advantage discussion"
+    ],
+    "supporting_quote": "postoperative infection involving the skin or subcutaneous tissue",
+    "evidence_char_offsets": {
+      "start": 15031,
+      "end": 15096
+    },
+    "report_identity_status": "title_and_doi_verified_in_primary_publisher_body",
+    "version_note": "Volume2023, publicação primária08Jan2024; ambas as datas dentro do período. ",
+    "appraisal_method": "integrator directed primary-section adjudication; not human independent review",
+    "reviewer_snapshot": "fulltext-audit-3.json",
+    "prior_decision": "INCLUDE_CORE",
+    "prior_reason_pt": "Deteta infeção cirúrgica documentada em até30dias e compara NLP autónomo/com revisão humana, códigos e curação; segurança hospitalar delimitada com evidência individual.",
+    "section_char_ranges_inspected": [],
+    "adjudication_date_client": "2026-11-03",
+    "adjudication_final": true,
+    "fulltext_needed": false,
+    "boundary_appraisal_path": "/Users/tomasoliveira21/Documents/ChatGPT/Tese/output/prisma-deep-audit-2026-11-02/adverse-event-boundary-appraisal.json",
+    "publication_date_primary": "2024-01-08"
+  },
+  {
+    "record_id": "R1329",
+    "decision": "EXCLUDE_FULLTEXT",
+    "criterion": "E5",
+    "reason_pt": "Estudo observacional de fadiga/usabilidade noEpic com25médicos e21tarefas humanas em4casos. Mede pupilometria, cliques, ecrãs e tempos, mas não avalia método computacional ou benchmark deQA/recuperação/síntese/reconciliaçãoC2. Pode fundamentar carga de navegação no enquadramento; não é uma avaliação da precisão/segurança de assistente clínico.",
+    "source_path": "/Users/tomasoliveira21/Documents/ChatGPT/Tese/output/prisma-deep-audit-2026-11-02/fulltext/R1329.txt",
+    "source_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC7284310/fullTextXML",
+    "sections_inspected": [
+      "Methods/Study Setting and Participants",
+      "EHR simulation tasks/Outcomes",
+      "Measurements",
+      "Results"
+    ],
+    "supporting_quote": "Primary outcomes were physician fatigue, measured by pupillometry",
+    "evidence_char_offsets": {
+      "start": 6763,
+      "end": 6828
+    },
+    "report_identity_status": "title_doi_identifiers_match_primary_jats",
+    "version_note": "",
+    "appraisal_method": "integrator directed primary-section adjudication; not human independent review",
+    "source_cache_path": "/Users/tomasoliveira21/Documents/ChatGPT/Tese/research-run-2026-10-17/source-cache/32515799.xml",
+    "reviewer_snapshot": "fulltext-audit-3.json",
+    "prior_decision": "NEEDS_ADJUDICATION",
+    "prior_reason_pt": "Relatório usa casos EHR e tempos de recuperação, mas a pergunta principal é fadiga por pupillometria e associação a cliques/ecrãs; decidir se benchmark humano de usabilidade satisfaz núcleo técnico C1/C2.",
+    "section_char_ranges_inspected": [
+      [
+        3597,
+        5297
+      ],
+      [
+        5500,
+        7003
+      ],
+      [
+        7003,
+        8703
+      ],
+      [
+        8950,
+        10800
+      ]
+    ],
+    "adjudication_date_client": "2026-11-03",
+    "adjudication_final": true,
+    "fulltext_needed": false
+  },
+  {
+    "record_id": "R1398",
+    "decision": "EXCLUDE_FULLTEXT",
+    "criterion": "E4",
+    "reason_pt": "Classifica quatro intervenções preventivas documentadas e analisa a frequência noED. É extração/classificação de variáveis de documentação, sem tarefa própria deQA/recuperação/síntese, cronologia/reconciliação ou revisão de medicaçãoC1. Não foi excluído por suposta previsão de suicídio: o alvo é a presença das intervenções, verificado no original.",
+    "source_path": "/Users/tomasoliveira21/Documents/ChatGPT/Tese/output/prisma-deep-audit-2026-11-02/fulltext/R1398.txt",
+    "source_url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC12919508/?report=xml",
+    "sections_inspected": [
+      "Methods/Design and Population",
+      "Intervention Definitions/Prompt Development",
+      "Results/Intervention detection"
+    ],
+    "supporting_quote": "suicide prevention intervention classification in clinical text",
+    "evidence_char_offsets": {
+      "start": 13824,
+      "end": 13887
+    },
+    "report_identity_status": "title_verified_in_primary_pmc_body; doi_not_in_input",
+    "version_note": "",
+    "appraisal_method": "integrator directed primary-section adjudication; not human independent review",
+    "reviewer_snapshot": "fulltext-audit-3.json",
+    "prior_decision": "NEEDS_ADJUDICATION",
+    "prior_reason_pt": "Modelo identifica quatro intervenções preventivas em notas e mede AUROC/omissões; não é previsão de suicídio, mas confirmar se auditoria de processos de segurança não medicamentosa satisfaz C1 da tese.",
+    "section_char_ranges_inspected": [
+      [
+        9178,
+        10878
+      ],
+      [
+        12600,
+        15100
+      ],
+      [
+        19891,
+        21591
+      ]
+    ],
+    "adjudication_date_client": "2026-11-03",
+    "adjudication_final": true,
+    "fulltext_needed": false
+  },
+  {
+    "record_id": "R1407",
+    "decision": "EXCLUDE_FULLTEXT",
+    "criterion": "E4",
+    "reason_pt": "O endpoint é ocorrência binária de queda em notas de enfermagem. A análise de falsos positivos por história de quedas não avalia reconstrução temporal/estado como tarefa própria; não háQA, síntese/reconciliação ou segurança de medicação independente. E4 por classificação de evento foraC1, não por confundir queda ocorrida com previsão de risco.",
+    "source_path": "/Users/tomasoliveira21/Documents/ChatGPT/Tese/output/prisma-deep-audit-2026-11-02/fulltext/R1407.txt",
+    "source_url": "https://europepmc.org/article/MED/39948219",
+    "sections_inspected": [
+      "Methods/Design and note labelling",
+      "Model performance evaluation",
+      "Results/Fall detection/error analysis"
+    ],
+    "supporting_quote": "manually reviewed the nursing notes to classify events and non‐events",
+    "evidence_char_offsets": {
+      "start": 15655,
+      "end": 15724
+    },
+    "report_identity_status": "title/source full JATS body consistent",
+    "version_note": "Publicado em inglês; tradução dos dados não determina língua de elegibilidade.",
+    "inspection_scope": "targeted sections; no complete-read or human-reading claim",
+    "reviewer_snapshot": "fulltext-audit-2.json",
+    "prior_decision": "NEEDS_ADJUDICATION",
+    "prior_reason_pt": "Avalia presença de quedas em notas de enfermagem, com referência de revisão e registos de incidentes, usando BERT/GPT-4 em dados coreanos/ingleses. O endpoint é binário queda/não queda, sem componente temporal/consistência separadamente pontuada. Pergunta concreta: detetar evento adverso ocorrido em nota individual é segurança delimitada C1, ou fenotipagem de evento quando não avalia causalidade/estado temporal?",
+    "section_char_ranges_inspected": [],
+    "adjudication_date_client": "2026-11-03",
+    "appraisal_method": "integrator directed primary-section adjudication; not human independent review",
+    "adjudication_final": true,
+    "fulltext_needed": false,
+    "boundary_appraisal_path": "/Users/tomasoliveira21/Documents/ChatGPT/Tese/output/prisma-deep-audit-2026-11-02/adverse-event-boundary-appraisal.json"
+  },
+  {
+    "record_id": "R1471",
+    "decision": "BACKGROUND_PROTECTED",
+    "criterion": "E4",
+    "reason_pt": "O modelo prevê preferência de termos candidatos por contagem de destaques agregada na tarefa, a partir de uma palavra-tópico. §Experimental design/Results avaliam recomendação lexical/semantic preference, sem retorno de evidência de um registo individual, respostas ou reconstrução de estado. Método útil para expansão de consultas, mantido no enquadramento, sem remover a referência.",
+    "source_path": "/Users/tomasoliveira21/Documents/ChatGPT/Tese/output/prisma-deep-audit-2026-11-02/fulltext/R1471.txt",
+    "source_url": "https://europepmc.org/article/MED/34922536",
+    "sections_inspected": [
+      "Methods/Medical-context vector space",
+      "Evaluation/Datasets",
+      "Experimental design",
+      "Results/Semantic preference prediction"
+    ],
+    "supporting_quote": "A candidate set is used instead of all possible words in the vocabulary",
+    "evidence_char_offsets": {
+      "start": 14543,
+      "end": 14614
+    },
+    "evidence_scope": "fulltext_sections",
+    "report_identity_status": "title_and_identifiers_verified_in_primary_header_or_first_page",
+    "version_note": "Referência protegida preservada. Identidade e limitações descritas na apreciação.",
+    "appraisal_method": "integrator directed primary-section adjudication; not human independent review",
+    "bibliography_action": "PRESERVE_PROTECTED_REFERENCE",
+    "retrieval_attempts": [],
+    "confidence": "uncertain",
+    "fulltext_needed": false,
+    "harvest_source": "/Users/tomasoliveira21/Documents/ChatGPT/Tese/research-run-2026-10-17/source-cache/34922536.xml",
+    "reviewer_snapshot": "fulltext-audit-protected-tail.json",
+    "prior_decision": "NEEDS_ADJUDICATION",
+    "prior_reason_pt": "Prevê termos destacados por revisores em três tarefas clínicas, medindo AUROC e esforço de rotulagem, sem recuperação de documentos/passagens avaliada. Confirmar se o componente de expansão cumpre C1 ou é preparatório BG. Limites: preferência lexical não prova QA/PT-PT. Referência protegida preservada.",
+    "section_char_ranges_inspected": [
+      [
+        4389,
+        6089
+      ],
+      [
+        10608,
+        12308
+      ],
+      [
+        13134,
+        15400
+      ],
+      [
+        20404,
+        22400
+      ]
+    ],
+    "adjudication_date_client": "2026-11-03",
+    "adjudication_final": true
+  },
+  {
+    "record_id": "R1611",
+    "decision": "EXCLUDE_FULLTEXT",
+    "criterion": "E4",
+    "reason_pt": "O teste comMIMIC geraPlan a partir deS/O/A e mede semelhança com o plano clínico; os outros testes sãoMedQA/MMLU. A recuperação de guidelines/casos é instrumental ao planeamento e não tem tarefa própria de recuperação de registos, síntese factual, reconstrução temporal ou segurança de medicação avaliada. Geração de recomendação clínica não basta paraC1.",
+    "source_path": "/Users/tomasoliveira21/Documents/ChatGPT/Tese/output/prisma-deep-audit-2026-11-02/fulltext/R1611.txt",
+    "source_url": "https://arxiv.org/html/2603.00460",
+    "sections_inspected": [
+      "3 Method/guideline and similar-case retrieval",
+      "4.1 Evaluation/SOAP-to-Plan",
+      "4.2–4.3 Metrics/results",
+      "Limitations"
+    ],
+    "supporting_quote": "generates the corresponding Plan (P)",
+    "evidence_char_offsets": {
+      "start": 17256,
+      "end": 17292
+    },
+    "report_identity_status": "arXiv exact title and2603.00460 identity consistent",
+    "version_note": "Preprint lido; nenhuma precisão/recall de retrieval de registos demonstrada no corpo inspecionado.",
+    "inspection_scope": "targeted sections; no complete-read or human-reading claim",
+    "reviewer_snapshot": "fulltext-audit-2.json",
+    "prior_decision": "NEEDS_ADJUDICATION",
+    "prior_reason_pt": "MED-COPILOT recupera guidelines e casos semelhantes, mas métricas próprias de IR de registos não são apresentadas. O teste empírico recebe S/O/A de 1000 notas MIMIC-IV e gera Plan, medido por ROUGE/BERTScore; QA é MedQA/MMLU. Pergunta concreta: geração do plano a partir do resto da nota conta como síntese C1 ou é recomendação clínica sem tarefa de consulta/síntese factual avaliada?",
+    "section_char_ranges_inspected": [],
+    "adjudication_date_client": "2026-11-03",
+    "appraisal_method": "integrator directed primary-section adjudication; not human independent review",
+    "adjudication_final": true,
+    "fulltext_needed": false
+  }
+]
