@@ -38,11 +38,11 @@ function render(v){view=v;dirty=false;factsDirty=false;
 async function reset(){invalidate();render(await post('reset',{}));say('Nova consulta sintética pronta. Grave por turnos ou carregue um ficheiro.');}
 function segmentEdits(){return [...document.querySelectorAll('#audio-segments .audio-segment')].map(e=>({id:e.dataset.id,speaker:e.querySelector('select').value,text:e.querySelector('textarea').value}));}
 async function save(){if(dirty){render(await post('edit',{segments:segmentEdits()}));invalidate()}}
-async function analyze(){await save();say('O modelo local está a separar a informação clínica e a preparar os conceitos…');invalidate();render(await post('analyze',{}));say('Análise concluída. Reveja os intervenientes, as extrações e as negações.');}
+async function analyze(){await save();say('O modelo local está a separar a informação clínica e a preparar os conceitos. Uma consulta longa pode demorar vários minutos…');invalidate();render(await post('analyze',{}));say('Análise concluída. Reveja os intervenientes, as extrações e as negações.');}
 async function sendBlob(blob,speaker){
- if(!blob.size)return;if(blob.size>config.max_audio_bytes)throw Error('O ficheiro excede 24 MB.');
+ if(!blob.size)return;if(blob.size>config.max_audio_bytes)throw Error(`O ficheiro excede ${Math.round(config.max_audio_bytes/1024/1024)} MB.`);
  const result=await fetch('/api/audio/chunk',{method:'POST',headers:{'Content-Type':blob.type||'application/octet-stream','X-Speaker':speaker,'X-Chunk-Id':crypto.randomUUID()},body:blob});const data=await result.json();if(!result.ok)throw Error(data.error||'Não foi possível transcrever.');render(data);invalidate();
- if(data.segments.length){say('Transcrição recebida. A filtrar a informação clínica localmente…');render(await post('analyze',{}));}
+ if(data.segments.length){say('Transcrição recebida. A filtrar localmente; uma consulta longa pode demorar vários minutos…');render(await post('analyze',{}));}
 }
 function enqueue(blob,speaker){pending++;controls();say(`A transcrever e analisar localmente · ${pending} bloco(s) em fila…`);
  let failed=false;queue=queue.then(()=>sendBlob(blob,speaker)).catch(e=>{failed=true;say(e.message)}).finally(()=>{pending--;controls();if(!pending&&!failed)say(recording?'A ouvir. A transcrição é atualizada por blocos.':'Áudio processado. Confirme quem falou e reveja as extrações.');});
@@ -51,7 +51,7 @@ function recordBlock(){
  const type=['audio/webm;codecs=opus','audio/mp4','audio/webm'].find(t=>MediaRecorder.isTypeSupported(t));const chunks=[];const speaker=$('audio-speaker').value;
  recorder=new MediaRecorder(stream,type?{mimeType:type}:{});recorder.ondataavailable=e=>{if(e.data.size)chunks.push(e.data)};
  recorder.onstop=()=>{enqueue(new Blob(chunks,{type:recorder.mimeType}),speaker);if(recording)recordBlock();else{stream.getTracks().forEach(t=>t.stop());stream=null;controls();}};
- recorder.start();timer=setTimeout(()=>{if(recording&&Date.now()-startedAt>300000){recording=false;say('Limite de 5 minutos atingido. A processar os blocos gravados.');}if(recorder.state==='recording')recorder.stop()},config.recording_block_seconds*1000);
+ recorder.start();timer=setTimeout(()=>{if(recording&&Date.now()-startedAt>=config.max_audio_seconds*1000){recording=false;say(`Limite de ${config.max_audio_seconds/60} minutos atingido. A processar os blocos gravados.`);}if(recorder.state==='recording')recorder.stop()},config.recording_block_seconds*1000);
 }
 $('audio-start').onclick=()=>run(async()=>{
  if(!navigator.mediaDevices?.getUserMedia||!window.MediaRecorder)throw Error('Este navegador não suporta gravação. Pode carregar um ficheiro de áudio.');
@@ -59,7 +59,7 @@ $('audio-start').onclick=()=>run(async()=>{
 });
 $('audio-stop').onclick=()=>{recording=false;clearTimeout(timer);if(recorder?.state==='recording')recorder.stop();controls();say('Captação terminada. A processar os blocos em fila…')};
 $('audio-new').onclick=()=>run(reset);
-$('audio-file').onchange=()=>run(async()=>{const f=$('audio-file').files[0];if(!f)return;if(!view)await reset();await save();say('A transcrever o ficheiro localmente…');await sendBlob(f,$('audio-speaker').value);say('Transcrição e análise recebidas. Reveja os intervenientes e o texto.');$('audio-file').value=''});
+$('audio-file').onchange=()=>run(async()=>{const f=$('audio-file').files[0];if(!f)return;if(!view)await reset();await save();say('A transcrever o ficheiro localmente. Uma consulta longa pode demorar alguns minutos…');await sendBlob(f,$('audio-speaker').value);say('Transcrição e análise recebidas. Reveja os intervenientes e o texto.');$('audio-file').value=''});
 $('audio-example').onclick=()=>run(async()=>{await reset();const x=await(await fetch('/api/audio/example')).json();render(await post('text',{segments:x.segments}));await analyze()});
 $('audio-save').onclick=()=>run(save);$('audio-analyze').onclick=()=>run(analyze);
 $('audio-segments').addEventListener('click',e=>{const b=e.target.closest('[data-split]');if(!b)return;const textarea=b.closest('.audio-segment').querySelector('textarea'),position=textarea.selectionStart,id=b.dataset.split;run(async()=>{await save();render(await post('split',{segment_id:id,position}));invalidate();say('Falas separadas. Identifique quem falou em cada uma e volte a analisar.');});});

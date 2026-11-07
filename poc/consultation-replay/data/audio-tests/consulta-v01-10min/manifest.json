@@ -1,0 +1,28 @@
+{
+  "generated_on": "2026-11-07",
+  "file": "consulta-v01-10min-pt-pt.mp3",
+  "sha256": "051d91975e66db8cd8e12337ad17553dd46606fd9e45b612418c3f19d6351426",
+  "bytes": 4801109,
+  "duration_seconds_pcm": 600.0,
+  "format": "MP3, mono, 16 kHz, 64 kbps",
+  "turn_count": 40,
+  "word_count": 1538,
+  "synthetic": true,
+  "language": "pt-PT",
+  "engine": "macOS say, Joana, 155 words/min; ffmpeg pitch/tempo and loudness processing",
+  "voices": {
+    "médico": {
+      "voice": "Joana",
+      "pitch": 1.04
+    },
+    "doente": {
+      "voice": "Joana",
+      "pitch": 0.86
+    }
+  },
+  "unscaled_duration_seconds": 632.265,
+  "global_tempo_factor": 1.053774,
+  "voice_note": "Two distinct synthetic timbres derived from the installed Joana pt-PT voice, not two human speakers or voice clones.",
+  "clinical_scope": "New authored dialogue extending the documented V01 development scenario, not native Synthea events or a real consultation. Clinical/linguistic independent review pending.",
+  "reproduction_note": "The supplied MP3 is the fixed test input. Regeneration requires the same system voice; bytes may differ across macOS/ffmpeg versions."
+}

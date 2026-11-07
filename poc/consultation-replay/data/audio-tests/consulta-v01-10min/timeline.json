@@ -1,0 +1,326 @@
+{
+  "duration_seconds": 600.0,
+  "timing_method": "Authored synthesis boundaries after global tempo scaling; not ASR or automatic diarization.",
+  "turns": [
+    {
+      "id": "T01",
+      "speaker": "médico",
+      "chapter": "acolhimento",
+      "text": "Bom dia. Pode sentar-se. Diga-me o que o trouxe à consulta e o que o preocupa mais neste momento. Vamos primeiro ouvir a sua história e depois rever a medicação antes de decidir o plano.",
+      "start_seconds": 0.0,
+      "end_seconds": 11.911
+    },
+    {
+      "id": "T02",
+      "speaker": "doente",
+      "chapter": "acolhimento",
+      "text": "Bom dia, doutora. Vim por causa desta tosse que já dura há três dias. Pensei que passasse sozinha, mas esta noite voltou a incomodar-me. Como tenho aquele problema de coração no historial, preferi vir falar consigo.",
+      "start_seconds": 12.575,
+      "end_seconds": 26.662
+    },
+    {
+      "id": "T03",
+      "speaker": "médico",
+      "chapter": "sintomas",
+      "text": "Fez bem em explicar essa preocupação. Quando diz três dias, lembra-se de como começou? A tosse apareceu de repente ou foi surgindo ao longo do dia? Houve também corrimento nasal, aquilo a que chamamos rinorreia?",
+      "start_seconds": 27.326,
+      "end_seconds": 41.016
+    },
+    {
+      "id": "T04",
+      "speaker": "doente",
+      "chapter": "sintomas",
+      "text": "Comecei com o nariz a pingar e, mais para o fim do dia, apareceu a tosse. No dia seguinte continuava igual. Hoje o nariz ainda pinga. A tosse vai e vem, mas não estou sempre a tossir.",
+      "start_seconds": 41.68,
+      "end_seconds": 53.508
+    },
+    {
+      "id": "T05",
+      "speaker": "médico",
+      "chapter": "sintomas",
+      "text": "Portanto, temos tosse e rinorreia com cerca de três dias de evolução. Durante esse tempo teve febre? E sentiu dispneia, ou seja, falta de ar, em repouso ou a fazer as suas atividades habituais?",
+      "start_seconds": 54.172,
+      "end_seconds": 67.313
+    },
+    {
+      "id": "T06",
+      "speaker": "doente",
+      "chapter": "sintomas",
+      "text": "Não tenho febre. Também não tenho falta de ar. Consigo falar normalmente e fazer as coisas habituais em casa. O que me incomoda mais é a tosse quando me deito. Não é por não conseguir respirar, é porque custa adormecer.",
+      "start_seconds": 67.977,
+      "end_seconds": 82.2
+    },
+    {
+      "id": "T07",
+      "speaker": "médico",
+      "chapter": "sintomas",
+      "text": "Percebo a diferença. Vou registar que nega febre e dispneia, e que a tosse interfere com o sono. Teve dor torácica, isto é, dor no peito? Quero distinguir a tosse de outros sintomas que mudariam a avaliação.",
+      "start_seconds": 82.864,
+      "end_seconds": 96.268
+    },
+    {
+      "id": "T08",
+      "speaker": "doente",
+      "chapter": "sintomas",
+      "text": "Não tenho dor no peito. Ontem até fui dar uma pequena volta à rua e não senti nada de diferente nessa parte. Fiquei foi cansado de dormir mal. Depois de tossir, às vezes preciso de uns momentos para voltar a adormecer.",
+      "start_seconds": 96.932,
+      "end_seconds": 110.824
+    },
+    {
+      "id": "T09",
+      "speaker": "médico",
+      "chapter": "sintomas",
+      "text": "A evolução tem sido sempre semelhante ou houve algum agravamento claro desde ontem? E a falta de sono tem sido causada pela tosse, sem sensação de sufoco? Diga-me também se há alguma coisa importante que ainda não tenha referido.",
+      "start_seconds": 111.488,
+      "end_seconds": 125.75
+    },
+    {
+      "id": "T10",
+      "speaker": "doente",
+      "chapter": "sintomas",
+      "text": "Tem sido mais ou menos igual. Não sinto sufoco. Hoje decidi marcar a consulta porque queria perceber o que fazer e não continuar a passar as noites assim. Não me lembro de mais nenhum sintoma que me esteja a preocupar.",
+      "start_seconds": 126.414,
+      "end_seconds": 139.643
+    },
+    {
+      "id": "T11",
+      "speaker": "doente",
+      "chapter": "conversa_informal",
+      "text": "Está bem. Hoje quase que chegava atrasado por causa da chuva. O trânsito estava parado junto à rotunda e tive de procurar outro sítio para estacionar. Ainda bem que saí de casa um pouco mais cedo.",
+      "start_seconds": 140.307,
+      "end_seconds": 152.72
+    },
+    {
+      "id": "T12",
+      "speaker": "doente",
+      "chapter": "historia",
+      "text": "Sim. Eu preocupo-me com o coração, porque não quero tomar qualquer coisa que depois se dê mal com os comprimidos habituais. Às vezes os nomes confundem-me. Trouxe uma lista para não estar a dizer um nome errado.",
+      "start_seconds": 153.384,
+      "end_seconds": 166.239
+    },
+    {
+      "id": "T13",
+      "speaker": "médico",
+      "chapter": "medicacao",
+      "text": "A lista ajuda a identificar os medicamentos, mas preciso também de confirmar o que toma atualmente. Existe no histórico uma referência a ticagrelor. Esse registo antigo, por si só, não me diz se continua a tomar o medicamento hoje.",
+      "start_seconds": 166.903,
+      "end_seconds": 181.462
+    },
+    {
+      "id": "T14",
+      "speaker": "doente",
+      "chapter": "medicacao",
+      "text": "Esse nome está na lista. Ao princípio pensei que já não o tomava, porque confundi com outro comprimido. Deixe-me olhar com atenção. Sim, ainda tomo ticagrelor. Não o deixei de tomar. A confusão foi minha ao tentar lembrar-me dos nomes.",
+      "start_seconds": 182.126,
+      "end_seconds": 197.766
+    },
+    {
+      "id": "T15",
+      "speaker": "médico",
+      "chapter": "medicacao",
+      "text": "Obrigada pela correção. Então o relato atual é que continua a tomar ticagrelor. Vou registar a correção e conservar a referência anterior, sem transformar a sua primeira dúvida numa suspensão confirmada. Não vamos alterar essa medicação nesta conversa.",
+      "start_seconds": 198.43,
+      "end_seconds": 215.033
+    },
+    {
+      "id": "T16",
+      "speaker": "doente",
+      "chapter": "medicacao",
+      "text": "Certo. Ainda tomo ticagrelor. Não estou a pedir para deixar esse medicamento, só queria ter a certeza de que o que decidirmos para a tosse tem em conta o que já tomo. Quanto às quantidades, prefiro confirmar na documentação em vez de dizer de memória.",
+      "start_seconds": 215.697,
+      "end_seconds": 231.468
+    },
+    {
+      "id": "T17",
+      "speaker": "médico",
+      "chapter": "medicacao",
+      "text": "É uma distinção importante. Vou manter a identificação do medicamento e deixar as quantidades e os horários por confirmar. Não vou preencher esses dados por suposição. Uma lista escrita e o seu relato são fontes que temos de reconciliar com cuidado.",
+      "start_seconds": 232.132,
+      "end_seconds": 247.55
+    },
+    {
+      "id": "T18",
+      "speaker": "doente",
+      "chapter": "alergias",
+      "text": "Em relação às alergias, não consigo dar-lhe uma resposta segura. Nunca organizei essa informação numa lista. Não me quero esquecer de alguma coisa e dizer que não tenho alergias quando afinal devia confirmar primeiro nos meus registos.",
+      "start_seconds": 248.214,
+      "end_seconds": 263.177
+    },
+    {
+      "id": "T19",
+      "speaker": "médico",
+      "chapter": "alergias",
+      "text": "Nesse caso, a informação sobre alergias fica por confirmar. Não vou escrever ausência de alergias apenas porque não temos um registo à mão. Essa dúvida deve continuar visível para quem rever a consulta e a medicação.",
+      "start_seconds": 263.842,
+      "end_seconds": 277.47
+    },
+    {
+      "id": "T20",
+      "speaker": "doente",
+      "chapter": "antecedentes",
+      "text": "Percebo. A minha mulher também anda com tosse, mas isso é dela. Eu estou a falar da minha tosse destes três dias. Já agora, no ano passado tive febre numa ocasião, mas hoje não tenho febre.",
+      "start_seconds": 278.135,
+      "end_seconds": 290.673
+    },
+    {
+      "id": "T21",
+      "speaker": "médico",
+      "chapter": "antecedentes",
+      "text": "Vou separar as duas pessoas e os dois momentos. A tosse da sua mulher é informação sobre um familiar, não um sintoma seu. A febre que refere no passado também não é febre atual. Hoje mantém a negação de febre.",
+      "start_seconds": 291.337,
+      "end_seconds": 304.89
+    },
+    {
+      "id": "T22",
+      "speaker": "doente",
+      "chapter": "conversa_informal",
+      "text": "Exatamente. Ontem ainda vi um jogo de futebol na televisão com ela. O resultado foi uma desilusão e estivemos a comentar aquilo até tarde. Mesmo assim, quando fui para a cama, o que me impediu de dormir foi a tosse.",
+      "start_seconds": 305.554,
+      "end_seconds": 319.664
+    },
+    {
+      "id": "T23",
+      "speaker": "médico",
+      "chapter": "avaliacao",
+      "text": "Já terminei a observação. Nesta avaliação não encontro sinais que justifiquem um antibiótico neste momento. Como existe um problema cardíaco no seu historial, vamos acompanhar a evolução de perto. Isso não significa acrescentar um diagnóstico que ainda não esteja demonstrado.",
+      "start_seconds": 320.328,
+      "end_seconds": 338.026
+    },
+    {
+      "id": "T24",
+      "speaker": "doente",
+      "chapter": "avaliacao",
+      "text": "Então a ideia não é sair daqui obrigatoriamente com um antibiótico. Eu tinha essa dúvida porque outras pessoas dizem logo para pedir um. O que eu quero é saber como aliviar os sintomas e o que fazer se as coisas mudarem.",
+      "start_seconds": 340.683,
+      "end_seconds": 353.892
+    },
+    {
+      "id": "T25",
+      "speaker": "médico",
+      "chapter": "plano_em_discussao",
+      "text": "Antes de fechar a decisão, estava a ponderar uma opção de medicação. Estava a pensar receitar claritromicina. Essa é apenas uma proposta em discussão, ainda não é uma receita emitida. Temos de a rever com a medicação que confirmou.",
+      "start_seconds": 354.556,
+      "end_seconds": 369.708
+    },
+    {
+      "id": "T26",
+      "speaker": "doente",
+      "chapter": "plano_em_discussao",
+      "text": "Mas eu continuo a tomar ticagrelor, como acabámos de confirmar. É precisamente isso que me deixa receoso quando se fala noutro medicamento. Se a proposta não for adequada, prefiro que a revejamos antes de ficar alguma coisa escrita como decisão final.",
+      "start_seconds": 370.372,
+      "end_seconds": 386.164
+    },
+    {
+      "id": "T27",
+      "speaker": "médico",
+      "chapter": "correcao_do_plano",
+      "text": "Sim. Temos de rever a combinação de ticagrelor com claritromicina. Retiro a proposta de claritromicina. Não vou receitar claritromicina. Essa alteração deve ficar no registo, para não parecer que uma opção que foi abandonada continua a fazer parte do plano.",
+      "start_seconds": 386.828,
+      "end_seconds": 403.491
+    },
+    {
+      "id": "T28",
+      "speaker": "doente",
+      "chapter": "correcao_do_plano",
+      "text": "Obrigado por esclarecer. Então não vou começar a claritromicina. Também não vou deixar o ticagrelor por causa desta conversa. Quero confirmar que percebi bem essa diferença, porque ouvir dois nomes de medicamentos tão seguidos pode criar confusão.",
+      "start_seconds": 404.156,
+      "end_seconds": 419.945
+    },
+    {
+      "id": "T29",
+      "speaker": "médico",
+      "chapter": "plano_final",
+      "text": "Percebeu. Não foi escolhido outro medicamento para substituir o ticagrelor e não vamos inventar uma alternativa só para preencher o plano. Para esta queixa, o plano de hoje é aliviar os sintomas, acompanhar a evolução e voltar a avaliar.",
+      "start_seconds": 420.61,
+      "end_seconds": 435.546
+    },
+    {
+      "id": "T30",
+      "speaker": "doente",
+      "chapter": "plano_final",
+      "text": "Pode explicar o que fica combinado para hoje de uma forma concreta? Assim, quando chegar a casa, consigo dizer à minha mulher o que foi decidido, em vez de ficar apenas com a ideia de que o antibiótico foi retirado.",
+      "start_seconds": 436.211,
+      "end_seconds": 449.813
+    },
+    {
+      "id": "T31",
+      "speaker": "médico",
+      "chapter": "plano_final",
+      "text": "O plano é descansar e manter a ingestão habitual de líquidos, respeitando alguma restrição que já lhe tenha sido indicada. Hoje não vou receitar um antibiótico. Vamos manter no resumo estas orientações e a indicação para reavaliar a evolução.",
+      "start_seconds": 450.477,
+      "end_seconds": 466.022
+    },
+    {
+      "id": "T32",
+      "speaker": "doente",
+      "chapter": "plano_final",
+      "text": "Está bem. Se já tiver alguma restrição de líquidos indicada por causa do meu historial, continuo a respeitá-la. Não vou interpretar o conselho como beber uma quantidade diferente sem confirmar. O objetivo é seguir as indicações e acompanhar os sintomas.",
+      "start_seconds": 466.686,
+      "end_seconds": 482.773
+    },
+    {
+      "id": "T33",
+      "speaker": "médico",
+      "chapter": "seguimento",
+      "text": "Vamos voltar a avaliar a situação dentro de quarenta e oito horas. Se piorar entretanto, deve procurar avaliação antes dessa altura. Esse prazo não significa esperar obrigatoriamente dois dias quando surge uma mudança que o preocupa.",
+      "start_seconds": 483.437,
+      "end_seconds": 498.049
+    },
+    {
+      "id": "T34",
+      "speaker": "doente",
+      "chapter": "seguimento",
+      "text": "Ou seja, se ficar como estou agora, volto a ser avaliado dentro desse prazo. Mas se piorar antes, não fico à espera só porque já havia uma altura combinada. É isso que devo explicar quando organizar a próxima avaliação?",
+      "start_seconds": 498.713,
+      "end_seconds": 513.117
+    },
+    {
+      "id": "T35",
+      "speaker": "médico",
+      "chapter": "sinais_de_alarme",
+      "text": "Sim. E quero deixar os sinais de alarme bem claros. Se tiver falta de ar, dor no peito, confusão ou ficar muito pior, procure ajuda médica urgente. Estou a falar de situações que podem surgir, não de sintomas que tenha confirmado agora.",
+      "start_seconds": 513.781,
+      "end_seconds": 529.916
+    },
+    {
+      "id": "T36",
+      "speaker": "doente",
+      "chapter": "sinais_de_alarme",
+      "text": "Neste momento não tenho falta de ar nem dor no peito. Entendo que esses sinais ficam nas indicações para saber quando procurar ajuda, e não como se eu tivesse chegado aqui com todos eles. Assim faz mais sentido para mim.",
+      "start_seconds": 530.581,
+      "end_seconds": 543.969
+    },
+    {
+      "id": "T37",
+      "speaker": "doente",
+      "chapter": "confirmacao_final",
+      "text": "Deixe-me repetir para ver se não me esqueço. Tenho tosse e o nariz a pingar há três dias. Não tenho febre, falta de ar nem dor no peito. Continuo a tomar ticagrelor. A claritromicina foi uma proposta que acabou por ser retirada.",
+      "start_seconds": 544.633,
+      "end_seconds": 558.975
+    },
+    {
+      "id": "T38",
+      "speaker": "médico",
+      "chapter": "confirmacao_final",
+      "text": "Está correto. Falta acrescentar o plano de cuidados, a reavaliação dentro de quarenta e oito horas e a procura de ajuda mais cedo se piorar ou surgirem aqueles sinais. As informações sobre alergias e detalhes da medicação que não confirmou continuam por esclarecer.",
+      "start_seconds": 559.639,
+      "end_seconds": 576.065
+    },
+    {
+      "id": "T39",
+      "speaker": "doente",
+      "chapter": "despedida",
+      "text": "Percebi. Vou descansar, seguir as indicações que já me tinham dado e voltar a ser avaliado no prazo combinado. Se ficar pior ou surgir falta de ar, dor no peito ou confusão, procuro ajuda antes. Obrigado por me explicar tudo com calma.",
+      "start_seconds": 576.729,
+      "end_seconds": 592.242
+    },
+    {
+      "id": "T40",
+      "speaker": "médico",
+      "chapter": "despedida",
+      "text": "Ficamos então com esse plano e com a reavaliação combinada. Vou rever o resumo antes de terminar. Bom dia.",
+      "start_seconds": 592.906,
+      "end_seconds": 600.0
+    }
+  ]
+}

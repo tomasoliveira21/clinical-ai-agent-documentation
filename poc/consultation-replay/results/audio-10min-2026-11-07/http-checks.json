@@ -1,0 +1,12 @@
+{
+  "date": "2026-11-07",
+  "endpoint": "POST /api/audio/chunk",
+  "http_status": 200,
+  "max_audio_seconds": 900,
+  "max_audio_bytes": 50331648,
+  "upload_duration_seconds": 600.0,
+  "segments": 129,
+  "tail": "Bom dia!",
+  "elapsed_seconds": 17.06,
+  "filter_inference_on_full_consultation": "not run in this input/transcription check; speaker confirmation and clinical review remain manual"
+}

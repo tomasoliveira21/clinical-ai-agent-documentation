@@ -5,7 +5,8 @@ import unittest
 from unittest.mock import patch
 from audio_live import AudioConsultation
 from fhir_export import check_document
-from local_models import validate_filter, ModelError, _filter_sentences
+from local_models import validate_filter, ModelError, _filter_sentences, bounded_segments
+from audio_limits import MAX_SEGMENTS,MAX_CLINICAL_FACTS
 
 
 def fact(sid,quote,**extra):
@@ -165,3 +166,31 @@ class AudioChecks(unittest.TestCase):
         self.assertEqual(result['clinical'][0]['medication_state'],'withdrawn')
         self.assertEqual(result['clinical'][0]['extraction_source'],'explicit_plan_correction_guard')
         self.assertEqual(result['guard_added_count'],1)
+
+    def test_long_consultation_review_does_not_drop_facts_after_eighty(self):
+        sentences=[f'Tenho tosse, relato número {i}.' for i in range(95)]
+        sources=[{'id':f'A{i}','text':text,'speaker':'doente'} for i,text in enumerate(sentences,1)]
+        facts=[fact(s['id'],s['text']) for s in sources]
+        r=AudioConsultation()
+        for s in sources:r.append_segment(s['text'],s['speaker'],{'kind':'unit-test'})
+        self.analyze(r,facts);r.revise_facts(facts)
+        self.assertEqual(len(r.result['clinical']),95)
+        self.assertEqual(r.result['clinical'][-1]['quote'],sentences[-1])
+
+    def test_long_recording_segment_limit_rejects_before_partial_mutation(self):
+        r=AudioConsultation()
+        with patch('audio_live.transcribe',return_value={'segments':[{'text':'Tosse.','start':0,'end':1}]*(MAX_SEGMENTS+1),'duration_seconds':600,'elapsed_ms':1}):
+            with self.assertRaisesRegex(ValueError,'Demasiados segmentos'):r.add_audio(b'unit-test','doente','too-many')
+        self.assertFalse(r.segments);self.assertFalse(r.uploads)
+
+    def test_excessive_manual_review_is_rejected_without_silent_truncation(self):
+        s={'id':'A1','text':'Tenho tosse.','speaker':'doente'}
+        with self.assertRaisesRegex(ModelError,'Demasiadas extrações'):
+            validate_filter({'clinical':[fact('A1',s['text'])]*(MAX_CLINICAL_FACTS+1),'irrelevant':[]},[s])
+
+    def test_asr_tail_timestamps_stay_inside_the_long_audio(self):
+        x=bounded_segments([{'text':'Bom dia!','start':599.46,'end':601.46}],600)
+        self.assertEqual(x,[{'text':'Bom dia!','start':599.46,'end':600}])
+
+    def test_asr_segments_entirely_beyond_audio_are_not_invented(self):
+        self.assertEqual(bounded_segments([{'text':'Ruído','start':602,'end':604}],600),[])

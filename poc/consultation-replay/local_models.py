@@ -10,6 +10,7 @@ import tempfile
 import time
 import wave
 from terminology import BY_ID
+from audio_limits import MAX_AUDIO_BYTES,MAX_AUDIO_SECONDS,MAX_CLINICAL_FACTS,TRANSCRIBE_TIMEOUT_SECONDS,FILTER_TIMEOUT_SECONDS
 
 ROOT=Path(__file__).resolve().parent
 MODEL_DIR=Path(os.environ.get('POC_MODELS_DIR', ROOT/'source-cache/models'))
@@ -31,7 +32,7 @@ def status():
     ready=asr and llm
     return {'ready':ready,'transcriber_ready':asr,'filter_ready':llm,'local':True,'transcriber':'Whisper small (MLX)',
             'filter':'Qwen2.5-7B-Instruct 4-bit (MLX)','speaker_detection':'manual confirmation; no automatic diarization',
-            'max_audio_bytes':24*1024*1024,'max_audio_seconds':300,'recording_block_seconds':12,
+            'max_audio_bytes':MAX_AUDIO_BYTES,'max_audio_seconds':MAX_AUDIO_SECONDS,'recording_block_seconds':12,
             'detail':'Modelos locais disponíveis.' if ready else 'Execute setup-local.sh para instalar os modelos e iniciar com o ambiente local.'}
 
 
@@ -45,7 +46,7 @@ def _offline():
 
 
 def transcribe(blob):
-    return EXECUTOR.submit(_transcribe,blob).result(timeout=360)
+    return EXECUTOR.submit(_transcribe,blob).result(timeout=TRANSCRIBE_TIMEOUT_SECONDS)
 
 
 def _transcribe(blob):
@@ -56,17 +57,26 @@ def _transcribe(blob):
     _offline();started=time.perf_counter()
     with tempfile.TemporaryDirectory(prefix='clinical-audio-') as folder:
         source=Path(folder)/'input.audio';dest=Path(folder)/'decoded.wav';source.write_bytes(blob)
-        command=[imageio_ffmpeg.get_ffmpeg_exe(),'-v','error','-nostdin','-i',str(source),'-vn','-ac','1','-ar','16000','-t','301','-y',str(dest)]
+        command=[imageio_ffmpeg.get_ffmpeg_exe(),'-v','error','-nostdin','-i',str(source),'-vn','-ac','1','-ar','16000','-t',str(MAX_AUDIO_SECONDS+1),'-y',str(dest)]
         try:subprocess.run(command,check=True,capture_output=True,timeout=45)
         except (subprocess.SubprocessError,OSError) as error:raise ModelError('Não foi possível descodificar o áudio. Use WAV, MP3, M4A, OGG ou WebM válidos.') from error
         with wave.open(str(dest),'rb') as wav:
             duration=wav.getnframes()/wav.getframerate()
-            if not 0<duration<=300:raise ModelError('O áudio deve ter no máximo5minutos.')
+            if not 0<duration<=MAX_AUDIO_SECONDS:raise ModelError(f'O áudio deve ter no máximo {MAX_AUDIO_SECONDS//60} minutos.')
             audio=np.frombuffer(wav.readframes(wav.getnframes()),dtype=np.int16).astype(np.float32)/32768.0
         if float(np.max(np.abs(audio)))<0.002:return {'text':'','segments':[],'duration_seconds':duration,'elapsed_ms':round(1000*(time.perf_counter()-started))}
         result=mlx_whisper.transcribe(audio,path_or_hf_repo=str(MODEL_DIR/'whisper-small'),language='pt',condition_on_previous_text=False,temperature=0,verbose=False)
-    segments=[{'text':s['text'].strip(),'start':round(s['start'],2),'end':round(s['end'],2)} for s in result.get('segments',[]) if s['text'].strip() and s.get('no_speech_prob',0)<0.8]
+    segments=bounded_segments(result.get('segments',[]),duration)
     return {'text':result.get('text','').strip(),'segments':segments,'duration_seconds':round(duration,2),'elapsed_ms':round(1000*(time.perf_counter()-started))}
+
+
+def bounded_segments(segments,duration):
+    result=[]
+    for segment in segments:
+        start=max(0,min(float(segment['start']),duration));end=max(start,min(float(segment['end']),duration))
+        if end>start and segment['text'].strip() and segment.get('no_speech_prob',0)<0.8:
+            result.append({'text':segment['text'].strip(),'start':round(start,2),'end':round(end,2)})
+    return result
 
 
 SECTIONS={'motivo','sintomas','antecedentes','medicacao','alergias','avaliacao','plano','seguimento','outro_clinico'}
@@ -75,7 +85,7 @@ STATES={'current','not_current','unknown','proposed','withdrawn'}
 
 
 def clinical_filter(segments):
-    return EXECUTOR.submit(_filter_sentences,segments).result(timeout=360)
+    return EXECUTOR.submit(_filter_sentences,segments).result(timeout=FILTER_TIMEOUT_SECONDS)
 
 
 def _filter_sentences(segments):
@@ -166,8 +176,9 @@ def validate_filter(data,segments,infer_catalog=False):
     if isinstance(data,dict) and isinstance(data.get('clinical'),list) and data.get('irrelevant') is None:
         data={**data,'irrelevant':[]}
     if not isinstance(data,dict) or not isinstance(data.get('clinical'),list) or not isinstance(data.get('irrelevant'),list):raise ModelError('Resposta do filtro incompleta.')
+    if len(data['clinical'])>MAX_CLINICAL_FACTS or len(data['irrelevant'])>MAX_CLINICAL_FACTS:raise ModelError('Demasiadas extrações; divida a consulta em partes para revisão.')
     by_id={s['id']:s for s in segments};clinical=[];ignored=[];rejected=[]
-    for fact in data['clinical'][:80]:
+    for fact in data['clinical']:
         if not isinstance(fact,dict):rejected.append('Formato de facto inválido');continue
         source=by_id.get(fact.get('segment_id'));quote=fact.get('quote')
         if not source or not isinstance(quote,str) or not quote.strip() or quote not in source['text']:
@@ -227,7 +238,7 @@ def validate_filter(data,segments,infer_catalog=False):
                 rejected.append('Citação com contextos diferentes: reveja cada achado e a sua citação separadamente')
             clinical.extend(contexts.values())
         else:clinical.append(fact)
-    for fact in data['irrelevant'][:80]:
+    for fact in data['irrelevant']:
         source=by_id.get(fact.get('segment_id')) if isinstance(fact,dict) else None;quote=fact.get('quote') if isinstance(fact,dict) else None
         if source and isinstance(quote,str) and quote.strip() and quote in source['text']:
             if not any(f['segment_id']==source['id'] and f['quote']==quote for f in clinical):ignored.append({'segment_id':source['id'],'quote':quote})

@@ -9,6 +9,7 @@ from engine import Replay,history_agent,exposure_at,instant
 from fhir_export import Review
 from local_models import clinical_filter,transcribe,validate_filter,provenance
 from terminology import checked_finding,display_finding
+from audio_limits import MAX_SEGMENTS,MAX_TRANSCRIPT_CHARS
 
 
 def now():return datetime.now(timezone.utc).isoformat(timespec='microseconds').replace('+00:00','Z')
@@ -37,8 +38,9 @@ class AudioConsultation:
         if chunk_id in self.uploads:
             if self.uploads[chunk_id]['sha256']!=digest:raise ValueError('Bloco repetido com conteúdo diferente.')
             return self.view()
-        if len(self.segments)>=120:raise ValueError('Limite de segmentos desta demonstração atingido.')
+        if len(self.segments)>=MAX_SEGMENTS:raise ValueError('Limite de segmentos desta demonstração atingido.')
         result=transcribe(blob)
+        if len(self.segments)+len(result['segments'])>MAX_SEGMENTS:raise ValueError('Demasiados segmentos; divida a gravação em consultas separadas.')
         for s in result['segments']:
             self.append_segment(s['text'],speaker,{'sha256':digest,'chunk_id':chunk_id,'start':s['start'],'end':s['end']})
         self.uploads[chunk_id]={'sha256':digest,'duration_seconds':result['duration_seconds'],'elapsed_ms':result['elapsed_ms']}
@@ -71,13 +73,13 @@ class AudioConsultation:
 
     def analyze(self):
         if not self.segments:raise ValueError('Grave, carregue áudio ou use o exemplo de teste primeiro.')
-        if sum(len(s['text']) for s in self.segments)>18000:raise ValueError('A transcrição é demasiado longa para este modelo da PoC; teste uma consulta mais curta.')
+        if sum(len(s['text']) for s in self.segments)>MAX_TRANSCRIPT_CHARS:raise ValueError('A transcrição é demasiado longa para este modelo da PoC; teste uma consulta mais curta.')
         result=clinical_filter([{'id':s['id'],'text':s['text'],'speaker':s['speaker']} for s in self.segments])
         self.result=result;self.analyzed_version=self.version
         self._build_state();return self.view()
 
     def split(self,segment_id,position):
-        if len(self.segments)>=120:raise ValueError('Limite de segmentos atingido.')
+        if len(self.segments)>=MAX_SEGMENTS:raise ValueError('Limite de segmentos atingido.')
         index=next((i for i,s in enumerate(self.segments) if s['id']==segment_id),None)
         if index is None:raise ValueError('Segmento não encontrado.')
         old=self.segments[index]

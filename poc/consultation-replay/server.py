@@ -13,6 +13,7 @@ from fhir_export import Review
 from audio_live import AudioConsultation
 from local_models import status as model_status
 from terminology import CATALOG
+from audio_limits import MAX_AUDIO_BYTES,MAX_JSON_BYTES
 
 ROOT = Path(__file__).resolve().parent
 SESSIONS = {}
@@ -116,7 +117,7 @@ class Handler(BaseHTTPRequestHandler):
         try:
             length=int(self.headers.get('Content-Length','0'))
             is_upload=self.path=='/api/audio/chunk'
-            if not 0<length<=(24*1024*1024 if is_upload else 120000):raise ValueError('Tamanho do pedido inválido.')
+            if not 0<length<=(MAX_AUDIO_BYTES if is_upload else MAX_JSON_BYTES):raise ValueError('Tamanho do pedido inválido.')
             if not is_upload and self.headers.get_content_type()!='application/json':raise ValueError('É necessário JSON.')
             body=self.rfile.read(length)
             payload={} if is_upload else json.loads(body)

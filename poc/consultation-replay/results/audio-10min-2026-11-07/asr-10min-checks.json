@@ -1,0 +1,20 @@
+{
+  "audio_sha256": "051d91975e66db8cd8e12337ad17553dd46606fd9e45b612418c3f19d6351426",
+  "duration_seconds": 600.0,
+  "segment_count": 129,
+  "elapsed_seconds": 17.24,
+  "key_phrase_checks": {
+    "ticagrelor": true,
+    "claritromicina": false,
+    "tosse": true,
+    "febre": true,
+    "bom dia": true,
+    "seguimento_48_horas": true
+  },
+  "last_segment": {
+    "text": "Bom dia!",
+    "start": 599.46,
+    "end": 600.0
+  },
+  "observed_transcription_issue": "Claritromicina was rendered with spelling errors such as Claritromocina/claretrumocina. Medication names need manual review; no forced replacement was applied."
+}

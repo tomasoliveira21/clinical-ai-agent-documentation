@@ -24,10 +24,12 @@ A instalação obtém dependências e cerca de **4,8 GB** de modelos; reservar e
 
 ### Experimentar
 
+Está também disponível uma [consulta fictícia de 10 minutos](data/audio-tests/consulta-v01-10min/README.md), com dois timbres PT-PT, guião e tempos por fala. O suporte a ficheiros longos e as verificações estão no [registo de 07/11](results/audio-10min-2026-11-07.md).
+
 O [áudio sintético usado nos testes](data/audio-tests/README.md) está guardado no repositório, com WAV, texto original, hash e instruções para repetir o upload.
 
 1. Clicar em **Nova consulta**. Escolher médico, doente ou conversa com intervenientes por confirmar.
-2. Gravar por turnos ou carregar WAV, MP3, M4A, OGG ou WebM (até **24 MB / 5 minutos por ficheiro**). Para uma conversa com duas pessoas, confirmar manualmente quem falou em cada segmento. Não há diarização automática; um segmento misto pode ser dividido no cursor e cada fala identificada; o segmento original permanece no rasto de revisões.
+2. Gravar por turnos ou carregar WAV, MP3, M4A, OGG ou WebM (até **48 MB / 15 minutos por ficheiro**). Para uma conversa com duas pessoas, confirmar manualmente quem falou em cada segmento. Não há diarização automática; um segmento misto pode ser dividido no cursor e cada fala identificada; o segmento original permanece no rasto de revisões.
 3. A transcrição aparece e o modelo seleciona trechos clínicos. Corrigir palavras/intervenientes e voltar a analisar. Os originais e revisões ficam preservados na sessão. O botão de conversa escrita permite testar o filtro real sem áudio, com texto de autoria, sem respostas PNA.
 4. Rever as extrações, citações, secções, códigos e contexto. É possível retirar, corrigir ou acrescentar informação em falta, sempre com uma citação exata de suporte. Guardar as correções antes de preparar o relatório.
 5. Rever o relatório, confirmar a aprovação **simulada** e descarregar o FHIR. Alterações na transcrição ou nas extrações anulam a aprovação anterior.

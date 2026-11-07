@@ -8,6 +8,8 @@
 
 Não contém uma conversa completa entre médico e doente. O exemplo completo de consulta continua em [audio-example.json](../audio-example.json), como texto de autoria.
 
+Para um teste mais longo entre médico e doente, usar a [consulta fictícia de 10 minutos](consulta-v01-10min/README.md), com duas vozes sintéticas, guião e tempos por fala. Nesse ficheiro, escolher «Conversa · confirmar intervenientes depois».
+
 ## Repetir na aplicação
 
 1. Iniciar a aplicação com `./poc/consultation-replay/start-local.sh` na raiz do repositório e abrir http://127.0.0.1:8765.
