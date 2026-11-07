@@ -1,0 +1,24 @@
+{
+  "source_file": "explicacoes.jsonl",
+  "source_sha256": "d243a07f5de40439499f99dbb2c11497d873b58b4c77a59395dad801e6c457b4",
+  "source_bytes": 5302262,
+  "provided_by": "Christophe Soares, segundo comunicação de Tomás Oliveira",
+  "received_date": "not specified",
+  "import_recorded_on": "2026-11-07",
+  "related_meeting": "2026-11-03",
+  "meeting_evidence": [
+    "17:57–21:35",
+    "24:01–24:11",
+    "27:18–27:29"
+  ],
+  "source_format": "JSONL; meeting discussed Markdown, actual received file is JSONL",
+  "role": "educational reference for authored synthetic development scenarios",
+  "original_exam_question_and_official_answer_files": "not supplied in this attachment",
+  "independent_clinical_review": "not documented by this file",
+  "licence": "not supplied in attachment",
+  "publication_or_external_upload_performed": false,
+  "runtime_use": "not loaded by consultation-replay agents or retrieval",
+  "patient_data_origin": "not established by this attachment; do not treat as Synthea patient histories",
+  "model_metadata": "Copied as supplied; not verification of model identity, execution or clinical validity",
+  "prisma_role": "educational dataset; not literature search results or additional included papers"
+}

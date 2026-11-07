@@ -1,0 +1,84 @@
+{
+  "source_file": "explicacoes.jsonl",
+  "source_sha256": "d243a07f5de40439499f99dbb2c11497d873b58b4c77a59395dad801e6c457b4",
+  "source_bytes": 5302262,
+  "records": 1095,
+  "unique_ids": 1095,
+  "duplicate_ids": 0,
+  "json_errors": 0,
+  "schema_errors": 0,
+  "fields": [
+    "id",
+    "modelo",
+    "especialidade",
+    "tema",
+    "resumo",
+    "pistas",
+    "opcoes",
+    "armadilha",
+    "conceitos",
+    "confianca",
+    "nota_docente",
+    "custo_usd"
+  ],
+  "specialties": {
+    "Cardiologia": 59,
+    "Cirurgia Geral": 53,
+    "Dermatologia": 9,
+    "Endocrinologia": 44,
+    "Gastrenterologia": 70,
+    "Geriatria": 9,
+    "Ginecologia": 57,
+    "Hematologia": 54,
+    "Hepatologia": 26,
+    "Infecciologia": 45,
+    "Medicina Geral e Familiar": 38,
+    "Medicina Intensiva e Urgência": 35,
+    "Nefrologia": 41,
+    "Neurologia": 59,
+    "Obstetrícia": 51,
+    "Oftalmologia": 5,
+    "Oncologia": 31,
+    "Ortopedia": 11,
+    "Otorrinolaringologia": 15,
+    "Pediatria": 151,
+    "Pneumologia": 60,
+    "Psiquiatria": 85,
+    "Reumatologia": 47,
+    "Saúde Pública e Ética": 6,
+    "Urologia": 34
+  },
+  "specialty_count": 25,
+  "id_years": {
+    "2018": 142,
+    "2019": 134,
+    "2020": 142,
+    "2021": 138,
+    "2022": 127,
+    "2023": 136,
+    "2024": 140,
+    "2025": 136
+  },
+  "model_metadata": {
+    "claude-opus-5-5": 1095
+  },
+  "confidence_metadata": {
+    "alta": 1032,
+    "media": 62,
+    "baixa": 1
+  },
+  "nonempty_teacher_note_fields": 1046,
+  "option_entries": 5475,
+  "list_element_types": {
+    "pistas": {
+      "str": 5267
+    },
+    "conceitos": {
+      "str": 5392
+    }
+  },
+  "explicit_original_question_field": false,
+  "explicit_official_answer_field": false,
+  "clinical_content_validated_by_this_script": false,
+  "raw_data_modified_by_this_script": false
+}

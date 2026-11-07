@@ -2,6 +2,10 @@
 
 Implementada em **31 de outubro de 2026**, como percurso técnico de desenvolvimento do módulo 2 da [arquitetura](../../research/architecture.md). O cenário V01 e a regra R01 continuam **por validar clinicamente**. Esta PoC não altera a formalização aceite nem congela um corpus de avaliação.
 
+## Referência didática para os próximos casos
+
+Em **07/11/2026** foi registado o [material enviado por Christophe](../../research/datasets/pna-christophe/README.md), com 1095 explicações de questões PNA. O [plano de adaptação](../../research/datasets/pna-christophe/plano-adaptacao.md) identifica três referências para discutir casos futuros. A receção e preparação estão documentadas; não foram acrescentados novos percursos executáveis nem regras clínicas a partir dessas explicações. A família V01 existente tem origem independente e o JSONL não é carregado por nenhum agente ou retrieval desta aplicação.
+
 ## Consulta V01 completa
 
 O guião recomendado é agora **«Consulta completa: da tosse ao plano final»**, com nove falas: motivo da consulta, medicação relatada, alerta, decisão do médico, plano de cuidados, reavaliação e sinais de alarme. Depois da confirmação do doente, pode rever e exportar o resumo com esse plano. [Alterações, fundamentação e verificações](results/v01-consulta-completa-2026-11-03.md).

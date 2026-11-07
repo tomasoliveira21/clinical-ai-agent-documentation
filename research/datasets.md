@@ -8,6 +8,10 @@ Segundo o [relato da reunião](../docs/meetings/2026-10-30-status.md), os orient
 
 Usar os exemplos NHS para a organização documental. A terminologia PT exige revisão própria e os factos de doentes NHS não devem ser fundidos com doentes Synthea. Synthetic Hospital mantém-se como comparador secundário opcional. Ainda não há cohort final, mapping local de produtos ou revisão clínica concluída.
 
+## Material didático recebido de Christophe — 07/11/2026
+
+Foi acrescentado [explicacoes.jsonl, com 1095 explicações de questões](datasets/pna-christophe/README.md), associado à partilha discutida na reunião de 03/11. É referência de formação para preparar cenários, com metadados de modelo/confiança e sem enunciados ou gabarito oficial em campos próprios. A inspeção confirma estrutura e integridade; a autoria das notas e a revisão clínica não estão estabelecidas. A [seleção inicial e o plano de adaptação](datasets/pna-christophe/plano-adaptacao.md) mantêm os factos sintéticos e as respostas de avaliação separados das explicações. Este material não é um corpus de históricos de doentes e não altera a base Synthea/NHS/PT.
+
 ## Evidência dos snapshots inspecionados
 
 | Recurso | Snapshot verificado e função | Trabalho necessário para a tese |
@@ -16,7 +20,7 @@ Usar os exemplos NHS para a organização documental. A terminologia PT exige re
 | [NHS synthetic notes, Silver](https://huggingface.co/datasets/NHSEDataScience/synthetic_clinical_notes) | Ficheiros inspecionados: 50 doentes distintos em 69 linhas de doentes, 69 admissões e 1 602 notas. Referência de organização de notas em episódios curtos | Usar exemplos de organização; escrever notas PT a partir do ledger escolhido. Antes de reutilizar linhas/textos de origem, resolver os problemas documentados de identidade, datas, encoding e termos de utilização |
 | [Synthetic Hospital](https://github.com/sparkcpark/synthetic_hospital) | JSONL inspecionado: 1 268 doentes e 5 602 episódios. Comparador secundário de retrieval entre episódios | Auditar disponibilidade de estados/labels, contradição de medicação observada, exposição de labels pelo simulador, termos de terminologia e adaptação PT. Labels/splits SQLite não auditados neste passe |
 
-Registar as licenças e condições de utilização dos snapshots exatos selecionados. A disponibilidade pública e uma licença de software não estabelecem todos os direitos de redistribuição de dados/terminologias. O data card NHS declara MIT; o de Synthetic Hospital inclui condições próprias de terminologia/fontes; o gerador Synthea usa Apache-2.0. Não foi acrescentado ao Git qualquer corpus ou material médico-educativo de origem.
+Registar as licenças e condições de utilização dos snapshots exatos selecionados. A disponibilidade pública e uma licença de software não estabelecem todos os direitos de redistribuição de dados/terminologias. O data card NHS declara MIT; o de Synthetic Hospital inclui condições próprias de terminologia/fontes; o gerador Synthea usa Apache-2.0. O material médico-educativo enviado por Christophe está guardado separadamente em `research/datasets/pna-christophe/`, com condições de utilização não especificadas no anexo; os corpora públicos completos desta tabela não foram importados para o Git.
 
 A direção aceite é **Synthea com uma camada controlada de cenários PT sujeita a revisão independente**, ficando os casos/fontes finais e a revisão clínica por concluir. A decisão segue a adequação dos campos inspecionados. Os corpora em inglês são referências úteis, mas nenhum dos inspecionados oferece um benchmark PT longitudinal completo de medicação/alergias com labels revistos independentemente.
 
