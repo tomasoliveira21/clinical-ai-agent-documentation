@@ -1,0 +1,33 @@
+{
+  "runtime": "MLX on Apple Silicon",
+  "downloaded_on": "2026-11-07",
+  "models": {
+    "whisper-small": {
+      "repo_id": "mlx-community/whisper-small-mlx",
+      "revision": "45f3915923c7a79a5a5b5a7d909d39aeb0e5630e",
+      "folder": "whisper-small",
+      "files": {
+        "weights.npz": 481307592,
+        "config.json": 266
+      },
+      "weights_sha256": "55b6674c9b339702d486e2b1573839a66f8ec8f821ed2886993ef717a86b09f5"
+    },
+    "clinical-filter-7b": {
+      "repo_id": "mlx-community/Qwen2.5-7B-Instruct-4bit",
+      "revision": "c26a38f6a37d0a51b4e9a1eb3026530fa35d9fed",
+      "folder": "clinical-filter-7b",
+      "files": {
+        "model.safetensors": 4284346255,
+        "added_tokens.json": 605,
+        "tokenizer_config.json": 7280,
+        "special_tokens_map.json": 613,
+        "config.json": 787,
+        "tokenizer.json": 7031673,
+        "merges.txt": 1671853,
+        "vocab.json": 2776833,
+        "model.safetensors.index.json": 51711
+      },
+      "weights_sha256": "86110f368236b53cf4c2336f991a85703b17bcc60bb75f292b4002ec0219f071"
+    }
+  }
+}

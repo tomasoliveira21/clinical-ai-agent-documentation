@@ -1,0 +1,26 @@
+{
+  "upload": {
+    "transcript": [
+      "Bom dia!",
+      "Tenho tosse há três dias.",
+      "Não tenho febre nem falta de ar.",
+      "Ontem vi um jogo de futebol."
+    ],
+    "facts": 3,
+    "text": "Análise local: 14.3s · 3 elementos clínicos · 2 trechos informais identificados."
+  },
+  "microphone": {
+    "transcript": [
+      "Bom dia! Tenho o tosse há três dias. Não tenho febre nem falta de ar.",
+      "Ontem..."
+    ],
+    "facts": 3,
+    "warnings": "Indique quem falou nos segmentos clínicos: A1"
+  },
+  "manual_addition_saved": true,
+  "manual_turn_split_checked": true,
+  "unknown_speaker_blocked": true,
+  "role_correction_allowed_report": true,
+  "errors": [],
+  "note": "Browser microphone used a synthetic WAV as its fake capture device; ASR and LLM inference were real."
+}

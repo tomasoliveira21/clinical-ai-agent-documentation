@@ -1,0 +1,546 @@
+{
+  "resourceType": "Bundle",
+  "id": "8547ccf9-fa5b-4a7b-b134-8aae8831b2da",
+  "type": "document",
+  "identifier": {
+    "system": "urn:clinical-poc:fhir-document",
+    "value": "8547ccf9-fa5b-4a7b-b134-8aae8831b2da"
+  },
+  "timestamp": "2026-11-07T17:07:21Z",
+  "entry": [
+    {
+      "fullUrl": "urn:uuid:1fdcc994-6957-551e-a147-0414d0ad708c",
+      "resource": {
+        "resourceType": "Composition",
+        "id": "1fdcc994-6957-551e-a147-0414d0ad708c",
+        "status": "final",
+        "type": {
+          "text": "Relatório de consulta sintética com revisão simulada"
+        },
+        "date": "2026-11-07T17:07:21Z",
+        "title": "Consulta sintética — versão revista e aprovada em simulação",
+        "text": {
+          "status": "generated",
+          "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p>Demonstração com dados sintéticos. Aprovação simulada; não é validação clínica, prescrição ou assinatura profissional.<br/>Medicação relatada: O doente disse que toma ticagrelor. Não comprova a toma; não foram confirmadas as quantidades nem os horários.<br/>Plano em discussão: O médico não vai receitar claritromicina neste guião. Não foi escolhido outro medicamento.<br/>Avaliação delimitada: Não há alerta desta combinação com a informação recebida. Isso não confirma que o tratamento seja seguro em geral. Regra e casos por validar clinicamente.<br/>Sintomas e achados: Tosse [SNOMED CT 49727002] · Fonte: «Tenho tosse e o nariz a pingar há três dias.»<br/>Rinorreia [SNOMED CT 64531003] · Fonte: «Tenho tosse e o nariz a pingar há três dias.»<br/>Nega Febre [SNOMED CT 386661006] · Fonte: «Não tenho febre nem falta de ar.»<br/>Nega Dispneia [SNOMED CT 267036007] · Fonte: «Não tenho febre nem falta de ar.»<br/>Medicação referida: Ainda toma ticagrelor.<br/>Plano dito pelo médico: Estava a pensar receitar claritromicina.<br/>Vamos rever os cuidados e voltar a avaliar a situação.<br/>O plano é aliviar os sintomas: descansar e manter a ingestão habitual de líquidos, respeitando alguma restrição que já lhe tenha sido indicada.<br/>Hoje não vou receitar um antibiótico.<br/>Retirada da proposta de claritromicina: Afinal, retiro essa proposta.<br/>Acompanhamento: Vamos voltar a avaliar a situação dentro de 48 horas.<br/>Avaliação dita pelo médico: Hipótese futura: Dispneia [SNOMED CT 267036007] · Fonte: «Se tiver falta de ar ou dor no peito, ou se ficar muito pior, procure ajuda médica urgente.»<br/>Hipótese futura: Dor torácica [SNOMED CT 29857009] · Fonte: «Se tiver falta de ar ou dor no peito, ou se ficar muito pior, procure ajuda médica urgente.»<br/>Terminologia e limites: Subconjunto SNOMED CT verificado de cinco conceitos; rótulos PT de autoria. Texto clínico gerado para revisão, sem validação clínica automática.</p></div>"
+        },
+        "meta": {
+          "tag": [
+            {
+              "system": "urn:clinical-poc:tags",
+              "code": "synthetic",
+              "display": "Synthetic research data"
+            }
+          ]
+        },
+        "subject": {
+          "reference": "urn:uuid:adb91cfb-a5fe-5ba0-8ea6-8eb6578b559e"
+        },
+        "encounter": {
+          "reference": "urn:uuid:f48c86a7-c79a-519a-8590-e1636aa695f9"
+        },
+        "author": [
+          {
+            "reference": "urn:uuid:6deb84fe-0738-5f8e-9684-ff03c08f7afc"
+          }
+        ],
+        "identifier": {
+          "system": "urn:clinical-poc:approved-composition",
+          "value": "8547ccf9-fa5b-4a7b-b134-8aae8831b2da"
+        },
+        "attester": [
+          {
+            "mode": "personal",
+            "time": "2026-11-07T17:07:21Z",
+            "party": {
+              "reference": "urn:uuid:6deb84fe-0738-5f8e-9684-ff03c08f7afc"
+            }
+          }
+        ],
+        "section": [
+          {
+            "title": "Nota final revista em simulação",
+            "text": {
+              "status": "generated",
+              "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p>Medicação relatada: O doente disse que toma ticagrelor. Não comprova a toma; não foram confirmadas as quantidades nem os horários.<br/>Plano em discussão: O médico não vai receitar claritromicina neste guião. Não foi escolhido outro medicamento.<br/>Avaliação delimitada: Não há alerta desta combinação com a informação recebida. Isso não confirma que o tratamento seja seguro em geral. Regra e casos por validar clinicamente.<br/>Sintomas e achados: Tosse [SNOMED CT 49727002] · Fonte: «Tenho tosse e o nariz a pingar há três dias.»<br/>Rinorreia [SNOMED CT 64531003] · Fonte: «Tenho tosse e o nariz a pingar há três dias.»<br/>Nega Febre [SNOMED CT 386661006] · Fonte: «Não tenho febre nem falta de ar.»<br/>Nega Dispneia [SNOMED CT 267036007] · Fonte: «Não tenho febre nem falta de ar.»<br/>Medicação referida: Ainda toma ticagrelor.<br/>Plano dito pelo médico: Estava a pensar receitar claritromicina.<br/>Vamos rever os cuidados e voltar a avaliar a situação.<br/>O plano é aliviar os sintomas: descansar e manter a ingestão habitual de líquidos, respeitando alguma restrição que já lhe tenha sido indicada.<br/>Hoje não vou receitar um antibiótico.<br/>Retirada da proposta de claritromicina: Afinal, retiro essa proposta.<br/>Acompanhamento: Vamos voltar a avaliar a situação dentro de 48 horas.<br/>Avaliação dita pelo médico: Hipótese futura: Dispneia [SNOMED CT 267036007] · Fonte: «Se tiver falta de ar ou dor no peito, ou se ficar muito pior, procure ajuda médica urgente.»<br/>Hipótese futura: Dor torácica [SNOMED CT 29857009] · Fonte: «Se tiver falta de ar ou dor no peito, ou se ficar muito pior, procure ajuda médica urgente.»<br/>Terminologia e limites: Subconjunto SNOMED CT verificado de cinco conceitos; rótulos PT de autoria. Texto clínico gerado para revisão, sem validação clínica automática.</p></div>"
+            }
+          },
+          {
+            "title": "Contexto",
+            "text": {
+              "status": "generated",
+              "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p>Consulta por áudio — doente sintético V01. Última frase recebida em 07/11/2026 às 17:07:21 (UTC).</p></div>"
+            }
+          },
+          {
+            "title": "Medicação relatada",
+            "text": {
+              "status": "generated",
+              "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p>O doente disse que toma ticagrelor. Não comprova a toma; não foram confirmadas as quantidades nem os horários.</p></div>"
+            },
+            "entry": [
+              {
+                "reference": "urn:uuid:2fa1d73d-ec1a-5744-89fe-ff7b660bee7c"
+              }
+            ]
+          },
+          {
+            "title": "Plano em discussão",
+            "text": {
+              "status": "generated",
+              "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p>O médico não vai receitar claritromicina neste guião. Não foi escolhido outro medicamento.</p></div>"
+            }
+          },
+          {
+            "title": "Avaliação delimitada",
+            "text": {
+              "status": "generated",
+              "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p>Não há alerta desta combinação com a informação recebida. Isso não confirma que o tratamento seja seguro em geral. Regra e casos por validar clinicamente.</p></div>"
+            }
+          },
+          {
+            "title": "Alergias",
+            "text": {
+              "status": "generated",
+              "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p>Este exemplo não verifica alergias. Não se pode concluir que o doente não tem alergias.</p></div>"
+            }
+          },
+          {
+            "title": "Sintomas e achados",
+            "text": {
+              "status": "generated",
+              "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p>Tosse [SNOMED CT 49727002] · Fonte: «Tenho tosse e o nariz a pingar há três dias.»<br/>Rinorreia [SNOMED CT 64531003] · Fonte: «Tenho tosse e o nariz a pingar há três dias.»<br/>Nega Febre [SNOMED CT 386661006] · Fonte: «Não tenho febre nem falta de ar.»<br/>Nega Dispneia [SNOMED CT 267036007] · Fonte: «Não tenho febre nem falta de ar.»</p></div>"
+            }
+          },
+          {
+            "title": "Medicação referida",
+            "text": {
+              "status": "generated",
+              "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p>Ainda toma ticagrelor.</p></div>"
+            }
+          },
+          {
+            "title": "Plano dito pelo médico",
+            "text": {
+              "status": "generated",
+              "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p>Estava a pensar receitar claritromicina.<br/>Vamos rever os cuidados e voltar a avaliar a situação.<br/>O plano é aliviar os sintomas: descansar e manter a ingestão habitual de líquidos, respeitando alguma restrição que já lhe tenha sido indicada.<br/>Hoje não vou receitar um antibiótico.<br/>Retirada da proposta de claritromicina: Afinal, retiro essa proposta.</p></div>"
+            }
+          },
+          {
+            "title": "Acompanhamento",
+            "text": {
+              "status": "generated",
+              "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p>Vamos voltar a avaliar a situação dentro de 48 horas.</p></div>"
+            }
+          },
+          {
+            "title": "Avaliação dita pelo médico",
+            "text": {
+              "status": "generated",
+              "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p>Hipótese futura: Dispneia [SNOMED CT 267036007] · Fonte: «Se tiver falta de ar ou dor no peito, ou se ficar muito pior, procure ajuda médica urgente.»<br/>Hipótese futura: Dor torácica [SNOMED CT 29857009] · Fonte: «Se tiver falta de ar ou dor no peito, ou se ficar muito pior, procure ajuda médica urgente.»</p></div>"
+            }
+          },
+          {
+            "title": "Terminologia e limites",
+            "text": {
+              "status": "generated",
+              "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p>Subconjunto SNOMED CT verificado de cinco conceitos; rótulos PT de autoria. Texto clínico gerado para revisão, sem validação clínica automática.</p></div>"
+            }
+          },
+          {
+            "title": "Conceitos clínicos SNOMED CT",
+            "text": {
+              "status": "generated",
+              "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p>Conceitos com contexto explícito e fontes no snapshot aprovado; não são diagnósticos inferidos.</p></div>"
+            },
+            "entry": [
+              {
+                "reference": "urn:uuid:df6ab2ea-6c77-5d58-a59f-6a64c579e607"
+              },
+              {
+                "reference": "urn:uuid:cea69699-60f2-580d-b3e6-d92c71a838db"
+              },
+              {
+                "reference": "urn:uuid:184567d2-ca67-5cb1-9d87-cb74fb597f1d"
+              },
+              {
+                "reference": "urn:uuid:2ca85121-6c4c-557a-bf04-1bcb9b8116e1"
+              }
+            ]
+          },
+          {
+            "title": "Snapshot aprovado e proveniência",
+            "text": {
+              "status": "generated",
+              "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p>Demonstração com dados sintéticos. Aprovação simulada; não é validação clínica, prescrição ou assinatura profissional.<br/>SHA-256 do estado revisto: 968f6c104feb857f0dad0a9cd3419b003f6b5955f9c3e046797d0b7acadff5ed</p></div>"
+            },
+            "entry": [
+              {
+                "reference": "urn:uuid:b24668c8-a730-5802-9981-6214be0f4b9c"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "fullUrl": "urn:uuid:adb91cfb-a5fe-5ba0-8ea6-8eb6578b559e",
+      "resource": {
+        "resourceType": "Patient",
+        "id": "adb91cfb-a5fe-5ba0-8ea6-8eb6578b559e",
+        "identifier": [
+          {
+            "system": "urn:clinical-poc:synthea-patient",
+            "value": "3428c73d-cb8d-c081-e31c-bfee397eb4bb"
+          }
+        ],
+        "name": [
+          {
+            "use": "anonymous",
+            "text": "Doente sintético V01"
+          }
+        ],
+        "text": {
+          "status": "generated",
+          "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p>Doente inteiramente sintético V01; identificador de origem Synthea.</p></div>"
+        },
+        "meta": {
+          "tag": [
+            {
+              "system": "urn:clinical-poc:tags",
+              "code": "synthetic",
+              "display": "Synthetic research data"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "fullUrl": "urn:uuid:6deb84fe-0738-5f8e-9684-ff03c08f7afc",
+      "resource": {
+        "resourceType": "Practitioner",
+        "id": "6deb84fe-0738-5f8e-9684-ff03c08f7afc",
+        "name": [
+          {
+            "text": "Revisor fictício da demonstração"
+          }
+        ],
+        "text": {
+          "status": "generated",
+          "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p>Identidade fictícia para aprovação simulada, sem autenticação ou credenciais profissionais.</p></div>"
+        },
+        "meta": {
+          "tag": [
+            {
+              "system": "urn:clinical-poc:tags",
+              "code": "synthetic",
+              "display": "Synthetic research data"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "fullUrl": "urn:uuid:f48c86a7-c79a-519a-8590-e1636aa695f9",
+      "resource": {
+        "resourceType": "Encounter",
+        "id": "f48c86a7-c79a-519a-8590-e1636aa695f9",
+        "status": "finished",
+        "class": {
+          "system": "http://terminology.hl7.org/CodeSystem/v3-ActCode",
+          "code": "AMB"
+        },
+        "identifier": [
+          {
+            "system": "urn:clinical-poc:encounter",
+            "value": "AUDIO-2026-11-07T17:06:29.863997Z"
+          }
+        ],
+        "subject": {
+          "reference": "urn:uuid:adb91cfb-a5fe-5ba0-8ea6-8eb6578b559e"
+        },
+        "period": {
+          "start": "2026-11-07T17:06:29.863987Z",
+          "end": "2026-11-07T17:07:21.347089Z"
+        },
+        "text": {
+          "status": "generated",
+          "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p>Consulta sintética por áudio/texto; captura local e revisão simulada.</p></div>"
+        },
+        "meta": {
+          "tag": [
+            {
+              "system": "urn:clinical-poc:tags",
+              "code": "synthetic",
+              "display": "Synthetic research data"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "fullUrl": "urn:uuid:2fa1d73d-ec1a-5744-89fe-ff7b660bee7c",
+      "resource": {
+        "resourceType": "MedicationStatement",
+        "id": "2fa1d73d-ec1a-5744-89fe-ff7b660bee7c",
+        "status": "active",
+        "medicationCodeableConcept": {
+          "text": "ticagrelor"
+        },
+        "subject": {
+          "reference": "urn:uuid:adb91cfb-a5fe-5ba0-8ea6-8eb6578b559e"
+        },
+        "context": {
+          "reference": "urn:uuid:f48c86a7-c79a-519a-8590-e1636aa695f9"
+        },
+        "note": [
+          {
+            "text": "O doente disse que toma ticagrelor. Informação documentada, sem comprovar a toma. Fontes: M5@1"
+          }
+        ],
+        "text": {
+          "status": "generated",
+          "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p>O doente disse que toma ticagrelor. Não foram confirmadas as quantidades nem os horários. Não foi emitida uma receita.</p></div>"
+        },
+        "effectiveDateTime": "2026-11-07T17:06:29.909470Z",
+        "dateAsserted": "2026-11-07T17:06:29.909470Z",
+        "meta": {
+          "tag": [
+            {
+              "system": "urn:clinical-poc:tags",
+              "code": "synthetic",
+              "display": "Synthetic research data"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "fullUrl": "urn:uuid:df6ab2ea-6c77-5d58-a59f-6a64c579e607",
+      "resource": {
+        "resourceType": "Observation",
+        "id": "df6ab2ea-6c77-5d58-a59f-6a64c579e607",
+        "status": "final",
+        "subject": {
+          "reference": "urn:uuid:adb91cfb-a5fe-5ba0-8ea6-8eb6578b559e"
+        },
+        "encounter": {
+          "reference": "urn:uuid:f48c86a7-c79a-519a-8590-e1636aa695f9"
+        },
+        "code": {
+          "coding": [
+            {
+              "system": "http://snomed.info/sct",
+              "code": "49727002",
+              "display": "Cough"
+            }
+          ],
+          "text": "Tosse"
+        },
+        "effectiveDateTime": "2026-11-07T17:06:29.909454Z",
+        "note": [
+          {
+            "text": "Fonte: A1@1. Tenho tosse e o nariz a pingar há três dias. | doente"
+          }
+        ],
+        "valueBoolean": true,
+        "meta": {
+          "tag": [
+            {
+              "system": "urn:clinical-poc:tags",
+              "code": "synthetic",
+              "display": "Synthetic research data"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "fullUrl": "urn:uuid:cea69699-60f2-580d-b3e6-d92c71a838db",
+      "resource": {
+        "resourceType": "Observation",
+        "id": "cea69699-60f2-580d-b3e6-d92c71a838db",
+        "status": "final",
+        "subject": {
+          "reference": "urn:uuid:adb91cfb-a5fe-5ba0-8ea6-8eb6578b559e"
+        },
+        "encounter": {
+          "reference": "urn:uuid:f48c86a7-c79a-519a-8590-e1636aa695f9"
+        },
+        "code": {
+          "coding": [
+            {
+              "system": "http://snomed.info/sct",
+              "code": "64531003",
+              "display": "Nasal discharge"
+            }
+          ],
+          "text": "Rinorreia"
+        },
+        "effectiveDateTime": "2026-11-07T17:06:29.909454Z",
+        "note": [
+          {
+            "text": "Fonte: A1@1. Tenho tosse e o nariz a pingar há três dias. | doente"
+          }
+        ],
+        "valueBoolean": true,
+        "meta": {
+          "tag": [
+            {
+              "system": "urn:clinical-poc:tags",
+              "code": "synthetic",
+              "display": "Synthetic research data"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "fullUrl": "urn:uuid:184567d2-ca67-5cb1-9d87-cb74fb597f1d",
+      "resource": {
+        "resourceType": "Observation",
+        "id": "184567d2-ca67-5cb1-9d87-cb74fb597f1d",
+        "status": "final",
+        "subject": {
+          "reference": "urn:uuid:adb91cfb-a5fe-5ba0-8ea6-8eb6578b559e"
+        },
+        "encounter": {
+          "reference": "urn:uuid:f48c86a7-c79a-519a-8590-e1636aa695f9"
+        },
+        "code": {
+          "coding": [
+            {
+              "system": "http://snomed.info/sct",
+              "code": "386661006",
+              "display": "Fever"
+            }
+          ],
+          "text": "Febre"
+        },
+        "effectiveDateTime": "2026-11-07T17:06:29.909454Z",
+        "note": [
+          {
+            "text": "Fonte: A1@1. Não tenho febre nem falta de ar. | doente"
+          }
+        ],
+        "valueBoolean": false,
+        "meta": {
+          "tag": [
+            {
+              "system": "urn:clinical-poc:tags",
+              "code": "synthetic",
+              "display": "Synthetic research data"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "fullUrl": "urn:uuid:2ca85121-6c4c-557a-bf04-1bcb9b8116e1",
+      "resource": {
+        "resourceType": "Observation",
+        "id": "2ca85121-6c4c-557a-bf04-1bcb9b8116e1",
+        "status": "final",
+        "subject": {
+          "reference": "urn:uuid:adb91cfb-a5fe-5ba0-8ea6-8eb6578b559e"
+        },
+        "encounter": {
+          "reference": "urn:uuid:f48c86a7-c79a-519a-8590-e1636aa695f9"
+        },
+        "code": {
+          "coding": [
+            {
+              "system": "http://snomed.info/sct",
+              "code": "267036007",
+              "display": "Dyspnea"
+            }
+          ],
+          "text": "Dispneia"
+        },
+        "effectiveDateTime": "2026-11-07T17:06:29.909454Z",
+        "note": [
+          {
+            "text": "Fonte: A1@1. Não tenho febre nem falta de ar. | doente"
+          }
+        ],
+        "valueBoolean": false,
+        "meta": {
+          "tag": [
+            {
+              "system": "urn:clinical-poc:tags",
+              "code": "synthetic",
+              "display": "Synthetic research data"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "fullUrl": "urn:uuid:b24668c8-a730-5802-9981-6214be0f4b9c",
+      "resource": {
+        "resourceType": "Binary",
+        "id": "b24668c8-a730-5802-9981-6214be0f4b9c",
+        "contentType": "application/json",
+        "data": "eyJhcHByb3ZhbCI6eyJpZCI6Ijg1NDdjY2Y5LWZhNWItNGE3Yi1iMTM0LThhYWU4ODMxYjJkYSIsInJlY29yZGVkIjoiMjAyNi0xMS0wN1QxNzowNzoyMVoiLCJzaW11bGF0ZWQiOnRydWUsInNvdXJjZV9zaGEyNTYiOiI5NjhmNmMxMDRmZWI4NTdmMGRhZDBhOWNkMzQxOWIwMDNmNmI1OTU1ZjljM2UwNDY3OTdkMGI3YWNhZGZmNWVkIn0sImVuY291bnRlcl9pZCI6IkFVRElPLTIwMjYtMTEtMDdUMTc6MDY6MjkuODYzOTk3WiIsInBhdGllbnRfaWQiOiIzNDI4YzczZC1jYjhkLWMwODEtZTMxYy1iZmVlMzk3ZWI0YmIiLCJyZXZpZXdfbm90ZSI6Ik1lZGljYcOnw6NvIHJlbGF0YWRhOiBPIGRvZW50ZSBkaXNzZSBxdWUgdG9tYSB0aWNhZ3JlbG9yLiBOw6NvIGNvbXByb3ZhIGEgdG9tYTsgbsOjbyBmb3JhbSBjb25maXJtYWRhcyBhcyBxdWFudGlkYWRlcyBuZW0gb3MgaG9yw6FyaW9zLlxuUGxhbm8gZW0gZGlzY3Vzc8OjbzogTyBtw6lkaWNvIG7Do28gdmFpIHJlY2VpdGFyIGNsYXJpdHJvbWljaW5hIG5lc3RlIGd1acOjby4gTsOjbyBmb2kgZXNjb2xoaWRvIG91dHJvIG1lZGljYW1lbnRvLlxuQXZhbGlhw6fDo28gZGVsaW1pdGFkYTogTsOjbyBow6EgYWxlcnRhIGRlc3RhIGNvbWJpbmHDp8OjbyBjb20gYSBpbmZvcm1hw6fDo28gcmVjZWJpZGEuIElzc28gbsOjbyBjb25maXJtYSBxdWUgbyB0cmF0YW1lbnRvIHNlamEgc2VndXJvIGVtIGdlcmFsLiBSZWdyYSBlIGNhc29zIHBvciB2YWxpZGFyIGNsaW5pY2FtZW50ZS5cblNpbnRvbWFzIGUgYWNoYWRvczogVG9zc2UgW1NOT01FRCBDVCA0OTcyNzAwMl0gwrcgRm9udGU6IMKrVGVuaG8gdG9zc2UgZSBvIG5hcml6IGEgcGluZ2FyIGjDoSB0csOqcyBkaWFzLsK7XG5SaW5vcnJlaWEgW1NOT01FRCBDVCA2NDUzMTAwM10gwrcgRm9udGU6IMKrVGVuaG8gdG9zc2UgZSBvIG5hcml6IGEgcGluZ2FyIGjDoSB0csOqcyBkaWFzLsK7XG5OZWdhIEZlYnJlIFtTTk9NRUQgQ1QgMzg2NjYxMDA2XSDCtyBGb250ZTogwqtOw6NvIHRlbmhvIGZlYnJlIG5lbSBmYWx0YSBkZSBhci7Cu1xuTmVnYSBEaXNwbmVpYSBbU05PTUVEIENUIDI2NzAzNjAwN10gwrcgRm9udGU6IMKrTsOjbyB0ZW5obyBmZWJyZSBuZW0gZmFsdGEgZGUgYXIuwrtcbk1lZGljYcOnw6NvIHJlZmVyaWRhOiBBaW5kYSB0b21hIHRpY2FncmVsb3IuXG5QbGFubyBkaXRvIHBlbG8gbcOpZGljbzogRXN0YXZhIGEgcGVuc2FyIHJlY2VpdGFyIGNsYXJpdHJvbWljaW5hLlxuVmFtb3MgcmV2ZXIgb3MgY3VpZGFkb3MgZSB2b2x0YXIgYSBhdmFsaWFyIGEgc2l0dWHDp8Ojby5cbk8gcGxhbm8gw6kgYWxpdmlhciBvcyBzaW50b21hczogZGVzY2Fuc2FyIGUgbWFudGVyIGEgaW5nZXN0w6NvIGhhYml0dWFsIGRlIGzDrXF1aWRvcywgcmVzcGVpdGFuZG8gYWxndW1hIHJlc3RyacOnw6NvIHF1ZSBqw6EgbGhlIHRlbmhhIHNpZG8gaW5kaWNhZGEuXG5Ib2plIG7Do28gdm91IHJlY2VpdGFyIHVtIGFudGliacOzdGljby5cblJldGlyYWRhIGRhIHByb3Bvc3RhIGRlIGNsYXJpdHJvbWljaW5hOiBBZmluYWwsIHJldGlybyBlc3NhIHByb3Bvc3RhLlxuQWNvbXBhbmhhbWVudG86IFZhbW9zIHZvbHRhciBhIGF2YWxpYXIgYSBzaXR1YcOnw6NvIGRlbnRybyBkZSA0OCBob3Jhcy5cbkF2YWxpYcOnw6NvIGRpdGEgcGVsbyBtw6lkaWNvOiBIaXDDs3Rlc2UgZnV0dXJhOiBEaXNwbmVpYSBbU05PTUVEIENUIDI2NzAzNjAwN10gwrcgRm9udGU6IMKrU2UgdGl2ZXIgZmFsdGEgZGUgYXIgb3UgZG9yIG5vIHBlaXRvLCBvdSBzZSBmaWNhciBtdWl0byBwaW9yLCBwcm9jdXJlIGFqdWRhIG3DqWRpY2EgdXJnZW50ZS7Cu1xuSGlww7N0ZXNlIGZ1dHVyYTogRG9yIHRvcsOhY2ljYSBbU05PTUVEIENUIDI5ODU3MDA5XSDCtyBGb250ZTogwqtTZSB0aXZlciBmYWx0YSBkZSBhciBvdSBkb3Igbm8gcGVpdG8sIG91IHNlIGZpY2FyIG11aXRvIHBpb3IsIHByb2N1cmUgYWp1ZGEgbcOpZGljYSB1cmdlbnRlLsK7XG5UZXJtaW5vbG9naWEgZSBsaW1pdGVzOiBTdWJjb25qdW50byBTTk9NRUQgQ1QgdmVyaWZpY2FkbyBkZSBjaW5jbyBjb25jZWl0b3M7IHLDs3R1bG9zIFBUIGRlIGF1dG9yaWEuIFRleHRvIGNsw61uaWNvIGdlcmFkbyBwYXJhIHJldmlzw6NvLCBzZW0gdmFsaWRhw6fDo28gY2zDrW5pY2EgYXV0b23DoXRpY2EuIiwicnVsZXMiOlt7ImNhdGVnb3J5IjoiY29udHJhaW5kaWNhdGlvbiIsImNoZWNrZWRfZGF0ZSI6IjIwMjYtMTAtMzEiLCJleHBvc3VyZSI6InRpY2FncmVsb3IiLCJwYWdlcyI6WzMsNl0sInByb3Bvc2VkIjoiY2xhcml0cm9taWNpbmEiLCJyZXZpZXciOiJwZW5kaW5nIiwicnVsZV9pZCI6IlIwMSIsInNlY3Rpb25zIjpbIjQuMyIsIjQuNSJdLCJzaGEyNTYiOiI4NjZlNzNmNTlkY2I0YTRmOGZlZGU2YzI0YjdhMjJiMDBkOWYxYjFkZjUyYzcxMzE3NDBkZjcxMDYyZDFlYzMzIiwic291cmNlX2lkIjoiUFQwNyIsInN1bW1hcnlfcHQiOiJBIGFzc29jaWHDp8OjbyBkZSB0aWNhZ3JlbG9yIGNvbSBjbGFyaXRyb21pY2luYSDDqSBjb250cmFpbmRpY2FkYSBubyBSQ00uIiwidGl0bGUiOiJCcmlsaXF1ZSDigJQgaW5mb3JtYcOnw6NvIGRvIG1lZGljYW1lbnRvIGVtIHBvcnR1Z3XDqnMiLCJ1cmwiOiJodHRwczovL3d3dy5lbWEuZXVyb3BhLmV1L3B0L2RvY3VtZW50cy9wcm9kdWN0LWluZm9ybWF0aW9uL2JyaWxpcXVlLWVwYXItcHJvZHVjdC1pbmZvcm1hdGlvbl9wdC5wZGYifV0sInN0YXJ0X2F0IjoiMjAyNi0xMS0wN1QxNzowNjoyOS44NjM5ODdaIiwic3RhdGUiOnsiYWxlcnRzIjpbXSwiYXVkaW9fZmluaXNoZWQiOnRydWUsImF1ZGlvX3VwbG9hZHMiOnt9LCJhdWRpdCI6W3siYWN0aW9uIjoibG9jYWxfbW9kZWxfYW5hbHlzaXMiLCJhdCI6IjIwMjYtMTEtMDdUMTc6MDc6MjEuMzQ3MDg5WiIsInJlamVjdGVkIjpbXSwidmVyc2lvbiI6Nn1dLCJjbGluaWNhbF9maWx0ZXIiOnsiY2xpbmljYWwiOlt7ImFzc2VydGlvbiI6InByZXNlbnQiLCJjbGluaWNhbF90ZXh0IjoiVGVuaG8gdG9zc2UgZSByaW5vcnJlaWEgaMOhIHRyw6pzIGRpYXMuIiwiY29uY2VwdF9pZCI6IjQ5NzI3MDAyIiwiY29udGV4dF9zb3VyY2UiOiJleHBsaWNpdCBwb3NpdGl2ZSBwaHJhc2UgZ3VhcmQiLCJtZWRpY2F0aW9uIjpudWxsLCJtZWRpY2F0aW9uX3N0YXRlIjpudWxsLCJtb2RlbF9hc3NlcnRpb24iOiJwcmVzZW50IiwicXVvdGUiOiJUZW5obyB0b3NzZSBlIG8gbmFyaXogYSBwaW5nYXIgaMOhIHRyw6pzIGRpYXMuIiwic2VjdGlvbiI6InNpbnRvbWFzIiwic2VnbWVudF9pZCI6IkExIiwic3BlYWtlciI6ImRvZW50ZSJ9LHsiYXNzZXJ0aW9uIjoicHJlc2VudCIsImNsaW5pY2FsX3RleHQiOiJUZW5obyB0b3NzZSBlIHJpbm9ycmVpYSBow6EgdHLDqnMgZGlhcy4iLCJjb25jZXB0X2lkIjoiNjQ1MzEwMDMiLCJjb250ZXh0X3NvdXJjZSI6ImV4cGxpY2l0IHBvc2l0aXZlIHBocmFzZSBndWFyZCIsIm1lZGljYXRpb24iOm51bGwsIm1lZGljYXRpb25fc3RhdGUiOm51bGwsIm1vZGVsX2Fzc2VydGlvbiI6InByZXNlbnQiLCJxdW90ZSI6IlRlbmhvIHRvc3NlIGUgbyBuYXJpeiBhIHBpbmdhciBow6EgdHLDqnMgZGlhcy4iLCJzZWN0aW9uIjoic2ludG9tYXMiLCJzZWdtZW50X2lkIjoiQTEiLCJzcGVha2VyIjoiZG9lbnRlIn0seyJhc3NlcnRpb24iOiJhYnNlbnQiLCJjbGluaWNhbF90ZXh0IjoiTsOjbyB0ZW5obyBmZWJyZS4gTsOjbyB0ZW5obyBkaXNwbmVpYS4iLCJjb25jZXB0X2lkIjoiMzg2NjYxMDA2IiwiY29udGV4dF9zb3VyY2UiOiJleHBsaWNpdCBuZWdhdGlvbiBwaHJhc2UgZ3VhcmQiLCJtZWRpY2F0aW9uIjpudWxsLCJtZWRpY2F0aW9uX3N0YXRlIjpudWxsLCJtb2RlbF9hc3NlcnRpb24iOiJhYnNlbnQiLCJxdW90ZSI6Ik7Do28gdGVuaG8gZmVicmUgbmVtIGZhbHRhIGRlIGFyLiIsInNlY3Rpb24iOiJzaW50b21hcyIsInNlZ21lbnRfaWQiOiJBMSIsInNwZWFrZXIiOiJkb2VudGUifSx7ImFzc2VydGlvbiI6ImFic2VudCIsImNsaW5pY2FsX3RleHQiOiJOw6NvIHRlbmhvIGZlYnJlLiBOw6NvIHRlbmhvIGRpc3BuZWlhLiIsImNvbmNlcHRfaWQiOiIyNjcwMzYwMDciLCJjb250ZXh0X3NvdXJjZSI6ImV4cGxpY2l0IG5lZ2F0aW9uIHBocmFzZSBndWFyZCIsIm1lZGljYXRpb24iOm51bGwsIm1lZGljYXRpb25fc3RhdGUiOm51bGwsIm1vZGVsX2Fzc2VydGlvbiI6ImFic2VudCIsInF1b3RlIjoiTsOjbyB0ZW5obyBmZWJyZSBuZW0gZmFsdGEgZGUgYXIuIiwic2VjdGlvbiI6InNpbnRvbWFzIiwic2VnbWVudF9pZCI6IkExIiwic3BlYWtlciI6ImRvZW50ZSJ9LHsiYXNzZXJ0aW9uIjoicHJlc2VudCIsImNsaW5pY2FsX3RleHQiOiJBaW5kYSB0b21hIHRpY2FncmVsb3IuIiwiY29uY2VwdF9pZCI6bnVsbCwiY29udGV4dF9zb3VyY2UiOiJtb2RlbDsgaHVtYW4gcmV2aWV3IHBlbmRpbmciLCJtZWRpY2F0aW9uIjoidGljYWdyZWxvciIsIm1lZGljYXRpb25fc3RhdGUiOiJjdXJyZW50IiwibW9kZWxfYXNzZXJ0aW9uIjoicHJlc2VudCIsInF1b3RlIjoiQWluZGEgdG9tbyB0aWNhZ3JlbG9yLiIsInNlY3Rpb24iOiJtZWRpY2FjYW8iLCJzZWdtZW50X2lkIjoiQTMiLCJzcGVha2VyIjoiZG9lbnRlIn0seyJhc3NlcnRpb24iOiJmdXR1cmUiLCJjbGluaWNhbF90ZXh0IjoiRXN0YXZhIGEgcGVuc2FyIHJlY2VpdGFyIGNsYXJpdHJvbWljaW5hLiIsImNvbmNlcHRfaWQiOm51bGwsImNvbnRleHRfc291cmNlIjoibW9kZWw7IGh1bWFuIHJldmlldyBwZW5kaW5nIiwibWVkaWNhdGlvbiI6ImNsYXJpdHJvbWljaW5hIiwibWVkaWNhdGlvbl9zdGF0ZSI6InByb3Bvc2VkIiwibW9kZWxfYXNzZXJ0aW9uIjoiZnV0dXJlIiwicXVvdGUiOiJFc3RhdmEgYSBwZW5zYXIgcmVjZWl0YXIgY2xhcml0cm9taWNpbmEuIiwic2VjdGlvbiI6InBsYW5vIiwic2VnbWVudF9pZCI6IkE0Iiwic3BlYWtlciI6Im3DqWRpY28ifSx7ImFzc2VydGlvbiI6ImZ1dHVyZSIsImNsaW5pY2FsX3RleHQiOiJWYW1vcyByZXZlciBvcyBjdWlkYWRvcyBlIHZvbHRhciBhIGF2YWxpYXIgYSBzaXR1YcOnw6NvLiIsImNvbmNlcHRfaWQiOm51bGwsImNvbnRleHRfc291cmNlIjoibW9kZWw7IGh1bWFuIHJldmlldyBwZW5kaW5nIiwibWVkaWNhdGlvbiI6bnVsbCwibWVkaWNhdGlvbl9zdGF0ZSI6bnVsbCwibW9kZWxfYXNzZXJ0aW9uIjoiZnV0dXJlIiwicXVvdGUiOiJWYW1vcyByZXZlciBvcyBjdWlkYWRvcyBlIHZvbHRhciBhIGF2YWxpYXIgYSBzaXR1YcOnw6NvLiIsInNlY3Rpb24iOiJwbGFubyIsInNlZ21lbnRfaWQiOiJBNCIsInNwZWFrZXIiOiJtw6lkaWNvIn0seyJhc3NlcnRpb24iOiJmdXR1cmUiLCJjbGluaWNhbF90ZXh0IjoiTyBwbGFubyDDqSBhbGl2aWFyIG9zIHNpbnRvbWFzOiBkZXNjYW5zYXIgZSBtYW50ZXIgYSBpbmdlc3TDo28gaGFiaXR1YWwgZGUgbMOtcXVpZG9zLCByZXNwZWl0YW5kbyBhbGd1bWEgcmVzdHJpw6fDo28gcXVlIGrDoSBsaGUgdGVuaGEgc2lkbyBpbmRpY2FkYS4iLCJjb25jZXB0X2lkIjpudWxsLCJjb250ZXh0X3NvdXJjZSI6Im1vZGVsOyBodW1hbiByZXZpZXcgcGVuZGluZyIsIm1lZGljYXRpb24iOm51bGwsIm1lZGljYXRpb25fc3RhdGUiOm51bGwsIm1vZGVsX2Fzc2VydGlvbiI6ImZ1dHVyZSIsInF1b3RlIjoiTyBwbGFubyDDqSBhbGl2aWFyIG9zIHNpbnRvbWFzOiBkZXNjYW5zYXIgZSBtYW50ZXIgYSBpbmdlc3TDo28gaGFiaXR1YWwgZGUgbMOtcXVpZG9zLCByZXNwZWl0YW5kbyBhbGd1bWEgcmVzdHJpw6fDo28gcXVlIGrDoSBsaGUgdGVuaGEgc2lkbyBpbmRpY2FkYS4iLCJzZWN0aW9uIjoicGxhbm8iLCJzZWdtZW50X2lkIjoiQTUiLCJzcGVha2VyIjoibcOpZGljbyJ9LHsiYXNzZXJ0aW9uIjoiZnV0dXJlIiwiY2xpbmljYWxfdGV4dCI6IkhvamUgbsOjbyB2b3UgcmVjZWl0YXIgdW0gYW50aWJpw7N0aWNvLiIsImNvbmNlcHRfaWQiOm51bGwsImNvbnRleHRfc291cmNlIjoibW9kZWw7IGh1bWFuIHJldmlldyBwZW5kaW5nIiwibWVkaWNhdGlvbiI6bnVsbCwibWVkaWNhdGlvbl9zdGF0ZSI6bnVsbCwibW9kZWxfYXNzZXJ0aW9uIjoiZnV0dXJlIiwicXVvdGUiOiJIb2plIG7Do28gdm91IHJlY2VpdGFyIHVtIGFudGliacOzdGljby4iLCJzZWN0aW9uIjoicGxhbm8iLCJzZWdtZW50X2lkIjoiQTUiLCJzcGVha2VyIjoibcOpZGljbyJ9LHsiYXNzZXJ0aW9uIjoiZnV0dXJlIiwiY2xpbmljYWxfdGV4dCI6IlZhbW9zIHZvbHRhciBhIGF2YWxpYXIgYSBzaXR1YcOnw6NvIGRlbnRybyBkZSA0OCBob3Jhcy4iLCJjb25jZXB0X2lkIjpudWxsLCJjb250ZXh0X3NvdXJjZSI6Im1vZGVsOyBodW1hbiByZXZpZXcgcGVuZGluZyIsIm1lZGljYXRpb24iOm51bGwsIm1lZGljYXRpb25fc3RhdGUiOm51bGwsIm1vZGVsX2Fzc2VydGlvbiI6ImZ1dHVyZSIsInF1b3RlIjoiVmFtb3Mgdm9sdGFyIGEgYXZhbGlhciBhIHNpdHVhw6fDo28gZGVudHJvIGRlIDQ4IGhvcmFzLiIsInNlY3Rpb24iOiJzZWd1aW1lbnRvIiwic2VnbWVudF9pZCI6IkE1Iiwic3BlYWtlciI6Im3DqWRpY28ifSx7ImFzc2VydGlvbiI6ImZ1dHVyZSIsImNsaW5pY2FsX3RleHQiOiJTZSB0aXZlciBkaXNwbmVpYSwgZG9yIHRvcsOhY2ljYSwgb3Ugc2UgZmljYXIgbXVpdG8gcGlvciwgcHJvY3VyZSBhanVkYSBtw6lkaWNhIHVyZ2VudGUuIiwiY29uY2VwdF9pZCI6IjI2NzAzNjAwNyIsImNvbnRleHRfc291cmNlIjoiZXhwbGljaXQgY29uZGl0aW9uYWwgcGhyYXNlIGd1YXJkIiwibWVkaWNhdGlvbiI6bnVsbCwibWVkaWNhdGlvbl9zdGF0ZSI6bnVsbCwibW9kZWxfYXNzZXJ0aW9uIjoiZnV0dXJlIiwicXVvdGUiOiJTZSB0aXZlciBmYWx0YSBkZSBhciBvdSBkb3Igbm8gcGVpdG8sIG91IHNlIGZpY2FyIG11aXRvIHBpb3IsIHByb2N1cmUgYWp1ZGEgbcOpZGljYSB1cmdlbnRlLiIsInNlY3Rpb24iOiJhdmFsaWFjYW8iLCJzZWdtZW50X2lkIjoiQTYiLCJzcGVha2VyIjoibcOpZGljbyJ9LHsiYXNzZXJ0aW9uIjoiZnV0dXJlIiwiY2xpbmljYWxfdGV4dCI6IlNlIHRpdmVyIGRpc3BuZWlhLCBkb3IgdG9yw6FjaWNhLCBvdSBzZSBmaWNhciBtdWl0byBwaW9yLCBwcm9jdXJlIGFqdWRhIG3DqWRpY2EgdXJnZW50ZS4iLCJjb25jZXB0X2lkIjoiMjk4NTcwMDkiLCJjb250ZXh0X3NvdXJjZSI6ImV4cGxpY2l0IGNvbmRpdGlvbmFsIHBocmFzZSBndWFyZCIsIm1lZGljYXRpb24iOm51bGwsIm1lZGljYXRpb25fc3RhdGUiOm51bGwsIm1vZGVsX2Fzc2VydGlvbiI6ImZ1dHVyZSIsInF1b3RlIjoiU2UgdGl2ZXIgZmFsdGEgZGUgYXIgb3UgZG9yIG5vIHBlaXRvLCBvdSBzZSBmaWNhciBtdWl0byBwaW9yLCBwcm9jdXJlIGFqdWRhIG3DqWRpY2EgdXJnZW50ZS4iLCJzZWN0aW9uIjoiYXZhbGlhY2FvIiwic2VnbWVudF9pZCI6IkE2Iiwic3BlYWtlciI6Im3DqWRpY28ifSx7ImFzc2VydGlvbiI6InByZXNlbnQiLCJjbGluaWNhbF90ZXh0IjoiUmV0aXJhZGEgZGEgcHJvcG9zdGEgZGUgY2xhcml0cm9taWNpbmE6IEFmaW5hbCwgcmV0aXJvIGVzc2EgcHJvcG9zdGEuIiwiY29uY2VwdF9pZCI6bnVsbCwiZXh0cmFjdGlvbl9zb3VyY2UiOiJleHBsaWNpdF9wbGFuX2NvcnJlY3Rpb25fZ3VhcmQiLCJtZWRpY2F0aW9uIjoiY2xhcml0cm9taWNpbmEiLCJtZWRpY2F0aW9uX3N0YXRlIjoid2l0aGRyYXduIiwicXVvdGUiOiJBZmluYWwsIHJldGlybyBlc3NhIHByb3Bvc3RhLiIsInNlY3Rpb24iOiJwbGFubyIsInNlZ21lbnRfaWQiOiJBNCIsInNwZWFrZXIiOiJtw6lkaWNvIn1dLCJlbGFwc2VkX21zIjo0OTE0MywiZ3VhcmRfYWRkZWRfY291bnQiOjEsImlycmVsZXZhbnQiOlt7InF1b3RlIjoiQm9tIGRpYSEiLCJzZWdtZW50X2lkIjoiQTEifSx7InF1b3RlIjoiRXN0w6EgYSBjaG92ZXIgbXVpdG8gaG9qZS4iLCJzZWdtZW50X2lkIjoiQTEifSx7InF1b3RlIjoiUXVlIG1lZGljYW1lbnRvcyBlc3TDoSBhIHRvbWFyPyIsInNlZ21lbnRfaWQiOiJBMiJ9LHsicXVvdGUiOiJPbnRlbSB2aSB1bSBqb2dvIGRlIGZ1dGVib2wuIiwic2VnbWVudF9pZCI6IkEzIn1dLCJtb2RlbCI6Im1seC1jb21tdW5pdHkvUXdlbjIuNS03Qi1JbnN0cnVjdC00Yml0IiwicmVqZWN0ZWQiOltdfSwiY2xpbmljYWxfZmluZGluZ3MiOlt7ImFzc2VydGlvbiI6InByZXNlbnQiLCJhdmFpbGFibGVfYXQiOiIyMDI2LTExLTA3VDE3OjA2OjI5LjkwOTQ1NFoiLCJjbGluaWNhbF90ZXh0IjoiVGVuaG8gdG9zc2UgZSByaW5vcnJlaWEgaMOhIHRyw6pzIGRpYXMuIiwiY29kaW5nIjp7ImNvZGUiOiI0OTcyNzAwMiIsImRpc3BsYXkiOiJDb3VnaCIsInN5c3RlbSI6Imh0dHA6Ly9zbm9tZWQuaW5mby9zY3QifSwiY29uY2VwdF9pZCI6IjQ5NzI3MDAyIiwiY29udGV4dF9zb3VyY2UiOiJleHBsaWNpdCBwb3NpdGl2ZSBwaHJhc2UgZ3VhcmQiLCJldmlkZW5jZV9pZHMiOlsiQTFAMSJdLCJsYWJlbF9wdCI6IlRvc3NlIiwibWVkaWNhdGlvbiI6bnVsbCwibWVkaWNhdGlvbl9zdGF0ZSI6bnVsbCwibW9kZWxfYXNzZXJ0aW9uIjoicHJlc2VudCIsInF1b3RlIjoiVGVuaG8gdG9zc2UgZSBvIG5hcml6IGEgcGluZ2FyIGjDoSB0csOqcyBkaWFzLiIsInNlY3Rpb24iOiJzaW50b21hcyIsInNlZ21lbnRfaWQiOiJBMSIsInNwZWFrZXIiOiJkb2VudGUiLCJ0ZXJtaW5vbG9neV9zY29wZSI6ImZpdmUgY29uY2VwdHMgcHVibGlzaGVkIGluIHRoZSBTTk9NRUQgQ09WSUQxOSBndWlkZS9HUFM7IG5vdCBhIGNvbXBsZXRlIG9yIGN1cnJlbnQgUkYyIGVkaXRpb24iLCJ0ZXJtaW5vbG9neV9zb3VyY2UiOiJodHRwczovL2RvY3Muc25vbWVkLm9yZy9pbXBsZW1lbnRhdGlvbi1ndWlkZXMvc25vbWVkLWN0LWd1aWRlLWZvci1jb3ZpZC0xOS8yLWNvZGluZy1jb3ZpZC0xOS1yZWxhdGVkLWRhdGEvMi4zLWNsaW5pY2FsLWFzc2Vzc21lbnQifSx7ImFzc2VydGlvbiI6InByZXNlbnQiLCJhdmFpbGFibGVfYXQiOiIyMDI2LTExLTA3VDE3OjA2OjI5LjkwOTQ1NFoiLCJjbGluaWNhbF90ZXh0IjoiVGVuaG8gdG9zc2UgZSByaW5vcnJlaWEgaMOhIHRyw6pzIGRpYXMuIiwiY29kaW5nIjp7ImNvZGUiOiI2NDUzMTAwMyIsImRpc3BsYXkiOiJOYXNhbCBkaXNjaGFyZ2UiLCJzeXN0ZW0iOiJodHRwOi8vc25vbWVkLmluZm8vc2N0In0sImNvbmNlcHRfaWQiOiI2NDUzMTAwMyIsImNvbnRleHRfc291cmNlIjoiZXhwbGljaXQgcG9zaXRpdmUgcGhyYXNlIGd1YXJkIiwiZXZpZGVuY2VfaWRzIjpbIkExQDEiXSwibGFiZWxfcHQiOiJSaW5vcnJlaWEiLCJtZWRpY2F0aW9uIjpudWxsLCJtZWRpY2F0aW9uX3N0YXRlIjpudWxsLCJtb2RlbF9hc3NlcnRpb24iOiJwcmVzZW50IiwicXVvdGUiOiJUZW5obyB0b3NzZSBlIG8gbmFyaXogYSBwaW5nYXIgaMOhIHRyw6pzIGRpYXMuIiwic2VjdGlvbiI6InNpbnRvbWFzIiwic2VnbWVudF9pZCI6IkExIiwic3BlYWtlciI6ImRvZW50ZSIsInRlcm1pbm9sb2d5X3Njb3BlIjoiZml2ZSBjb25jZXB0cyBwdWJsaXNoZWQgaW4gdGhlIFNOT01FRCBDT1ZJRDE5IGd1aWRlL0dQUzsgbm90IGEgY29tcGxldGUgb3IgY3VycmVudCBSRjIgZWRpdGlvbiIsInRlcm1pbm9sb2d5X3NvdXJjZSI6Imh0dHBzOi8vZG9jcy5zbm9tZWQub3JnL2ltcGxlbWVudGF0aW9uLWd1aWRlcy9zbm9tZWQtY3QtZ3VpZGUtZm9yLWNvdmlkLTE5LzItY29kaW5nLWNvdmlkLTE5LXJlbGF0ZWQtZGF0YS8yLjMtY2xpbmljYWwtYXNzZXNzbWVudCJ9LHsiYXNzZXJ0aW9uIjoiYWJzZW50IiwiYXZhaWxhYmxlX2F0IjoiMjAyNi0xMS0wN1QxNzowNjoyOS45MDk0NTRaIiwiY2xpbmljYWxfdGV4dCI6Ik7Do28gdGVuaG8gZmVicmUuIE7Do28gdGVuaG8gZGlzcG5laWEuIiwiY29kaW5nIjp7ImNvZGUiOiIzODY2NjEwMDYiLCJkaXNwbGF5IjoiRmV2ZXIiLCJzeXN0ZW0iOiJodHRwOi8vc25vbWVkLmluZm8vc2N0In0sImNvbmNlcHRfaWQiOiIzODY2NjEwMDYiLCJjb250ZXh0X3NvdXJjZSI6ImV4cGxpY2l0IG5lZ2F0aW9uIHBocmFzZSBndWFyZCIsImV2aWRlbmNlX2lkcyI6WyJBMUAxIl0sImxhYmVsX3B0IjoiRmVicmUiLCJtZWRpY2F0aW9uIjpudWxsLCJtZWRpY2F0aW9uX3N0YXRlIjpudWxsLCJtb2RlbF9hc3NlcnRpb24iOiJhYnNlbnQiLCJxdW90ZSI6Ik7Do28gdGVuaG8gZmVicmUgbmVtIGZhbHRhIGRlIGFyLiIsInNlY3Rpb24iOiJzaW50b21hcyIsInNlZ21lbnRfaWQiOiJBMSIsInNwZWFrZXIiOiJkb2VudGUiLCJ0ZXJtaW5vbG9neV9zY29wZSI6ImZpdmUgY29uY2VwdHMgcHVibGlzaGVkIGluIHRoZSBTTk9NRUQgQ09WSUQxOSBndWlkZS9HUFM7IG5vdCBhIGNvbXBsZXRlIG9yIGN1cnJlbnQgUkYyIGVkaXRpb24iLCJ0ZXJtaW5vbG9neV9zb3VyY2UiOiJodHRwczovL2RvY3Muc25vbWVkLm9yZy9pbXBsZW1lbnRhdGlvbi1ndWlkZXMvc25vbWVkLWN0LWd1aWRlLWZvci1jb3ZpZC0xOS8yLWNvZGluZy1jb3ZpZC0xOS1yZWxhdGVkLWRhdGEvMi4zLWNsaW5pY2FsLWFzc2Vzc21lbnQifSx7ImFzc2VydGlvbiI6ImFic2VudCIsImF2YWlsYWJsZV9hdCI6IjIwMjYtMTEtMDdUMTc6MDY6MjkuOTA5NDU0WiIsImNsaW5pY2FsX3RleHQiOiJOw6NvIHRlbmhvIGZlYnJlLiBOw6NvIHRlbmhvIGRpc3BuZWlhLiIsImNvZGluZyI6eyJjb2RlIjoiMjY3MDM2MDA3IiwiZGlzcGxheSI6IkR5c3BuZWEiLCJzeXN0ZW0iOiJodHRwOi8vc25vbWVkLmluZm8vc2N0In0sImNvbmNlcHRfaWQiOiIyNjcwMzYwMDciLCJjb250ZXh0X3NvdXJjZSI6ImV4cGxpY2l0IG5lZ2F0aW9uIHBocmFzZSBndWFyZCIsImV2aWRlbmNlX2lkcyI6WyJBMUAxIl0sImxhYmVsX3B0IjoiRGlzcG5laWEiLCJtZWRpY2F0aW9uIjpudWxsLCJtZWRpY2F0aW9uX3N0YXRlIjpudWxsLCJtb2RlbF9hc3NlcnRpb24iOiJhYnNlbnQiLCJxdW90ZSI6Ik7Do28gdGVuaG8gZmVicmUgbmVtIGZhbHRhIGRlIGFyLiIsInNlY3Rpb24iOiJzaW50b21hcyIsInNlZ21lbnRfaWQiOiJBMSIsInNwZWFrZXIiOiJkb2VudGUiLCJ0ZXJtaW5vbG9neV9zY29wZSI6ImZpdmUgY29uY2VwdHMgcHVibGlzaGVkIGluIHRoZSBTTk9NRUQgQ09WSUQxOSBndWlkZS9HUFM7IG5vdCBhIGNvbXBsZXRlIG9yIGN1cnJlbnQgUkYyIGVkaXRpb24iLCJ0ZXJtaW5vbG9neV9zb3VyY2UiOiJodHRwczovL2RvY3Muc25vbWVkLm9yZy9pbXBsZW1lbnRhdGlvbi1ndWlkZXMvc25vbWVkLWN0LWd1aWRlLWZvci1jb3ZpZC0xOS8yLWNvZGluZy1jb3ZpZC0xOS1yZWxhdGVkLWRhdGEvMi4zLWNsaW5pY2FsLWFzc2Vzc21lbnQifSx7ImFzc2VydGlvbiI6ImZ1dHVyZSIsImF2YWlsYWJsZV9hdCI6IjIwMjYtMTEtMDdUMTc6MDY6MjkuOTA5NDc2WiIsImNsaW5pY2FsX3RleHQiOiJTZSB0aXZlciBkaXNwbmVpYSwgZG9yIHRvcsOhY2ljYSwgb3Ugc2UgZmljYXIgbXVpdG8gcGlvciwgcHJvY3VyZSBhanVkYSBtw6lkaWNhIHVyZ2VudGUuIiwiY29kaW5nIjp7ImNvZGUiOiIyNjcwMzYwMDciLCJkaXNwbGF5IjoiRHlzcG5lYSIsInN5c3RlbSI6Imh0dHA6Ly9zbm9tZWQuaW5mby9zY3QifSwiY29uY2VwdF9pZCI6IjI2NzAzNjAwNyIsImNvbnRleHRfc291cmNlIjoiZXhwbGljaXQgY29uZGl0aW9uYWwgcGhyYXNlIGd1YXJkIiwiZXZpZGVuY2VfaWRzIjpbIkE2QDEiXSwibGFiZWxfcHQiOiJEaXNwbmVpYSIsIm1lZGljYXRpb24iOm51bGwsIm1lZGljYXRpb25fc3RhdGUiOm51bGwsIm1vZGVsX2Fzc2VydGlvbiI6ImZ1dHVyZSIsInF1b3RlIjoiU2UgdGl2ZXIgZmFsdGEgZGUgYXIgb3UgZG9yIG5vIHBlaXRvLCBvdSBzZSBmaWNhciBtdWl0byBwaW9yLCBwcm9jdXJlIGFqdWRhIG3DqWRpY2EgdXJnZW50ZS4iLCJzZWN0aW9uIjoiYXZhbGlhY2FvIiwic2VnbWVudF9pZCI6IkE2Iiwic3BlYWtlciI6Im3DqWRpY28iLCJ0ZXJtaW5vbG9neV9zY29wZSI6ImZpdmUgY29uY2VwdHMgcHVibGlzaGVkIGluIHRoZSBTTk9NRUQgQ09WSUQxOSBndWlkZS9HUFM7IG5vdCBhIGNvbXBsZXRlIG9yIGN1cnJlbnQgUkYyIGVkaXRpb24iLCJ0ZXJtaW5vbG9neV9zb3VyY2UiOiJodHRwczovL2RvY3Muc25vbWVkLm9yZy9pbXBsZW1lbnRhdGlvbi1ndWlkZXMvc25vbWVkLWN0LWd1aWRlLWZvci1jb3ZpZC0xOS8yLWNvZGluZy1jb3ZpZC0xOS1yZWxhdGVkLWRhdGEvMi4zLWNsaW5pY2FsLWFzc2Vzc21lbnQifSx7ImFzc2VydGlvbiI6ImZ1dHVyZSIsImF2YWlsYWJsZV9hdCI6IjIwMjYtMTEtMDdUMTc6MDY6MjkuOTA5NDc2WiIsImNsaW5pY2FsX3RleHQiOiJTZSB0aXZlciBkaXNwbmVpYSwgZG9yIHRvcsOhY2ljYSwgb3Ugc2UgZmljYXIgbXVpdG8gcGlvciwgcHJvY3VyZSBhanVkYSBtw6lkaWNhIHVyZ2VudGUuIiwiY29kaW5nIjp7ImNvZGUiOiIyOTg1NzAwOSIsImRpc3BsYXkiOiJDaGVzdCBwYWluIiwic3lzdGVtIjoiaHR0cDovL3Nub21lZC5pbmZvL3NjdCJ9LCJjb25jZXB0X2lkIjoiMjk4NTcwMDkiLCJjb250ZXh0X3NvdXJjZSI6ImV4cGxpY2l0IGNvbmRpdGlvbmFsIHBocmFzZSBndWFyZCIsImV2aWRlbmNlX2lkcyI6WyJBNkAxIl0sImxhYmVsX3B0IjoiRG9yIHRvcsOhY2ljYSIsIm1lZGljYXRpb24iOm51bGwsIm1lZGljYXRpb25fc3RhdGUiOm51bGwsIm1vZGVsX2Fzc2VydGlvbiI6ImZ1dHVyZSIsInF1b3RlIjoiU2UgdGl2ZXIgZmFsdGEgZGUgYXIgb3UgZG9yIG5vIHBlaXRvLCBvdSBzZSBmaWNhciBtdWl0byBwaW9yLCBwcm9jdXJlIGFqdWRhIG3DqWRpY2EgdXJnZW50ZS4iLCJzZWN0aW9uIjoiYXZhbGlhY2FvIiwic2VnbWVudF9pZCI6IkE2Iiwic3BlYWtlciI6Im3DqWRpY28iLCJ0ZXJtaW5vbG9neV9zY29wZSI6ImZpdmUgY29uY2VwdHMgcHVibGlzaGVkIGluIHRoZSBTTk9NRUQgQ09WSUQxOSBndWlkZS9HUFM7IG5vdCBhIGNvbXBsZXRlIG9yIGN1cnJlbnQgUkYyIGVkaXRpb24iLCJ0ZXJtaW5vbG9neV9zb3VyY2UiOiJodHRwczovL2RvY3Muc25vbWVkLm9yZy9pbXBsZW1lbnRhdGlvbi1ndWlkZXMvc25vbWVkLWN0LWd1aWRlLWZvci1jb3ZpZC0xOS8yLWNvZGluZy1jb3ZpZC0xOS1yZWxhdGVkLWRhdGEvMi4zLWNsaW5pY2FsLWFzc2Vzc21lbnQifV0sImNsaW5pY2FsX3JlcG9ydCI6W3sic291cmNlcyI6W3sicXVvdGUiOiJUZW5obyB0b3NzZSBlIG8gbmFyaXogYSBwaW5nYXIgaMOhIHRyw6pzIGRpYXMuIiwic2VnbWVudF9pZCI6IkExIiwic3BlYWtlciI6ImRvZW50ZSIsInRleHQiOiJUb3NzZSBbU05PTUVEIENUIDQ5NzI3MDAyXSDCtyBGb250ZTogwqtUZW5obyB0b3NzZSBlIG8gbmFyaXogYSBwaW5nYXIgaMOhIHRyw6pzIGRpYXMuwrsifSx7InF1b3RlIjoiVGVuaG8gdG9zc2UgZSBvIG5hcml6IGEgcGluZ2FyIGjDoSB0csOqcyBkaWFzLiIsInNlZ21lbnRfaWQiOiJBMSIsInNwZWFrZXIiOiJkb2VudGUiLCJ0ZXh0IjoiUmlub3JyZWlhIFtTTk9NRUQgQ1QgNjQ1MzEwMDNdIMK3IEZvbnRlOiDCq1RlbmhvIHRvc3NlIGUgbyBuYXJpeiBhIHBpbmdhciBow6EgdHLDqnMgZGlhcy7CuyJ9LHsicXVvdGUiOiJOw6NvIHRlbmhvIGZlYnJlIG5lbSBmYWx0YSBkZSBhci4iLCJzZWdtZW50X2lkIjoiQTEiLCJzcGVha2VyIjoiZG9lbnRlIiwidGV4dCI6Ik5lZ2EgRmVicmUgW1NOT01FRCBDVCAzODY2NjEwMDZdIMK3IEZvbnRlOiDCq07Do28gdGVuaG8gZmVicmUgbmVtIGZhbHRhIGRlIGFyLsK7In0seyJxdW90ZSI6Ik7Do28gdGVuaG8gZmVicmUgbmVtIGZhbHRhIGRlIGFyLiIsInNlZ21lbnRfaWQiOiJBMSIsInNwZWFrZXIiOiJkb2VudGUiLCJ0ZXh0IjoiTmVnYSBEaXNwbmVpYSBbU05PTUVEIENUIDI2NzAzNjAwN10gwrcgRm9udGU6IMKrTsOjbyB0ZW5obyBmZWJyZSBuZW0gZmFsdGEgZGUgYXIuwrsifV0sInRleHQiOiJUb3NzZSBbU05PTUVEIENUIDQ5NzI3MDAyXSDCtyBGb250ZTogwqtUZW5obyB0b3NzZSBlIG8gbmFyaXogYSBwaW5nYXIgaMOhIHRyw6pzIGRpYXMuwrtcblJpbm9ycmVpYSBbU05PTUVEIENUIDY0NTMxMDAzXSDCtyBGb250ZTogwqtUZW5obyB0b3NzZSBlIG8gbmFyaXogYSBwaW5nYXIgaMOhIHRyw6pzIGRpYXMuwrtcbk5lZ2EgRmVicmUgW1NOT01FRCBDVCAzODY2NjEwMDZdIMK3IEZvbnRlOiDCq07Do28gdGVuaG8gZmVicmUgbmVtIGZhbHRhIGRlIGFyLsK7XG5OZWdhIERpc3BuZWlhIFtTTk9NRUQgQ1QgMjY3MDM2MDA3XSDCtyBGb250ZTogwqtOw6NvIHRlbmhvIGZlYnJlIG5lbSBmYWx0YSBkZSBhci7CuyIsInRpdGxlIjoiU2ludG9tYXMgZSBhY2hhZG9zIn0seyJzb3VyY2VzIjpbeyJxdW90ZSI6IkFpbmRhIHRvbW8gdGljYWdyZWxvci4iLCJzZWdtZW50X2lkIjoiQTMiLCJzcGVha2VyIjoiZG9lbnRlIiwidGV4dCI6IkFpbmRhIHRvbWEgdGljYWdyZWxvci4ifV0sInRleHQiOiJBaW5kYSB0b21hIHRpY2FncmVsb3IuIiwidGl0bGUiOiJNZWRpY2HDp8OjbyByZWZlcmlkYSJ9LHsic291cmNlcyI6W3sicXVvdGUiOiJFc3RhdmEgYSBwZW5zYXIgcmVjZWl0YXIgY2xhcml0cm9taWNpbmEuIiwic2VnbWVudF9pZCI6IkE0Iiwic3BlYWtlciI6Im3DqWRpY28iLCJ0ZXh0IjoiRXN0YXZhIGEgcGVuc2FyIHJlY2VpdGFyIGNsYXJpdHJvbWljaW5hLiJ9LHsicXVvdGUiOiJWYW1vcyByZXZlciBvcyBjdWlkYWRvcyBlIHZvbHRhciBhIGF2YWxpYXIgYSBzaXR1YcOnw6NvLiIsInNlZ21lbnRfaWQiOiJBNCIsInNwZWFrZXIiOiJtw6lkaWNvIiwidGV4dCI6IlZhbW9zIHJldmVyIG9zIGN1aWRhZG9zIGUgdm9sdGFyIGEgYXZhbGlhciBhIHNpdHVhw6fDo28uIn0seyJxdW90ZSI6Ik8gcGxhbm8gw6kgYWxpdmlhciBvcyBzaW50b21hczogZGVzY2Fuc2FyIGUgbWFudGVyIGEgaW5nZXN0w6NvIGhhYml0dWFsIGRlIGzDrXF1aWRvcywgcmVzcGVpdGFuZG8gYWxndW1hIHJlc3RyacOnw6NvIHF1ZSBqw6EgbGhlIHRlbmhhIHNpZG8gaW5kaWNhZGEuIiwic2VnbWVudF9pZCI6IkE1Iiwic3BlYWtlciI6Im3DqWRpY28iLCJ0ZXh0IjoiTyBwbGFubyDDqSBhbGl2aWFyIG9zIHNpbnRvbWFzOiBkZXNjYW5zYXIgZSBtYW50ZXIgYSBpbmdlc3TDo28gaGFiaXR1YWwgZGUgbMOtcXVpZG9zLCByZXNwZWl0YW5kbyBhbGd1bWEgcmVzdHJpw6fDo28gcXVlIGrDoSBsaGUgdGVuaGEgc2lkbyBpbmRpY2FkYS4ifSx7InF1b3RlIjoiSG9qZSBuw6NvIHZvdSByZWNlaXRhciB1bSBhbnRpYmnDs3RpY28uIiwic2VnbWVudF9pZCI6IkE1Iiwic3BlYWtlciI6Im3DqWRpY28iLCJ0ZXh0IjoiSG9qZSBuw6NvIHZvdSByZWNlaXRhciB1bSBhbnRpYmnDs3RpY28uIn0seyJxdW90ZSI6IkFmaW5hbCwgcmV0aXJvIGVzc2EgcHJvcG9zdGEuIiwic2VnbWVudF9pZCI6IkE0Iiwic3BlYWtlciI6Im3DqWRpY28iLCJ0ZXh0IjoiUmV0aXJhZGEgZGEgcHJvcG9zdGEgZGUgY2xhcml0cm9taWNpbmE6IEFmaW5hbCwgcmV0aXJvIGVzc2EgcHJvcG9zdGEuIn1dLCJ0ZXh0IjoiRXN0YXZhIGEgcGVuc2FyIHJlY2VpdGFyIGNsYXJpdHJvbWljaW5hLlxuVmFtb3MgcmV2ZXIgb3MgY3VpZGFkb3MgZSB2b2x0YXIgYSBhdmFsaWFyIGEgc2l0dWHDp8Ojby5cbk8gcGxhbm8gw6kgYWxpdmlhciBvcyBzaW50b21hczogZGVzY2Fuc2FyIGUgbWFudGVyIGEgaW5nZXN0w6NvIGhhYml0dWFsIGRlIGzDrXF1aWRvcywgcmVzcGVpdGFuZG8gYWxndW1hIHJlc3RyacOnw6NvIHF1ZSBqw6EgbGhlIHRlbmhhIHNpZG8gaW5kaWNhZGEuXG5Ib2plIG7Do28gdm91IHJlY2VpdGFyIHVtIGFudGliacOzdGljby5cblJldGlyYWRhIGRhIHByb3Bvc3RhIGRlIGNsYXJpdHJvbWljaW5hOiBBZmluYWwsIHJldGlybyBlc3NhIHByb3Bvc3RhLiIsInRpdGxlIjoiUGxhbm8gZGl0byBwZWxvIG3DqWRpY28ifSx7InNvdXJjZXMiOlt7InF1b3RlIjoiVmFtb3Mgdm9sdGFyIGEgYXZhbGlhciBhIHNpdHVhw6fDo28gZGVudHJvIGRlIDQ4IGhvcmFzLiIsInNlZ21lbnRfaWQiOiJBNSIsInNwZWFrZXIiOiJtw6lkaWNvIiwidGV4dCI6IlZhbW9zIHZvbHRhciBhIGF2YWxpYXIgYSBzaXR1YcOnw6NvIGRlbnRybyBkZSA0OCBob3Jhcy4ifV0sInRleHQiOiJWYW1vcyB2b2x0YXIgYSBhdmFsaWFyIGEgc2l0dWHDp8OjbyBkZW50cm8gZGUgNDggaG9yYXMuIiwidGl0bGUiOiJBY29tcGFuaGFtZW50byJ9LHsic291cmNlcyI6W3sicXVvdGUiOiJTZSB0aXZlciBmYWx0YSBkZSBhciBvdSBkb3Igbm8gcGVpdG8sIG91IHNlIGZpY2FyIG11aXRvIHBpb3IsIHByb2N1cmUgYWp1ZGEgbcOpZGljYSB1cmdlbnRlLiIsInNlZ21lbnRfaWQiOiJBNiIsInNwZWFrZXIiOiJtw6lkaWNvIiwidGV4dCI6IkhpcMOzdGVzZSBmdXR1cmE6IERpc3BuZWlhIFtTTk9NRUQgQ1QgMjY3MDM2MDA3XSDCtyBGb250ZTogwqtTZSB0aXZlciBmYWx0YSBkZSBhciBvdSBkb3Igbm8gcGVpdG8sIG91IHNlIGZpY2FyIG11aXRvIHBpb3IsIHByb2N1cmUgYWp1ZGEgbcOpZGljYSB1cmdlbnRlLsK7In0seyJxdW90ZSI6IlNlIHRpdmVyIGZhbHRhIGRlIGFyIG91IGRvciBubyBwZWl0bywgb3Ugc2UgZmljYXIgbXVpdG8gcGlvciwgcHJvY3VyZSBhanVkYSBtw6lkaWNhIHVyZ2VudGUuIiwic2VnbWVudF9pZCI6IkE2Iiwic3BlYWtlciI6Im3DqWRpY28iLCJ0ZXh0IjoiSGlww7N0ZXNlIGZ1dHVyYTogRG9yIHRvcsOhY2ljYSBbU05PTUVEIENUIDI5ODU3MDA5XSDCtyBGb250ZTogwqtTZSB0aXZlciBmYWx0YSBkZSBhciBvdSBkb3Igbm8gcGVpdG8sIG91IHNlIGZpY2FyIG11aXRvIHBpb3IsIHByb2N1cmUgYWp1ZGEgbcOpZGljYSB1cmdlbnRlLsK7In1dLCJ0ZXh0IjoiSGlww7N0ZXNlIGZ1dHVyYTogRGlzcG5laWEgW1NOT01FRCBDVCAyNjcwMzYwMDddIMK3IEZvbnRlOiDCq1NlIHRpdmVyIGZhbHRhIGRlIGFyIG91IGRvciBubyBwZWl0bywgb3Ugc2UgZmljYXIgbXVpdG8gcGlvciwgcHJvY3VyZSBhanVkYSBtw6lkaWNhIHVyZ2VudGUuwrtcbkhpcMOzdGVzZSBmdXR1cmE6IERvciB0b3LDoWNpY2EgW1NOT01FRCBDVCAyOTg1NzAwOV0gwrcgRm9udGU6IMKrU2UgdGl2ZXIgZmFsdGEgZGUgYXIgb3UgZG9yIG5vIHBlaXRvLCBvdSBzZSBmaWNhciBtdWl0byBwaW9yLCBwcm9jdXJlIGFqdWRhIG3DqWRpY2EgdXJnZW50ZS7CuyIsInRpdGxlIjoiQXZhbGlhw6fDo28gZGl0YSBwZWxvIG3DqWRpY28ifV0sImN1dG9mZiI6IjIwMjYtMTEtMDdUMTc6MDc6MjEuMzQ3MDg5WiIsImRpYWxvZ3VlIjpbeyJhdmFpbGFibGVfYXQiOiIyMDI2LTExLTA3VDE3OjA2OjI5LjkwOTQ1NFoiLCJlZmZlY3RpdmVfYXQiOiIyMDI2LTExLTA3VDE3OjA2OjI5LjkwOTQ1NFoiLCJlbmNvdW50ZXJfaWQiOiJBVURJTy0yMDI2LTExLTA3VDE3OjA2OjI5Ljg2Mzk5N1oiLCJldmVudF9pZCI6IkExIiwia2luZCI6InRyYW5zY3JpcHQiLCJvcmlnaW4iOiJhdWRpb190cmFuc2NyaXB0Iiwib3JpZ2luYWxfdGV4dCI6IkJvbSBkaWEhIEVzdMOhIGEgY2hvdmVyIG11aXRvIGhvamUuIFRlbmhvIHRvc3NlIGUgbyBuYXJpeiBhIHBpbmdhciBow6EgdHLDqnMgZGlhcy4gTsOjbyB0ZW5obyBmZWJyZSBuZW0gZmFsdGEgZGUgYXIuIiwicGF0aWVudF9pZCI6IjM0MjhjNzNkLWNiOGQtYzA4MS1lMzFjLWJmZWUzOTdlYjRiYiIsInJldmlzaW9uIjoxLCJzb3VyY2UiOnsia2luZCI6ImF1dGhvcmVkX3RleHRfdGVzdCJ9LCJzcGVha2VyIjoiZG9lbnRlIiwidGV4dCI6IkJvbSBkaWEhIEVzdMOhIGEgY2hvdmVyIG11aXRvIGhvamUuIFRlbmhvIHRvc3NlIGUgbyBuYXJpeiBhIHBpbmdhciBow6EgdHLDqnMgZGlhcy4gTsOjbyB0ZW5obyBmZWJyZSBuZW0gZmFsdGEgZGUgYXIuIn0seyJhdmFpbGFibGVfYXQiOiIyMDI2LTExLTA3VDE3OjA2OjI5LjkwOTQ2NloiLCJlZmZlY3RpdmVfYXQiOiIyMDI2LTExLTA3VDE3OjA2OjI5LjkwOTQ2NloiLCJlbmNvdW50ZXJfaWQiOiJBVURJTy0yMDI2LTExLTA3VDE3OjA2OjI5Ljg2Mzk5N1oiLCJldmVudF9pZCI6IkEyIiwia2luZCI6InRyYW5zY3JpcHQiLCJvcmlnaW4iOiJhdWRpb190cmFuc2NyaXB0Iiwib3JpZ2luYWxfdGV4dCI6IlF1ZSBtZWRpY2FtZW50b3MgZXN0w6EgYSB0b21hcj8iLCJwYXRpZW50X2lkIjoiMzQyOGM3M2QtY2I4ZC1jMDgxLWUzMWMtYmZlZTM5N2ViNGJiIiwicmV2aXNpb24iOjEsInNvdXJjZSI6eyJraW5kIjoiYXV0aG9yZWRfdGV4dF90ZXN0In0sInNwZWFrZXIiOiJtw6lkaWNvIiwidGV4dCI6IlF1ZSBtZWRpY2FtZW50b3MgZXN0w6EgYSB0b21hcj8ifSx7ImF2YWlsYWJsZV9hdCI6IjIwMjYtMTEtMDdUMTc6MDY6MjkuOTA5NDcwWiIsImVmZmVjdGl2ZV9hdCI6IjIwMjYtMTEtMDdUMTc6MDY6MjkuOTA5NDcwWiIsImVuY291bnRlcl9pZCI6IkFVRElPLTIwMjYtMTEtMDdUMTc6MDY6MjkuODYzOTk3WiIsImV2ZW50X2lkIjoiQTMiLCJraW5kIjoidHJhbnNjcmlwdCIsIm9yaWdpbiI6ImF1ZGlvX3RyYW5zY3JpcHQiLCJvcmlnaW5hbF90ZXh0IjoiQWluZGEgdG9tbyB0aWNhZ3JlbG9yLiBPbnRlbSB2aSB1bSBqb2dvIGRlIGZ1dGVib2wuIiwicGF0aWVudF9pZCI6IjM0MjhjNzNkLWNiOGQtYzA4MS1lMzFjLWJmZWUzOTdlYjRiYiIsInJldmlzaW9uIjoxLCJzb3VyY2UiOnsia2luZCI6ImF1dGhvcmVkX3RleHRfdGVzdCJ9LCJzcGVha2VyIjoiZG9lbnRlIiwidGV4dCI6IkFpbmRhIHRvbW8gdGljYWdyZWxvci4gT250ZW0gdmkgdW0gam9nbyBkZSBmdXRlYm9sLiJ9LHsiYXZhaWxhYmxlX2F0IjoiMjAyNi0xMS0wN1QxNzowNjoyOS45MDk0NzJaIiwiZWZmZWN0aXZlX2F0IjoiMjAyNi0xMS0wN1QxNzowNjoyOS45MDk0NzJaIiwiZW5jb3VudGVyX2lkIjoiQVVESU8tMjAyNi0xMS0wN1QxNzowNjoyOS44NjM5OTdaIiwiZXZlbnRfaWQiOiJBNCIsImtpbmQiOiJ0cmFuc2NyaXB0Iiwib3JpZ2luIjoiYXVkaW9fdHJhbnNjcmlwdCIsIm9yaWdpbmFsX3RleHQiOiJFc3RhdmEgYSBwZW5zYXIgcmVjZWl0YXIgY2xhcml0cm9taWNpbmEuIEFmaW5hbCwgcmV0aXJvIGVzc2EgcHJvcG9zdGEuIFZhbW9zIHJldmVyIG9zIGN1aWRhZG9zIGUgdm9sdGFyIGEgYXZhbGlhciBhIHNpdHVhw6fDo28uIiwicGF0aWVudF9pZCI6IjM0MjhjNzNkLWNiOGQtYzA4MS1lMzFjLWJmZWUzOTdlYjRiYiIsInJldmlzaW9uIjoxLCJzb3VyY2UiOnsia2luZCI6ImF1dGhvcmVkX3RleHRfdGVzdCJ9LCJzcGVha2VyIjoibcOpZGljbyIsInRleHQiOiJFc3RhdmEgYSBwZW5zYXIgcmVjZWl0YXIgY2xhcml0cm9taWNpbmEuIEFmaW5hbCwgcmV0aXJvIGVzc2EgcHJvcG9zdGEuIFZhbW9zIHJldmVyIG9zIGN1aWRhZG9zIGUgdm9sdGFyIGEgYXZhbGlhciBhIHNpdHVhw6fDo28uIn0seyJhdmFpbGFibGVfYXQiOiIyMDI2LTExLTA3VDE3OjA2OjI5LjkwOTQ3M1oiLCJlZmZlY3RpdmVfYXQiOiIyMDI2LTExLTA3VDE3OjA2OjI5LjkwOTQ3M1oiLCJlbmNvdW50ZXJfaWQiOiJBVURJTy0yMDI2LTExLTA3VDE3OjA2OjI5Ljg2Mzk5N1oiLCJldmVudF9pZCI6IkE1Iiwia2luZCI6InRyYW5zY3JpcHQiLCJvcmlnaW4iOiJhdWRpb190cmFuc2NyaXB0Iiwib3JpZ2luYWxfdGV4dCI6Ik8gcGxhbm8gw6kgYWxpdmlhciBvcyBzaW50b21hczogZGVzY2Fuc2FyIGUgbWFudGVyIGEgaW5nZXN0w6NvIGhhYml0dWFsIGRlIGzDrXF1aWRvcywgcmVzcGVpdGFuZG8gYWxndW1hIHJlc3RyacOnw6NvIHF1ZSBqw6EgbGhlIHRlbmhhIHNpZG8gaW5kaWNhZGEuIEhvamUgbsOjbyB2b3UgcmVjZWl0YXIgdW0gYW50aWJpw7N0aWNvLiBWYW1vcyB2b2x0YXIgYSBhdmFsaWFyIGEgc2l0dWHDp8OjbyBkZW50cm8gZGUgNDggaG9yYXMuIiwicGF0aWVudF9pZCI6IjM0MjhjNzNkLWNiOGQtYzA4MS1lMzFjLWJmZWUzOTdlYjRiYiIsInJldmlzaW9uIjoxLCJzb3VyY2UiOnsia2luZCI6ImF1dGhvcmVkX3RleHRfdGVzdCJ9LCJzcGVha2VyIjoibcOpZGljbyIsInRleHQiOiJPIHBsYW5vIMOpIGFsaXZpYXIgb3Mgc2ludG9tYXM6IGRlc2NhbnNhciBlIG1hbnRlciBhIGluZ2VzdMOjbyBoYWJpdHVhbCBkZSBsw61xdWlkb3MsIHJlc3BlaXRhbmRvIGFsZ3VtYSByZXN0cmnDp8OjbyBxdWUgasOhIGxoZSB0ZW5oYSBzaWRvIGluZGljYWRhLiBIb2plIG7Do28gdm91IHJlY2VpdGFyIHVtIGFudGliacOzdGljby4gVmFtb3Mgdm9sdGFyIGEgYXZhbGlhciBhIHNpdHVhw6fDo28gZGVudHJvIGRlIDQ4IGhvcmFzLiJ9LHsiYXZhaWxhYmxlX2F0IjoiMjAyNi0xMS0wN1QxNzowNjoyOS45MDk0NzZaIiwiZWZmZWN0aXZlX2F0IjoiMjAyNi0xMS0wN1QxNzowNjoyOS45MDk0NzZaIiwiZW5jb3VudGVyX2lkIjoiQVVESU8tMjAyNi0xMS0wN1QxNzowNjoyOS44NjM5OTdaIiwiZXZlbnRfaWQiOiJBNiIsImtpbmQiOiJ0cmFuc2NyaXB0Iiwib3JpZ2luIjoiYXVkaW9fdHJhbnNjcmlwdCIsIm9yaWdpbmFsX3RleHQiOiJTZSB0aXZlciBmYWx0YSBkZSBhciBvdSBkb3Igbm8gcGVpdG8sIG91IHNlIGZpY2FyIG11aXRvIHBpb3IsIHByb2N1cmUgYWp1ZGEgbcOpZGljYSB1cmdlbnRlLiIsInBhdGllbnRfaWQiOiIzNDI4YzczZC1jYjhkLWMwODEtZTMxYy1iZmVlMzk3ZWI0YmIiLCJyZXZpc2lvbiI6MSwic291cmNlIjp7ImtpbmQiOiJhdXRob3JlZF90ZXh0X3Rlc3QifSwic3BlYWtlciI6Im3DqWRpY28iLCJ0ZXh0IjoiU2UgdGl2ZXIgZmFsdGEgZGUgYXIgb3UgZG9yIG5vIHBlaXRvLCBvdSBzZSBmaWNhciBtdWl0byBwaW9yLCBwcm9jdXJlIGFqdWRhIG3DqWRpY2EgdXJnZW50ZS4ifV0sImV2aWRlbmNlIjpbeyJhdmFpbGFiaWxpdHlfYmFzaXMiOiJhdXRob3JlZCBhc3N1bXB0aW9uOiBhdmFpbGFibGUgYXQgc291cmNlIHN0YXJ0IiwiYXZhaWxhYmxlX2F0IjoiMjAyNC0xMi0yNFQxNjoyMjowNFoiLCJjb2RlIjoiMTExNjYzNSIsImRlc2NyaXB0aW9uIjoidGljYWdyZWxvciA5MCBNRyBPcmFsIFRhYmxldCIsImVmZmVjdGl2ZV9hdCI6IjIwMjQtMTItMjRUMTY6MjI6MDRaIiwiZW5jb3VudGVyX2lkIjoiMzQyOGM3M2QtY2I4ZC1jMDgxLTE5ZmUtMjE4N2E0ZWY0MmNlIiwiZXZlbnRfaWQiOiJTWU4tbWVkaWNhdGlvbnMtNTk0IiwiaW5ncmVkaWVudCI6InRpY2FncmVsb3IiLCJraW5kIjoibWVkaWNhdGlvbl9yZWNvcmQiLCJvcmlnaW4iOiJzeW50aGVhIiwicGF0aWVudF9pZCI6IjM0MjhjNzNkLWNiOGQtYzA4MS1lMzFjLWJmZWUzOTdlYjRiYiIsInJldmlzaW9uIjoxLCJzb3VyY2UiOnsiY3N2X2xpbmUiOjU5NCwiZGF0YXNldCI6IlN5bnRoZWEiLCJvcmlnaW5hbF9yb3ciOm51bGwsInJvd19zaGEyNTYiOiIyODIzNzlmYzliN2JiNzM4YjAyZDRmYjRkY2IzZTI4M2IyODlhNDkyZGNkOGRlZTk2M2E0NTFiOTk3YWQ4NzJkIiwic25hcHNob3Rfc2hhMjU2IjoiOTkwZDUyMDY0MDM3YmJmODNkMTBmMTMxNjNkYTQyODk2NGI1NmFlNjczYjdmMzliZjU0OWQ3OGMxZTdlZGExNiIsInRhYmxlIjoibWVkaWNhdGlvbnMuY3N2In0sInNwZWFrZXIiOiJzb3VyY2UiLCJzdG9wIjoiMjAyNC0xMi0yNFQxNjo1MjowNFoifSx7ImF2YWlsYWJsZV9hdCI6IjIwMjYtMDktMDVUMTI6MDA6MDBaIiwiY2xpbmljYWxfcmV2aWV3IjoicGVuZGluZyIsImVmZmVjdGl2ZV9hdCI6IjIwMjYtMDktMDVUMTI6MDA6MDBaIiwiZW5jb3VudGVyX2lkIjoiVjAxLUNPTlNVTFRBIiwiZXZlbnRfaWQiOiJWMDEtSDEiLCJpbmdyZWRpZW50IjoidGljYWdyZWxvciIsImtpbmQiOiJwcmVzY3JpcHRpb24iLCJvcmlnaW4iOiJhdXRob3JlZF9wdF9zY2VuYXJpbyIsInBhdGllbnRfaWQiOiIzNDI4YzczZC1jYjhkLWMwODEtZTMxYy1iZmVlMzk3ZWI0YmIiLCJyZXZpc2lvbiI6MSwic3BlYWtlciI6ImF1dGhvciIsInRleHQiOiJIw6EgdW1hIHJlY2VpdGEgZGUgdGljYWdyZWxvciBuZXN0ZSBleGVtcGxvLiBBIHJlY2VpdGEgbsOjbyBjb25maXJtYSBzZSBvIGRvZW50ZSBvIHRvbWEgaG9qZS4ifSx7ImF2YWlsYWJsZV9hdCI6IjIwMjYtMTAtMTVUMTI6MDA6MDBaIiwiY2xpbmljYWxfcmV2aWV3IjoicGVuZGluZyIsImVmZmVjdGl2ZV9hdCI6IjIwMjYtMTAtMTVUMTI6MDA6MDBaIiwiZW5jb3VudGVyX2lkIjoiVjAxLUNPTlNVTFRBIiwiZXZlbnRfaWQiOiJWMDEtSDIiLCJpbmdyZWRpZW50IjoidGljYWdyZWxvciIsImtpbmQiOiJleHBvc3VyZSIsIm9yaWdpbiI6ImF1dGhvcmVkX3B0X3NjZW5hcmlvIiwicGF0aWVudF9pZCI6IjM0MjhjNzNkLWNiOGQtYzA4MS1lMzFjLWJmZWUzOTdlYjRiYiIsInJldmlzaW9uIjoxLCJzcGVha2VyIjoiYXV0aG9yIiwidGV4dCI6IkVtIDE1IGRlIG91dHVicm8sIG8gZG9lbnRlIGRpc3NlIHF1ZSBhaW5kYSB0b21hdmEgdGljYWdyZWxvci4gw4kgcHJlY2lzbyBjb25maXJtYXIgc2UgY29udGludWEgYSB0b23DoS1sbyBob2plLiIsInZhbHVlIjoiY3VycmVudCJ9LHsiYXZhaWxhYmxlX2F0IjoiMjAyNi0xMS0wN1QxNzowNjoyOS45MDk0NTRaIiwiZWZmZWN0aXZlX2F0IjoiMjAyNi0xMS0wN1QxNzowNjoyOS45MDk0NTRaIiwiZW5jb3VudGVyX2lkIjoiQVVESU8tMjAyNi0xMS0wN1QxNzowNjoyOS44NjM5OTdaIiwiZXZlbnRfaWQiOiJBMSIsImtpbmQiOiJ0cmFuc2NyaXB0Iiwib3JpZ2luIjoiYXVkaW9fdHJhbnNjcmlwdCIsIm9yaWdpbmFsX3RleHQiOiJCb20gZGlhISBFc3TDoSBhIGNob3ZlciBtdWl0byBob2plLiBUZW5obyB0b3NzZSBlIG8gbmFyaXogYSBwaW5nYXIgaMOhIHRyw6pzIGRpYXMuIE7Do28gdGVuaG8gZmVicmUgbmVtIGZhbHRhIGRlIGFyLiIsInBhdGllbnRfaWQiOiIzNDI4YzczZC1jYjhkLWMwODEtZTMxYy1iZmVlMzk3ZWI0YmIiLCJyZXZpc2lvbiI6MSwic291cmNlIjp7ImtpbmQiOiJhdXRob3JlZF90ZXh0X3Rlc3QifSwic3BlYWtlciI6ImRvZW50ZSIsInRleHQiOiJCb20gZGlhISBFc3TDoSBhIGNob3ZlciBtdWl0byBob2plLiBUZW5obyB0b3NzZSBlIG8gbmFyaXogYSBwaW5nYXIgaMOhIHRyw6pzIGRpYXMuIE7Do28gdGVuaG8gZmVicmUgbmVtIGZhbHRhIGRlIGFyLiJ9LHsiYXZhaWxhYmxlX2F0IjoiMjAyNi0xMS0wN1QxNzowNjoyOS45MDk0NjZaIiwiZWZmZWN0aXZlX2F0IjoiMjAyNi0xMS0wN1QxNzowNjoyOS45MDk0NjZaIiwiZW5jb3VudGVyX2lkIjoiQVVESU8tMjAyNi0xMS0wN1QxNzowNjoyOS44NjM5OTdaIiwiZXZlbnRfaWQiOiJBMiIsImtpbmQiOiJ0cmFuc2NyaXB0Iiwib3JpZ2luIjoiYXVkaW9fdHJhbnNjcmlwdCIsIm9yaWdpbmFsX3RleHQiOiJRdWUgbWVkaWNhbWVudG9zIGVzdMOhIGEgdG9tYXI/IiwicGF0aWVudF9pZCI6IjM0MjhjNzNkLWNiOGQtYzA4MS1lMzFjLWJmZWUzOTdlYjRiYiIsInJldmlzaW9uIjoxLCJzb3VyY2UiOnsia2luZCI6ImF1dGhvcmVkX3RleHRfdGVzdCJ9LCJzcGVha2VyIjoibcOpZGljbyIsInRleHQiOiJRdWUgbWVkaWNhbWVudG9zIGVzdMOhIGEgdG9tYXI/In0seyJhdmFpbGFibGVfYXQiOiIyMDI2LTExLTA3VDE3OjA2OjI5LjkwOTQ3MFoiLCJlZmZlY3RpdmVfYXQiOiIyMDI2LTExLTA3VDE3OjA2OjI5LjkwOTQ3MFoiLCJlbmNvdW50ZXJfaWQiOiJBVURJTy0yMDI2LTExLTA3VDE3OjA2OjI5Ljg2Mzk5N1oiLCJldmVudF9pZCI6IkEzIiwia2luZCI6InRyYW5zY3JpcHQiLCJvcmlnaW4iOiJhdWRpb190cmFuc2NyaXB0Iiwib3JpZ2luYWxfdGV4dCI6IkFpbmRhIHRvbW8gdGljYWdyZWxvci4gT250ZW0gdmkgdW0gam9nbyBkZSBmdXRlYm9sLiIsInBhdGllbnRfaWQiOiIzNDI4YzczZC1jYjhkLWMwODEtZTMxYy1iZmVlMzk3ZWI0YmIiLCJyZXZpc2lvbiI6MSwic291cmNlIjp7ImtpbmQiOiJhdXRob3JlZF90ZXh0X3Rlc3QifSwic3BlYWtlciI6ImRvZW50ZSIsInRleHQiOiJBaW5kYSB0b21vIHRpY2FncmVsb3IuIE9udGVtIHZpIHVtIGpvZ28gZGUgZnV0ZWJvbC4ifSx7ImF2YWlsYWJsZV9hdCI6IjIwMjYtMTEtMDdUMTc6MDY6MjkuOTA5NDcyWiIsImVmZmVjdGl2ZV9hdCI6IjIwMjYtMTEtMDdUMTc6MDY6MjkuOTA5NDcyWiIsImVuY291bnRlcl9pZCI6IkFVRElPLTIwMjYtMTEtMDdUMTc6MDY6MjkuODYzOTk3WiIsImV2ZW50X2lkIjoiQTQiLCJraW5kIjoidHJhbnNjcmlwdCIsIm9yaWdpbiI6ImF1ZGlvX3RyYW5zY3JpcHQiLCJvcmlnaW5hbF90ZXh0IjoiRXN0YXZhIGEgcGVuc2FyIHJlY2VpdGFyIGNsYXJpdHJvbWljaW5hLiBBZmluYWwsIHJldGlybyBlc3NhIHByb3Bvc3RhLiBWYW1vcyByZXZlciBvcyBjdWlkYWRvcyBlIHZvbHRhciBhIGF2YWxpYXIgYSBzaXR1YcOnw6NvLiIsInBhdGllbnRfaWQiOiIzNDI4YzczZC1jYjhkLWMwODEtZTMxYy1iZmVlMzk3ZWI0YmIiLCJyZXZpc2lvbiI6MSwic291cmNlIjp7ImtpbmQiOiJhdXRob3JlZF90ZXh0X3Rlc3QifSwic3BlYWtlciI6Im3DqWRpY28iLCJ0ZXh0IjoiRXN0YXZhIGEgcGVuc2FyIHJlY2VpdGFyIGNsYXJpdHJvbWljaW5hLiBBZmluYWwsIHJldGlybyBlc3NhIHByb3Bvc3RhLiBWYW1vcyByZXZlciBvcyBjdWlkYWRvcyBlIHZvbHRhciBhIGF2YWxpYXIgYSBzaXR1YcOnw6NvLiJ9LHsiYXZhaWxhYmxlX2F0IjoiMjAyNi0xMS0wN1QxNzowNjoyOS45MDk0NzNaIiwiZWZmZWN0aXZlX2F0IjoiMjAyNi0xMS0wN1QxNzowNjoyOS45MDk0NzNaIiwiZW5jb3VudGVyX2lkIjoiQVVESU8tMjAyNi0xMS0wN1QxNzowNjoyOS44NjM5OTdaIiwiZXZlbnRfaWQiOiJBNSIsImtpbmQiOiJ0cmFuc2NyaXB0Iiwib3JpZ2luIjoiYXVkaW9fdHJhbnNjcmlwdCIsIm9yaWdpbmFsX3RleHQiOiJPIHBsYW5vIMOpIGFsaXZpYXIgb3Mgc2ludG9tYXM6IGRlc2NhbnNhciBlIG1hbnRlciBhIGluZ2VzdMOjbyBoYWJpdHVhbCBkZSBsw61xdWlkb3MsIHJlc3BlaXRhbmRvIGFsZ3VtYSByZXN0cmnDp8OjbyBxdWUgasOhIGxoZSB0ZW5oYSBzaWRvIGluZGljYWRhLiBIb2plIG7Do28gdm91IHJlY2VpdGFyIHVtIGFudGliacOzdGljby4gVmFtb3Mgdm9sdGFyIGEgYXZhbGlhciBhIHNpdHVhw6fDo28gZGVudHJvIGRlIDQ4IGhvcmFzLiIsInBhdGllbnRfaWQiOiIzNDI4YzczZC1jYjhkLWMwODEtZTMxYy1iZmVlMzk3ZWI0YmIiLCJyZXZpc2lvbiI6MSwic291cmNlIjp7ImtpbmQiOiJhdXRob3JlZF90ZXh0X3Rlc3QifSwic3BlYWtlciI6Im3DqWRpY28iLCJ0ZXh0IjoiTyBwbGFubyDDqSBhbGl2aWFyIG9zIHNpbnRvbWFzOiBkZXNjYW5zYXIgZSBtYW50ZXIgYSBpbmdlc3TDo28gaGFiaXR1YWwgZGUgbMOtcXVpZG9zLCByZXNwZWl0YW5kbyBhbGd1bWEgcmVzdHJpw6fDo28gcXVlIGrDoSBsaGUgdGVuaGEgc2lkbyBpbmRpY2FkYS4gSG9qZSBuw6NvIHZvdSByZWNlaXRhciB1bSBhbnRpYmnDs3RpY28uIFZhbW9zIHZvbHRhciBhIGF2YWxpYXIgYSBzaXR1YcOnw6NvIGRlbnRybyBkZSA0OCBob3Jhcy4ifSx7ImF2YWlsYWJsZV9hdCI6IjIwMjYtMTEtMDdUMTc6MDY6MjkuOTA5NDc2WiIsImVmZmVjdGl2ZV9hdCI6IjIwMjYtMTEtMDdUMTc6MDY6MjkuOTA5NDc2WiIsImVuY291bnRlcl9pZCI6IkFVRElPLTIwMjYtMTEtMDdUMTc6MDY6MjkuODYzOTk3WiIsImV2ZW50X2lkIjoiQTYiLCJraW5kIjoidHJhbnNjcmlwdCIsIm9yaWdpbiI6ImF1ZGlvX3RyYW5zY3JpcHQiLCJvcmlnaW5hbF90ZXh0IjoiU2UgdGl2ZXIgZmFsdGEgZGUgYXIgb3UgZG9yIG5vIHBlaXRvLCBvdSBzZSBmaWNhciBtdWl0byBwaW9yLCBwcm9jdXJlIGFqdWRhIG3DqWRpY2EgdXJnZW50ZS4iLCJwYXRpZW50X2lkIjoiMzQyOGM3M2QtY2I4ZC1jMDgxLWUzMWMtYmZlZTM5N2ViNGJiIiwicmV2aXNpb24iOjEsInNvdXJjZSI6eyJraW5kIjoiYXV0aG9yZWRfdGV4dF90ZXN0In0sInNwZWFrZXIiOiJtw6lkaWNvIiwidGV4dCI6IlNlIHRpdmVyIGZhbHRhIGRlIGFyIG91IGRvciBubyBwZWl0bywgb3Ugc2UgZmljYXIgbXVpdG8gcGlvciwgcHJvY3VyZSBhanVkYSBtw6lkaWNhIHVyZ2VudGUuIn0seyJhdmFpbGFibGVfYXQiOiIyMDI2LTExLTA3VDE3OjA2OjI5LjkwOTQ3MFoiLCJlZmZlY3RpdmVfYXQiOiIyMDI2LTExLTA3VDE3OjA2OjI5LjkwOTQ3MFoiLCJlbmNvdW50ZXJfaWQiOiJBVURJTy0yMDI2LTExLTA3VDE3OjA2OjI5Ljg2Mzk5N1oiLCJldmVudF9pZCI6Ik01IiwiZXZpZGVuY2VfaWRzIjpbIkEzQDEiXSwiaW5ncmVkaWVudCI6InRpY2FncmVsb3IiLCJraW5kIjoiZXhwb3N1cmUiLCJvcmlnaW4iOiJhdWRpb19tb2RlbF9leHRyYWN0aW9uIiwicGF0aWVudF9pZCI6IjM0MjhjNzNkLWNiOGQtYzA4MS1lMzFjLWJmZWUzOTdlYjRiYiIsInJldmlzaW9uIjoxLCJzb3VyY2Vfb2Zmc2V0IjowLCJzcGVha2VyIjoiZG9lbnRlIiwidGV4dCI6IkFpbmRhIHRvbW8gdGljYWdyZWxvci4iLCJ2YWx1ZSI6ImN1cnJlbnQifSx7ImF2YWlsYWJsZV9hdCI6IjIwMjYtMTEtMDdUMTc6MDY6MjkuOTA5NDcyWiIsImVmZmVjdGl2ZV9hdCI6IjIwMjYtMTEtMDdUMTc6MDY6MjkuOTA5NDcyWiIsImVuY291bnRlcl9pZCI6IkFVRElPLTIwMjYtMTEtMDdUMTc6MDY6MjkuODYzOTk3WiIsImV2ZW50X2lkIjoiTTYiLCJldmlkZW5jZV9pZHMiOlsiQTRAMSJdLCJpbmdyZWRpZW50IjoiY2xhcml0cm9taWNpbmEiLCJraW5kIjoicHJvcG9zYWwiLCJvcmlnaW4iOiJhdWRpb19tb2RlbF9leHRyYWN0aW9uIiwicGF0aWVudF9pZCI6IjM0MjhjNzNkLWNiOGQtYzA4MS1lMzFjLWJmZWUzOTdlYjRiYiIsInJldmlzaW9uIjoxLCJzb3VyY2Vfb2Zmc2V0IjowLCJzcGVha2VyIjoibcOpZGljbyIsInRleHQiOiJFc3RhdmEgYSBwZW5zYXIgcmVjZWl0YXIgY2xhcml0cm9taWNpbmEuIiwidmFsdWUiOiJwcm9wb3NlZCJ9LHsiYXZhaWxhYmxlX2F0IjoiMjAyNi0xMS0wN1QxNzowNjoyOS45MDk0NzJaIiwiZWZmZWN0aXZlX2F0IjoiMjAyNi0xMS0wN1QxNzowNjoyOS45MDk0NzJaIiwiZW5jb3VudGVyX2lkIjoiQVVESU8tMjAyNi0xMS0wN1QxNzowNjoyOS44NjM5OTdaIiwiZXZlbnRfaWQiOiJNMTMiLCJldmlkZW5jZV9pZHMiOlsiQTRAMSJdLCJpbmdyZWRpZW50IjoiY2xhcml0cm9taWNpbmEiLCJraW5kIjoicHJvcG9zYWwiLCJvcmlnaW4iOiJhdWRpb19tb2RlbF9leHRyYWN0aW9uIiwicGF0aWVudF9pZCI6IjM0MjhjNzNkLWNiOGQtYzA4MS1lMzFjLWJmZWUzOTdlYjRiYiIsInJldmlzaW9uIjoxLCJzb3VyY2Vfb2Zmc2V0Ijo0MSwic3BlYWtlciI6Im3DqWRpY28iLCJ0ZXh0IjoiQWZpbmFsLCByZXRpcm8gZXNzYSBwcm9wb3N0YS4iLCJ2YWx1ZSI6IndpdGhkcmF3biJ9XSwiZXhwb3N1cmUiOnsiZXZpZGVuY2VfaWRzIjpbIk01QDEiXSwicmVhc29uIjoiRXN0YSBpbmZvcm1hw6fDo28gdmVtIGRvIHF1ZSBlc3TDoSBlc2NyaXRvIG91IGRvIHF1ZSBvIGRvZW50ZSBkaXNzZTsgZmFsdGEgcmV2aXPDo28gY2zDrW5pY2EuIiwidmFsdWUiOiJjdXJyZW50In0sImxhYmVsIjoibm9uLXRyaWdnZXIiLCJtb2RlIjoiYXVkaW8iLCJtb2RlbF9tZXRhZGF0YSI6eyJmaWx0ZXIiOiJtbHgtY29tbXVuaXR5L1F3ZW4yLjUtN0ItSW5zdHJ1Y3QtNGJpdCIsImluZmVyZW5jZV9tcyI6NDkxNDMsIm1vZGVscyI6eyJjbGluaWNhbC1maWx0ZXItN2IiOnsicmVwb19pZCI6Im1seC1jb21tdW5pdHkvUXdlbjIuNS03Qi1JbnN0cnVjdC00Yml0IiwicmV2aXNpb24iOiJjMjZhMzhmNmEzN2QwYTUxYjRlOWExZWIzMDI2NTMwZmEzNWQ5ZmVkIiwid2VpZ2h0c19zaGEyNTYiOiI4NjExMGYzNjgyMzZiNTNjZjRjMjMzNmY5OTFhODU3MDNiMTdiY2M2MGJiNzVmMjkyYjQwMDJlYzAyMTlmMDcxIn0sIndoaXNwZXItc21hbGwiOnsicmVwb19pZCI6Im1seC1jb21tdW5pdHkvd2hpc3Blci1zbWFsbC1tbHgiLCJyZXZpc2lvbiI6IjQ1ZjM5MTU5MjNjN2E3OWE1YTViNWE3ZDkwOWQzOWFlYjBlNTYzMGUifX19LCJub3RlcyI6W3siYXV0aG9yaW5nIjoiZGV0ZXJtaW5pc3RpYyBQVCB0ZW1wbGF0ZSIsImF2YWlsYWJsZV9hdCI6IjIwMjQtMTItMjRUMTY6MjI6MDRaIiwiY2xpbmljYWxfcmV2aWV3IjoicGVuZGluZyIsImV2aWRlbmNlX2lkcyI6WyJTWU4tbWVkaWNhdGlvbnMtNTk0Il0sImxhbmd1YWdlX3JldmlldyI6InBlbmRpbmciLCJub3RlX2lkIjoiUFQtU1lOLW1lZGljYXRpb25zLTU5NCIsInBhdGllbnRfaWQiOiIzNDI4YzczZC1jYjhkLWMwODEtZTMxYy1iZmVlMzk3ZWI0YmIiLCJwbGFpbl9sYW5ndWFnZSI6IkjDoSB1bSByZWdpc3RvIGRlIHRpY2FncmVsb3IgZGUgMjQvMTIvMjAyNC4gRXN0ZSByZWdpc3RvIG7Do28gY29uZmlybWEgc2UgbyBkb2VudGUgbyB0b21hIGhvamUuIiwic3RydWN0dXJlZF9maWVsZHNfcHJlc2VydmVkIjpbImRlc2NyaXB0aW9uIiwiZWZmZWN0aXZlX2F0Il0sInRleHQiOiJSZWdpc3RvIGRlIG1lZGljYcOnw6NvOiB0aWNhZ3JlbG9yIDkwIE1HIE9yYWwgVGFibGV0LiBJbsOtY2lvIHJlZ2lzdGFkbzogMjAyNC0xMi0yNFQxNjoyMjowNFouIEEgdG9tYSBlZmV0aXZhIG7Do28gZm9pIGNvbmZpcm1hZGEuIn0seyJhdmFpbGFibGVfYXQiOiIyMDI2LTA5LTA1VDEyOjAwOjAwWiIsImNsaW5pY2FsX3JldmlldyI6InBlbmRpbmciLCJldmlkZW5jZV9pZHMiOlsiVjAxLUgxIl0sIm5vdGVfaWQiOiJQVC1WMDEtSDEiLCJwYXRpZW50X2lkIjoiMzQyOGM3M2QtY2I4ZC1jMDgxLWUzMWMtYmZlZTM5N2ViNGJiIiwidGV4dCI6IkjDoSB1bWEgcmVjZWl0YSBkZSB0aWNhZ3JlbG9yIG5lc3RlIGV4ZW1wbG8uIEEgcmVjZWl0YSBuw6NvIGNvbmZpcm1hIHNlIG8gZG9lbnRlIG8gdG9tYSBob2plLiJ9LHsiYXZhaWxhYmxlX2F0IjoiMjAyNi0xMC0xNVQxMjowMDowMFoiLCJjbGluaWNhbF9yZXZpZXciOiJwZW5kaW5nIiwiZXZpZGVuY2VfaWRzIjpbIlYwMS1IMiJdLCJub3RlX2lkIjoiUFQtVjAxLUgyIiwicGF0aWVudF9pZCI6IjM0MjhjNzNkLWNiOGQtYzA4MS1lMzFjLWJmZWUzOTdlYjRiYiIsInRleHQiOiJFbSAxNSBkZSBvdXR1YnJvLCBvIGRvZW50ZSBkaXNzZSBxdWUgYWluZGEgdG9tYXZhIHRpY2FncmVsb3IuIMOJIHByZWNpc28gY29uZmlybWFyIHNlIGNvbnRpbnVhIGEgdG9tw6EtbG8gaG9qZS4ifV0sInBlbmRpbmdfcm9sZXMiOltdLCJzY2VuYXJpbyI6ImF1ZGlvIiwic3RhdHVzIjoidXBkYXRlZCIsInN0ZXAiOjYsInRpdGxlIjoiQ29uc3VsdGEgcG9yIMOhdWRpbyDigJQgZG9lbnRlIHNpbnTDqXRpY28gVjAxIiwidG90YWwiOjYsInRyYW5zaXRpb25zIjpbXX19",
+        "meta": {
+          "tag": [
+            {
+              "system": "urn:clinical-poc:tags",
+              "code": "synthetic",
+              "display": "Synthetic research data"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "fullUrl": "urn:uuid:90c68beb-70eb-5920-9cdc-bf236ef969eb",
+      "resource": {
+        "resourceType": "Provenance",
+        "id": "90c68beb-70eb-5920-9cdc-bf236ef969eb",
+        "target": [
+          {
+            "reference": "urn:uuid:1fdcc994-6957-551e-a147-0414d0ad708c"
+          },
+          {
+            "reference": "urn:uuid:2fa1d73d-ec1a-5744-89fe-ff7b660bee7c"
+          },
+          {
+            "reference": "urn:uuid:f48c86a7-c79a-519a-8590-e1636aa695f9"
+          }
+        ],
+        "recorded": "2026-11-07T17:07:21Z",
+        "activity": {
+          "text": "Revisão e aprovação simuladas de um snapshot de investigação"
+        },
+        "agent": [
+          {
+            "who": {
+              "reference": "urn:uuid:6deb84fe-0738-5f8e-9684-ff03c08f7afc"
+            }
+          }
+        ],
+        "entity": [
+          {
+            "role": "source",
+            "what": {
+              "reference": "urn:uuid:b24668c8-a730-5802-9981-6214be0f4b9c"
+            }
+          }
+        ],
+        "text": {
+          "status": "generated",
+          "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p>Demonstração com dados sintéticos. Aprovação simulada; não é validação clínica, prescrição ou assinatura profissional.<br/>A origem de cada evento, as revisões e as fontes estão no snapshot incluído.</p></div>"
+        },
+        "meta": {
+          "tag": [
+            {
+              "system": "urn:clinical-poc:tags",
+              "code": "synthetic",
+              "display": "Synthetic research data"
+            }
+          ]
+        }
+      }
+    }
+  ]
+}

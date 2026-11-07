@@ -1,0 +1,28 @@
+{
+  "model": "Análise local: 49.1s · 13 elementos clínicos · 4 trechos informais identificados.",
+  "factCount": 13,
+  "obs": [
+    {
+      "code": "49727002",
+      "value": true
+    },
+    {
+      "code": "64531003",
+      "value": true
+    },
+    {
+      "code": "386661006",
+      "value": false
+    },
+    {
+      "code": "267036007",
+      "value": false
+    }
+  ],
+  "approval_invalidated_by_edit": true,
+  "full_doctor_plan_retained": true,
+  "withdrawal_clears_r01": true,
+  "legacy_replay_loads": true,
+  "mobile_overflow": false,
+  "errors": []
+}

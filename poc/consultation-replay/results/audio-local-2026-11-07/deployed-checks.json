@@ -1,0 +1,20 @@
+{
+  "date": "2026-11-07",
+  "address": "http://127.0.0.1:8765",
+  "models_ready": true,
+  "installed_unit_tests": 66,
+  "unit_tests_passed": true,
+  "git_diff_check_passed": true,
+  "schema_validation": {
+    "schema": "official FHIR R4 JSON Schema; existing source-cache/fhir-r4-schema.zip",
+    "validator": "jsonschema 4.25.1",
+    "schema_errors": 0,
+    "local_snapshot_checks_passed": true
+  },
+  "deployed_browser_checks": {
+    "audio_source_navigation": true,
+    "active_button_hover_contrast": true,
+    "complete_legacy_replay_has_final_plan": true,
+    "page_errors": []
+  }
+}

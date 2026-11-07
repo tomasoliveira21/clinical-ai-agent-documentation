@@ -1,0 +1,624 @@
+{
+  "version": 4,
+  "analyzed_version": 4,
+  "segments": [
+    {
+      "id": "A1",
+      "text": "O meu pai tem tosse. Eu não tenho tosse.",
+      "original_text": "O meu pai tem tosse. Eu não tenho tosse.",
+      "speaker": "doente",
+      "revision": 1,
+      "available_at": "2026-11-07T17:02:08.315129Z",
+      "source": {
+        "kind": "authored_text_test"
+      }
+    },
+    {
+      "id": "A2",
+      "text": "No ano passado tive febre. Hoje não tenho febre.",
+      "original_text": "No ano passado tive febre. Hoje não tenho febre.",
+      "speaker": "doente",
+      "revision": 1,
+      "available_at": "2026-11-07T17:02:08.315143Z",
+      "source": {
+        "kind": "authored_text_test"
+      }
+    },
+    {
+      "id": "A3",
+      "text": "Se sentir dor no peito ou falta de ar, procure avaliação urgente.",
+      "original_text": "Se sentir dor no peito ou falta de ar, procure avaliação urgente.",
+      "speaker": "médico",
+      "revision": 1,
+      "available_at": "2026-11-07T17:02:08.315146Z",
+      "source": {
+        "kind": "authored_text_test"
+      }
+    },
+    {
+      "id": "A4",
+      "text": "Hoje está sol. Gostei muito do jogo de futebol.",
+      "original_text": "Hoje está sol. Gostei muito do jogo de futebol.",
+      "speaker": "doente",
+      "revision": 1,
+      "available_at": "2026-11-07T17:02:08.315148Z",
+      "source": {
+        "kind": "authored_text_test"
+      }
+    }
+  ],
+  "uploads": {},
+  "analysis": {
+    "scenario": "audio",
+    "title": "Consulta por áudio — doente sintético V01",
+    "step": 4,
+    "total": 4,
+    "status": "updated",
+    "mode": "audio",
+    "dialogue": [
+      {
+        "patient_id": "3428c73d-cb8d-c081-e31c-bfee397eb4bb",
+        "encounter_id": "AUDIO-2026-11-07T17:02:08.314072Z",
+        "event_id": "A1",
+        "revision": 1,
+        "speaker": "doente",
+        "effective_at": "2026-11-07T17:02:08.315129Z",
+        "available_at": "2026-11-07T17:02:08.315129Z",
+        "text": "O meu pai tem tosse. Eu não tenho tosse.",
+        "original_text": "O meu pai tem tosse. Eu não tenho tosse.",
+        "kind": "transcript",
+        "origin": "audio_transcript",
+        "source": {
+          "kind": "authored_text_test"
+        }
+      },
+      {
+        "patient_id": "3428c73d-cb8d-c081-e31c-bfee397eb4bb",
+        "encounter_id": "AUDIO-2026-11-07T17:02:08.314072Z",
+        "event_id": "A2",
+        "revision": 1,
+        "speaker": "doente",
+        "effective_at": "2026-11-07T17:02:08.315143Z",
+        "available_at": "2026-11-07T17:02:08.315143Z",
+        "text": "No ano passado tive febre. Hoje não tenho febre.",
+        "original_text": "No ano passado tive febre. Hoje não tenho febre.",
+        "kind": "transcript",
+        "origin": "audio_transcript",
+        "source": {
+          "kind": "authored_text_test"
+        }
+      },
+      {
+        "patient_id": "3428c73d-cb8d-c081-e31c-bfee397eb4bb",
+        "encounter_id": "AUDIO-2026-11-07T17:02:08.314072Z",
+        "event_id": "A3",
+        "revision": 1,
+        "speaker": "médico",
+        "effective_at": "2026-11-07T17:02:08.315146Z",
+        "available_at": "2026-11-07T17:02:08.315146Z",
+        "text": "Se sentir dor no peito ou falta de ar, procure avaliação urgente.",
+        "original_text": "Se sentir dor no peito ou falta de ar, procure avaliação urgente.",
+        "kind": "transcript",
+        "origin": "audio_transcript",
+        "source": {
+          "kind": "authored_text_test"
+        }
+      },
+      {
+        "patient_id": "3428c73d-cb8d-c081-e31c-bfee397eb4bb",
+        "encounter_id": "AUDIO-2026-11-07T17:02:08.314072Z",
+        "event_id": "A4",
+        "revision": 1,
+        "speaker": "doente",
+        "effective_at": "2026-11-07T17:02:08.315148Z",
+        "available_at": "2026-11-07T17:02:08.315148Z",
+        "text": "Hoje está sol. Gostei muito do jogo de futebol.",
+        "original_text": "Hoje está sol. Gostei muito do jogo de futebol.",
+        "kind": "transcript",
+        "origin": "audio_transcript",
+        "source": {
+          "kind": "authored_text_test"
+        }
+      }
+    ],
+    "evidence": [
+      {
+        "patient_id": "3428c73d-cb8d-c081-e31c-bfee397eb4bb",
+        "encounter_id": "3428c73d-cb8d-c081-19fe-2187a4ef42ce",
+        "event_id": "SYN-medications-594",
+        "revision": 1,
+        "speaker": "source",
+        "effective_at": "2024-12-24T16:22:04Z",
+        "available_at": "2024-12-24T16:22:04Z",
+        "origin": "synthea",
+        "availability_basis": "authored assumption: available at source start",
+        "source": {
+          "dataset": "Synthea",
+          "table": "medications.csv",
+          "csv_line": 594,
+          "row_sha256": "282379fc9b7bb738b02d4fb4dcb3e283b289a492dcd8dee963a451b997ad872d",
+          "snapshot_sha256": "990d52064037bbf83d10f13163da428964b56ae673b7f39bf549d78c1e7eda16",
+          "original_row": null
+        },
+        "code": "1116635",
+        "description": "ticagrelor 90 MG Oral Tablet",
+        "stop": "2024-12-24T16:52:04Z",
+        "kind": "medication_record",
+        "ingredient": "ticagrelor"
+      },
+      {
+        "patient_id": "3428c73d-cb8d-c081-e31c-bfee397eb4bb",
+        "encounter_id": "V01-CONSULTA",
+        "event_id": "V01-H1",
+        "revision": 1,
+        "speaker": "author",
+        "effective_at": "2026-09-05T12:00:00Z",
+        "available_at": "2026-09-05T12:00:00Z",
+        "origin": "authored_pt_scenario",
+        "kind": "prescription",
+        "ingredient": "ticagrelor",
+        "clinical_review": "pending",
+        "text": "Há uma receita de ticagrelor neste exemplo. A receita não confirma se o doente o toma hoje."
+      },
+      {
+        "patient_id": "3428c73d-cb8d-c081-e31c-bfee397eb4bb",
+        "encounter_id": "V01-CONSULTA",
+        "event_id": "V01-H2",
+        "revision": 1,
+        "speaker": "author",
+        "effective_at": "2026-10-15T12:00:00Z",
+        "available_at": "2026-10-15T12:00:00Z",
+        "origin": "authored_pt_scenario",
+        "kind": "exposure",
+        "ingredient": "ticagrelor",
+        "clinical_review": "pending",
+        "value": "current",
+        "text": "Em 15 de outubro, o doente disse que ainda tomava ticagrelor. É preciso confirmar se continua a tomá-lo hoje."
+      },
+      {
+        "patient_id": "3428c73d-cb8d-c081-e31c-bfee397eb4bb",
+        "encounter_id": "AUDIO-2026-11-07T17:02:08.314072Z",
+        "event_id": "A1",
+        "revision": 1,
+        "speaker": "doente",
+        "effective_at": "2026-11-07T17:02:08.315129Z",
+        "available_at": "2026-11-07T17:02:08.315129Z",
+        "text": "O meu pai tem tosse. Eu não tenho tosse.",
+        "original_text": "O meu pai tem tosse. Eu não tenho tosse.",
+        "kind": "transcript",
+        "origin": "audio_transcript",
+        "source": {
+          "kind": "authored_text_test"
+        }
+      },
+      {
+        "patient_id": "3428c73d-cb8d-c081-e31c-bfee397eb4bb",
+        "encounter_id": "AUDIO-2026-11-07T17:02:08.314072Z",
+        "event_id": "A2",
+        "revision": 1,
+        "speaker": "doente",
+        "effective_at": "2026-11-07T17:02:08.315143Z",
+        "available_at": "2026-11-07T17:02:08.315143Z",
+        "text": "No ano passado tive febre. Hoje não tenho febre.",
+        "original_text": "No ano passado tive febre. Hoje não tenho febre.",
+        "kind": "transcript",
+        "origin": "audio_transcript",
+        "source": {
+          "kind": "authored_text_test"
+        }
+      },
+      {
+        "patient_id": "3428c73d-cb8d-c081-e31c-bfee397eb4bb",
+        "encounter_id": "AUDIO-2026-11-07T17:02:08.314072Z",
+        "event_id": "A3",
+        "revision": 1,
+        "speaker": "médico",
+        "effective_at": "2026-11-07T17:02:08.315146Z",
+        "available_at": "2026-11-07T17:02:08.315146Z",
+        "text": "Se sentir dor no peito ou falta de ar, procure avaliação urgente.",
+        "original_text": "Se sentir dor no peito ou falta de ar, procure avaliação urgente.",
+        "kind": "transcript",
+        "origin": "audio_transcript",
+        "source": {
+          "kind": "authored_text_test"
+        }
+      },
+      {
+        "patient_id": "3428c73d-cb8d-c081-e31c-bfee397eb4bb",
+        "encounter_id": "AUDIO-2026-11-07T17:02:08.314072Z",
+        "event_id": "A4",
+        "revision": 1,
+        "speaker": "doente",
+        "effective_at": "2026-11-07T17:02:08.315148Z",
+        "available_at": "2026-11-07T17:02:08.315148Z",
+        "text": "Hoje está sol. Gostei muito do jogo de futebol.",
+        "original_text": "Hoje está sol. Gostei muito do jogo de futebol.",
+        "kind": "transcript",
+        "origin": "audio_transcript",
+        "source": {
+          "kind": "authored_text_test"
+        }
+      }
+    ],
+    "notes": [
+      {
+        "note_id": "PT-SYN-medications-594",
+        "patient_id": "3428c73d-cb8d-c081-e31c-bfee397eb4bb",
+        "available_at": "2024-12-24T16:22:04Z",
+        "evidence_ids": [
+          "SYN-medications-594"
+        ],
+        "text": "Registo de medicação: ticagrelor 90 MG Oral Tablet. Início registado: 2024-12-24T16:22:04Z. A toma efetiva não foi confirmada.",
+        "plain_language": "Há um registo de ticagrelor de 24/12/2024. Este registo não confirma se o doente o toma hoje.",
+        "authoring": "deterministic PT template",
+        "clinical_review": "pending",
+        "language_review": "pending",
+        "structured_fields_preserved": [
+          "description",
+          "effective_at"
+        ]
+      },
+      {
+        "note_id": "PT-V01-H1",
+        "patient_id": "3428c73d-cb8d-c081-e31c-bfee397eb4bb",
+        "available_at": "2026-09-05T12:00:00Z",
+        "evidence_ids": [
+          "V01-H1"
+        ],
+        "text": "Há uma receita de ticagrelor neste exemplo. A receita não confirma se o doente o toma hoje.",
+        "clinical_review": "pending"
+      },
+      {
+        "note_id": "PT-V01-H2",
+        "patient_id": "3428c73d-cb8d-c081-e31c-bfee397eb4bb",
+        "available_at": "2026-10-15T12:00:00Z",
+        "evidence_ids": [
+          "V01-H2"
+        ],
+        "text": "Em 15 de outubro, o doente disse que ainda tomava ticagrelor. É preciso confirmar se continua a tomá-lo hoje.",
+        "clinical_review": "pending"
+      }
+    ],
+    "alerts": [],
+    "transitions": [],
+    "audit": [
+      {
+        "action": "local_model_analysis",
+        "version": 4,
+        "at": "2026-11-07T17:02:36.289758Z",
+        "rejected": []
+      }
+    ],
+    "exposure": {
+      "value": "current",
+      "evidence_ids": [
+        "V01-H2@1"
+      ],
+      "reason": "Esta informação vem do que está escrito ou do que o doente disse; falta revisão clínica."
+    },
+    "label": "indeterminate",
+    "audio_finished": false,
+    "clinical_report": [
+      {
+        "title": "Antecedentes",
+        "text": "Antecedente familiar de Tosse [SNOMED CT 49727002] · Fonte: «O meu pai tem tosse.»\nHistória de Febre [SNOMED CT 386661006] · Fonte: «No ano passado tive febre.»",
+        "sources": [
+          {
+            "text": "Antecedente familiar de Tosse [SNOMED CT 49727002] · Fonte: «O meu pai tem tosse.»",
+            "quote": "O meu pai tem tosse.",
+            "segment_id": "A1",
+            "speaker": "doente"
+          },
+          {
+            "text": "História de Febre [SNOMED CT 386661006] · Fonte: «No ano passado tive febre.»",
+            "quote": "No ano passado tive febre.",
+            "segment_id": "A2",
+            "speaker": "doente"
+          }
+        ]
+      },
+      {
+        "title": "Sintomas e achados",
+        "text": "Nega Tosse [SNOMED CT 49727002] · Fonte: «Eu não tenho tosse.»\nNega Febre [SNOMED CT 386661006] · Fonte: «Hoje não tenho febre.»",
+        "sources": [
+          {
+            "text": "Nega Tosse [SNOMED CT 49727002] · Fonte: «Eu não tenho tosse.»",
+            "quote": "Eu não tenho tosse.",
+            "segment_id": "A1",
+            "speaker": "doente"
+          },
+          {
+            "text": "Nega Febre [SNOMED CT 386661006] · Fonte: «Hoje não tenho febre.»",
+            "quote": "Hoje não tenho febre.",
+            "segment_id": "A2",
+            "speaker": "doente"
+          }
+        ]
+      },
+      {
+        "title": "Avaliação dita pelo médico",
+        "text": "Hipótese futura: Dispneia [SNOMED CT 267036007] · Fonte: «Se sentir dor no peito ou falta de ar, procure avaliação urgente.»\nHipótese futura: Dor torácica [SNOMED CT 29857009] · Fonte: «Se sentir dor no peito ou falta de ar, procure avaliação urgente.»",
+        "sources": [
+          {
+            "text": "Hipótese futura: Dispneia [SNOMED CT 267036007] · Fonte: «Se sentir dor no peito ou falta de ar, procure avaliação urgente.»",
+            "quote": "Se sentir dor no peito ou falta de ar, procure avaliação urgente.",
+            "segment_id": "A3",
+            "speaker": "médico"
+          },
+          {
+            "text": "Hipótese futura: Dor torácica [SNOMED CT 29857009] · Fonte: «Se sentir dor no peito ou falta de ar, procure avaliação urgente.»",
+            "quote": "Se sentir dor no peito ou falta de ar, procure avaliação urgente.",
+            "segment_id": "A3",
+            "speaker": "médico"
+          }
+        ]
+      }
+    ],
+    "cutoff": "2026-11-07T17:02:36.289758Z",
+    "clinical_findings": [
+      {
+        "segment_id": "A1",
+        "quote": "O meu pai tem tosse.",
+        "section": "antecedentes",
+        "clinical_text": "O meu pai tem tosse.",
+        "concept_id": "49727002",
+        "assertion": "family",
+        "medication": null,
+        "medication_state": null,
+        "speaker": "doente",
+        "model_assertion": "present",
+        "context_source": "explicit family phrase guard",
+        "evidence_ids": [
+          "A1@1"
+        ],
+        "available_at": "2026-11-07T17:02:08.315129Z",
+        "coding": {
+          "system": "http://snomed.info/sct",
+          "code": "49727002",
+          "display": "Cough"
+        },
+        "label_pt": "Tosse",
+        "terminology_source": "https://docs.snomed.org/implementation-guides/snomed-ct-guide-for-covid-19/2-coding-covid-19-related-data/2.3-clinical-assessment",
+        "terminology_scope": "five concepts published in the SNOMED COVID19 guide/GPS; not a complete or current RF2 edition"
+      },
+      {
+        "segment_id": "A1",
+        "quote": "Eu não tenho tosse.",
+        "section": "sintomas",
+        "clinical_text": "Não tenho tosse.",
+        "concept_id": "49727002",
+        "assertion": "absent",
+        "medication": null,
+        "medication_state": null,
+        "speaker": "doente",
+        "model_assertion": "absent",
+        "context_source": "explicit negation phrase guard",
+        "evidence_ids": [
+          "A1@1"
+        ],
+        "available_at": "2026-11-07T17:02:08.315129Z",
+        "coding": {
+          "system": "http://snomed.info/sct",
+          "code": "49727002",
+          "display": "Cough"
+        },
+        "label_pt": "Tosse",
+        "terminology_source": "https://docs.snomed.org/implementation-guides/snomed-ct-guide-for-covid-19/2-coding-covid-19-related-data/2.3-clinical-assessment",
+        "terminology_scope": "five concepts published in the SNOMED COVID19 guide/GPS; not a complete or current RF2 edition"
+      },
+      {
+        "segment_id": "A2",
+        "quote": "No ano passado tive febre.",
+        "section": "antecedentes",
+        "clinical_text": "No ano passado tive febre.",
+        "concept_id": "386661006",
+        "assertion": "past",
+        "medication": null,
+        "medication_state": null,
+        "speaker": "doente",
+        "model_assertion": "past",
+        "context_source": "model; human review pending",
+        "evidence_ids": [
+          "A2@1"
+        ],
+        "available_at": "2026-11-07T17:02:08.315143Z",
+        "coding": {
+          "system": "http://snomed.info/sct",
+          "code": "386661006",
+          "display": "Fever"
+        },
+        "label_pt": "Febre",
+        "terminology_source": "https://docs.snomed.org/implementation-guides/snomed-ct-guide-for-covid-19/2-coding-covid-19-related-data/2.3-clinical-assessment",
+        "terminology_scope": "five concepts published in the SNOMED COVID19 guide/GPS; not a complete or current RF2 edition"
+      },
+      {
+        "segment_id": "A2",
+        "quote": "Hoje não tenho febre.",
+        "section": "sintomas",
+        "clinical_text": "Hoje não tenho febre.",
+        "concept_id": "386661006",
+        "assertion": "absent",
+        "medication": null,
+        "medication_state": null,
+        "speaker": "doente",
+        "model_assertion": "absent",
+        "context_source": "explicit negation phrase guard",
+        "evidence_ids": [
+          "A2@1"
+        ],
+        "available_at": "2026-11-07T17:02:08.315143Z",
+        "coding": {
+          "system": "http://snomed.info/sct",
+          "code": "386661006",
+          "display": "Fever"
+        },
+        "label_pt": "Febre",
+        "terminology_source": "https://docs.snomed.org/implementation-guides/snomed-ct-guide-for-covid-19/2-coding-covid-19-related-data/2.3-clinical-assessment",
+        "terminology_scope": "five concepts published in the SNOMED COVID19 guide/GPS; not a complete or current RF2 edition"
+      },
+      {
+        "segment_id": "A3",
+        "quote": "Se sentir dor no peito ou falta de ar, procure avaliação urgente.",
+        "section": "avaliacao",
+        "clinical_text": "Se tiver dor torácica ou dispneia, procure avaliação urgente.",
+        "concept_id": "267036007",
+        "assertion": "future",
+        "medication": null,
+        "medication_state": null,
+        "speaker": "médico",
+        "model_assertion": "future",
+        "context_source": "explicit conditional phrase guard",
+        "evidence_ids": [
+          "A3@1"
+        ],
+        "available_at": "2026-11-07T17:02:08.315146Z",
+        "coding": {
+          "system": "http://snomed.info/sct",
+          "code": "267036007",
+          "display": "Dyspnea"
+        },
+        "label_pt": "Dispneia",
+        "terminology_source": "https://docs.snomed.org/implementation-guides/snomed-ct-guide-for-covid-19/2-coding-covid-19-related-data/2.3-clinical-assessment",
+        "terminology_scope": "five concepts published in the SNOMED COVID19 guide/GPS; not a complete or current RF2 edition"
+      },
+      {
+        "segment_id": "A3",
+        "quote": "Se sentir dor no peito ou falta de ar, procure avaliação urgente.",
+        "section": "avaliacao",
+        "clinical_text": "Se tiver dor torácica ou dispneia, procure avaliação urgente.",
+        "concept_id": "29857009",
+        "assertion": "future",
+        "medication": null,
+        "medication_state": null,
+        "speaker": "médico",
+        "model_assertion": "future",
+        "context_source": "explicit conditional phrase guard",
+        "evidence_ids": [
+          "A3@1"
+        ],
+        "available_at": "2026-11-07T17:02:08.315146Z",
+        "coding": {
+          "system": "http://snomed.info/sct",
+          "code": "29857009",
+          "display": "Chest pain"
+        },
+        "label_pt": "Dor torácica",
+        "terminology_source": "https://docs.snomed.org/implementation-guides/snomed-ct-guide-for-covid-19/2-coding-covid-19-related-data/2.3-clinical-assessment",
+        "terminology_scope": "five concepts published in the SNOMED COVID19 guide/GPS; not a complete or current RF2 edition"
+      }
+    ],
+    "clinical_filter": {
+      "clinical": [
+        {
+          "segment_id": "A1",
+          "quote": "O meu pai tem tosse.",
+          "section": "antecedentes",
+          "clinical_text": "O meu pai tem tosse.",
+          "concept_id": "49727002",
+          "assertion": "family",
+          "medication": null,
+          "medication_state": null,
+          "speaker": "doente",
+          "model_assertion": "present",
+          "context_source": "explicit family phrase guard"
+        },
+        {
+          "segment_id": "A1",
+          "quote": "Eu não tenho tosse.",
+          "section": "sintomas",
+          "clinical_text": "Não tenho tosse.",
+          "concept_id": "49727002",
+          "assertion": "absent",
+          "medication": null,
+          "medication_state": null,
+          "speaker": "doente",
+          "model_assertion": "absent",
+          "context_source": "explicit negation phrase guard"
+        },
+        {
+          "segment_id": "A2",
+          "quote": "No ano passado tive febre.",
+          "section": "antecedentes",
+          "clinical_text": "No ano passado tive febre.",
+          "concept_id": "386661006",
+          "assertion": "past",
+          "medication": null,
+          "medication_state": null,
+          "speaker": "doente",
+          "model_assertion": "past",
+          "context_source": "model; human review pending"
+        },
+        {
+          "segment_id": "A2",
+          "quote": "Hoje não tenho febre.",
+          "section": "sintomas",
+          "clinical_text": "Hoje não tenho febre.",
+          "concept_id": "386661006",
+          "assertion": "absent",
+          "medication": null,
+          "medication_state": null,
+          "speaker": "doente",
+          "model_assertion": "absent",
+          "context_source": "explicit negation phrase guard"
+        },
+        {
+          "segment_id": "A3",
+          "quote": "Se sentir dor no peito ou falta de ar, procure avaliação urgente.",
+          "section": "avaliacao",
+          "clinical_text": "Se tiver dor torácica ou dispneia, procure avaliação urgente.",
+          "concept_id": "267036007",
+          "assertion": "future",
+          "medication": null,
+          "medication_state": null,
+          "speaker": "médico",
+          "model_assertion": "future",
+          "context_source": "explicit conditional phrase guard"
+        },
+        {
+          "segment_id": "A3",
+          "quote": "Se sentir dor no peito ou falta de ar, procure avaliação urgente.",
+          "section": "avaliacao",
+          "clinical_text": "Se tiver dor torácica ou dispneia, procure avaliação urgente.",
+          "concept_id": "29857009",
+          "assertion": "future",
+          "medication": null,
+          "medication_state": null,
+          "speaker": "médico",
+          "model_assertion": "future",
+          "context_source": "explicit conditional phrase guard"
+        }
+      ],
+      "irrelevant": [
+        {
+          "segment_id": "A4",
+          "quote": "Hoje está sol."
+        },
+        {
+          "segment_id": "A4",
+          "quote": "Gostei muito do jogo de futebol."
+        }
+      ],
+      "rejected": [],
+      "model": "mlx-community/Qwen2.5-7B-Instruct-4bit",
+      "elapsed_ms": 25773
+    },
+    "pending_roles": [],
+    "model_metadata": {
+      "filter": "mlx-community/Qwen2.5-7B-Instruct-4bit",
+      "inference_ms": 25773,
+      "models": {
+        "whisper-small": {
+          "repo_id": "mlx-community/whisper-small-mlx",
+          "revision": "45f3915923c7a79a5a5b5a7d909d39aeb0e5630e"
+        },
+        "clinical-filter-7b": {
+          "repo_id": "mlx-community/Qwen2.5-7B-Instruct-4bit",
+          "revision": "c26a38f6a37d0a51b4e9a1eb3026530fa35d9fed",
+          "weights_sha256": "86110f368236b53cf4c2336f991a85703b17bcc60bb75f292b4002ec0219f071"
+        }
+      }
+    },
+    "audio_uploads": {}
+  },
+  "needs_analysis": false
+}

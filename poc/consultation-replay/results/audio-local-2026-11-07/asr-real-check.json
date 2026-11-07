@@ -1,0 +1,27 @@
+{
+  "text": "Bom dia! Tenho tosse há três dias. Não tenho febre nem falta de ar. Ontem vi um jogo de futebol.",
+  "segments": [
+    {
+      "text": "Bom dia!",
+      "start": 0.0,
+      "end": 1.0
+    },
+    {
+      "text": "Tenho tosse há três dias.",
+      "start": 1.0,
+      "end": 2.92
+    },
+    {
+      "text": "Não tenho febre nem falta de ar.",
+      "start": 2.92,
+      "end": 5.12
+    },
+    {
+      "text": "Ontem vi um jogo de futebol.",
+      "start": 5.12,
+      "end": 6.96
+    }
+  ],
+  "duration_seconds": 6.99,
+  "elapsed_ms": 3594
+}

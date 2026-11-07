@@ -1,6 +1,6 @@
 # Arquitetura proposta — dois módulos de apoio ao médico
 
-Atualização: **30 de outubro de 2026**. Especificação de investigação após a reunião. Em **31/10/2026**, foi acrescentada uma [PoC textual delimitada do módulo 2](../poc/consultation-replay/README.md): eventos Synthea, acréscimos PT separados, tarefas A/B determinísticas concorrentes, regra R01 provisória e correções. A implementação completa dos módulos continua planeada. Ver [decisões e respetiva origem](../docs/meetings/2026-10-30-status.md). Mantém-se a [formalização aceite](../docs/proposal/accepted-formalization.md).
+Atualização: **30 de outubro de 2026**. Especificação de investigação após a reunião. Em **31/10/2026**, foi acrescentada uma [PoC textual delimitada do módulo 2](../poc/consultation-replay/README.md): eventos Synthea, acréscimos PT separados, tarefas A/B determinísticas concorrentes, regra R01 provisória e correções. Em **07/11/2026**, o mesmo módulo ganhou captação/upload de áudio, Whisper/Qwen locais, confirmação manual de intervenientes, filtro clínico, subconjunto SNOMED e revisão antes de FHIR. A implementação completa dos módulos continua planeada. Ver [decisões e respetiva origem](../docs/meetings/2026-10-30-status.md). Mantém-se a [formalização aceite](../docs/proposal/accepted-formalization.md).
 
 ![Arquitetura dos dois módulos](diagrams/two-module-agent.png)
 
@@ -28,7 +28,7 @@ A e B são **papéis lógicos**. Podem partilhar o mesmo modelo com contextos/fe
 
 ## Terminologia e registo final — seguimento de 07/11/2026
 
-Christophe indicou [SNOMED CT, segundo comunicação do Tomás](terminology/snomed-ct.md), para apoiar a normalização dos conceitos extraídos. O fluxo a concretizar é: conversa/notas → afirmações com contexto → conceitos verificados → registo clínico conciso → revisão médica → exportação FHIR. A terminologia não define por si o formato da nota e não substitui o tratamento temporal ou as fontes farmacológicas. Edição, descrições PT, subconjunto e integração continuam pendentes.
+Christophe indicou [SNOMED CT, segundo comunicação do Tomás](terminology/snomed-ct.md), para apoiar a normalização dos conceitos extraídos. O fluxo a concretizar é: conversa/notas → afirmações com contexto → conceitos verificados → registo clínico conciso → revisão médica → exportação FHIR. A terminologia não define por si o formato da nota e não substitui o tratamento temporal ou as fontes farmacológicas. A PoC por áudio implementa um subconjunto documental de cinco conceitos com descrições inglesas verificadas e rótulos PT de autoria. Edição RF2 completa, descrições oficiais PT, cobertura geral e validação clínica continuam pendentes.
 
 ## Onde entra o RAG híbrido
 

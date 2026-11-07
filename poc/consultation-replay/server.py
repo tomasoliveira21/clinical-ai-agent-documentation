@@ -10,6 +10,9 @@ import threading
 from urllib.parse import urlparse
 from engine import Replay, read
 from fhir_export import Review
+from audio_live import AudioConsultation
+from local_models import status as model_status
+from terminology import CATALOG
 
 ROOT = Path(__file__).resolve().parent
 SESSIONS = {}
@@ -42,6 +45,12 @@ class Handler(BaseHTTPRequestHandler):
             self.send_header('Cache-Control', 'no-store')
             self.end_headers()
             self.wfile.write(body)
+        elif self.path == '/audio.js':
+            body=(ROOT/'audio.js').read_bytes();self.send_response(200);self.send_header('Content-Type','text/javascript; charset=utf-8');self.send_header('Cache-Control','no-store');self.send_header('Content-Length',str(len(body)));self.end_headers();self.wfile.write(body)
+        elif self.path == '/api/audio/config':
+            self.json_response({**model_status(),'terminology':CATALOG})
+        elif self.path == '/api/audio/example':
+            self.json_response(read('audio-example.json'))
         elif self.path == '/api/scenarios':
             self.json_response({k:v['title'] for k,v in read('scenarios.json').items()})
         else:
@@ -51,6 +60,8 @@ class Handler(BaseHTTPRequestHandler):
         expected = f'http://127.0.0.1:{self.server.server_port}'
         if not self.valid_host() or self.headers.get('Origin') not in (None, expected):
             return self.json_response({'error': 'Origem inválida'}, 403)
+        if self.path.startswith('/api/audio/'):
+            return self.audio_request()
         if self.headers.get_content_type() != 'application/json':
             return self.json_response({'error': 'JSON required'}, 415)
         try:
@@ -71,7 +82,8 @@ class Handler(BaseHTTPRequestHandler):
                         SESSIONS.clear()
                     sid = sid if sid in SESSIONS else secrets.token_urlsafe(24)
                     replay = Replay(payload.get('scenario', 'complete-consultation'))
-                    SESSIONS[sid] = {'replay': replay, 'review': Review(replay)}
+                    previous=SESSIONS.get(sid,{})
+                    SESSIONS[sid] = {**previous,'replay': replay, 'review': Review(replay)}
                     value = replay.state
                 elif self.path == '/api/next' and sid in SESSIONS:
                     session = SESSIONS[sid]
@@ -98,6 +110,49 @@ class Handler(BaseHTTPRequestHandler):
             self.json_response(value, cookie=sid)
         except (ValueError, TypeError, KeyError) as error:
             self.json_response({'error': str(error)}, 400)
+
+
+    def audio_request(self):
+        try:
+            length=int(self.headers.get('Content-Length','0'))
+            is_upload=self.path=='/api/audio/chunk'
+            if not 0<length<=(24*1024*1024 if is_upload else 120000):raise ValueError('Tamanho do pedido inválido.')
+            if not is_upload and self.headers.get_content_type()!='application/json':raise ValueError('É necessário JSON.')
+            body=self.rfile.read(length)
+            payload={} if is_upload else json.loads(body)
+            if not isinstance(payload,dict):raise ValueError('Pedido inválido.')
+            cookies=SimpleCookie(self.headers.get('Cookie',''));sid=cookies['replay'].value if 'replay' in cookies else None
+            with LOCK:
+                if self.path=='/api/audio/reset':
+                    if sid not in SESSIONS:
+                        if len(SESSIONS)>=100:raise ValueError('Demasiadas sessões abertas.')
+                        sid=secrets.token_urlsafe(24);SESSIONS[sid]={}
+                    SESSIONS[sid]['audio']=AudioConsultation()
+                if sid not in SESSIONS or 'audio' not in SESSIONS[sid]:raise ValueError('Comece uma nova consulta por áudio.')
+                audio=SESSIONS[sid]['audio']
+            # Long inference never holds the global session lock; each patient session is isolated.
+            with audio.lock:
+                if self.path=='/api/audio/reset':value=audio.view()
+                elif self.path=='/api/audio/chunk':
+                    speaker={'doctor':'médico','patient':'doente','unknown':'por identificar'}.get(self.headers.get('X-Speaker','unknown'))
+                    value=audio.add_audio(body,speaker,self.headers.get('X-Chunk-Id',''))
+                elif self.path=='/api/audio/text':value=audio.add_text(payload.get('segments'))
+                elif self.path=='/api/audio/edit':value=audio.edit(payload.get('segments'))
+                elif self.path=='/api/audio/split':value=audio.split(payload.get('segment_id'),payload.get('position'))
+                elif self.path=='/api/audio/analyze':value=audio.analyze()
+                elif self.path=='/api/audio/revise':value=audio.revise_facts(payload.get('clinical'))
+                elif self.path=='/api/audio/finish':value=audio.finish()
+                elif self.path=='/api/audio/approve':
+                    if not audio.state.get('audio_finished'):raise ValueError('Prepare e reveja o relatório antes de aprovar.')
+                    value=audio.review.approve(payload.get('review_token'),payload.get('note',''),payload.get('confirmed'))
+                elif self.path=='/api/audio/export':
+                    content=audio.review.export(payload.get('approval_id'));self.send_response(200)
+                    self.send_header('Content-Type','application/fhir+json; charset=utf-8');self.send_header('Content-Length',str(len(content)))
+                    self.send_header('Content-Disposition','attachment; filename="consulta-audio-fhir-r4.json"');self.send_header('Cache-Control','no-store');self.end_headers();self.wfile.write(content);return
+                else:raise ValueError('Operação de áudio desconhecida.')
+            self.json_response(value,cookie=sid)
+        except (ValueError,TypeError,KeyError) as error:self.json_response({'error':str(error)},400)
+        except TimeoutError:self.json_response({'error':'O modelo local demorou demasiado. Teste uma gravação mais curta.'},504)
 
 
 if __name__ == '__main__':

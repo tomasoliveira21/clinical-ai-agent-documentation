@@ -7,7 +7,7 @@ Esta pasta reúne os pilotos, testes experimentais e provas de conceito da tese.
 | PoC | Objetivo | Estado |
 | --- | --- | --- |
 | [RDF/SPARQL](rdf-sparql/README.md) | Comparar consultas temporais aos mesmos factos em registos Python e RDF/SPARQL, incluindo provenance | 9 factos sintéticos, 4 doentes fictícios, 87 triplos e 6 verificações; reconstrução reproduzível do piloto documentado |
-| [Consulta por segmentos](consultation-replay/README.md) | Combinar histórico Synthea/notas PT com consulta textual, aplicar R01 provisória e atualizar alertas após correções | PoC determinística; 7 variantes V01; 19 testes; revisão clínica e linguística independente pendente |
+| [Consulta por áudio e guiões](consultation-replay/README.md) | Combinar histórico Synthea/notas PT com áudio ou guiões, filtrar informação clínica e rever relatório/FHIR | Áudio com Whisper/Qwen locais; SNOMED delimitado; 1 guião completo e 7 testes curtos V01; revisão clínica e linguística independente pendente |
 
 ## Organização de cada PoC
 

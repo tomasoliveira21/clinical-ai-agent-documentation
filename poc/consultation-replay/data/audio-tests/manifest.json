@@ -1,0 +1,15 @@
+{
+  "created_on": "2026-11-07",
+  "file": "doente-tosse-pt-pt.wav",
+  "sha256": "4e39d98699d773bd2fe47b9d52fe14c030fbe1e8208e0e55e97ca92b948269c4",
+  "origin": "Authored synthetic speech, macOS say, voice Joana (pt_PT), rate 155 words/minute; converted from AIFF using the installed imageio-ffmpeg executable.",
+  "speaker": "doente",
+  "authored_text": "Bom dia. Tenho tosse há três dias. Não tenho febre nem falta de ar. Ontem vi um jogo de futebol.",
+  "audio": {
+    "channels": 1,
+    "sample_rate_hz": 16000,
+    "sample_width_bytes": 2,
+    "duration_seconds": 6.987
+  },
+  "usage": "Development fixture: upload input and Chrome fake microphone input. Not a real consultation or independent clinical evaluation."
+}

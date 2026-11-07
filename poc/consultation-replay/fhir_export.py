@@ -43,10 +43,12 @@ def exposure_summary(state):
 
 def review_content(replay):
     state = deepcopy(replay.state)
+    if state.get('mode')=='audio' and not state.get('audio_finished'):
+        raise ValueError('Prepare o relatório da consulta por áudio antes de rever e aprovar.')
     if replay.index != len(replay.case['segments']) or not state.get('cutoff') or state.get('status') == 'updating':
         raise ValueError('Termine todas as frases antes de rever e aprovar a consulta.')
     plans = [e for e in state['evidence'] if e.get('kind') == 'proposal']
-    plan = max(plans, key=lambda e: instant(e['available_at']), default=None)
+    plan = max(plans, key=lambda e: (instant(e['available_at']),e.get('source_offset',0),e['value']=='withdrawn'), default=None)
     plan_text = ('O médico está a pensar receitar claritromicina. Ainda não passou uma receita.' if plan and plan['value'] == 'proposed'
                  else 'O médico não vai receitar claritromicina neste guião. Não foi escolhido outro medicamento.' if plan
                  else 'O médico ainda não falou em receitar um novo medicamento.')
@@ -60,12 +62,16 @@ def review_content(replay):
         {'title': 'Avaliação delimitada', 'text': assessment + ' Regra e casos por validar clinicamente.'},
         {'title': 'Alergias', 'text': 'Este exemplo não verifica alergias. Não se pode concluir que o doente não tem alergias.'},
     ]
-    clinical_titles = {'consultation_reason': 'Motivo da consulta', 'clinical_assessment': 'Avaliação registada pelo médico',
-                       'care_plan': 'Plano final do médico', 'follow_up': 'Próxima avaliação',
-                       'safety_net': 'Quando procurar ajuda mais cedo', 'patient_acknowledgement': 'Confirmação do doente'}
-    for event in state['evidence']:
-        if event.get('kind') in clinical_titles:
-            sections.append({'title': clinical_titles[event['kind']], 'text': event['text']})
+    if state.get('mode')=='audio':
+        sections.extend({k:v for k,v in item.items() if k in ('title','text')} for item in state.get('clinical_report',[]))
+        sections.append({'title':'Terminologia e limites','text':'Subconjunto SNOMED CT verificado de cinco conceitos; rótulos PT de autoria. Texto clínico gerado para revisão, sem validação clínica automática.'})
+    else:
+        clinical_titles = {'consultation_reason': 'Motivo da consulta', 'clinical_assessment': 'Avaliação registada pelo médico',
+                           'care_plan': 'Plano final do médico', 'follow_up': 'Próxima avaliação',
+                           'safety_net': 'Quando procurar ajuda mais cedo', 'patient_acknowledgement': 'Confirmação do doente'}
+        for event in state['evidence']:
+            if event.get('kind') in clinical_titles:
+                sections.append({'title': clinical_titles[event['kind']], 'text': event['text']})
     default_note = '\n'.join(s['title'] + ': ' + s['text'] for s in sections if s['title'] not in ('Contexto', 'Alergias'))
     snapshot = {'patient_id': replay.case['patient_id'], 'encounter_id': replay.case['encounter_id'],
                 'start_at': replay.case['start_at'], 'state': state, 'rules': deepcopy(replay.rules)}
@@ -101,7 +107,7 @@ def build_document(snapshot, note, approval_id, recorded, source_sha):
                                  'class': {'system': 'http://terminology.hl7.org/CodeSystem/v3-ActCode', 'code': 'AMB'},
                                  'identifier': [{'system': 'urn:clinical-poc:encounter', 'value': snapshot['encounter_id']}],
                                  'subject': patient, 'period': {'start': snapshot['start_at'], 'end': state['cutoff']},
-                                 'text': narrative('Consulta textual simulada; tempos clínicos do guião, não tempos de desempenho.')})
+                                 'text': narrative('Consulta sintética por áudio/texto; captura local e revisão simulada.' if state.get('mode')=='audio' else 'Consulta textual simulada; tempos clínicos do guião, não tempos de desempenho.')})
     exposure = state['exposure']['value']
     medication = {'resourceType': 'MedicationStatement',
                   'status': MEDICATION_STATUS.get(exposure, 'unknown'),
@@ -116,6 +122,20 @@ def build_document(snapshot, note, approval_id, recorded, source_sha):
     if any(e.startswith('L') for e in state['exposure']['evidence_ids']):
         medication['informationSource'] = patient
     med_ref = add('medication', medication)
+    from terminology import BY_ID
+    finding_refs=[]
+    for n,finding in enumerate(state.get('clinical_findings',[])):
+        # Negation is represented as an explicit result, never as a positive diagnosis.
+        if finding['assertion'] not in ('present','absent','uncertain'):continue
+        code=finding.get('coding',{}).get('code')
+        if code not in BY_ID:raise ValueError('Conceito SNOMED não verificado.')
+        observation={'resourceType':'Observation','status':'final','subject':patient,'encounter':encounter,
+                     'code':{'coding':[finding['coding']],'text':finding['label_pt']},
+                     'effectiveDateTime':finding['available_at'],
+                     'note':[{'text':'Fonte: '+', '.join(finding['evidence_ids'])+'. '+finding['quote']+' | '+finding['speaker']}]}
+        if finding['assertion']=='uncertain':observation['dataAbsentReason']={'text':'Incerteza explicitamente documentada'}
+        else:observation['valueBoolean']=finding['assertion']=='present'
+        finding_refs.append(add('finding-'+str(n),observation))
     payload = canonical(snapshot | {'review_note': note, 'approval': {'id': approval_id, 'recorded': recorded,
                           'simulated': True, 'source_sha256': source_sha}})
     source = add('snapshot', {'resourceType': 'Binary', 'contentType': 'application/json', 'data': b64encode(payload).decode()})
@@ -126,6 +146,7 @@ def build_document(snapshot, note, approval_id, recorded, source_sha):
                         'section': [{'title': 'Nota final revista em simulação', 'text': narrative(note)},
                                     *[{'title': s['title'], 'text': narrative(s['text']),
                                        **({'entry': [med_ref]} if s['title'] == 'Medicação relatada' else {})} for s in sections],
+                                    *([{'title':'Conceitos clínicos SNOMED CT','text':narrative('Conceitos com contexto explícito e fontes no snapshot aprovado; não são diagnósticos inferidos.'),'entry':finding_refs}] if finding_refs else []),
                                     {'title': 'Snapshot aprovado e proveniência', 'text': narrative(DISCLAIMER + '\nSHA-256 do estado revisto: ' + source_sha), 'entry': [source]}]})
     add('provenance', {'resourceType': 'Provenance', 'target': [comp_ref, med_ref, encounter], 'recorded': recorded,
                        'activity': {'text': 'Revisão e aprovação simuladas de um snapshot de investigação'},
@@ -191,6 +212,18 @@ def check_document(bundle):
     expected_status = MEDICATION_STATUS.get(snapshot['state']['exposure']['value'], 'unknown')
     if medications[0].get('status') != expected_status:
         raise ValueError('MedicationStatement status does not match approved snapshot')
+    from terminology import BY_ID, SYSTEM
+    findings=[f for f in snapshot['state'].get('clinical_findings',[]) if f['assertion'] in ('present','absent','uncertain')]
+    observations=[r for r in resources if r['resourceType']=='Observation']
+    if len(findings)!=len(observations):raise ValueError('Clinical finding count does not match approved snapshot')
+    for finding,observation in zip(findings,observations):
+        code=finding['concept_id'];coding=observation.get('code',{}).get('coding',[])
+        if code not in BY_ID or coding!=[{'system':SYSTEM,'code':code,'display':BY_ID[code]['display_en']}]:
+            raise ValueError('SNOMED coding does not match approved snapshot')
+        if finding['assertion']=='uncertain':
+            if 'valueBoolean' in observation or 'dataAbsentReason' not in observation:raise ValueError('Uncertain finding must not become present or absent')
+        elif observation.get('valueBoolean') is not (finding['assertion']=='present') or 'dataAbsentReason' in observation:
+            raise ValueError('Clinical finding negation does not match approved snapshot')
     return {'reference_integrity': True, 'snapshot_integrity': True, 'approved_note_match': True,
             'validation_scope': 'bounded local checks; official schema validation is a separate QA step'}
 

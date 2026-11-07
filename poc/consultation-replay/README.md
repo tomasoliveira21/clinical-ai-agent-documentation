@@ -1,6 +1,48 @@
-# PoC — consulta sintética por segmentos
+# PoC — consulta sintética por áudio e por guiões
 
 Implementada em **31 de outubro de 2026**, como percurso técnico de desenvolvimento do módulo 2 da [arquitetura](../../research/architecture.md). O cenário V01 e a regra R01 continuam **por validar clinicamente**. Esta PoC não altera a formalização aceite nem congela um corpus de avaliação.
+
+## Áudio e modelos locais — 07/11/2026
+
+**Implementado no módulo 2:** captação pelo microfone, upload de áudio, transcrição Whisper small, extração clínica com Qwen2.5-7B-Instruct em 4 bits, revisão dos intervenientes/factos, normalização SNOMED CT delimitada e relatório com exportação HL7 FHIR R4. O módulo 1 continua fora deste percurso. A opção **Guiões de demonstração** conserva o replay determinístico anterior.
+
+### Iniciar neste Mac
+
+Os modelos e o ambiente já foram instalados neste computador. Na raiz do repositório:
+
+```sh
+./poc/consultation-replay/start-local.sh
+```
+
+Abrir **http://127.0.0.1:8765**. Para instalar noutro Mac Apple Silicon, usar Python 3.12 e executar primeiro:
+
+```sh
+POC_PYTHON_BIN=python3.12 ./poc/consultation-replay/setup-local.sh
+```
+
+A instalação obtém dependências e cerca de **4,8 GB** de modelos; reservar espaço adicional para o ambiente e ficheiros temporários. O filtro de 7B foi escolhido após omissões no modelo de 1,5B. Verificado neste Mac com **16 GB de memória**, Python 3.12 e MLX. Não é um instalador para Windows/Linux/Intel. Depois da instalação, os caminhos locais são usados com os modos offline Hugging Face/Transformers ativos; não há API de inferência, chave, subscrição ou custo por chamada. O manifesto [local-models.json](data/local-models.json) fixa os repositórios/revisões; os pesos ficam na cache ignorada pelo Git. Instalar/descarregar exige rede, executar a inferência não.
+
+### Experimentar
+
+O [áudio sintético usado nos testes](data/audio-tests/README.md) está guardado no repositório, com WAV, texto original, hash e instruções para repetir o upload.
+
+1. Clicar em **Nova consulta**. Escolher médico, doente ou conversa com intervenientes por confirmar.
+2. Gravar por turnos ou carregar WAV, MP3, M4A, OGG ou WebM (até **24 MB / 5 minutos por ficheiro**). Para uma conversa com duas pessoas, confirmar manualmente quem falou em cada segmento. Não há diarização automática; um segmento misto pode ser dividido no cursor e cada fala identificada; o segmento original permanece no rasto de revisões.
+3. A transcrição aparece e o modelo seleciona trechos clínicos. Corrigir palavras/intervenientes e voltar a analisar. Os originais e revisões ficam preservados na sessão. O botão de conversa escrita permite testar o filtro real sem áudio, com texto de autoria, sem respostas PNA.
+4. Rever as extrações, citações, secções, códigos e contexto. É possível retirar, corrigir ou acrescentar informação em falta, sempre com uma citação exata de suporte. Guardar as correções antes de preparar o relatório.
+5. Rever o relatório, confirmar a aprovação **simulada** e descarregar o FHIR. Alterações na transcrição ou nas extrações anulam a aprovação anterior.
+
+A captação usa recipientes MediaRecorder completos de **12 segundos**, processados em fila, com atualização por blocos. Não é streaming palavra a palavra nem uma garantia de resposta em tempo real; a fila pode crescer quando a inferência demora mais do que a captação. O primeiro carregamento é mais lento. O ficheiro áudio é descodificado num diretório temporário eliminado depois da transcrição; a sessão conserva texto, fontes e hashes em memória. Reiniciar o servidor elimina as sessões. O FHIR inclui o snapshot revisto, **não o áudio**.
+
+### Terminologia e relatório
+
+O [catálogo](data/snomed-subset.json) contém cinco conceitos verificados no guia público SNOMED/GPS: tosse, rinorreia, febre, dispneia e dor torácica. As descrições inglesas/códigos têm fonte; os rótulos clínicos PT são de autoria, não descrições oficiais da extensão portuguesa. O modelo seleciona os trechos e contextos; uma correspondência lexical delimitada liga os sintomas do catálogo aos códigos conhecidos. Não se permite criar códigos fora do catálogo. As frases são analisadas em unidades curtas; verificações explícitas de negação, familiar e condição futura complementam o modelo. Uma retirada explícita da proposta de claritromicina é conservada por uma verificação identificada como tal, mesmo se o modelo a omitir. Estas verificações são delimitadas e não constituem NLP clínico geral. Outros factos permanecem em texto para revisão. Uma frase vaga não deve receber um código apenas porque menciona o nariz ou respirar.
+
+O registo final usa termos clínicos canónicos para os conceitos codificados e conserva as citações originais. Presença, negação, dúvida, passado, hipótese futura e familiar são contextos separados. Em FHIR, os achados atuais revistos são `Observation`: resultado verdadeiro/falso para presença/negação; incerteza usa `dataAbsentReason`. Achados passados, futuros e familiares não são convertidos em observações atuais do doente. Não foi implementada uma release RF2 completa, um servidor terminológico, pós-coordenação ou um perfil nacional. **Não existe ainda normalização SNOMED completa de toda a conversa, medicação ou relatório.** A extensão desse requisito permanece trabalho da tese, com os professores.
+
+O plano, a avaliação e o seguimento são os ditos pelo médico e selecionados/revistos; o sistema não escolhe tratamentos. A verificação farmacológica continua limitada a **ticagrelor/claritromicina e R01**, por validar clinicamente. Uma retirada posterior da proposta, mesmo no mesmo segmento, prevalece sobre a proposta anterior. Não se verifica automaticamente outro fármaco nem se presume ausência de alergias. Dúvidas, intervenientes clínicos por identificar e extrações rejeitadas impedem a conclusão automática do percurso.
+
+[Alterações, testes reais e limites](results/audio-local-2026-11-07.md). A avaliação aqui é funcional de desenvolvimento; não fornece sensibilidade, especificidade ou desempenho clínico do modelo.
 
 ## Referência didática para os próximos casos
 
@@ -8,7 +50,7 @@ Em **07/11/2026** foi registado o [material enviado por Christophe](../../resear
 
 ## Terminologia clínica indicada
 
-No seguimento registado em **07/11/2026**, Christophe indicou **SNOMED CT** para apoiar a normalização dos conceitos clínicos. A [nota de integração](../../research/terminology/snomed-ct.md) liga esta indicação à evolução do registo final. A implementação atual continua a preservar falas e secções narrativas; a identificação de conceitos SNOMED, o subconjunto/edição e as descrições PT ainda não estão implementados.
+No seguimento registado em **07/11/2026**, Christophe indicou **SNOMED CT** para apoiar a normalização dos conceitos clínicos. A [nota de integração](../../research/terminology/snomed-ct.md) liga esta indicação à evolução do registo final. O percurso por áudio integra agora um subconjunto de cinco conceitos, contexto e revisão antes de FHIR. A cobertura completa, edição RF2 e descrições oficiais PT continuam pendentes; os guiões anteriores mantêm o processamento determinístico.
 
 ## Consulta V01 completa
 
@@ -28,9 +70,9 @@ A aplicação executa **um caso, V01, com uma consulta completa e sete testes cu
 
 A demonstração executa duas tarefas lógicas concorrentes: A extrai afirmações de frases PT previamente definidas; B recupera os eventos e notas do doente disponíveis no instante do replay. Combina as afirmações, distingue toma relatada de registo de medicação e aplica apenas R01. O painel mostra conversa, evidência, notas, alerta e o seu percurso. A concorrência usa `asyncio.gather`; não demonstra inferência paralela, velocidade de LLMs ou desempenho em áudio.
 
-## Executar
+## Executar apenas os guiões anteriores
 
-Requisito: **Python 3.10+**, apenas biblioteca standard; verificado com Python 3.14.3. Não é necessária uma API key, instalação de modelos ou acesso à rede para executar os fixtures já preparados.
+Requisito: **Python 3.10+**, apenas biblioteca standard; verificado com Python 3.14.3. Não é necessária uma API key, instalação de modelos ou acesso à rede para executar **apenas os fixtures** já preparados. O percurso por áudio exige o ambiente/modelos acima.
 
 Na raiz do repositório:
 
@@ -65,7 +107,7 @@ python3 -m unittest discover -s poc/consultation-replay -p 'test_*.py' -v
 
 **NHS fornece apenas referência documental.** Foram inspecionadas duas notas de triagem/seguimento do [dataset NHS Silver](https://huggingface.co/datasets/NHSEDataScience/synthetic_clinical_notes), na revisão fixa `d7d81d80e9fbac31d0b12cf376c19107eeab4fa4`. Foram aproveitados os princípios de data/hora, histórico documentado, relato atual e plano em discussão. Os IDs e hashes estão no manifesto. Não se traduziram as notas, nem se juntaram factos, nomes, identificadores ou doentes NHS ao doente Synthea. O NHS não é uma fonte de factos em runtime.
 
-**Notas próprias PT-PT.** `data/notes-pt.json` contém 55 notas curtas de autoria, geradas por templates a partir do ledger, com identificadores de suporte. Os dois acréscimos do cenário têm notas próprias. As verificações automáticas confirmam ligações e preservação de descrição/data; não substituem revisão linguística independente nem verificação médica da plausibilidade. Esses dois estados permanecem `pending`. Não há geração de narrativa por um LLM nesta versão.
+**Notas próprias PT-PT.** `data/notes-pt.json` contém 55 notas curtas de autoria, geradas por templates a partir do ledger, com identificadores de suporte. Os dois acréscimos do cenário têm notas próprias. As verificações automáticas confirmam ligações e preservação de descrição/data; não substituem revisão linguística independente nem verificação médica da plausibilidade. Esses dois estados permanecem `pending`. Estas notas de histórico continuam a usar templates; o novo percurso por áudio usa um LLM para selecionar e reformular factos para revisão.
 
 ## Regra e evidência PT
 
@@ -81,7 +123,7 @@ Uma revisão substitui a afirmação anterior com o mesmo `event_id`, preservand
 
 O alerta tem um ID estável por doente/episódio/regra. Alterações recalculam, atualizam ou retiram esse alerta; as menções repetidas não criam vários alertas ativos. A correção do plano volta a ser avaliada. Inclui agora revisão, aprovação **simulada** de uma versão fixa e download de um documento HL7 FHIR R4 JSON. Ver [exportação e verificações](results/fhir-export.md).
 
-A extração é um adapter de frases exatas em `GRAMMAR`, não um extrator genérico de entidades/negação. B faz retrieval delimitado de eventos do ingrediente e das notas ligadas; não é um motor vetorial nem uma comparação experimental de RAG. Os nomes «agente A/B» representam papéis lógicos com orquestração fixa.
+Nos guiões, a extração é um adapter de frases exatas em `GRAMMAR`. No percurso por áudio, é a extração local documentada acima, com revisão humana obrigatória. B faz retrieval delimitado de eventos do ingrediente e das notas ligadas; não é um motor vetorial nem uma comparação experimental de RAG. Os nomes «agente A/B» representam papéis lógicos com orquestração fixa.
 
 ## Reproduzir a preparação
 

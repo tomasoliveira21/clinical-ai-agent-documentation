@@ -1,0 +1,60 @@
+{
+  "source_url": "https://docs.snomed.org/implementation-guides/snomed-ct-guide-for-covid-19/2-coding-covid-19-related-data/2.3-clinical-assessment",
+  "checked_on": "2026-11-07",
+  "scope": "five concepts published in the SNOMED COVID19 guide/GPS; not a complete or current RF2 edition",
+  "source_licence_statement": "The guide identifies its published concepts as GPS content under CC BY4.0. Attribution: SNOMED International.",
+  "pt_labels": "Authored clinical labels; not verified official Portuguese SNOMED descriptions",
+  "concepts": [
+    {
+      "code": "49727002",
+      "display_en": "Cough",
+      "label_pt": "Tosse",
+      "mention_cues": [
+        "tosse",
+        "tossir"
+      ]
+    },
+    {
+      "code": "64531003",
+      "display_en": "Nasal discharge",
+      "label_pt": "Rinorreia",
+      "mention_cues": [
+        "nariz a pingar",
+        "nariz pinga",
+        "rinorreia",
+        "corrimento nasal",
+        "pingo no nariz"
+      ]
+    },
+    {
+      "code": "386661006",
+      "display_en": "Fever",
+      "label_pt": "Febre",
+      "mention_cues": [
+        "febre",
+        "febril"
+      ]
+    },
+    {
+      "code": "267036007",
+      "display_en": "Dyspnea",
+      "label_pt": "Dispneia",
+      "mention_cues": [
+        "falta de ar",
+        "dispneia",
+        "dificuldade em respirar",
+        "dificuldade para respirar"
+      ]
+    },
+    {
+      "code": "29857009",
+      "display_en": "Chest pain",
+      "label_pt": "Dor torácica",
+      "mention_cues": [
+        "dor no peito",
+        "dor toracica",
+        "dor torácica"
+      ]
+    }
+  ]
+}

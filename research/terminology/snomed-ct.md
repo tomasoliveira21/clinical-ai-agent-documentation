@@ -21,7 +21,7 @@ A terminologia não escolhe o formato da nota nem gera, por si, um texto clínic
 
 Registar o trecho original, fonte e interveniente; presença/negação; certeza ou suspeita; doente/familiar a quem se refere; tempo clínico e disponibilidade; revisão e estado de validação do mapping. O modelo oficial de contexto distingue presença, ausência, incerteza, tempo e sujeito. [Clinical Findings with Explicit Context](https://docs.snomed.org/implementation-guides/context-representation-implementation-guide/4-snomed-ct-and-context/4.1-clinical-findings-with-explicit-context).
 
-Exemplos de significado a preservar, **sem códigos atribuídos nesta fase**:
+Exemplos de significado a preservar; apenas dispneia está no subconjunto executável atual:
 
 - «Não tenho falta de ar»: documentar a negação, sem criar um sintoma presente.
 - «O meu pai tem diabetes»: antecedente familiar, sem atribuir diabetes ao doente.
@@ -38,7 +38,11 @@ A escolha de um conceito não resolve automaticamente conflitos entre fontes, cr
 4. Permitir a revisão do médico antes de finalizar a nota. Avaliar separadamente identificação de conceitos, negação, temporalidade e fidelidade do registo final.
 5. Integrar códigos nos elementos FHIR adequados, segundo o perfil selecionado. A especificação R4 identifica SNOMED CT por `http://snomed.info/sct`, usa conceitos/expressões no código, uma edição datada na versão quando indicada e descrições adequadas no display. [HL7 — Using SNOMED CT with FHIR](https://hl7.org/fhir/R4/snomedct.html). A aplicação exata do contexto aos recursos precisa de desenho próprio; não basta inserir um código isolado.
 
-Estado: **terminologia indicada; integração por implementar**. A PoC atual usa texto e IDs locais; não foi instalado um servidor terminológico, descarregada uma release, escolhido um language reference set ou atribuído qualquer novo código SNOMED nesta atualização. Não se presume cobertura completa em português de Portugal.
+Estado em **07/11/2026: integração delimitada no percurso por áudio** da [PoC](../../poc/consultation-replay/README.md). O [catálogo de cinco conceitos](../../poc/consultation-replay/data/snomed-subset.json) regista códigos/descrições publicados no [guia de avaliação clínica SNOMED](https://docs.snomed.org/implementation-guides/snomed-ct-guide-for-covid-19/2-coding-covid-19-related-data/2.3-clinical-assessment), cuja página identifica conteúdo GPS sob CC BY 4.0, com atribuição a SNOMED International. É uma referência documental consultada, não uma release RF2 congelada; por isso não se inventa `Coding.version`.
+
+O filtro local identifica trechos clínicos; a aplicação procura expressões delimitadas do catálogo e apresenta o termo clínico para revisão. Os rótulos PT são de autoria e as descrições inglesas verificadas acompanham os códigos FHIR. O relatório preserva contexto e fontes. Na exportação, os achados atuais revistos são `Observation` com resultado explícito (presente/negado) ou incerteza; passado/futuro/familiar não são convertidos em sintomas atuais. Ver [verificações e limites](../../poc/consultation-replay/results/audio-local-2026-11-07.md).
+
+Continuam pendentes: servidor terminológico, edição/release completa, descrições oficiais PT/language reference set, cobertura de medicamentos e restantes conceitos, perfis de intercâmbio e validação clínica independente. Um modelo não pode garantir correspondência correta em linguagem livre. Não se presume cobertura completa em português de Portugal nem que o requisito amplo de SNOMED CT esteja concluído.
 
 ## Versões e fontes consultadas
 
@@ -50,4 +54,4 @@ Consultadas em **07/11/2026**:
 - [SNOMED International — releases](https://www.snomed.org/releases): a edição internacional é atualmente publicada mensalmente. A indicação semestral de janeiro/julho na página CTC está desatualizada para essa edição; não foi inferido o calendário de uma extensão nacional.
 - [HL7 FHIR R4 — SNOMED CT](https://hl7.org/fhir/R4/snomedct.html): edição/versão, código e descrição no intercâmbio FHIR.
 
-Antes de materializar o subconjunto, confirmar edição/release, acesso, descrições PT e condições de utilização. A referência do portal não representa um pacote terminológico já adquirido para o projeto nem autorização universal para redistribuir conteúdo. Este registo documenta fontes técnicas, não acrescenta artigos ou resultados à revisão PRISMA.
+Antes de alargar o subconjunto para além dos conceitos públicos registados, confirmar edição/release, acesso, descrições PT e condições de utilização. A referência do portal não representa um pacote terminológico já adquirido para o projeto nem autorização universal para redistribuir conteúdo. Este registo documenta fontes técnicas, não acrescenta artigos ou resultados à revisão PRISMA.

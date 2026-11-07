@@ -1,0 +1,29 @@
+{
+  "description": "Conversa de autoria para teste do filtro; não contém respostas ou labels de avaliação.",
+  "segments": [
+    {
+      "speaker": "doente",
+      "text": "Bom dia! Está a chover muito hoje. Tenho tosse e o nariz a pingar há três dias. Não tenho febre nem falta de ar."
+    },
+    {
+      "speaker": "médico",
+      "text": "Que medicamentos está a tomar?"
+    },
+    {
+      "speaker": "doente",
+      "text": "Ainda tomo ticagrelor. Ontem vi um jogo de futebol."
+    },
+    {
+      "speaker": "médico",
+      "text": "Estava a pensar receitar claritromicina. Afinal, retiro essa proposta. Vamos rever os cuidados e voltar a avaliar a situação."
+    },
+    {
+      "speaker": "médico",
+      "text": "O plano é aliviar os sintomas: descansar e manter a ingestão habitual de líquidos, respeitando alguma restrição que já lhe tenha sido indicada. Hoje não vou receitar um antibiótico. Vamos voltar a avaliar a situação dentro de 48 horas."
+    },
+    {
+      "speaker": "médico",
+      "text": "Se tiver falta de ar ou dor no peito, ou se ficar muito pior, procure ajuda médica urgente."
+    }
+  ]
+}
