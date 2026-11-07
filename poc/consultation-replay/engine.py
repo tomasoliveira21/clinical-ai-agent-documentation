@@ -1,7 +1,7 @@
 """Bounded deterministic replay. No model, audio, diagnosis or treatment selection."""
 import asyncio
 from copy import deepcopy
-from datetime import datetime
+from datetime import datetime, timezone
 import json
 from pathlib import Path
 from time import perf_counter
@@ -35,6 +35,29 @@ GRAMMAR = {
     'Correção: retiro a proposta de claritromicina.': ('proposal', 'withdrawn', 'médico'),
 }
 
+# Plain-language wording used by the current fixtures; original phrases remain supported.
+GRAMMAR.update({
+    'Sim, ainda tomo ticagrelor.': GRAMMAR['Continuo a tomar ticagrelor.'],
+    'Já não tomo ticagrelor. A última vez foi em 2024.': GRAMMAR['Já não tomo ticagrelor; a última toma foi em 2024.'],
+    'Não tenho a certeza se ainda tomo ticagrelor.': GRAMMAR['Não sei se ainda tomo ticagrelor.'],
+    'Enganei-me: já não tomo ticagrelor.': GRAMMAR['Correção: não tomo ticagrelor atualmente.'],
+    'Estou a pensar receitar claritromicina.': GRAMMAR['Estou a considerar claritromicina.'],
+    'Não vou receitar claritromicina.': GRAMMAR['Não proponho claritromicina.'],
+    'Afinal, não vou receitar claritromicina.': GRAMMAR['Correção: retiro a proposta de claritromicina.'],
+})
+
+
+# Authored consultation context and the doctor's final plan are preserved as statements.
+CLINICAL_KINDS = {'consultation_reason', 'clinical_assessment', 'care_plan', 'follow_up', 'safety_net', 'patient_acknowledgement'}
+GRAMMAR.update({
+    'Vim porque tenho tosse e o nariz a pingar há três dias. Não tenho febre, falta de ar nem dor no peito.': ('consultation_reason', 'reported', 'doente'),
+    'Depois de o observar, não encontro sinais que justifiquem um antibiótico neste momento. Como tem um problema cardíaco no historial, vamos acompanhar a evolução de perto.': ('clinical_assessment', 'documented', 'médico'),
+    'O plano é aliviar os sintomas: descansar e manter a ingestão habitual de líquidos, respeitando alguma restrição que já lhe tenha sido indicada. Hoje não vou receitar um antibiótico.': ('care_plan', 'documented', 'médico'),
+    'Vamos voltar a avaliar a situação dentro de 48 horas. Se piorar entretanto, deve procurar avaliação antes dessa altura.': ('follow_up', 'documented', 'médico'),
+    'Se tiver falta de ar, dor no peito, confusão ou ficar muito pior, procure ajuda médica urgente. Vou deixar estas indicações no resumo da consulta.': ('safety_net', 'documented', 'médico'),
+    'Percebi. Não vou começar a claritromicina e sei quando devo voltar ou procurar ajuda mais cedo.': ('patient_acknowledgement', 'documented', 'doente'),
+})
+
 
 async def consultation_agent(segment):
     await asyncio.sleep(0)  # Two independently scheduled logical tasks; no inference concurrency claim.
@@ -43,7 +66,7 @@ async def consultation_agent(segment):
         return {'assertions': [], 'unparsed': True}
     kind, value, _ = match
     return {'assertions': [deepcopy(segment) | {'kind': kind, 'value': value,
-                            'ingredient': 'ticagrelor' if kind == 'exposure' else 'claritromicina'}],
+                            **({'ingredient': 'ticagrelor' if kind == 'exposure' else 'claritromicina'} if kind in ('exposure', 'proposal') else {})}],
             'unparsed': False}
 
 
@@ -68,13 +91,13 @@ def exposure_at(assertions, cutoff):
     reports = [e for e in assertions if e.get('kind') == 'exposure'
                and e.get('ingredient') == 'ticagrelor' and instant(e['effective_at']) <= instant(cutoff)]
     if not reports:
-        return {'value': 'unknown', 'evidence_ids': [], 'reason': 'O registo de medicação não confirma toma atual.'}
+        return {'value': 'unknown', 'evidence_ids': [], 'reason': 'Há um registo de medicamento, mas não sabemos se o doente ainda o toma.'}
     latest_time = max(instant(e['effective_at']) for e in reports)
     latest = [e for e in reports if instant(e['effective_at']) == latest_time]
     values = {e['value'] for e in latest}
     value = next(iter(values)) if len(values) == 1 else 'conflict'
     return {'value': value, 'evidence_ids': [e['event_id'] + '@' + str(e['revision']) for e in latest],
-            'reason': 'Estado baseado em afirmações documentadas; revisão clínica pendente.'}
+            'reason': 'Esta informação vem do que está escrito ou do que o doente disse; falta revisão clínica.'}
 
 
 class Replay:
@@ -146,9 +169,14 @@ class Replay:
             label = 'non-trigger'
         new_alert = None
         if label == 'trigger':
+            source = next(e for e in evidence if f"{e['event_id']}@{e['revision']}" in exposure['evidence_ids'])
+            message = 'O doente diz que toma ticagrelor e o médico está a pensar receitar claritromicina. É preciso rever esta combinação.'
+            if source['origin'] == 'authored_pt_scenario':
+                date = instant(source['effective_at']).astimezone(timezone.utc).strftime('%d/%m/%Y')
+                message = f'Na nota de {date}, o doente disse que tomava ticagrelor. O médico pondera claritromicina. É preciso rever esta combinação e confirmar a toma de hoje.'
             new_alert = {'alert_id': f'{patient}:{encounter}:R01', 'rule_id': 'R01',
                          'category': rule['category'], 'clinical_review': 'pending',
-                         'message': 'Toma atual de ticagrelor relatada e claritromicina em discussão. Rever o plano com o médico.',
+                         'message': message,
                          'evidence_ids': exposure['evidence_ids'] + [plan['event_id'] + '@' + str(plan['revision'])],
                          'source': rule}
         transition = None

@@ -1,5 +1,6 @@
 """Build a traceable development fixture from downloaded synthetic sources (stdlib)."""
 import csv
+from datetime import datetime
 import hashlib
 import io
 import json
@@ -22,6 +23,17 @@ def digest(b):
 
 def save(name, value):
     (DATA / name).write_text(json.dumps(value, ensure_ascii=False, indent=2) + '\n')
+
+
+def readable_note(event):
+    """Authored explanation only: source descriptions and timestamps remain in text."""
+    date = datetime.fromisoformat(event['effective_at'].replace('Z', '+00:00')).strftime('%d/%m/%Y')
+    if event['kind'] == 'medication_record':
+        name = 'ticagrelor' if event.get('ingredient') == 'ticagrelor' else 'um medicamento'
+        return f"Há um registo de {name} de {date}. Este registo não confirma se o doente o toma hoje."
+    if event['kind'] == 'allergy_record':
+        return f"Há um registo de alergia de {date}. O ficheiro não indica se foi confirmada."
+    return f"Há um registo de atendimento de {date}. A descrição original está nos detalhes."
 
 
 def main():
@@ -92,7 +104,8 @@ def main():
             text = f"Episódio: {e['description']}. Data: {e['effective_at']}."
         notes.append({'note_id': 'PT-' + e['event_id'], 'patient_id': PATIENT,
                       'available_at': e['available_at'], 'evidence_ids': [e['event_id']],
-                      'text': text, 'authoring': 'deterministic PT template',
+                      'text': text, 'plain_language': readable_note(e),
+                      'authoring': 'deterministic PT template',
                       'clinical_review': 'pending', 'language_review': 'pending',
                       'structured_fields_preserved': ['description', 'effective_at']})
     nhs = list(csv.DictReader((CACHE / 'nhs-notes.csv').open(encoding='utf-8-sig')))

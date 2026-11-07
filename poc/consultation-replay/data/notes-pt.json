@@ -7,6 +7,7 @@
       "SYN-encounters-1659"
     ],
     "text": "Episódio: Encounter for symptom (procedure). Data: 1967-05-01T01:54:08Z.",
+    "plain_language": "Há um registo de atendimento de 01/05/1967. A descrição original está nos detalhes.",
     "authoring": "deterministic PT template",
     "clinical_review": "pending",
     "language_review": "pending",
@@ -23,6 +24,7 @@
       "SYN-encounters-1660"
     ],
     "text": "Episódio: Encounter for problem (procedure). Data: 1967-05-05T22:54:08Z.",
+    "plain_language": "Há um registo de atendimento de 05/05/1967. A descrição original está nos detalhes.",
     "authoring": "deterministic PT template",
     "clinical_review": "pending",
     "language_review": "pending",
@@ -39,6 +41,7 @@
       "SYN-encounters-1661"
     ],
     "text": "Episódio: General examination of patient (procedure). Data: 1979-07-23T01:54:08Z.",
+    "plain_language": "Há um registo de atendimento de 23/07/1979. A descrição original está nos detalhes.",
     "authoring": "deterministic PT template",
     "clinical_review": "pending",
     "language_review": "pending",
@@ -55,6 +58,7 @@
       "SYN-encounters-1662"
     ],
     "text": "Episódio: General examination of patient (procedure). Data: 1992-08-10T01:54:08Z.",
+    "plain_language": "Há um registo de atendimento de 10/08/1992. A descrição original está nos detalhes.",
     "authoring": "deterministic PT template",
     "clinical_review": "pending",
     "language_review": "pending",
@@ -71,6 +75,7 @@
       "SYN-encounters-1663"
     ],
     "text": "Episódio: General examination of patient (procedure). Data: 1995-08-14T01:54:08Z.",
+    "plain_language": "Há um registo de atendimento de 14/08/1995. A descrição original está nos detalhes.",
     "authoring": "deterministic PT template",
     "clinical_review": "pending",
     "language_review": "pending",
@@ -87,6 +92,7 @@
       "SYN-encounters-1666"
     ],
     "text": "Episódio: Urgent care clinic (environment). Data: 1998-01-12T01:54:08Z.",
+    "plain_language": "Há um registo de atendimento de 12/01/1998. A descrição original está nos detalhes.",
     "authoring": "deterministic PT template",
     "clinical_review": "pending",
     "language_review": "pending",
@@ -103,6 +109,7 @@
       "SYN-encounters-1667"
     ],
     "text": "Episódio: General examination of patient (procedure). Data: 2007-06-18T01:54:08Z.",
+    "plain_language": "Há um registo de atendimento de 18/06/2007. A descrição original está nos detalhes.",
     "authoring": "deterministic PT template",
     "clinical_review": "pending",
     "language_review": "pending",
@@ -119,6 +126,7 @@
       "SYN-encounters-1668"
     ],
     "text": "Episódio: Encounter for problem (procedure). Data: 2009-08-17T01:54:08Z.",
+    "plain_language": "Há um registo de atendimento de 17/08/2009. A descrição original está nos detalhes.",
     "authoring": "deterministic PT template",
     "clinical_review": "pending",
     "language_review": "pending",
@@ -135,6 +143,7 @@
       "SYN-encounters-1669"
     ],
     "text": "Episódio: General examination of patient (procedure). Data: 2016-06-27T01:54:08Z.",
+    "plain_language": "Há um registo de atendimento de 27/06/2016. A descrição original está nos detalhes.",
     "authoring": "deterministic PT template",
     "clinical_review": "pending",
     "language_review": "pending",
@@ -151,6 +160,7 @@
       "SYN-encounters-1670"
     ],
     "text": "Episódio: Encounter for check up (procedure). Data: 2016-07-11T01:54:08Z.",
+    "plain_language": "Há um registo de atendimento de 11/07/2016. A descrição original está nos detalhes.",
     "authoring": "deterministic PT template",
     "clinical_review": "pending",
     "language_review": "pending",
@@ -167,6 +177,7 @@
       "SYN-encounters-1671"
     ],
     "text": "Episódio: Domiciliary or rest home patient evaluation and management (procedure). Data: 2017-06-14T01:54:08Z.",
+    "plain_language": "Há um registo de atendimento de 14/06/2017. A descrição original está nos detalhes.",
     "authoring": "deterministic PT template",
     "clinical_review": "pending",
     "language_review": "pending",
@@ -183,6 +194,7 @@
       "SYN-encounters-1672"
     ],
     "text": "Episódio: General examination of patient (procedure). Data: 2017-07-03T01:54:08Z.",
+    "plain_language": "Há um registo de atendimento de 03/07/2017. A descrição original está nos detalhes.",
     "authoring": "deterministic PT template",
     "clinical_review": "pending",
     "language_review": "pending",
@@ -199,6 +211,7 @@
       "SYN-encounters-1673"
     ],
     "text": "Episódio: Domiciliary or rest home patient evaluation and management (procedure). Data: 2017-07-14T01:54:08Z.",
+    "plain_language": "Há um registo de atendimento de 14/07/2017. A descrição original está nos detalhes.",
     "authoring": "deterministic PT template",
     "clinical_review": "pending",
     "language_review": "pending",
@@ -215,6 +228,7 @@
       "SYN-encounters-1675"
     ],
     "text": "Episódio: General examination of patient (procedure). Data: 2018-07-09T01:54:08Z.",
+    "plain_language": "Há um registo de atendimento de 09/07/2018. A descrição original está nos detalhes.",
     "authoring": "deterministic PT template",
     "clinical_review": "pending",
     "language_review": "pending",
@@ -231,6 +245,7 @@
       "SYN-encounters-1681"
     ],
     "text": "Episódio: Encounter for check up (procedure). Data: 2018-07-23T01:54:08Z.",
+    "plain_language": "Há um registo de atendimento de 23/07/2018. A descrição original está nos detalhes.",
     "authoring": "deterministic PT template",
     "clinical_review": "pending",
     "language_review": "pending",
@@ -247,6 +262,7 @@
       "SYN-encounters-1683"
     ],
     "text": "Episódio: General examination of patient (procedure). Data: 2019-07-15T01:54:08Z.",
+    "plain_language": "Há um registo de atendimento de 15/07/2019. A descrição original está nos detalhes.",
     "authoring": "deterministic PT template",
     "clinical_review": "pending",
     "language_review": "pending",
@@ -263,6 +279,7 @@
       "SYN-encounters-1686"
     ],
     "text": "Episódio: Encounter for check up (procedure). Data: 2019-07-29T01:54:08Z.",
+    "plain_language": "Há um registo de atendimento de 29/07/2019. A descrição original está nos detalhes.",
     "authoring": "deterministic PT template",
     "clinical_review": "pending",
     "language_review": "pending",
@@ -279,6 +296,7 @@
       "SYN-encounters-1687"
     ],
     "text": "Episódio: General examination of patient (procedure). Data: 2020-07-20T01:54:08Z.",
+    "plain_language": "Há um registo de atendimento de 20/07/2020. A descrição original está nos detalhes.",
     "authoring": "deterministic PT template",
     "clinical_review": "pending",
     "language_review": "pending",
@@ -295,6 +313,7 @@
       "SYN-encounters-1688"
     ],
     "text": "Episódio: Encounter for check up (procedure). Data: 2021-03-08T01:54:08Z.",
+    "plain_language": "Há um registo de atendimento de 08/03/2021. A descrição original está nos detalhes.",
     "authoring": "deterministic PT template",
     "clinical_review": "pending",
     "language_review": "pending",
@@ -311,6 +330,7 @@
       "SYN-encounters-1689"
     ],
     "text": "Episódio: Administration of vaccine to produce active immunity (procedure). Data: 2021-03-15T01:54:08Z.",
+    "plain_language": "Há um registo de atendimento de 15/03/2021. A descrição original está nos detalhes.",
     "authoring": "deterministic PT template",
     "clinical_review": "pending",
     "language_review": "pending",
@@ -327,6 +347,7 @@
       "SYN-encounters-1690"
     ],
     "text": "Episódio: Encounter for symptom (procedure). Data: 2021-03-15T01:54:08Z.",
+    "plain_language": "Há um registo de atendimento de 15/03/2021. A descrição original está nos detalhes.",
     "authoring": "deterministic PT template",
     "clinical_review": "pending",
     "language_review": "pending",
@@ -343,6 +364,7 @@
       "SYN-encounters-1691"
     ],
     "text": "Episódio: Encounter for check up (procedure). Data: 2021-03-22T01:54:08Z.",
+    "plain_language": "Há um registo de atendimento de 22/03/2021. A descrição original está nos detalhes.",
     "authoring": "deterministic PT template",
     "clinical_review": "pending",
     "language_review": "pending",
@@ -359,6 +381,7 @@
       "SYN-encounters-1692"
     ],
     "text": "Episódio: Administration of vaccine to produce active immunity (procedure). Data: 2021-04-12T01:54:08Z.",
+    "plain_language": "Há um registo de atendimento de 12/04/2021. A descrição original está nos detalhes.",
     "authoring": "deterministic PT template",
     "clinical_review": "pending",
     "language_review": "pending",
@@ -375,6 +398,7 @@
       "SYN-encounters-1693"
     ],
     "text": "Episódio: Encounter for check up (procedure). Data: 2021-06-05T03:06:35Z.",
+    "plain_language": "Há um registo de atendimento de 05/06/2021. A descrição original está nos detalhes.",
     "authoring": "deterministic PT template",
     "clinical_review": "pending",
     "language_review": "pending",
@@ -391,6 +415,7 @@
       "SYN-encounters-1694"
     ],
     "text": "Episódio: General examination of patient (procedure). Data: 2021-07-26T01:54:08Z.",
+    "plain_language": "Há um registo de atendimento de 26/07/2021. A descrição original está nos detalhes.",
     "authoring": "deterministic PT template",
     "clinical_review": "pending",
     "language_review": "pending",
@@ -407,6 +432,7 @@
       "SYN-encounters-1695"
     ],
     "text": "Episódio: General examination of patient (procedure). Data: 2022-08-01T01:54:08Z.",
+    "plain_language": "Há um registo de atendimento de 01/08/2022. A descrição original está nos detalhes.",
     "authoring": "deterministic PT template",
     "clinical_review": "pending",
     "language_review": "pending",
@@ -423,6 +449,7 @@
       "SYN-encounters-1696"
     ],
     "text": "Episódio: General examination of patient (procedure). Data: 2023-08-07T01:54:08Z.",
+    "plain_language": "Há um registo de atendimento de 07/08/2023. A descrição original está nos detalhes.",
     "authoring": "deterministic PT template",
     "clinical_review": "pending",
     "language_review": "pending",
@@ -439,6 +466,7 @@
       "SYN-encounters-1697"
     ],
     "text": "Episódio: Encounter for check up (procedure). Data: 2023-08-21T01:54:08Z.",
+    "plain_language": "Há um registo de atendimento de 21/08/2023. A descrição original está nos detalhes.",
     "authoring": "deterministic PT template",
     "clinical_review": "pending",
     "language_review": "pending",
@@ -455,6 +483,7 @@
       "SYN-encounters-1698"
     ],
     "text": "Episódio: General examination of patient (procedure). Data: 2024-08-12T01:54:08Z.",
+    "plain_language": "Há um registo de atendimento de 12/08/2024. A descrição original está nos detalhes.",
     "authoring": "deterministic PT template",
     "clinical_review": "pending",
     "language_review": "pending",
@@ -471,6 +500,7 @@
       "SYN-encounters-1699"
     ],
     "text": "Episódio: Encounter for check up (procedure). Data: 2024-08-26T01:54:08Z.",
+    "plain_language": "Há um registo de atendimento de 26/08/2024. A descrição original está nos detalhes.",
     "authoring": "deterministic PT template",
     "clinical_review": "pending",
     "language_review": "pending",
@@ -487,6 +517,7 @@
       "SYN-encounters-1700"
     ],
     "text": "Episódio: Emergency room admission (procedure). Data: 2024-12-24T01:54:08Z.",
+    "plain_language": "Há um registo de atendimento de 24/12/2024. A descrição original está nos detalhes.",
     "authoring": "deterministic PT template",
     "clinical_review": "pending",
     "language_review": "pending",
@@ -503,6 +534,7 @@
       "SYN-encounters-1701"
     ],
     "text": "Episódio: Hospital admission (procedure). Data: 2024-12-24T02:52:44Z.",
+    "plain_language": "Há um registo de atendimento de 24/12/2024. A descrição original está nos detalhes.",
     "authoring": "deterministic PT template",
     "clinical_review": "pending",
     "language_review": "pending",
@@ -519,6 +551,7 @@
       "SYN-encounters-1702"
     ],
     "text": "Episódio: General examination of patient (procedure). Data: 2025-08-18T01:54:08Z.",
+    "plain_language": "Há um registo de atendimento de 18/08/2025. A descrição original está nos detalhes.",
     "authoring": "deterministic PT template",
     "clinical_review": "pending",
     "language_review": "pending",
@@ -535,6 +568,7 @@
       "SYN-encounters-1703"
     ],
     "text": "Episódio: Encounter for check up (procedure). Data: 2026-06-05T03:32:20Z.",
+    "plain_language": "Há um registo de atendimento de 05/06/2026. A descrição original está nos detalhes.",
     "authoring": "deterministic PT template",
     "clinical_review": "pending",
     "language_review": "pending",
@@ -551,6 +585,7 @@
       "SYN-encounters-1704"
     ],
     "text": "Episódio: General examination of patient (procedure). Data: 2026-08-24T01:54:08Z.",
+    "plain_language": "Há um registo de atendimento de 24/08/2026. A descrição original está nos detalhes.",
     "authoring": "deterministic PT template",
     "clinical_review": "pending",
     "language_review": "pending",
@@ -567,6 +602,7 @@
       "SYN-encounters-1705"
     ],
     "text": "Episódio: Encounter for check up (procedure). Data: 2026-09-07T01:54:08Z.",
+    "plain_language": "Há um registo de atendimento de 07/09/2026. A descrição original está nos detalhes.",
     "authoring": "deterministic PT template",
     "clinical_review": "pending",
     "language_review": "pending",
@@ -583,6 +619,7 @@
       "SYN-medications-578"
     ],
     "text": "Registo de medicação: Chlorpheniramine Maleate 2 MG/ML Oral Solution. Início registado: 1967-05-01T01:54:08Z. A toma efetiva não foi confirmada.",
+    "plain_language": "Há um registo de um medicamento de 01/05/1967. Este registo não confirma se o doente o toma hoje.",
     "authoring": "deterministic PT template",
     "clinical_review": "pending",
     "language_review": "pending",
@@ -599,6 +636,7 @@
       "SYN-medications-580"
     ],
     "text": "Registo de medicação: Naproxen sodium 220 MG Oral Tablet. Início registado: 2009-08-17T01:54:08Z. A toma efetiva não foi confirmada.",
+    "plain_language": "Há um registo de um medicamento de 17/08/2009. Este registo não confirma se o doente o toma hoje.",
     "authoring": "deterministic PT template",
     "clinical_review": "pending",
     "language_review": "pending",
@@ -615,6 +653,7 @@
       "SYN-medications-582"
     ],
     "text": "Registo de medicação: sodium fluoride 0.0272 MG/MG Oral Gel. Início registado: 2018-07-23T04:15:35Z. A toma efetiva não foi confirmada.",
+    "plain_language": "Há um registo de um medicamento de 23/07/2018. Este registo não confirma se o doente o toma hoje.",
     "authoring": "deterministic PT template",
     "clinical_review": "pending",
     "language_review": "pending",
@@ -631,6 +670,7 @@
       "SYN-medications-585"
     ],
     "text": "Registo de medicação: sodium fluoride 0.0272 MG/MG Oral Gel. Início registado: 2019-07-29T04:58:54Z. A toma efetiva não foi confirmada.",
+    "plain_language": "Há um registo de um medicamento de 29/07/2019. Este registo não confirma se o doente o toma hoje.",
     "authoring": "deterministic PT template",
     "clinical_review": "pending",
     "language_review": "pending",
@@ -647,6 +687,7 @@
       "SYN-medications-587"
     ],
     "text": "Registo de medicação: Acetaminophen 325 MG Oral Tablet. Início registado: 2021-03-15T02:07:49Z. A toma efetiva não foi confirmada.",
+    "plain_language": "Há um registo de um medicamento de 15/03/2021. Este registo não confirma se o doente o toma hoje.",
     "authoring": "deterministic PT template",
     "clinical_review": "pending",
     "language_review": "pending",
@@ -663,6 +704,7 @@
       "SYN-medications-588"
     ],
     "text": "Registo de medicação: sodium fluoride 0.0272 MG/MG Oral Gel. Início registado: 2021-03-22T04:27:05Z. A toma efetiva não foi confirmada.",
+    "plain_language": "Há um registo de um medicamento de 22/03/2021. Este registo não confirma se o doente o toma hoje.",
     "authoring": "deterministic PT template",
     "clinical_review": "pending",
     "language_review": "pending",
@@ -679,6 +721,7 @@
       "SYN-medications-589"
     ],
     "text": "Registo de medicação: sodium fluoride 0.0272 MG/MG Oral Gel. Início registado: 2023-08-21T05:14:37Z. A toma efetiva não foi confirmada.",
+    "plain_language": "Há um registo de um medicamento de 21/08/2023. Este registo não confirma se o doente o toma hoje.",
     "authoring": "deterministic PT template",
     "clinical_review": "pending",
     "language_review": "pending",
@@ -695,6 +738,7 @@
       "SYN-medications-590"
     ],
     "text": "Registo de medicação: sodium fluoride 0.0272 MG/MG Oral Gel. Início registado: 2024-08-26T04:53:28Z. A toma efetiva não foi confirmada.",
+    "plain_language": "Há um registo de um medicamento de 26/08/2024. Este registo não confirma se o doente o toma hoje.",
     "authoring": "deterministic PT template",
     "clinical_review": "pending",
     "language_review": "pending",
@@ -711,6 +755,7 @@
       "SYN-medications-591"
     ],
     "text": "Registo de medicação: aspirin 325 MG Oral Tablet. Início registado: 2024-12-24T02:03:50Z. A toma efetiva não foi confirmada.",
+    "plain_language": "Há um registo de um medicamento de 24/12/2024. Este registo não confirma se o doente o toma hoje.",
     "authoring": "deterministic PT template",
     "clinical_review": "pending",
     "language_review": "pending",
@@ -727,6 +772,7 @@
       "SYN-medications-592"
     ],
     "text": "Registo de medicação: 2 ML morphine sulfate 1 MG/ML Injection. Início registado: 2024-12-24T02:03:50Z. A toma efetiva não foi confirmada.",
+    "plain_language": "Há um registo de um medicamento de 24/12/2024. Este registo não confirma se o doente o toma hoje.",
     "authoring": "deterministic PT template",
     "clinical_review": "pending",
     "language_review": "pending",
@@ -743,6 +789,7 @@
       "SYN-medications-593"
     ],
     "text": "Registo de medicação: 50 ML bivalirudin 5 MG/ML Injection. Início registado: 2024-12-24T03:22:44Z. A toma efetiva não foi confirmada.",
+    "plain_language": "Há um registo de um medicamento de 24/12/2024. Este registo não confirma se o doente o toma hoje.",
     "authoring": "deterministic PT template",
     "clinical_review": "pending",
     "language_review": "pending",
@@ -759,6 +806,7 @@
       "SYN-medications-594"
     ],
     "text": "Registo de medicação: ticagrelor 90 MG Oral Tablet. Início registado: 2024-12-24T16:22:04Z. A toma efetiva não foi confirmada.",
+    "plain_language": "Há um registo de ticagrelor de 24/12/2024. Este registo não confirma se o doente o toma hoje.",
     "authoring": "deterministic PT template",
     "clinical_review": "pending",
     "language_review": "pending",
@@ -775,6 +823,7 @@
       "SYN-medications-595"
     ],
     "text": "Registo de medicação: aspirin 81 MG Oral Tablet. Início registado: 2024-12-24T16:52:04Z. A toma efetiva não foi confirmada.",
+    "plain_language": "Há um registo de um medicamento de 24/12/2024. Este registo não confirma se o doente o toma hoje.",
     "authoring": "deterministic PT template",
     "clinical_review": "pending",
     "language_review": "pending",
@@ -791,6 +840,7 @@
       "SYN-medications-596"
     ],
     "text": "Registo de medicação: 24 HR metoprolol succinate 50 MG Extended Release Oral Tablet. Início registado: 2024-12-24T16:52:04Z. A toma efetiva não foi confirmada.",
+    "plain_language": "Há um registo de um medicamento de 24/12/2024. Este registo não confirma se o doente o toma hoje.",
     "authoring": "deterministic PT template",
     "clinical_review": "pending",
     "language_review": "pending",
@@ -807,6 +857,7 @@
       "SYN-medications-597"
     ],
     "text": "Registo de medicação: rosuvastatin calcium 10 MG Oral Tablet. Início registado: 2024-12-24T16:52:04Z. A toma efetiva não foi confirmada.",
+    "plain_language": "Há um registo de um medicamento de 24/12/2024. Este registo não confirma se o doente o toma hoje.",
     "authoring": "deterministic PT template",
     "clinical_review": "pending",
     "language_review": "pending",
@@ -823,6 +874,7 @@
       "SYN-medications-598"
     ],
     "text": "Registo de medicação: lisinopril 5 MG Oral Tablet. Início registado: 2024-12-24T16:52:04Z. A toma efetiva não foi confirmada.",
+    "plain_language": "Há um registo de um medicamento de 24/12/2024. Este registo não confirma se o doente o toma hoje.",
     "authoring": "deterministic PT template",
     "clinical_review": "pending",
     "language_review": "pending",
@@ -839,6 +891,7 @@
       "SYN-medications-599"
     ],
     "text": "Registo de medicação: prasugrel 10 MG Oral Tablet. Início registado: 2024-12-24T16:52:04Z. A toma efetiva não foi confirmada.",
+    "plain_language": "Há um registo de um medicamento de 24/12/2024. Este registo não confirma se o doente o toma hoje.",
     "authoring": "deterministic PT template",
     "clinical_review": "pending",
     "language_review": "pending",
@@ -855,6 +908,7 @@
       "SYN-allergies-38"
     ],
     "text": "Registo de alergia: Allergic disposition (finding). Data: 1967-05-05T00:00:00Z. O export não fornece estado de verificação.",
+    "plain_language": "Há um registo de alergia de 05/05/1967. O ficheiro não indica se foi confirmada.",
     "authoring": "deterministic PT template",
     "clinical_review": "pending",
     "language_review": "pending",
@@ -871,6 +925,7 @@
       "SYN-allergies-39"
     ],
     "text": "Registo de alergia: Bee venom (substance). Data: 1967-05-05T00:00:00Z. O export não fornece estado de verificação.",
+    "plain_language": "Há um registo de alergia de 05/05/1967. O ficheiro não indica se foi confirmada.",
     "authoring": "deterministic PT template",
     "clinical_review": "pending",
     "language_review": "pending",

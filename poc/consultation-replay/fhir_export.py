@@ -8,10 +8,12 @@ import json
 from secrets import token_urlsafe
 from uuid import uuid4, uuid5, NAMESPACE_URL
 from xml.etree import ElementTree
+from engine import instant
 
 DISCLAIMER = 'Demonstração com dados sintéticos. Aprovação simulada; não é validação clínica, prescrição ou assinatura profissional.'
-EXPOSURE = {'current': 'Toma atual relatada', 'not_current': 'Sem toma atual segundo o relato',
-            'unknown': 'Toma por esclarecer', 'conflict': 'Relatos contraditórios'}
+EXPOSURE = {'current': 'O doente disse que toma ticagrelor', 'not_current': 'O doente disse que já não toma ticagrelor',
+            'unknown': 'Não sabemos se ainda toma ticagrelor', 'conflict': 'Existem informações contraditórias sobre o que o doente toma'}
+MEDICATION_STATUS = {'current': 'active', 'not_current': 'not-taken'}
 
 
 def canonical(value):
@@ -26,26 +28,45 @@ def narrative(text):
     return {'status': 'generated', 'div': '<div xmlns="http://www.w3.org/1999/xhtml"><p>' + escape(text).replace('\n', '<br/>') + '</p></div>'}
 
 
+def display_time(value):
+    return instant(value).astimezone(timezone.utc).strftime('%d/%m/%Y às %H:%M:%S (UTC)')
+
+
+def exposure_summary(state):
+    refs = set(state['exposure']['evidence_ids'])
+    source = next((e for e in state['evidence'] if f"{e['event_id']}@{e['revision']}" in refs), None)
+    if source and source['origin'] == 'authored_pt_scenario' and state['exposure']['value'] == 'current':
+        date = instant(source['effective_at']).astimezone(timezone.utc).strftime('%d/%m/%Y')
+        return f"Na nota de {date}, o doente disse que tomava ticagrelor; a toma de hoje não foi novamente confirmada"
+    return EXPOSURE[state['exposure']['value']]
+
+
 def review_content(replay):
     state = deepcopy(replay.state)
     if replay.index != len(replay.case['segments']) or not state.get('cutoff') or state.get('status') == 'updating':
         raise ValueError('Termine todas as frases antes de rever e aprovar a consulta.')
     plans = [e for e in state['evidence'] if e.get('kind') == 'proposal']
-    plan = max(plans, key=lambda e: e['available_at'], default=None)
-    plan_text = ('Claritromicina apenas em discussão; nenhuma prescrição emitida.' if plan and plan['value'] == 'proposed'
-                 else 'Claritromicina não proposta ou proposta retirada; nenhuma alternativa prescrita.' if plan
-                 else 'Sem proposta de medicamento documentada.')
-    assessment = ('Alerta provisório R01 presente, para revisão.' if state['label'] == 'trigger'
-                  else 'Aplicação de R01 por esclarecer; avaliação incompleta.' if state['label'] == 'indeterminate'
-                  else 'Sem alerta da regra R01 neste estado; não é uma declaração geral de segurança.')
+    plan = max(plans, key=lambda e: instant(e['available_at']), default=None)
+    plan_text = ('O médico está a pensar receitar claritromicina. Ainda não passou uma receita.' if plan and plan['value'] == 'proposed'
+                 else 'O médico não vai receitar claritromicina neste guião. Não foi escolhido outro medicamento.' if plan
+                 else 'O médico ainda não falou em receitar um novo medicamento.')
+    assessment = ('A combinação ticagrelor + claritromicina precisa de ser revista pelo médico (regra R01).' if state['label'] == 'trigger'
+                  else 'Falta esclarecer informação para avaliar esta combinação (regra R01).' if state['label'] == 'indeterminate'
+                  else 'Não há alerta desta combinação com a informação recebida. Isso não confirma que o tratamento seja seguro em geral.')
     sections = [
-        {'title': 'Contexto', 'text': f"{state['title']}. Última frase recebida em {state['cutoff']}."},
-        {'title': 'Medicação relatada', 'text': EXPOSURE[state['exposure']['value']] + '. Não comprova toma efetiva; não foram confirmadas dose ou posologia.'},
+        {'title': 'Contexto', 'text': f"{state['title']}. Última frase recebida em {display_time(state['cutoff'])}."},
+        {'title': 'Medicação relatada', 'text': exposure_summary(state) + '. Não comprova a toma; não foram confirmadas as quantidades nem os horários.'},
         {'title': 'Plano em discussão', 'text': plan_text},
         {'title': 'Avaliação delimitada', 'text': assessment + ' Regra e casos por validar clinicamente.'},
-        {'title': 'Alergias', 'text': 'Não avaliadas nesta PoC. Não existe uma conclusão de ausência de alergias.'},
+        {'title': 'Alergias', 'text': 'Este exemplo não verifica alergias. Não se pode concluir que o doente não tem alergias.'},
     ]
-    default_note = '\n'.join(s['title'] + ': ' + s['text'] for s in sections[1:4])
+    clinical_titles = {'consultation_reason': 'Motivo da consulta', 'clinical_assessment': 'Avaliação registada pelo médico',
+                       'care_plan': 'Plano final do médico', 'follow_up': 'Próxima avaliação',
+                       'safety_net': 'Quando procurar ajuda mais cedo', 'patient_acknowledgement': 'Confirmação do doente'}
+    for event in state['evidence']:
+        if event.get('kind') in clinical_titles:
+            sections.append({'title': clinical_titles[event['kind']], 'text': event['text']})
+    default_note = '\n'.join(s['title'] + ': ' + s['text'] for s in sections if s['title'] not in ('Contexto', 'Alergias'))
     snapshot = {'patient_id': replay.case['patient_id'], 'encounter_id': replay.case['encounter_id'],
                 'start_at': replay.case['start_at'], 'state': state, 'rules': deepcopy(replay.rules)}
     return snapshot, sections, default_note
@@ -83,11 +104,15 @@ def build_document(snapshot, note, approval_id, recorded, source_sha):
                                  'text': narrative('Consulta textual simulada; tempos clínicos do guião, não tempos de desempenho.')})
     exposure = state['exposure']['value']
     medication = {'resourceType': 'MedicationStatement',
-                  'status': {'current': 'active', 'not_current': 'not-taken'}.get(exposure, 'unknown'),
+                  'status': MEDICATION_STATUS.get(exposure, 'unknown'),
                   'medicationCodeableConcept': {'text': 'ticagrelor'}, 'subject': patient, 'context': encounter,
-                  'effectiveDateTime': state['cutoff'], 'dateAsserted': state['cutoff'],
-                  'note': [{'text': EXPOSURE[exposure] + '. Estado documental, não prova de adesão. Fontes: ' + ', '.join(state['exposure']['evidence_ids'])}],
-                  'text': narrative(EXPOSURE[exposure] + '. Dose e posologia não confirmadas. Sem ordem de prescrição.')}
+                  
+                  'note': [{'text': exposure_summary(state) + '. Informação documentada, sem comprovar a toma. Fontes: ' + ', '.join(state['exposure']['evidence_ids'])}],
+                  'text': narrative(exposure_summary(state) + '. Não foram confirmadas as quantidades nem os horários. Não foi emitida uma receita.')}
+    reports = [e for e in state['evidence'] if f"{e['event_id']}@{e['revision']}" in state['exposure']['evidence_ids']]
+    if reports:
+        medication['effectiveDateTime'] = max(reports, key=lambda e: instant(e['effective_at']))['effective_at']
+        medication['dateAsserted'] = max(reports, key=lambda e: instant(e['available_at']))['available_at']
     if any(e.startswith('L') for e in state['exposure']['evidence_ids']):
         medication['informationSource'] = patient
     med_ref = add('medication', medication)
@@ -160,6 +185,12 @@ def check_document(bundle):
         raise ValueError('Snapshot integrity mismatch')
     if entries[0]['resource']['section'][0]['text'] != narrative(approved['review_note']):
         raise ValueError('Approved note mismatch')
+    medications = [r for r in resources if r['resourceType'] == 'MedicationStatement']
+    if len(medications) != 1:
+        raise ValueError('One MedicationStatement is required')
+    expected_status = MEDICATION_STATUS.get(snapshot['state']['exposure']['value'], 'unknown')
+    if medications[0].get('status') != expected_status:
+        raise ValueError('MedicationStatement status does not match approved snapshot')
     return {'reference_integrity': True, 'snapshot_integrity': True, 'approved_note_match': True,
             'validation_scope': 'bounded local checks; official schema validation is a separate QA step'}
 

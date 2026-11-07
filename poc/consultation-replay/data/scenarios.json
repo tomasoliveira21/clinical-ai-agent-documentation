@@ -1,6 +1,6 @@
 {
   "positive": {
-    "title": "V01: toma relatada e proposta",
+    "title": "V01: o doente diz o que toma e o médico pensa num novo medicamento",
     "scenario_family": "V01",
     "split": "development_only",
     "clinical_review": "pending",
@@ -20,7 +20,7 @@
         "kind": "prescription",
         "ingredient": "ticagrelor",
         "clinical_review": "pending",
-        "text": "Prescrição de ticagrelor registada no cenário. A toma não fica confirmada por este registo."
+        "text": "Há uma receita de ticagrelor neste exemplo. A receita não confirma se o doente o toma hoje."
       },
       {
         "patient_id": "3428c73d-cb8d-c081-e31c-bfee397eb4bb",
@@ -35,7 +35,7 @@
         "ingredient": "ticagrelor",
         "clinical_review": "pending",
         "value": "current",
-        "text": "Reconciliação: o doente refere manter ticagrelor. Informação relatada, sujeita a confirmação na consulta."
+        "text": "Em 15 de outubro, o doente disse que ainda tomava ticagrelor. É preciso confirmar se continua a tomá-lo hoje."
       }
     ],
     "segments": [
@@ -45,7 +45,7 @@
         "event_id": "L1",
         "revision": 1,
         "speaker": "doente",
-        "text": "Continuo a tomar ticagrelor.",
+        "text": "Sim, ainda tomo ticagrelor.",
         "effective_at": "2026-10-31T10:00:10Z",
         "available_at": "2026-10-31T10:00:10Z",
         "origin": "authored_pt_dialogue"
@@ -56,7 +56,7 @@
         "event_id": "L2",
         "revision": 1,
         "speaker": "médico",
-        "text": "Estou a considerar claritromicina.",
+        "text": "Estou a pensar receitar claritromicina.",
         "effective_at": "2026-10-31T10:00:25Z",
         "available_at": "2026-10-31T10:00:25Z",
         "origin": "authored_pt_dialogue"
@@ -64,7 +64,7 @@
     ]
   },
   "history-driven": {
-    "title": "V01: recuperar a toma relatada no histórico",
+    "title": "V01: a informação vem de uma nota anterior",
     "scenario_family": "V01",
     "split": "development_only",
     "clinical_review": "pending",
@@ -84,7 +84,7 @@
         "kind": "prescription",
         "ingredient": "ticagrelor",
         "clinical_review": "pending",
-        "text": "Prescrição de ticagrelor registada no cenário. A toma não fica confirmada por este registo."
+        "text": "Há uma receita de ticagrelor neste exemplo. A receita não confirma se o doente o toma hoje."
       },
       {
         "patient_id": "3428c73d-cb8d-c081-e31c-bfee397eb4bb",
@@ -99,7 +99,7 @@
         "ingredient": "ticagrelor",
         "clinical_review": "pending",
         "value": "current",
-        "text": "Reconciliação: o doente refere manter ticagrelor. Informação relatada, sujeita a confirmação na consulta."
+        "text": "Em 15 de outubro, o doente disse que ainda tomava ticagrelor. É preciso confirmar se continua a tomá-lo hoje."
       }
     ],
     "segments": [
@@ -109,7 +109,7 @@
         "event_id": "L2",
         "revision": 1,
         "speaker": "médico",
-        "text": "Estou a considerar claritromicina.",
+        "text": "Estou a pensar receitar claritromicina.",
         "effective_at": "2026-10-31T10:00:25Z",
         "available_at": "2026-10-31T10:00:25Z",
         "origin": "authored_pt_dialogue"
@@ -117,7 +117,7 @@
     ]
   },
   "correction": {
-    "title": "V01: retirar a proposta",
+    "title": "V01: o médico muda de ideia",
     "scenario_family": "V01",
     "split": "development_only",
     "clinical_review": "pending",
@@ -137,7 +137,7 @@
         "kind": "prescription",
         "ingredient": "ticagrelor",
         "clinical_review": "pending",
-        "text": "Prescrição de ticagrelor registada no cenário. A toma não fica confirmada por este registo."
+        "text": "Há uma receita de ticagrelor neste exemplo. A receita não confirma se o doente o toma hoje."
       },
       {
         "patient_id": "3428c73d-cb8d-c081-e31c-bfee397eb4bb",
@@ -152,7 +152,7 @@
         "ingredient": "ticagrelor",
         "clinical_review": "pending",
         "value": "current",
-        "text": "Reconciliação: o doente refere manter ticagrelor. Informação relatada, sujeita a confirmação na consulta."
+        "text": "Em 15 de outubro, o doente disse que ainda tomava ticagrelor. É preciso confirmar se continua a tomá-lo hoje."
       }
     ],
     "segments": [
@@ -162,7 +162,7 @@
         "event_id": "L1",
         "revision": 1,
         "speaker": "doente",
-        "text": "Continuo a tomar ticagrelor.",
+        "text": "Sim, ainda tomo ticagrelor.",
         "effective_at": "2026-10-31T10:00:10Z",
         "available_at": "2026-10-31T10:00:10Z",
         "origin": "authored_pt_dialogue"
@@ -173,7 +173,7 @@
         "event_id": "L2",
         "revision": 1,
         "speaker": "médico",
-        "text": "Estou a considerar claritromicina.",
+        "text": "Estou a pensar receitar claritromicina.",
         "effective_at": "2026-10-31T10:00:25Z",
         "available_at": "2026-10-31T10:00:25Z",
         "origin": "authored_pt_dialogue"
@@ -184,7 +184,7 @@
         "event_id": "L2",
         "revision": 2,
         "speaker": "médico",
-        "text": "Correção: retiro a proposta de claritromicina.",
+        "text": "Afinal, não vou receitar claritromicina.",
         "effective_at": "2026-10-31T10:00:40Z",
         "available_at": "2026-10-31T10:00:40Z",
         "origin": "authored_pt_dialogue"
@@ -192,7 +192,7 @@
     ]
   },
   "medication-correction": {
-    "title": "V01: corrigir a toma relatada",
+    "title": "V01: o doente corrige o que disse",
     "scenario_family": "V01",
     "split": "development_only",
     "clinical_review": "pending",
@@ -212,7 +212,7 @@
         "kind": "prescription",
         "ingredient": "ticagrelor",
         "clinical_review": "pending",
-        "text": "Prescrição de ticagrelor registada no cenário. A toma não fica confirmada por este registo."
+        "text": "Há uma receita de ticagrelor neste exemplo. A receita não confirma se o doente o toma hoje."
       },
       {
         "patient_id": "3428c73d-cb8d-c081-e31c-bfee397eb4bb",
@@ -227,7 +227,7 @@
         "ingredient": "ticagrelor",
         "clinical_review": "pending",
         "value": "current",
-        "text": "Reconciliação: o doente refere manter ticagrelor. Informação relatada, sujeita a confirmação na consulta."
+        "text": "Em 15 de outubro, o doente disse que ainda tomava ticagrelor. É preciso confirmar se continua a tomá-lo hoje."
       }
     ],
     "segments": [
@@ -237,7 +237,7 @@
         "event_id": "L1",
         "revision": 1,
         "speaker": "doente",
-        "text": "Continuo a tomar ticagrelor.",
+        "text": "Sim, ainda tomo ticagrelor.",
         "effective_at": "2026-10-31T10:00:10Z",
         "available_at": "2026-10-31T10:00:10Z",
         "origin": "authored_pt_dialogue"
@@ -248,7 +248,7 @@
         "event_id": "L2",
         "revision": 1,
         "speaker": "médico",
-        "text": "Estou a considerar claritromicina.",
+        "text": "Estou a pensar receitar claritromicina.",
         "effective_at": "2026-10-31T10:00:25Z",
         "available_at": "2026-10-31T10:00:25Z",
         "origin": "authored_pt_dialogue"
@@ -259,7 +259,7 @@
         "event_id": "L1",
         "revision": 2,
         "speaker": "doente",
-        "text": "Correção: não tomo ticagrelor atualmente.",
+        "text": "Enganei-me: já não tomo ticagrelor.",
         "effective_at": "2026-10-31T10:00:40Z",
         "available_at": "2026-10-31T10:00:40Z",
         "origin": "authored_pt_dialogue"
@@ -267,7 +267,7 @@
     ]
   },
   "historical": {
-    "title": "Controlo: sem toma atual explicitamente relatada",
+    "title": "V01: o doente só tomou o medicamento no passado",
     "scenario_family": "V01",
     "split": "development_only",
     "clinical_review": "pending",
@@ -282,7 +282,7 @@
         "event_id": "L1",
         "revision": 1,
         "speaker": "doente",
-        "text": "Já não tomo ticagrelor; a última toma foi em 2024.",
+        "text": "Já não tomo ticagrelor. A última vez foi em 2024.",
         "effective_at": "2026-10-31T10:00:10Z",
         "available_at": "2026-10-31T10:00:10Z",
         "origin": "authored_pt_dialogue"
@@ -293,7 +293,7 @@
         "event_id": "L2",
         "revision": 1,
         "speaker": "médico",
-        "text": "Estou a considerar claritromicina.",
+        "text": "Estou a pensar receitar claritromicina.",
         "effective_at": "2026-10-31T10:00:25Z",
         "available_at": "2026-10-31T10:00:25Z",
         "origin": "authored_pt_dialogue"
@@ -301,7 +301,7 @@
     ]
   },
   "uncertain": {
-    "title": "Controlo: toma por esclarecer",
+    "title": "V01: o doente não tem a certeza do que toma",
     "scenario_family": "V01",
     "split": "development_only",
     "clinical_review": "pending",
@@ -316,7 +316,7 @@
         "event_id": "L1",
         "revision": 1,
         "speaker": "doente",
-        "text": "Não sei se ainda tomo ticagrelor.",
+        "text": "Não tenho a certeza se ainda tomo ticagrelor.",
         "effective_at": "2026-10-31T10:00:10Z",
         "available_at": "2026-10-31T10:00:10Z",
         "origin": "authored_pt_dialogue"
@@ -327,7 +327,7 @@
         "event_id": "L2",
         "revision": 1,
         "speaker": "médico",
-        "text": "Estou a considerar claritromicina.",
+        "text": "Estou a pensar receitar claritromicina.",
         "effective_at": "2026-10-31T10:00:25Z",
         "available_at": "2026-10-31T10:00:25Z",
         "origin": "authored_pt_dialogue"
@@ -335,7 +335,7 @@
     ]
   },
   "negated-plan": {
-    "title": "Controlo: plano negado",
+    "title": "V01: o médico diz que não vai receitar o medicamento",
     "scenario_family": "V01",
     "split": "development_only",
     "clinical_review": "pending",
@@ -355,7 +355,7 @@
         "kind": "prescription",
         "ingredient": "ticagrelor",
         "clinical_review": "pending",
-        "text": "Prescrição de ticagrelor registada no cenário. A toma não fica confirmada por este registo."
+        "text": "Há uma receita de ticagrelor neste exemplo. A receita não confirma se o doente o toma hoje."
       },
       {
         "patient_id": "3428c73d-cb8d-c081-e31c-bfee397eb4bb",
@@ -370,7 +370,7 @@
         "ingredient": "ticagrelor",
         "clinical_review": "pending",
         "value": "current",
-        "text": "Reconciliação: o doente refere manter ticagrelor. Informação relatada, sujeita a confirmação na consulta."
+        "text": "Em 15 de outubro, o doente disse que ainda tomava ticagrelor. É preciso confirmar se continua a tomá-lo hoje."
       }
     ],
     "segments": [
@@ -380,7 +380,7 @@
         "event_id": "L1",
         "revision": 1,
         "speaker": "doente",
-        "text": "Continuo a tomar ticagrelor.",
+        "text": "Sim, ainda tomo ticagrelor.",
         "effective_at": "2026-10-31T10:00:10Z",
         "available_at": "2026-10-31T10:00:10Z",
         "origin": "authored_pt_dialogue"
@@ -391,9 +391,150 @@
         "event_id": "L2",
         "revision": 1,
         "speaker": "médico",
-        "text": "Não proponho claritromicina.",
+        "text": "Não vou receitar claritromicina.",
         "effective_at": "2026-10-31T10:00:25Z",
         "available_at": "2026-10-31T10:00:25Z",
+        "origin": "authored_pt_dialogue"
+      }
+    ]
+  },
+  "complete-consultation": {
+    "title": "V01: da queixa ao plano final",
+    "scenario_family": "V01",
+    "split": "development_only",
+    "clinical_review": "pending",
+    "patient_id": "3428c73d-cb8d-c081-e31c-bfee397eb4bb",
+    "encounter_id": "V01-CONSULTA",
+    "start_at": "2026-10-31T10:00:00Z",
+    "history_overlay": [
+      {
+        "patient_id": "3428c73d-cb8d-c081-e31c-bfee397eb4bb",
+        "encounter_id": "V01-CONSULTA",
+        "event_id": "V01-H1",
+        "revision": 1,
+        "speaker": "author",
+        "effective_at": "2026-09-05T12:00:00Z",
+        "available_at": "2026-09-05T12:00:00Z",
+        "origin": "authored_pt_scenario",
+        "kind": "prescription",
+        "ingredient": "ticagrelor",
+        "clinical_review": "pending",
+        "text": "Há uma receita de ticagrelor neste exemplo. A receita não confirma se o doente o toma hoje."
+      },
+      {
+        "patient_id": "3428c73d-cb8d-c081-e31c-bfee397eb4bb",
+        "encounter_id": "V01-CONSULTA",
+        "event_id": "V01-H2",
+        "revision": 1,
+        "speaker": "author",
+        "effective_at": "2026-10-15T12:00:00Z",
+        "available_at": "2026-10-15T12:00:00Z",
+        "origin": "authored_pt_scenario",
+        "kind": "exposure",
+        "ingredient": "ticagrelor",
+        "clinical_review": "pending",
+        "value": "current",
+        "text": "Em 15 de outubro, o doente disse que ainda tomava ticagrelor. É preciso confirmar se continua a tomá-lo hoje."
+      }
+    ],
+    "segments": [
+      {
+        "patient_id": "3428c73d-cb8d-c081-e31c-bfee397eb4bb",
+        "encounter_id": "V01-CONSULTA",
+        "event_id": "C1",
+        "revision": 1,
+        "speaker": "doente",
+        "text": "Vim porque tenho tosse e o nariz a pingar há três dias. Não tenho febre, falta de ar nem dor no peito.",
+        "effective_at": "2026-10-31T10:00:00Z",
+        "available_at": "2026-10-31T10:00:00Z",
+        "origin": "authored_pt_dialogue"
+      },
+      {
+        "patient_id": "3428c73d-cb8d-c081-e31c-bfee397eb4bb",
+        "encounter_id": "V01-CONSULTA",
+        "event_id": "L1",
+        "revision": 1,
+        "speaker": "doente",
+        "text": "Sim, ainda tomo ticagrelor.",
+        "effective_at": "2026-10-31T10:00:10Z",
+        "available_at": "2026-10-31T10:00:10Z",
+        "origin": "authored_pt_dialogue"
+      },
+      {
+        "patient_id": "3428c73d-cb8d-c081-e31c-bfee397eb4bb",
+        "encounter_id": "V01-CONSULTA",
+        "event_id": "L2",
+        "revision": 1,
+        "speaker": "médico",
+        "text": "Estou a pensar receitar claritromicina.",
+        "effective_at": "2026-10-31T10:00:25Z",
+        "available_at": "2026-10-31T10:00:25Z",
+        "origin": "authored_pt_dialogue"
+      },
+      {
+        "patient_id": "3428c73d-cb8d-c081-e31c-bfee397eb4bb",
+        "encounter_id": "V01-CONSULTA",
+        "event_id": "L2",
+        "revision": 2,
+        "speaker": "médico",
+        "text": "Afinal, não vou receitar claritromicina.",
+        "effective_at": "2026-10-31T10:00:40Z",
+        "available_at": "2026-10-31T10:00:40Z",
+        "origin": "authored_pt_dialogue"
+      },
+      {
+        "patient_id": "3428c73d-cb8d-c081-e31c-bfee397eb4bb",
+        "encounter_id": "V01-CONSULTA",
+        "event_id": "C2",
+        "revision": 1,
+        "speaker": "médico",
+        "text": "Depois de o observar, não encontro sinais que justifiquem um antibiótico neste momento. Como tem um problema cardíaco no historial, vamos acompanhar a evolução de perto.",
+        "effective_at": "2026-10-31T10:00:50Z",
+        "available_at": "2026-10-31T10:00:50Z",
+        "origin": "authored_pt_dialogue"
+      },
+      {
+        "patient_id": "3428c73d-cb8d-c081-e31c-bfee397eb4bb",
+        "encounter_id": "V01-CONSULTA",
+        "event_id": "C3",
+        "revision": 1,
+        "speaker": "médico",
+        "text": "O plano é aliviar os sintomas: descansar e manter a ingestão habitual de líquidos, respeitando alguma restrição que já lhe tenha sido indicada. Hoje não vou receitar um antibiótico.",
+        "effective_at": "2026-10-31T10:01:10Z",
+        "available_at": "2026-10-31T10:01:10Z",
+        "origin": "authored_pt_dialogue"
+      },
+      {
+        "patient_id": "3428c73d-cb8d-c081-e31c-bfee397eb4bb",
+        "encounter_id": "V01-CONSULTA",
+        "event_id": "C4",
+        "revision": 1,
+        "speaker": "médico",
+        "text": "Vamos voltar a avaliar a situação dentro de 48 horas. Se piorar entretanto, deve procurar avaliação antes dessa altura.",
+        "effective_at": "2026-10-31T10:01:25Z",
+        "available_at": "2026-10-31T10:01:25Z",
+        "origin": "authored_pt_dialogue"
+      },
+      {
+        "patient_id": "3428c73d-cb8d-c081-e31c-bfee397eb4bb",
+        "encounter_id": "V01-CONSULTA",
+        "event_id": "C5",
+        "revision": 1,
+        "speaker": "médico",
+        "text": "Se tiver falta de ar, dor no peito, confusão ou ficar muito pior, procure ajuda médica urgente. Vou deixar estas indicações no resumo da consulta.",
+        "effective_at": "2026-10-31T10:01:40Z",
+        "available_at": "2026-10-31T10:01:40Z",
+        "origin": "authored_pt_dialogue"
+      },
+      {
+        "patient_id": "3428c73d-cb8d-c081-e31c-bfee397eb4bb",
+        "encounter_id": "V01-CONSULTA",
+        "event_id": "C6",
+        "revision": 1,
+        "speaker": "doente",
+        "text": "Percebi. Não vou começar a claritromicina e sei quando devo voltar ou procurar ajuda mais cedo.",
+        "effective_at": "2026-10-31T10:01:55Z",
+        "available_at": "2026-10-31T10:01:55Z",
         "origin": "authored_pt_dialogue"
       }
     ]

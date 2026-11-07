@@ -1,0 +1,66 @@
+{
+  "passed": true,
+  "checks": [
+    {
+      "name": "complete consultation is recommended by default",
+      "passed": true
+    },
+    {
+      "name": "seven original controls remain",
+      "passed": true
+    },
+    {
+      "name": "reason for visit is visible",
+      "passed": true
+    },
+    {
+      "name": "future care plan hidden",
+      "passed": true
+    },
+    {
+      "name": "drug proposal activates one alert",
+      "passed": true
+    },
+    {
+      "name": "withdrawal removes alert but does not end consultation",
+      "passed": true
+    },
+    {
+      "name": "review still unavailable",
+      "passed": true
+    },
+    {
+      "name": "all nine utterances retained",
+      "passed": true
+    },
+    {
+      "name": "clinical plan visible",
+      "passed": true
+    },
+    {
+      "name": "rule result remains non-trigger",
+      "passed": true
+    },
+    {
+      "name": "review includes final plan",
+      "passed": true
+    },
+    {
+      "name": "export contains final plan",
+      "passed": true
+    },
+    {
+      "name": "no automated prescription",
+      "passed": true
+    },
+    {
+      "name": "mobile no horizontal overflow",
+      "passed": true
+    },
+    {
+      "name": "no JS errors",
+      "passed": true
+    }
+  ],
+  "errors": []
+}

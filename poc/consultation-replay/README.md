@@ -2,6 +2,18 @@
 
 Implementada em **31 de outubro de 2026**, como percurso técnico de desenvolvimento do módulo 2 da [arquitetura](../../research/architecture.md). O cenário V01 e a regra R01 continuam **por validar clinicamente**. Esta PoC não altera a formalização aceite nem congela um corpus de avaliação.
 
+## Consulta V01 completa
+
+O guião recomendado é agora **«Consulta completa: da tosse ao plano final»**, com nove falas: motivo da consulta, medicação relatada, alerta, decisão do médico, plano de cuidados, reavaliação e sinais de alarme. Depois da confirmação do doente, pode rever e exportar o resumo com esse plano. [Alterações, fundamentação e verificações](results/v01-consulta-completa-2026-11-03.md).
+
+Os sete guiões anteriores são testes curtos da mesma família. O plano clínico foi escrito para demonstração e continua por rever clinicamente; a PoC preserva o que o médico fictício diz, sem diagnosticar ou escolher tratamentos.
+
+## Exemplos mais fáceis de ler
+
+Atualização de **03/11/2026**: falas mais simples, explicação dos medicamentos, notas legíveis e fontes do alerta acessíveis. O [resumo das alterações e verificações](results/clareza-2026-11-03.md) explica também os ajustes de datas e exportação FHIR apoiados pela revisão.
+
+A aplicação executa **um caso, V01, com uma consulta completa e sete testes curtos**. Os outros dois exemplos, V02 e V03, estão no [dossier simplificado](../../research/clinical-scenarios/README.md); ainda não são percursos executáveis nesta PoC.
+
 ## Pergunta e resultado
 
 É possível combinar um segmento da consulta com histórico narrativo/estruturado, respeitar a disponibilidade temporal e atualizar um alerta fundamentado após uma correção?
@@ -20,11 +32,11 @@ python3 poc/consultation-replay/server.py
 
 Abrir **http://127.0.0.1:8765**. O servidor aceita apenas loopback, mantém uma sessão por browser e não envia dados para serviços externos. Terminar com `Ctrl+C`. Se necessário, usar `--port 8766` e abrir a porta escolhida.
 
-1. Manter o guião recomendado «Comece aqui: alerta e correção do médico».
-2. Clicar em «Começar consulta»: surge a primeira frase, com a toma relatada. Ainda não há uma proposta para avaliar.
-3. Clicar em «Ler próxima frase»: o médico considera claritromicina e aparece o alerta provisório à direita (abaixo da conversa no telemóvel).
-4. Avançar novamente: o médico retira a proposta e o alerta é retirado. O ecrã explica o que mudou; as duas revisões ficam no rasto.
-5. Usar «Repetir este guião» ou escolher outra história. Mudar de opção reinicia a conversa.
+1. Escolher «Consulta completa: da tosse ao plano final» e clicar em «Começar consulta».
+2. Avançar: o doente explica a queixa e o que toma; o médico pondera claritromicina e surge o alerta.
+3. Continuar: o médico retira a proposta, regista a avaliação e apresenta cuidados, reavaliação e sinais de alarme.
+4. Depois de o doente confirmar que percebeu, rever o resumo e aprovar em simulação para descarregar o FHIR JSON.
+5. Os restantes guiões permitem testar isoladamente correções, histórico e informação desconhecida.
 
 O painel identifica a PoC como módulo 2 e apresenta instruções, descrições dos guiões e a explicação de cada atualização. «Explorar o histórico e as fontes» revela os registos e as notas; a ligação no alerta abre a fonte exata que o sustenta. Os detalhes técnicos continuam disponíveis. Ver [percurso guiado e verificações](results/usability.md).
 

@@ -70,7 +70,7 @@ class Handler(BaseHTTPRequestHandler):
                     if len(SESSIONS) > 100:
                         SESSIONS.clear()
                     sid = sid if sid in SESSIONS else secrets.token_urlsafe(24)
-                    replay = Replay(payload.get('scenario', 'correction'))
+                    replay = Replay(payload.get('scenario', 'complete-consultation'))
                     SESSIONS[sid] = {'replay': replay, 'review': Review(replay)}
                     value = replay.state
                 elif self.path == '/api/next' and sid in SESSIONS:

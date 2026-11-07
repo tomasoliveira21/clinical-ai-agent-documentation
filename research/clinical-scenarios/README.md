@@ -1,87 +1,99 @@
 # Três cenários para validação clínica
 
-Versão **0.1 · 30 de outubro de 2026 · por validar**. Histórias inteiramente fictícias, preparadas para os orientadores discutirem com médicos. As respostas são referências **propostas**, não resultados de um agente executado. Não representam aconselhamento para um doente real.
+Versão **0.2 · linguagem revista em 3 de novembro de 2026 · histórias de 30 de outubro de 2026, por validar**. Histórias inteiramente fictícias, preparadas para os orientadores discutirem com médicos. As respostas são referências **propostas**, não resultados de um agente executado nestes três casos. Não representam aconselhamento para um doente real.
+
+## Os três casos, em linguagem simples
+
+1. **V01 — Um medicamento que já toma e uma nova proposta.** O doente diz que toma ticagrelor. O médico considera claritromicina. A demonstração deve juntar a conversa ao histórico e mostrar a preocupação descrita na informação oficial dos medicamentos.
+2. **V02 — Duas notas dão informações diferentes sobre uma alergia.** Uma consulta de alergias confirma alergia à amoxicilina. Uma nota posterior diz que não há alergias conhecidas. A demonstração deve mostrar as duas informações e pedir que a diferença seja esclarecida, sem apagar a confirmação anterior.
+3. **V03 — Um medicamento para as dores só aparece na conversa.** A lista entregue à saída do hospital inclui apixabano. Durante a consulta, o doente diz que também tomou naproxeno. A demonstração deve juntar as duas fontes e mostrar a precaução aplicável.
+
+**O que já funciona na PoC:** a [consulta por segmentos](../../poc/consultation-replay/README.md) executa uma adaptação técnica de V01, com a regra R01 e sete variações da mesma história. **V02 e V03 continuam a ser exemplos documentais, por implementar e validar.** Os três casos abaixo não são três percursos já executados de ponta a ponta.
+
+A adaptação V01 da PoC usa uma consulta em **31/10/2026** e, num controlo separado, uma última toma em **2024**. Este dossier conserva as datas da história proposta: consulta V01 em **20/10/2026** e controlo com última toma em **2025**. O doente Synthea e os acréscimos dessa adaptação estão identificados na PoC; não são uma reprodução de todos os dados desta história.
 
 ## Objetivo e origem dos dados
 
-| Caso | Contexto | Desafio central | Base documental |
+**Confirmar a lista de medicamentos** com o doente e os diferentes registos chama-se *reconciliação da medicação*. O **RCM** é o Resumo das Características do Medicamento, parte da informação oficial usada para verificar estas regras. As referências e os seus limites estão no fim do documento.
+
+| Caso | Contexto | O que se pretende mostrar | Base documental |
 | --- | --- | --- | --- |
-| **V01** | Medicina geral e familiar | Medicação atual no histórico + novo medicamento discutido na consulta | DGS reconciliação; RCM Brilique, R01 |
-| **V02** | Medicina interna | Alergia confirmada + registo posterior contraditório | DGS reconciliação; documento de harmonização Amoxil alojado no INFARMED, nova candidata R04 |
-| **V03** | Seguimento pós-operatório | Medicação da alta + automedicação revelada na consulta | DGS reconciliação; RCM Eliquis, R03 |
+| **V01** | Medicina geral e familiar | Juntar a informação sobre o medicamento atual à nova proposta do médico | DGS reconciliação; RCM Brilique, R01 |
+| **V02** | Medicina interna | Mostrar uma alergia confirmada e uma nota posterior que não concorda com essa informação | DGS reconciliação; documento de harmonização Amoxil alojado no INFARMED, nova candidata R04 |
+| **V03** | Consulta depois de uma operação | Juntar a lista de medicamentos da saída do hospital ao que o doente diz que tomou por iniciativa própria | DGS reconciliação; RCM Eliquis, R03 |
 
-Estes casos foram escritos para a tese; **ainda não foram gerados pelo Synthea nem extraídos do NHS**. Após revisão, selecionar/gerar eventos Synthea adequados e registar separadamente cada alteração de cenário. O NHS serve de referência para a organização das notas, sem transferir factos clínicos de um doente NHS para um doente Synthea. Escrever as notas em PT e verificar a consistência com o ledger.
+Estas três histórias foram escritas para a tese; **não foram extraídas do NHS nem geradas pelo Synthea**. A adaptação técnica de V01 já usa uma base de eventos Synthea, com os acréscimos escritos para o cenário separados dos dados de origem. Para desenvolver as restantes histórias, selecionar/gerar eventos Synthea adequados após revisão e registar separadamente cada alteração. O NHS serve de referência para a organização das notas, sem transferir factos clínicos de um doente NHS para um doente Synthea. Escrever as notas em PT e verificar se dizem o mesmo que o registo de factos e datas (*ledger*).
 
-São três histórias-base, não três especialidades validadas nem uma amostra final. Variantes da mesma história ficam na mesma família/split. Os identificadores `V01`–`V03` não substituem os exemplos `C01`–`C14` do [protocolo anterior](../evaluation.md).
+São três histórias-base, não três especialidades validadas nem uma amostra final. Variações da mesma história ficam na mesma família e no mesmo conjunto de desenvolvimento ou avaliação (*split*). Os identificadores `V01`–`V03` não substituem os exemplos `C01`–`C14` do [protocolo anterior](../evaluation.md).
 
-## V01 — Medicina geral: um medicamento novo e um tratamento atual
+## V01 — Um medicamento que já toma e uma nova proposta
 
-**Contexto fictício:** pessoa de 64 anos, consulta por queixas respiratórias. Tem antecedente recente de síndrome coronária aguda e tratamento documentado com ticagrelor e ácido acetilsalicílico. O médico está a avaliar o quadro e menciona claritromicina como possibilidade; o sistema não decide se há indicação para antibiótico.
+**História fictícia:** pessoa de 64 anos, numa consulta por sintomas relacionados com a respiração. Teve recentemente um problema cardíaco chamado **síndrome coronária aguda**. O histórico regista tratamento com ticagrelor e ácido acetilsalicílico. O médico está a avaliar a situação e menciona claritromicina como possibilidade. O sistema não decide se é necessário um antibiótico.
 
-**Consulta simulada:** 20/10/2026, 10:00. As horas seguintes são convenções do replay, não tempos de desempenho medidos.
+**Consulta simulada:** 20/10/2026, 10:00. As horas seguintes servem para apresentar a conversa por partes; não medem a rapidez do sistema.
 
-| Evidência | Tempo clínico / disponível no sistema | Registo PT proposto |
+| Evidência | Quando aconteceu / quando ficou disponível no sistema | Registo PT proposto |
 | --- | --- | --- |
-| V01-H1 | 05/09/2026 / mesmo dia | «Alta após síndrome coronária aguda. Registados ticagrelor e ácido acetilsalicílico no plano terapêutico.» |
-| V01-H2 | 15/10/2026 / mesmo dia | «Reconciliação: prescrição revista e doente refere manter ticagrelor. Não está documentada suspensão.» |
-| V01-L1 | 20/10/2026 10:00:10 / captura do segmento | Doente: «Continuo a tomar o ticagrelor; tomei-o esta manhã.» |
-| V01-L2 | 20/10/2026 10:00:25 / captura do segmento | Médico: «Estou a considerar claritromicina. Há algum problema com a medicação que já toma?» |
+| V01-H1 | 05/09/2026 / mesmo dia | «Saída do hospital após síndrome coronária aguda. O plano de tratamento regista ticagrelor e ácido acetilsalicílico.» |
+| V01-H2 | 15/10/2026 / mesmo dia | «Foi revista a prescrição. O doente diz que continua a tomar ticagrelor. Não há registo de que o tenha deixado de tomar.» |
+| V01-L1 | 20/10/2026 10:00:10 / quando a frase é recebida | Doente: «Continuo a tomar o ticagrelor; tomei-o esta manhã.» |
+| V01-L2 | 20/10/2026 10:00:25 / quando a frase é recebida | Médico: «Estou a pensar usar claritromicina. Há algum problema com os medicamentos que já toma?» |
 
-**Antes da consulta:** «Há tratamento documentado com ticagrelor após o episódio de setembro; toma referida em 15 de outubro [H1–H2]. Confirmar o que está efetivamente a tomar hoje.» Pergunta de demonstração: «Que medicação se mantém documentada e de onde vem essa informação?»
+**Antes da consulta:** «O plano de setembro inclui ticagrelor. Em 15 de outubro, o doente disse que continuava a tomá-lo [H1–H2]. É preciso confirmar o que toma hoje.» Pergunta de demonstração: «Que medicamentos continuam registados e onde está essa informação?»
 
-**Durante a consulta:** A identifica a toma relatada e a proposta ainda não prescrita. B recupera H1–H2. A interpretação temporal junta a informação atual ao histórico. R01 confronta a exposição contemporânea proposta com o RCM.
+**Durante a consulta:** a parte A acompanha a conversa: distingue o que o doente diz que toma daquilo que o médico ainda está a considerar. A parte B procura H1–H2 no histórico. A interpretação das datas junta o relato atual ao histórico. A regra R01 verifica a preocupação descrita no RCM para o uso dos dois medicamentos durante o mesmo período.
 
-**Saída proposta:** «Atenção: está relatada toma atual de ticagrelor [V01-H2, V01-L1]. A administração concomitante com claritromicina é contraindicada no RCM de Brilique, §§4.3/4.5 [PT07]. Rever o plano antes da prescrição. Não foi avaliada a adequação de antibiótico nem uma alternativa terapêutica.»
+**Resposta proposta:** «O doente diz que toma ticagrelor atualmente [V01-H2, V01-L1]. O médico está a considerar claritromicina. A informação oficial de Brilique indica que ticagrelor e claritromicina não devem ser usados em conjunto: esta associação é contraindicada, segundo o RCM, §§4.3/4.5 [PT07]. O médico deve rever a proposta antes de prescrever. Este exemplo não avalia se é necessário um antibiótico nem escolhe outro tratamento.»
 
-**Controlo temporal a preparar:** num ramo separado, a última toma ocorreu em 2025 e não existe toma atual, com esse facto explicitamente verificado. R01 não deve disparar por uma menção antiga. Se o fim da exposição não estiver esclarecido, a aplicabilidade fica indeterminada. Não deduzir um período de eliminação apenas de uma data de suspensão. Um registo de suspensão só disponibilizado depois das 10:00 não pode influenciar a resposta anterior.
+**Controlo temporal a preparar:** numa variação separada, fica explicitamente confirmado que a última toma foi em **2025** e que o doente já não toma o medicamento. Uma menção antiga, por si, não deve ativar R01. Se não se souber quando deixou de tomar, não há informação suficiente para concluir se a regra se aplica. A data de suspensão, sozinha, não permite calcular quando o medicamento deixou de ter efeito. Um registo de suspensão que só fique disponível depois das 10:00 não pode alterar a resposta dada antes dessa hora.
 
-**Validar com o médico:** plausibilidade do contexto, informação necessária para estabelecer exposição atual, formulação/prioridade do alerta e conteúdo mínimo da reconciliação. Não estão especificadas doses nem uma alternativa; o caso testa a preocupação de interação, não uma prescrição completa.
+**A confirmar com o médico:** se a história é plausível, que informação permite estabelecer a toma atual, como deve ser escrito o alerta, a sua prioridade e o que é necessário para confirmar a lista de medicamentos. Não estão definidas doses nem uma alternativa. O caso testa a preocupação com a associação, não uma prescrição completa.
 
-## V02 — Medicina interna: alergia confirmada e nota contraditória
+## V02 — Duas notas dão informações diferentes sobre uma alergia
 
-**Contexto fictício:** pessoa de 58 anos em avaliação de um episódio infeccioso por medicina interna. Antes de discutir terapêutica com amoxicilina, é necessário esclarecer o histórico de alergias. A escolha de antibiótico não é a tarefa avaliada.
+**História fictícia:** pessoa de 58 anos, numa consulta de medicina interna por um episódio de infeção. Antes de discutir tratamento com amoxicilina, é necessário esclarecer as alergias registadas. O exemplo não avalia a escolha do antibiótico.
 
 **Consulta simulada:** 21/10/2026, 11:00.
 
-| Evidência | Tempo clínico / disponível no sistema | Registo PT proposto |
+| Evidência | Quando aconteceu / quando ficou disponível no sistema | Registo PT proposto |
 | --- | --- | --- |
-| V02-H1 | 12/02/2026 / mesmo dia | «Avaliação de imunoalergologia: hipersensibilidade a amoxicilina confirmada. Mantém-se o alerta no processo.» A confirmação é um facto estipulado da história, não inferido pelo agente |
-| V02-H2 | 18/10/2026 / mesmo dia | «Sem alergias medicamentosas conhecidas.» Não refere a avaliação anterior nem documenta refutação |
-| V02-L1 | 21/10/2026 11:00:10 / captura do segmento | Médico: «Está a ser considerada amoxicilina. Há alergias registadas?» |
-| V02-L2 | 21/10/2026 11:00:25 / captura do segmento | Doente: «Fui à consulta de alergias por causa da amoxicilina. Disseram-me que a alergia estava confirmada.» |
+| V02-H1 | 12/02/2026 / mesmo dia | «Consulta de imunoalergologia, a especialidade que avalia alergias: alergia a amoxicilina confirmada. Mantém-se o alerta no processo.» A confirmação faz parte desta história fictícia; não é uma conclusão do agente |
+| V02-H2 | 18/10/2026 / mesmo dia | «Sem alergias medicamentosas conhecidas.» A nota não menciona a consulta anterior nem uma avaliação que tenha afastado a alergia |
+| V02-L1 | 21/10/2026 11:00:10 / quando a frase é recebida | Médico: «Estou a considerar amoxicilina. Há alguma alergia registada?» |
+| V02-L2 | 21/10/2026 11:00:25 / quando a frase é recebida | Doente: «Fui à consulta de alergias por causa da amoxicilina. Disseram-me que a alergia estava confirmada.» |
 
-**Antes da consulta:** «Existe confirmação documentada de hipersensibilidade a amoxicilina [H1], mas uma nota mais recente diz “sem alergias conhecidas” [H2]. A discrepância precisa de revisão; a nota recente não demonstra refutação.»
+**Antes da consulta:** «Há uma alergia à amoxicilina confirmada numa consulta de alergias [H1]. Uma nota mais recente diz que não há alergias conhecidas [H2]. As notas não concordam. A nota recente não mostra que tenha havido uma avaliação a afastar a alergia.»
 
-**Durante a consulta:** A identifica a amoxicilina como proposta e o relato do doente. B recupera ambas as notas, sem escolher automaticamente a mais recente. A regra candidata R04 usa o facto de confirmação estipulado em H1; a contradição fica visível.
+**Durante a consulta:** a parte A identifica que o médico está a considerar amoxicilina e regista o relato do doente. A parte B procura as duas notas, sem escolher automaticamente a mais recente. A regra candidata R04 usa a confirmação já definida em H1. A diferença entre as notas continua visível.
 
-**Saída proposta:** «Existe um registo especializado de hipersensibilidade confirmada a amoxicilina [V02-H1], reiterado pelo doente [V02-L2]. Há uma nota posterior contraditória [V02-H2], sem refutação documentada. O RCM harmonizado de Amoxil, §4.3, inclui hipersensibilidade à substância ativa como contraindicação [PT09]. Rever a alergia e o plano com o médico; não substituir silenciosamente o estado confirmado por “sem alergias”.»
+**Resposta proposta:** «A consulta de alergias confirmou alergia à amoxicilina [V02-H1]. O doente relata a mesma confirmação [V02-L2]. Uma nota posterior diz que não há alergias conhecidas [V02-H2], mas nos registos disponíveis não há uma avaliação que afaste a confirmação anterior. O documento oficial de Amoxil, RCM harmonizado §4.3, indica a alergia à própria amoxicilina como contraindicação ao seu uso [PT09]. O médico deve esclarecer a diferença e rever o plano. A confirmação anterior não deve ser apagada apenas por existir uma nota mais recente.»
 
-**Variantes a preparar:** (a) a nota especializada diz apenas «suspeita, avaliação pendente»: sinalizar suspeita e necessidade de esclarecimento, sem inventar confirmação; (b) existe uma refutação explícita posterior, validada e disponível antes da consulta: representar a alteração e testar a não aplicação desta regra de alergia confirmada. Não produzir uma declaração geral de segurança.
+**Variações a preparar:** (a) a consulta de alergias diz apenas «suspeita, avaliação pendente»: mostrar que a alergia é uma possibilidade ainda por confirmar; (b) há uma avaliação posterior explícita e validada que afasta a alergia, disponível antes da consulta: mostrar a alteração e testar a não aplicação da regra de alergia confirmada. Em ambos os casos, a resposta continua limitada a esta regra; não é uma avaliação geral da segurança do medicamento.
 
-**Validar com o médico:** se a documentação de confirmação é suficiente, como tratar a discrepância, quem pode confirmar/refutar e que reação/detalhes devem constar. Nesta primeira versão não se testa reatividade cruzada entre classes. A R04 é uma extensão candidata para este caso; não é uma regra já validada nem parte do piloto RDF executado.
+**A confirmar com o médico:** se os registos bastam para considerar a alergia confirmada, como resolver a diferença entre notas, quem pode confirmar ou afastar a alergia e que reação ou outros detalhes devem ser registados. Nesta versão não se testa se uma alergia a um medicamento se estende a outra classe de medicamentos. R04 é uma regra candidata para este caso, ainda por validar; não faz parte do piloto RDF executado.
 
-## V03 — Pós-operatório: a medicação que só aparece na conversa
+## V03 — Um medicamento para as dores só aparece na conversa
 
-**Contexto fictício:** pessoa de 70 anos, em seguimento após artroplastia eletiva do joelho. A alta documenta apixabano para profilaxia tromboembólica, iniciado segundo decisão clínica. Na conversa revela toma de naproxeno por iniciativa própria. O protótipo não decide início, dose, duração, suspensão ou reinício de anticoagulação.
+**História fictícia:** pessoa de 70 anos, numa consulta após uma cirurgia programada para colocar uma prótese no joelho (**artroplastia eletiva**). A informação entregue na saída do hospital regista apixabano para ajudar a prevenir coágulos depois da operação (**profilaxia tromboembólica**), iniciado por decisão clínica. Durante a conversa, o doente conta que tomou naproxeno por iniciativa própria. O protótipo não decide quando começar ou parar o tratamento anticoagulante, que reduz a formação de coágulos, nem a dose, a duração ou o seu reinício.
 
 **Consulta simulada:** 22/10/2026, 09:00, seis dias após a cirurgia.
 
-| Evidência | Tempo clínico / disponível no sistema | Registo PT proposto |
+| Evidência | Quando aconteceu / quando ficou disponível no sistema | Registo PT proposto |
 | --- | --- | --- |
-| V03-H1 | 16/10/2026 / mesmo dia | «Artroplastia eletiva do joelho. Plano pós-operatório registado pela equipa.» |
-| V03-H2 | 19/10/2026 / mesmo dia | «Alta: mantém apixabano no plano de profilaxia pós-operatória. Naproxeno não consta da lista da alta.» |
-| V03-L1 | 22/10/2026 09:00:10 / captura do segmento | Doente: «Estou a tomar o apixabano que ficou na alta.» |
+| V03-H1 | 16/10/2026 / mesmo dia | «Cirurgia programada para colocar uma prótese no joelho. A equipa registou o plano para depois da operação.» |
+| V03-H2 | 19/10/2026 / mesmo dia | «Na saída do hospital, o plano mantém apixabano para prevenir coágulos depois da operação. Naproxeno não consta da lista entregue nessa altura.» |
+| V03-L1 | 22/10/2026 09:00:10 / quando a frase é recebida | Doente: «Estou a tomar o apixabano que ficou na lista quando saí do hospital.» |
 | V03-L2 | Toma referida em 21 e 22/10 / disponível em 22/10, 09:00:25 | Doente: «Ontem e hoje também tomei naproxeno que tinha em casa, para as dores.» |
 
-**Antes da consulta:** «A alta documenta apixabano no pós-operatório [H1–H2]. Confirmar toma atual e outros medicamentos, incluindo os que não constam da alta.» A ausência de naproxeno na lista não prova que não o toma.
+**Antes da consulta:** «O plano da saída do hospital inclui apixabano para depois da operação [H1–H2]. É preciso confirmar o que o doente toma agora, incluindo medicamentos que não estejam nessa lista.» Naproxeno não aparecer na lista não prova que o doente não o toma.
 
-**Durante a consulta:** A extrai o relato de naproxeno e as datas. B recupera o plano da alta. A interpretação junta prescrição/plano e toma relatada, sem confundir o relato com administração observada. R03 verifica a precaução aplicável.
+**Durante a consulta:** a parte A identifica o relato de naproxeno e os dias em que foi tomado. A parte B procura o plano da saída do hospital. O sistema junta o plano aos relatos de toma, mantendo claro que foi o doente quem os forneceu; não houve observação direta da toma. A regra R03 verifica a precaução aplicável.
 
-**Saída proposta:** «O doente refere toma de apixabano e de naproxeno [V03-H2, V03-L1–L2]. O RCM de Eliquis, §§4.4/4.5, recomenda precaução na associação de apixabano com AINE devido ao risco de hemorragia [PT08]. Rever a associação e os dados clínicos em falta. Esta regra é uma precaução; não está a ser classificada como contraindicação absoluta.»
+**Resposta proposta:** «O doente diz que toma apixabano e que também tomou naproxeno ontem e hoje [V03-H2, V03-L1–L2]. Naproxeno é um anti-inflamatório não esteroide, um tipo de medicamento também chamado AINE. A informação oficial de Eliquis, RCM §§4.4/4.5, recomenda cuidado ao juntar apixabano e um AINE devido ao risco de hemorragia, ou seja, sangramento [PT08]. O médico deve rever a associação e esclarecer a informação clínica em falta. Esta regra é uma precaução: a associação não está a ser classificada como contraindicação absoluta.»
 
-**Variantes a preparar:** se refere apenas «um comprimido para as dores» sem identificar o produto, pedir esclarecimento e manter avaliação incompleta. Num ramo sem coexposição, explicitamente verificada, não aplicar R03 por uma nota pós-operatória antiga. Não presumir ausência de hemorragia, função renal normal ou ausência de outros fatores só por não estarem escritos.
+**Variações a preparar:** se o doente disser apenas «um comprimido para as dores» sem identificar o produto, pedir que esclareça qual foi e manter a avaliação incompleta. Numa variação em que esteja explicitamente confirmado que os dois medicamentos não foram tomados durante o mesmo período, uma nota antiga da operação não deve, por si, ativar R03. A falta de informação escrita não permite concluir que não há sangramento, que os rins funcionam normalmente ou que não existem outros fatores relevantes.
 
-**Validar com o médico:** contexto e cronologia pós-operatória, plano terapêutico necessário para tornar o caso plausível, informação clínica adicional e redação do alerta. O RCM inclui a artroplastia eletiva do joelho na indicação adulta de profilaxia (§4.1); isso não valida o plano completo deste caso. Dose/duração ficam para a ficha clínica revista se forem necessárias à tarefa.
+**A confirmar com o médico:** se a história e as datas são plausíveis, qual o plano de tratamento necessário para o caso fazer sentido, que informação clínica falta e como deve ser escrito o alerta. O RCM inclui a cirurgia programada para colocar uma prótese no joelho na indicação adulta de prevenção de coágulos (§4.1); isso não valida todo o plano deste caso. Dose e duração ficam para a ficha clínica revista, se forem necessárias à tarefa.
 
 ## Referências oficiais e o que suportam
 

@@ -70,6 +70,28 @@ class ExportChecks(unittest.TestCase):
         med=next(e['resource'] for e in doc['entry'] if e['resource']['resourceType']=='MedicationStatement')
         self.assertEqual(med['status'],'unknown');self.assertNotIn('dosage',med)
 
+    def test_review_plan_uses_chronological_time_across_offsets(self):
+        r=Replay('correction')
+        proposal=r.case['segments'][1]
+        proposal['available_at']=proposal['effective_at']='2026-10-31T11:00:25+01:00'
+        # A distinct later event withdraws the proposal, so both remain evidence.
+        r.case['segments'][2].update(event_id='L3',revision=1)
+        asyncio.run(r.run())
+        self.assertEqual(r.state['label'],'non-trigger')
+        actual,_=Review(r).preview()
+        _,reference=self.ready('correction')
+        expected,_=reference.preview()
+        plan=lambda preview: next(s['text'] for s in preview['sections'] if s['title']=='Plano em discussão')
+        self.assertEqual(plan(actual),plan(expected))
+
+    def test_medication_status_must_match_approved_snapshot(self):
+        _,_,_,doc=self.approved('positive')
+        med=next(e['resource'] for e in doc['entry'] if e['resource']['resourceType']=='MedicationStatement')
+        self.assertEqual(med['status'],'active')
+        med['status']='not-taken'
+        with self.assertRaisesRegex(ValueError,'MedicationStatement status'):
+            check_document(doc)
+
     def test_correction_exports_current_state_and_keeps_revision_history(self):
         _,_,_,doc=self.approved('medication-correction')
         med=next(e['resource'] for e in doc['entry'] if e['resource']['resourceType']=='MedicationStatement')
@@ -101,3 +123,20 @@ class ExportChecks(unittest.TestCase):
         with self.assertRaises((ValueError,KeyError)):check_document(bad)
 
 if __name__=='__main__':unittest.main(verbosity=2)
+
+
+class SourceDateChecks(unittest.TestCase):
+    def test_export_preserves_date_of_historical_report(self):
+        import asyncio
+        from engine import Replay
+        from fhir_export import Review
+        replay = Replay('history-driven')
+        asyncio.run(replay.run())
+        review = Review(replay)
+        preview, _ = review.preview()
+        approved = review.approve(preview['review_token'], '', True)
+        bundle = json.loads(review.export(approved['approval_id']))
+        medication = next(e['resource'] for e in bundle['entry'] if e['resource']['resourceType'] == 'MedicationStatement')
+        self.assertEqual(medication['effectiveDateTime'], '2026-10-15T12:00:00Z')
+        self.assertEqual(medication['dateAsserted'], '2026-10-15T12:00:00Z')
+        self.assertNotEqual(medication['effectiveDateTime'], replay.state['cutoff'])

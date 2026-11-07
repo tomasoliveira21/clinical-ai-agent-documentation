@@ -1,0 +1,134 @@
+{
+  "passed": true,
+  "checks": [
+    {
+      "name": "seven existing variants remain available",
+      "passed": true
+    },
+    {
+      "name": "plain context names both medicines",
+      "passed": true
+    },
+    {
+      "name": "scope distinguishes V02 V03 from implemented case",
+      "passed": true
+    },
+    {
+      "name": "clearer dialogue still activates correct rule",
+      "passed": true
+    },
+    {
+      "name": "both supporting records have separate links",
+      "passed": true
+    },
+    {
+      "name": "source link resolves L1@1",
+      "passed": true
+    },
+    {
+      "name": "source link resolves L2@1",
+      "passed": true
+    },
+    {
+      "name": "dates use a readable day month year",
+      "passed": true
+    },
+    {
+      "name": "medical plan correction withdraws alert",
+      "passed": true
+    },
+    {
+      "name": "old utterance is visibly superseded",
+      "passed": true
+    },
+    {
+      "name": "review is plain-language and does not create a prescription",
+      "passed": true
+    },
+    {
+      "name": "download remains a FHIR document",
+      "passed": true
+    },
+    {
+      "name": "download does not turn a proposal into a prescription",
+      "passed": true
+    },
+    {
+      "name": "scenario change clears prior approval positive",
+      "passed": true
+    },
+    {
+      "name": "same decision sequence positive",
+      "passed": true
+    },
+    {
+      "name": "scenario change clears prior approval history-driven",
+      "passed": true
+    },
+    {
+      "name": "same decision sequence history-driven",
+      "passed": true
+    },
+    {
+      "name": "historical report is not presented as confirmed today",
+      "passed": true
+    },
+    {
+      "name": "scenario change clears prior approval correction",
+      "passed": true
+    },
+    {
+      "name": "same decision sequence correction",
+      "passed": true
+    },
+    {
+      "name": "scenario change clears prior approval medication-correction",
+      "passed": true
+    },
+    {
+      "name": "same decision sequence medication-correction",
+      "passed": true
+    },
+    {
+      "name": "scenario change clears prior approval historical",
+      "passed": true
+    },
+    {
+      "name": "same decision sequence historical",
+      "passed": true
+    },
+    {
+      "name": "scenario change clears prior approval uncertain",
+      "passed": true
+    },
+    {
+      "name": "same decision sequence uncertain",
+      "passed": true
+    },
+    {
+      "name": "unknown remains visibly unknown",
+      "passed": true
+    },
+    {
+      "name": "scenario change clears prior approval negated-plan",
+      "passed": true
+    },
+    {
+      "name": "same decision sequence negated-plan",
+      "passed": true
+    },
+    {
+      "name": "mobile layout has no horizontal overflow",
+      "passed": true
+    },
+    {
+      "name": "native source is explained without translating original facts",
+      "passed": true
+    },
+    {
+      "name": "no browser JavaScript errors",
+      "passed": true
+    }
+  ],
+  "errors": []
+}
