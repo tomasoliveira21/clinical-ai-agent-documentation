@@ -26,6 +26,10 @@ Usa os mesmos serviços de recuperação, interpretação temporal e regras do m
 
 A e B são **papéis lógicos**. Podem partilhar o mesmo modelo com contextos/ferramentas separados. A primeira implementação pode usar uma orquestração fixa e tarefas concorrentes; a seleção dinâmica de ferramentas é uma comparação secundária, não uma condição para demonstrar a ideia.
 
+## Terminologia e registo final — seguimento de 07/11/2026
+
+Christophe indicou [SNOMED CT, segundo comunicação do Tomás](terminology/snomed-ct.md), para apoiar a normalização dos conceitos extraídos. O fluxo a concretizar é: conversa/notas → afirmações com contexto → conceitos verificados → registo clínico conciso → revisão médica → exportação FHIR. A terminologia não define por si o formato da nota e não substitui o tratamento temporal ou as fontes farmacológicas. Edição, descrições PT, subconjunto e integração continuam pendentes.
+
 ## Onde entra o RAG híbrido
 
 - **Notas clínicas:** recuperação de passagens para perguntas e resumo, no módulo 1 e no agente B.

@@ -8,6 +8,10 @@ A [arquitetura dos dois módulos](architecture.md) acrescenta utilização pré-
 
 Separar afirmações sobre o doente, conhecimento externo e respostas de referência. Guardar os mesmos factos canónicos nas representações estruturada simples e RDF candidata. Investigar se a representação/query semântica melhora mapping, provenance, inspeção ou manutenção, sem dar factos adicionais ou reference labels a essa condição.
 
+## Terminologia indicada — seguimento de 07/11/2026
+
+Segundo comunicação do Tomás, Christophe indicou **SNOMED CT** através do portal CTC/SPMS para a normalização clínica. A [nota de integração](terminology/snomed-ct.md) distingue conceitos e descrições, contexto de afirmação, texto final e exportação FHIR. O modelo deverá preservar expressão original, conceito verificado, edição/versão, negação/certeza, tempo e evidência, com revisão do mapping. A definição do subconjunto e das descrições PT está pendente; a indicação não significa que códigos tenham sido integrados no piloto.
+
 ## Modelo mínimo de informação
 
 | Entity | Campos/relações necessários | Justificação |
