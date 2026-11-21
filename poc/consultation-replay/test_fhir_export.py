@@ -67,46 +67,39 @@ class ExportChecks(unittest.TestCase):
 
     def test_uncertainty_is_not_exported_as_active_use(self):
         _,_,_,doc=self.approved('uncertain')
-        med=next(e['resource'] for e in doc['entry'] if e['resource']['resourceType']=='MedicationStatement')
+        med=next(e['resource'] for e in doc['entry'] if e['resource'].get('medicationCodeableConcept') == {'text': 'ticagrelor'})
         self.assertEqual(med['status'],'unknown');self.assertNotIn('dosage',med)
 
-    def test_review_plan_uses_chronological_time_across_offsets(self):
-        r=Replay('correction')
-        proposal=r.case['segments'][1]
-        proposal['available_at']=proposal['effective_at']='2026-10-31T11:00:25+01:00'
-        # A distinct later event withdraws the proposal, so both remain evidence.
-        r.case['segments'][2].update(event_id='L3',revision=1)
-        asyncio.run(r.run())
-        self.assertEqual(r.state['label'],'non-trigger')
-        actual,_=Review(r).preview()
-        _,reference=self.ready('correction')
-        expected,_=reference.preview()
-        plan=lambda preview: next(s['text'] for s in preview['sections'] if s['title']=='Plano em discussão')
-        self.assertEqual(plan(actual),plan(expected))
+    def test_revision_keeps_only_latest_plan_in_the_review(self):
+        replay, review = self.ready('correction')
+        preview, _ = review.preview()
+        decisions = next(s['text'] for s in preview['sections'] if s['title'].startswith('Decisões'))
+        self.assertIn('L2@2', decisions)
+        self.assertNotIn('L2@1', decisions)
 
     def test_medication_status_must_match_approved_snapshot(self):
         _,_,_,doc=self.approved('positive')
-        med=next(e['resource'] for e in doc['entry'] if e['resource']['resourceType']=='MedicationStatement')
+        med=next(e['resource'] for e in doc['entry'] if e['resource'].get('medicationCodeableConcept') == {'text': 'ticagrelor'})
         self.assertEqual(med['status'],'active')
         med['status']='not-taken'
-        with self.assertRaisesRegex(ValueError,'MedicationStatement status'):
+        with self.assertRaisesRegex(ValueError,'MedicationStatement does not match'):
             check_document(doc)
 
     def test_correction_exports_current_state_and_keeps_revision_history(self):
         _,_,_,doc=self.approved('medication-correction')
-        med=next(e['resource'] for e in doc['entry'] if e['resource']['resourceType']=='MedicationStatement')
+        med=next(e['resource'] for e in doc['entry'] if e['resource'].get('medicationCodeableConcept') == {'text': 'ticagrelor'})
         self.assertEqual(med['status'],'not-taken')
         source=next(e['resource'] for e in doc['entry'] if e['resource']['resourceType']=='Binary')
         snapshot=json.loads(b64decode(source['data']))
         self.assertEqual([s['revision'] for s in snapshot['state']['dialogue'] if s['event_id']=='L1'],[1,2])
         self.assertEqual([s['revision'] for s in snapshot['state']['evidence'] if s['event_id']=='L1'],[2])
-        self.assertEqual(snapshot['state']['alerts'],[])
+        self.assertIn('L1@2', med['note'][0]['text'])
 
     def test_comment_is_escaped_and_cannot_change_structured_facts(self):
         _,_,a,doc=self.approved('positive','<script>alert(1)</script> & comentário')
         div=doc['entry'][0]['resource']['section'][0]['text']['div']
         self.assertIn('&lt;script&gt;',div);self.assertNotIn('<script>',div)
-        med=next(e['resource'] for e in doc['entry'] if e['resource']['resourceType']=='MedicationStatement')
+        med=next(e['resource'] for e in doc['entry'] if e['resource'].get('medicationCodeableConcept') == {'text': 'ticagrelor'})
         self.assertEqual(med['status'],'active');self.assertTrue(check_document(doc))
 
     def test_invalid_comment_rejected(self):
@@ -136,7 +129,8 @@ class SourceDateChecks(unittest.TestCase):
         preview, _ = review.preview()
         approved = review.approve(preview['review_token'], '', True)
         bundle = json.loads(review.export(approved['approval_id']))
-        medication = next(e['resource'] for e in bundle['entry'] if e['resource']['resourceType'] == 'MedicationStatement')
+        medication = next(e['resource'] for e in bundle['entry'] if e['resource'].get('medicationCodeableConcept') == {'text': 'ticagrelor'})
         self.assertEqual(medication['effectiveDateTime'], '2026-10-15T12:00:00Z')
         self.assertEqual(medication['dateAsserted'], '2026-10-15T12:00:00Z')
         self.assertNotEqual(medication['effectiveDateTime'], replay.state['cutoff'])
+        self.assertEqual(medication['status'], 'unknown')

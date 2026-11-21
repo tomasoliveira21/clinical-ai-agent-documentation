@@ -1,0 +1,13 @@
+@prefix reg: <urn:clinical-spike:> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+
+reg:TrackingEvidence a owl:Class .
+reg:MedicationEvidence a owl:Class ; rdfs:subClassOf reg:TrackingEvidence .
+reg:AllergyEvidence a owl:Class ; rdfs:subClassOf reg:TrackingEvidence .
+
+reg:TakingReport a owl:Class ; rdfs:subClassOf reg:MedicationEvidence .
+reg:Prescription a owl:Class ; rdfs:subClassOf reg:MedicationEvidence .
+reg:MedicationRecord a owl:Class ; rdfs:subClassOf reg:MedicationEvidence .
+reg:AllergyRecord a owl:Class ; rdfs:subClassOf reg:AllergyEvidence .
+reg:AllergyReport a owl:Class ; rdfs:subClassOf reg:AllergyEvidence .

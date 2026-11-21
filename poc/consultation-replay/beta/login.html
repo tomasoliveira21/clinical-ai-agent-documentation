@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="pt-PT">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex, nofollow">
+  <title>Iniciar sessão · Clinical</title>
+  <link rel="stylesheet" href="/beta/style.css">
+  <script src="/beta/login.js" defer></script>
+</head>
+<body class="beta-login">
+  <main class="login-layout">
+    <section class="login-pane" aria-labelledby="login-title">
+      <div class="beta-brand"><span aria-hidden="true">+</span><strong>Clinical<small>Consulta com evidência</small></strong></div>
+      <div class="login-content">
+        <p class="beta-label">Acesso reservado à beta</p>
+        <h1 id="login-title">A sua área<br>de consulta.</h1>
+        <form id="beta-login" method="post" action="/api/beta/login">
+          <label for="beta-email">E-mail</label>
+          <input id="beta-email" name="email" type="email" autocomplete="username" maxlength="254" required>
+          <label for="beta-password">Palavra-passe</label>
+          <input id="beta-password" name="password" type="password" autocomplete="current-password" maxlength="256" required>
+          <button type="submit">Entrar <span aria-hidden="true">↗</span></button>
+          <p id="beta-login-status" role="status"></p>
+        </form>
+      </div>
+    </section>
+    <div class="login-image" aria-hidden="true">
+      <div class="clinical-scene">
+        <div class="scene-world">
+          <div class="scene-orbit orbit-one"></div>
+          <div class="scene-orbit orbit-two"></div>
+          <div class="scene-orbit orbit-three"></div>
+          <div class="scene-surface surface-back"></div>
+          <div class="scene-surface surface-middle"></div>
+          <div class="scene-surface surface-front"><strong>✚</strong><i></i><i></i><i></i></div>
+          <div class="scene-bead bead-one"></div><div class="scene-bead bead-two"></div>
+        </div>
+      </div>
+    </div>
+  </main>
+</body>
+</html>

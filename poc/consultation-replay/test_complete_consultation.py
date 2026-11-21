@@ -6,14 +6,14 @@ from fhir_export import Review
 
 
 class CompleteConsultationChecks(unittest.TestCase):
-    def test_prefix_has_no_future_plan_and_alert_is_withdrawn(self):
+    def test_prefix_has_no_future_plan_and_updates_tracking(self):
         states = asyncio.run(Replay('complete-consultation').run())
         self.assertEqual(len(states), 9)
         self.assertFalse(states[0]['unsupported_input'])
         self.assertEqual({e['kind'] for e in states[0]['evidence'] if e['event_id'].startswith('C')}, {'consultation_reason'})
         self.assertNotIn('care_plan', {e['kind'] for e in states[3]['evidence']})
-        self.assertEqual([s['label'] for s in states], ['indeterminate','indeterminate','trigger']+['non-trigger']*6)
-        self.assertEqual([e['action'] for e in states[-1]['transitions']], ['activated','withdrawn'])
+        self.assertEqual([(e['name'], e['status']) for e in states[-1]['transitions']],
+                         [('ticagrelor', 'current'), ('penicilina', 'reported'), ('ticagrelor', 'not_current')])
         self.assertEqual(states[-1]['evidence'][-1]['kind'], 'patient_acknowledgement')
 
     def test_review_and_export_include_doctors_final_plan(self):

@@ -1,0 +1,31 @@
+{
+  "replay": [
+    {"scenario": "complete-consultation", "step": 2, "group": "medication", "name": "ticagrelor", "status": "current", "historical": false, "sources": ["L1@1"]},
+    {"scenario": "complete-consultation", "step": 3, "group": "allergies", "name": "penicilina", "status": "reported", "historical": false, "sources": ["A1@1"]},
+    {"scenario": "complete-consultation", "step": 4, "group": "medication", "name": "ticagrelor", "status": "not_current", "historical": false, "sources": ["L1@2"]},
+    {"scenario": "allergy-correction", "step": 2, "group": "allergies", "name": "penicilina", "status": "refuted", "historical": false, "sources": ["A1@2"]},
+    {"scenario": "history-driven", "step": 1, "group": "medication", "name": "ticagrelor", "status": "current", "historical": true, "sources": ["V01-H2@1"]},
+    {"scenario": "uncertain", "step": 2, "group": "medication", "name": "ticagrelor", "status": "unknown", "historical": false, "sources": ["L1@1"]}
+  ],
+  "temporal": {
+    "patient": "V-REFERENCE",
+    "cutoff": "2026-10-31T10:02:00Z",
+    "start_at": "2026-10-31T10:00:00Z",
+    "events": [
+      {"event_id": "E1", "patient_id": "V-REFERENCE", "revision": 1, "kind": "exposure", "ingredient": "medicamento A", "value": "current", "effective_at": "2026-10-31T10:00:00Z", "available_at": "2026-10-31T10:01:00Z"},
+      {"event_id": "E2", "patient_id": "V-REFERENCE", "revision": 1, "kind": "exposure", "ingredient": "medicamento A", "value": "not_current", "effective_at": "2026-10-31T11:00:00+01:00", "available_at": "2026-10-31T10:02:00Z"},
+      {"event_id": "E3", "patient_id": "V-REFERENCE", "revision": 1, "kind": "exposure", "ingredient": "medicamento A", "value": "not_current", "effective_at": "2026-10-31T10:01:00Z", "available_at": "2026-10-31T10:03:00Z"},
+      {"event_id": "E4", "patient_id": "V-OTHER", "revision": 1, "kind": "allergy_report", "allergen": "látex", "value": "reported", "effective_at": "2026-10-31T10:00:00Z", "available_at": "2026-10-31T10:00:00Z"},
+      {"event_id": "E5", "patient_id": "V-REFERENCE", "revision": 1, "kind": "allergy_report", "allergen": "látex", "value": "unknown", "effective_at": "2026-10-31T10:00:00Z", "available_at": "2026-10-31T10:00:00Z"},
+      {"event_id": "E6", "patient_id": "V-REFERENCE", "revision": 1, "kind": "exposure", "ingredient": "medicamento B", "value": "not_current", "effective_at": "2026-10-31T10:03:00Z", "available_at": "2026-10-31T10:01:00Z"}
+    ],
+    "notes": [
+      {"note_id": "N1", "patient_id": "V-REFERENCE", "available_at": "2026-10-31T10:01:00Z", "evidence_ids": ["E1"], "text": "O utente refere tomar medicamento A."},
+      {"note_id": "N2", "patient_id": "V-REFERENCE", "available_at": "2026-10-31T10:01:00Z", "evidence_ids": ["E1", "E3"], "text": "Nota com uma referência ainda indisponível."},
+      {"note_id": "N3", "patient_id": "V-REFERENCE", "available_at": "2026-10-31T10:03:00Z", "evidence_ids": ["E1"], "text": "Nota disponível só depois da consulta."}
+    ],
+    "expected_ids": ["E1@1", "E2@1", "E5@1"],
+    "expected_notes": ["N1"],
+    "expected_status": {"medication": {"medicamento A": "conflict"}, "allergies": {"látex": "unknown"}}
+  }
+}

@@ -8,11 +8,9 @@ import json
 from secrets import token_urlsafe
 from uuid import uuid4, uuid5, NAMESPACE_URL
 from xml.etree import ElementTree
-from engine import instant
+from tracking import STATUS_LABELS, evidence_ref, instant
 
 DISCLAIMER = 'Demonstração com dados sintéticos. Aprovação simulada; não é validação clínica, prescrição ou assinatura profissional.'
-EXPOSURE = {'current': 'O doente disse que toma ticagrelor', 'not_current': 'O doente disse que já não toma ticagrelor',
-            'unknown': 'Não sabemos se ainda toma ticagrelor', 'conflict': 'Existem informações contraditórias sobre o que o doente toma'}
 MEDICATION_STATUS = {'current': 'active', 'not_current': 'not-taken'}
 
 
@@ -32,13 +30,21 @@ def display_time(value):
     return instant(value).astimezone(timezone.utc).strftime('%d/%m/%Y às %H:%M:%S (UTC)')
 
 
-def exposure_summary(state):
-    refs = set(state['exposure']['evidence_ids'])
-    source = next((e for e in state['evidence'] if f"{e['event_id']}@{e['revision']}" in refs), None)
-    if source and source['origin'] == 'authored_pt_scenario' and state['exposure']['value'] == 'current':
-        date = instant(source['effective_at']).astimezone(timezone.utc).strftime('%d/%m/%Y')
-        return f"Na nota de {date}, o doente disse que tomava ticagrelor; a toma de hoje não foi novamente confirmada"
-    return EXPOSURE[state['exposure']['value']]
+def tracking_summary(rows, empty):
+    if not rows:
+        return empty
+    return '\n'.join(
+        f"{row['name']} · {STATUS_LABELS[row['status']]} · {display_time(row['effective_at'])}"
+        + (' · Histórico' if row['historical'] else '')
+        + ' · Fontes ' + ', '.join(row['evidence_ids'])
+        for row in rows
+    )
+
+
+def medication_status(row):
+    if row['historical'] and row['status'] == 'current':
+        return 'unknown'
+    return MEDICATION_STATUS.get(row['status'], 'unknown')
 
 
 def review_content(replay):
@@ -47,21 +53,15 @@ def review_content(replay):
         raise ValueError('Prepare o relatório da consulta por áudio antes de rever e aprovar.')
     if replay.index != len(replay.case['segments']) or not state.get('cutoff') or state.get('status') == 'updating':
         raise ValueError('Termine todas as frases antes de rever e aprovar a consulta.')
-    plans = [e for e in state['evidence'] if e.get('kind') == 'proposal']
-    plan = max(plans, key=lambda e: (instant(e['available_at']),e.get('source_offset',0),e['value']=='withdrawn'), default=None)
-    plan_text = ('O médico está a pensar receitar claritromicina. Ainda não passou uma receita.' if plan and plan['value'] == 'proposed'
-                 else 'O médico não vai receitar claritromicina neste guião. Não foi escolhido outro medicamento.' if plan
-                 else 'O médico ainda não falou em receitar um novo medicamento.')
-    assessment = ('A combinação ticagrelor + claritromicina precisa de ser revista pelo médico (regra R01).' if state['label'] == 'trigger'
-                  else 'Falta esclarecer informação para avaliar esta combinação (regra R01).' if state['label'] == 'indeterminate'
-                  else 'Não há alerta desta combinação com a informação recebida. Isso não confirma que o tratamento seja seguro em geral.')
+    tracking = state['tracking']
     sections = [
-        {'title': 'Contexto', 'text': f"{state['title']}. Última frase recebida em {display_time(state['cutoff'])}."},
-        {'title': 'Medicação relatada', 'text': exposure_summary(state) + '. Não comprova a toma; não foram confirmadas as quantidades nem os horários.'},
-        {'title': 'Plano em discussão', 'text': plan_text},
-        {'title': 'Avaliação delimitada', 'text': assessment + ' Regra e casos por validar clinicamente.'},
-        {'title': 'Alergias', 'text': 'Este exemplo não verifica alergias. Não se pode concluir que o doente não tem alergias.'},
+        {'title': 'Contexto', 'text': f"{state['title']}. Informação disponível até {display_time(state['cutoff'])}."},
+        {'title': 'Medicação relatada', 'text': tracking_summary(tracking['medication'], 'Sem registos de medicação disponíveis.')},
+        {'title': 'Alergias', 'text': tracking_summary(tracking['allergies'], 'Sem informação documentada sobre alergias.')},
     ]
+    decisions = [f"{e['text']} · Fonte {evidence_ref(e)}" for e in state['evidence'] if e.get('kind') == 'proposal']
+    if decisions:
+        sections.append({'title': 'Decisões e propostas documentadas na consulta', 'text': '\n'.join(decisions)})
     if state.get('mode')=='audio':
         sections.extend({k:v for k,v in item.items() if k in ('title','text')} for item in state.get('clinical_report',[]))
         sections.append({'title':'Terminologia e limites','text':'Subconjunto SNOMED CT verificado de cinco conceitos; rótulos PT de autoria. Texto clínico gerado para revisão, sem validação clínica automática.'})
@@ -72,9 +72,9 @@ def review_content(replay):
         for event in state['evidence']:
             if event.get('kind') in clinical_titles:
                 sections.append({'title': clinical_titles[event['kind']], 'text': event['text']})
-    default_note = '\n'.join(s['title'] + ': ' + s['text'] for s in sections if s['title'] not in ('Contexto', 'Alergias'))
+    default_note = '\n'.join(s['title'] + ': ' + s['text'] for s in sections if s['title'] != 'Contexto')
     snapshot = {'patient_id': replay.case['patient_id'], 'encounter_id': replay.case['encounter_id'],
-                'start_at': replay.case['start_at'], 'state': state, 'rules': deepcopy(replay.rules)}
+                'start_at': replay.case['start_at'], 'state': state}
     return snapshot, sections, default_note
 
 
@@ -108,20 +108,21 @@ def build_document(snapshot, note, approval_id, recorded, source_sha):
                                  'identifier': [{'system': 'urn:clinical-poc:encounter', 'value': snapshot['encounter_id']}],
                                  'subject': patient, 'period': {'start': snapshot['start_at'], 'end': state['cutoff']},
                                  'text': narrative('Consulta sintética por áudio/texto; captura local e revisão simulada.' if state.get('mode')=='audio' else 'Consulta textual simulada; tempos clínicos do guião, não tempos de desempenho.')})
-    exposure = state['exposure']['value']
-    medication = {'resourceType': 'MedicationStatement',
-                  'status': MEDICATION_STATUS.get(exposure, 'unknown'),
-                  'medicationCodeableConcept': {'text': 'ticagrelor'}, 'subject': patient, 'context': encounter,
-                  
-                  'note': [{'text': exposure_summary(state) + '. Informação documentada, sem comprovar a toma. Fontes: ' + ', '.join(state['exposure']['evidence_ids'])}],
-                  'text': narrative(exposure_summary(state) + '. Não foram confirmadas as quantidades nem os horários. Não foi emitida uma receita.')}
-    reports = [e for e in state['evidence'] if f"{e['event_id']}@{e['revision']}" in state['exposure']['evidence_ids']]
-    if reports:
-        medication['effectiveDateTime'] = max(reports, key=lambda e: instant(e['effective_at']))['effective_at']
-        medication['dateAsserted'] = max(reports, key=lambda e: instant(e['available_at']))['available_at']
-    if any(e.startswith('L') for e in state['exposure']['evidence_ids']):
-        medication['informationSource'] = patient
-    med_ref = add('medication', medication)
+    med_refs = []
+    sources_by_ref = {evidence_ref(event): event for event in state['evidence']}
+    for index, row in enumerate(state['tracking']['medication']):
+        reports = [sources_by_ref[ref] for ref in row['evidence_ids']]
+        summary = tracking_summary([row], '')
+        medication = {
+            'resourceType': 'MedicationStatement', 'status': medication_status(row),
+            'medicationCodeableConcept': {'text': row['name']}, 'subject': patient, 'context': encounter,
+            'effectiveDateTime': row['effective_at'],
+            'dateAsserted': max(reports, key=lambda event: instant(event['available_at']))['available_at'],
+            'note': [{'text': summary}], 'text': narrative(summary),
+        }
+        if all(event['speaker'] == 'doente' for event in reports):
+            medication['informationSource'] = patient
+        med_refs.append(add(f'medication-{index}', medication))
     from terminology import BY_ID
     finding_refs=[]
     for n,finding in enumerate(state.get('clinical_findings',[])):
@@ -145,10 +146,10 @@ def build_document(snapshot, note, approval_id, recorded, source_sha):
                         'attester': [{'mode': 'personal', 'time': recorded, 'party': reviewer}],
                         'section': [{'title': 'Nota final revista em simulação', 'text': narrative(note)},
                                     *[{'title': s['title'], 'text': narrative(s['text']),
-                                       **({'entry': [med_ref]} if s['title'] == 'Medicação relatada' else {})} for s in sections],
+                                       **({'entry': med_refs} if med_refs and s['title'] == 'Medicação relatada' else {})} for s in sections],
                                     *([{'title':'Conceitos clínicos SNOMED CT','text':narrative('Conceitos com contexto explícito e fontes no snapshot aprovado; não são diagnósticos inferidos.'),'entry':finding_refs}] if finding_refs else []),
                                     {'title': 'Snapshot aprovado e proveniência', 'text': narrative(DISCLAIMER + '\nSHA-256 do estado revisto: ' + source_sha), 'entry': [source]}]})
-    add('provenance', {'resourceType': 'Provenance', 'target': [comp_ref, med_ref, encounter], 'recorded': recorded,
+    add('provenance', {'resourceType': 'Provenance', 'target': [comp_ref, *med_refs, encounter], 'recorded': recorded,
                        'activity': {'text': 'Revisão e aprovação simuladas de um snapshot de investigação'},
                        'agent': [{'who': reviewer}], 'entity': [{'role': 'source', 'what': source}],
                        'text': narrative(DISCLAIMER + '\nA origem de cada evento, as revisões e as fontes estão no snapshot incluído.')})
@@ -166,7 +167,6 @@ def _sections_from_snapshot(snapshot):
     view.case = {k: snapshot[k] for k in ('patient_id', 'encounter_id', 'start_at')}
     view.case['segments'] = [None] * view.state['total']
     view.index = view.state['total']
-    view.rules = deepcopy(snapshot['rules'])
     return review_content(view)
 
 
@@ -207,11 +207,14 @@ def check_document(bundle):
     if entries[0]['resource']['section'][0]['text'] != narrative(approved['review_note']):
         raise ValueError('Approved note mismatch')
     medications = [r for r in resources if r['resourceType'] == 'MedicationStatement']
-    if len(medications) != 1:
-        raise ValueError('One MedicationStatement is required')
-    expected_status = MEDICATION_STATUS.get(snapshot['state']['exposure']['value'], 'unknown')
-    if medications[0].get('status') != expected_status:
-        raise ValueError('MedicationStatement status does not match approved snapshot')
+    tracked = snapshot['state']['tracking']['medication']
+    if len(medications) != len(tracked):
+        raise ValueError('MedicationStatement count does not match approved snapshot')
+    for resource, row in zip(medications, tracked):
+        if (resource.get('status') != medication_status(row)
+                or resource.get('effectiveDateTime') != row['effective_at']
+                or resource.get('medicationCodeableConcept') != {'text': row['name']}):
+            raise ValueError('MedicationStatement does not match approved snapshot')
     from terminology import BY_ID, SYSTEM
     findings=[f for f in snapshot['state'].get('clinical_findings',[]) if f['assertion'] in ('present','absent','uncertain')]
     observations=[r for r in resources if r['resourceType']=='Observation']

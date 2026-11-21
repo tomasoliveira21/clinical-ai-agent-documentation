@@ -5,7 +5,8 @@ import unittest
 from unittest.mock import patch
 from audio_live import AudioConsultation
 from fhir_export import check_document
-from local_models import validate_filter, ModelError, _filter_sentences, bounded_segments
+from local_models import validate_filter, validate_roles, ModelError, bounded_segments
+from speaker_diarization import SpeechTurn, align_speakers
 from audio_limits import MAX_SEGMENTS,MAX_CLINICAL_FACTS
 
 
@@ -97,23 +98,69 @@ class AudioChecks(unittest.TestCase):
     def test_blob_retry_is_idempotent_and_changed_bytes_rejected(self):
         r=AudioConsultation()
         with patch('audio_live.transcribe',return_value={'segments':[{'text':'Tenho tosse.','start':0,'end':1}],'duration_seconds':1,'elapsed_ms':1}):
-            r.add_audio(b'fake-wav','doente','chunk1');r.add_audio(b'fake-wav','doente','chunk1')
+            r.add_audio(b'fake-wav','chunk1');r.add_audio(b'fake-wav','chunk1')
             self.assertEqual(len(r.segments),1)
-            with self.assertRaises(ValueError):r.add_audio(b'different','doente','chunk1')
+            with self.assertRaises(ValueError):r.add_audio(b'different','chunk1')
 
-    def test_withdrawal_in_same_segment_wins_regardless_of_model_list_order(self):
-        text='Vou receitar claritromicina. Retiro a proposta de claritromicina.'
-        r=self.session('médico',text)
-        first=fact('A1','Vou receitar claritromicina.');first.update(section='plano',medication='claritromicina',medication_state='proposed')
-        last=fact('A1','Retiro a proposta de claritromicina.');last.update(section='plano',medication='claritromicina',medication_state='withdrawn')
-        self.analyze(r,[last,first]);self.assertEqual(r.state['label'],'non-trigger')
-        self.assertIn('não vai receitar claritromicina',r.finish()['default_note'])
+    def test_inferred_roles_follow_the_voice_across_microphone_blocks(self):
+        audio = AudioConsultation()
+        doctor = 'Diga-me o que o trouxe à consulta.'
+        patient = 'Já não tomo o omeprazol.'
+        first = {'segments': [{'text': doctor, 'start': 0, 'end': 2, 'local_voice': 0},
+                              {'text': patient, 'start': 3, 'end': 5, 'local_voice': 1}],
+                 'voices': {0: (1, 0), 1: (0, 1)}, 'duration_seconds': 6, 'elapsed_ms': 1}
+        second = {'segments': [{'text': 'Também tenho tosse.', 'start': 0, 'end': 2, 'local_voice': 0}],
+                  'voices': {0: (0, 1)}, 'duration_seconds': 2, 'elapsed_ms': 1}
+        with patch('audio_live.transcribe', side_effect=[first, second]):
+            audio.add_audio(b'first', 'chunk1')
+            audio.add_audio(b'second', 'chunk2')
+        roles = {'V1': {'role': 'médico', 'segment_id': 'A1', 'quote': doctor},
+                 'V2': {'role': 'doente', 'segment_id': 'A2', 'quote': patient}}
+        with patch('audio_live.speaker_roles', return_value=roles), patch(
+                'audio_live.clinical_filter', return_value=filtered([])) as model:
+            result = audio.analyze()
+        self.assertEqual([s['speaker'] for s in result['segments']], ['médico', 'doente', 'doente'])
+        self.assertEqual(result['segments'][-1]['role_evidence']['segment_id'], 'A2')
+        self.assertEqual([s['speaker'] for s in model.call_args.args[0]], ['médico', 'doente', 'doente'])
+        self.assertEqual(result['segments'][-1]['previous_revisions'][0]['speaker'], 'por identificar')
 
-    def test_unique_same_segment_anaphor_can_withdraw_proposal(self):
-        text='Vou receitar claritromicina. Retiro essa proposta.'
-        f=fact('A1','Retiro essa proposta.');f.update(section='plano',medication='claritromicina',medication_state='withdrawn')
-        result=validate_filter({'clinical':[f],'irrelevant':[]},[{'id':'A1','text':text,'speaker':'médico'}])
-        self.assertEqual(result['clinical'][0]['medication_state'],'withdrawn')
+    def test_unverifiable_role_evidence_is_ignored(self):
+        samples = {'V1': [{'id': 'A1', 'text': 'Diga-me o que o trouxe à consulta.'}],
+                   'V2': [{'id': 'A2', 'text': 'Tenho tosse há três dias.'}]}
+        claim = {'voice': 'V2', 'role': 'médico', 'segment_id': 'A1'}
+        self.assertEqual(validate_roles({'roles': [claim]}, samples, {}), {})
+
+    def test_word_timestamps_split_speakers_and_leave_overlap_unassigned(self):
+        segments = [{'text': 'Olá. Sim. Tenho tosse.', 'start': 0, 'end': 4,
+                     'words': [{'word': text, 'start': i, 'end': i + 0.8}
+                               for i, text in enumerate(['Olá.', ' Sim.', ' Tenho', ' tosse.'])]}]
+        turns = [SpeechTurn(0, 1.8, 0), SpeechTurn(1, 4, 1)]
+        result = align_speakers(segments, turns)
+        self.assertEqual([(row['text'], row['local_voice']) for row in result],
+                         [('Olá.', 0), ('Sim.', None), ('Tenho tosse.', 1)])
+
+    def test_conflicting_dialogue_marks_doubt_until_explicit_correction(self):
+        r = self.session(text='Tomo omeprazol.')
+        r.append_segment('Não tomo omeprazol.', 'doente', {'kind': 'test'})
+        first = dict(fact('A1', 'Tomo omeprazol.'), section='medicacao', medication='omeprazol', medication_state='current')
+        second = dict(fact('A2', 'Não tomo omeprazol.'), section='medicacao', medication='omeprazol', medication_state='not_current')
+        self.analyze(r, [first, second])
+        rows = [row for row in r.state['tracking']['medication'] if row['name'] == 'omeprazol']
+        self.assertEqual(rows[0]['status'], 'conflict')
+        self.assertEqual(len(rows[0]['evidence_ids']), 2)
+        r.append_segment('Correção: não tomo omeprazol.', 'doente', {'kind': 'test'})
+        correction = dict(second, segment_id='A3', quote='Correção: não tomo omeprazol.')
+        self.analyze(r, [first, second, correction])
+        row = next(row for row in r.state['tracking']['medication'] if row['name'] == 'omeprazol')
+        self.assertEqual(row['status'], 'not_current')
+        self.assertEqual(len(row['evidence_ids']), 1)
+
+    def test_a_retrieved_name_without_dialogue_support_is_not_extracted(self):
+        f = dict(fact('A1', 'Retiro essa proposta.'), section='plano',
+                 medication='claritromicina', medication_state='withdrawn')
+        source = {'id': 'A1', 'speaker': 'médico', 'text': 'Retiro essa proposta.'}
+        result = validate_filter({'clinical': [f], 'irrelevant': []}, [source], infer_catalog=True)
+        self.assertIsNone(result['clinical'][0]['medication_state'])
 
     def test_future_proposal_remains_proposal_not_taking(self):
         text='Vou propor claritromicina.';f=fact('A1',text);f.update(section='plano',assertion='future',medication='claritromicina',medication_state='proposed')
@@ -159,13 +206,26 @@ class AudioChecks(unittest.TestCase):
         x=validate_filter({'clinical':[f],'irrelevant':[]},[{'id':'A1','text':f['quote'],'speaker':'doente'}],infer_catalog=True)
         self.assertEqual(x['clinical'][0]['assertion'],'uncertain')
 
-    def test_explicit_plan_withdrawal_survives_model_omission(self):
-        source={'id':'A1','speaker':'médico','text':'Vou propor claritromicina. Afinal, retiro essa proposta.'}
-        with patch('local_models._filter',return_value=filtered([])):
-            result=_filter_sentences([source])
-        self.assertEqual(result['clinical'][0]['medication_state'],'withdrawn')
-        self.assertEqual(result['clinical'][0]['extraction_source'],'explicit_plan_correction_guard')
-        self.assertEqual(result['guard_added_count'],1)
+    def test_history_is_passed_to_the_local_extractor_with_its_source(self):
+        r = self.session(text='Ainda tomo ticagrelor.')
+        with patch('audio_live.clinical_filter', return_value=filtered([])) as model:
+            r.analyze()
+        notes = model.call_args.args[1]
+        self.assertIn('PT-V01-H2', {n['note_id'] for n in notes})
+        self.assertTrue(all(n['evidence_ids'] and n['text'] for n in notes))
+        self.assertEqual(r.state['clinical_filter']['retrieved_note_ids'], [n['note_id'] for n in notes])
+
+    def test_named_allergy_uncertainty_keeps_its_quote_and_source(self):
+        text = 'Não sei se sou alérgico ao látex.'
+        r = self.session(text=text)
+        f = dict(fact('A1', text), section='alergias', assertion='uncertain',
+                 allergen='látex', allergy_state='unknown')
+        self.analyze(r, [f])
+        row = next(row for row in r.state['tracking']['allergies'] if row['name'] == 'látex')
+        self.assertEqual(row['status'], 'unknown')
+        source = next(e for e in r.state['evidence'] if f"{e['event_id']}@{e['revision']}" in row['evidence_ids'])
+        self.assertEqual(source['text'], text)
+        self.assertEqual(source['evidence_ids'], ['A1@1'])
 
     def test_long_consultation_review_does_not_drop_facts_after_eighty(self):
         sentences=[f'Tenho tosse, relato número {i}.' for i in range(95)]
@@ -180,7 +240,7 @@ class AudioChecks(unittest.TestCase):
     def test_long_recording_segment_limit_rejects_before_partial_mutation(self):
         r=AudioConsultation()
         with patch('audio_live.transcribe',return_value={'segments':[{'text':'Tosse.','start':0,'end':1}]*(MAX_SEGMENTS+1),'duration_seconds':600,'elapsed_ms':1}):
-            with self.assertRaisesRegex(ValueError,'Demasiados segmentos'):r.add_audio(b'unit-test','doente','too-many')
+            with self.assertRaisesRegex(ValueError,'Demasiados segmentos'):r.add_audio(b'unit-test','too-many')
         self.assertFalse(r.segments);self.assertFalse(r.uploads)
 
     def test_excessive_manual_review_is_rejected_without_silent_truncation(self):

@@ -36,14 +36,19 @@ def main():
         'negated-plan': ('V01: o médico diz que não vai receitar o medicamento', overlays, [current,
              segment('L2', 'Não vou receitar claritromicina.', 25, 'médico')]),
     }
-    definitions['complete-consultation'] = ('V01: da queixa ao plano final', overlays, [
+    definitions['allergy-correction'] = ('V01: relato e correção de uma alergia', overlays, [
+        segment('A1', 'Sou alérgico à penicilina.', 10),
+        segment('A1', 'Correção: a penicilina não me provocou uma alergia.', 25, revision=2),
+    ])
+    definitions['complete-consultation'] = ('V01: da queixa ao registo revisto', overlays, [
         segment('C1', 'Vim porque tenho tosse e o nariz a pingar há três dias. Não tenho febre, falta de ar nem dor no peito.', 0),
-        current, proposal, segment('L2', 'Afinal, não vou receitar claritromicina.', 40, 'médico', 2),
+        current, segment('A1', 'Sou alérgico à penicilina.', 25),
+        segment('L1', 'Enganei-me: já não tomo ticagrelor.', 40, revision=2),
         segment('C2', 'Depois de o observar, não encontro sinais que justifiquem um antibiótico neste momento. Como tem um problema cardíaco no historial, vamos acompanhar a evolução de perto.', 50, 'médico'),
         segment('C3', 'O plano é aliviar os sintomas: descansar e manter a ingestão habitual de líquidos, respeitando alguma restrição que já lhe tenha sido indicada. Hoje não vou receitar um antibiótico.', 70, 'médico'),
         segment('C4', 'Vamos voltar a avaliar a situação dentro de 48 horas. Se piorar entretanto, deve procurar avaliação antes dessa altura.', 85, 'médico'),
         segment('C5', 'Se tiver falta de ar, dor no peito, confusão ou ficar muito pior, procure ajuda médica urgente. Vou deixar estas indicações no resumo da consulta.', 100, 'médico'),
-        segment('C6', 'Percebi. Não vou começar a claritromicina e sei quando devo voltar ou procurar ajuda mais cedo.', 115, 'doente'),
+        segment('C6', 'Percebi. Sei quando devo voltar ou procurar ajuda mais cedo.', 115, 'doente'),
     ])
     save('scenarios.json', {k: {'title': title, 'scenario_family': 'V01', 'split': 'development_only',
                                'clinical_review': 'pending', 'patient_id': PATIENT,

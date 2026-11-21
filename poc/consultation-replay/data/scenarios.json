@@ -398,8 +398,72 @@
       }
     ]
   },
+  "allergy-correction": {
+    "title": "V01: relato e correção de uma alergia",
+    "scenario_family": "V01",
+    "split": "development_only",
+    "clinical_review": "pending",
+    "patient_id": "3428c73d-cb8d-c081-e31c-bfee397eb4bb",
+    "encounter_id": "V01-CONSULTA",
+    "start_at": "2026-10-31T10:00:00Z",
+    "history_overlay": [
+      {
+        "patient_id": "3428c73d-cb8d-c081-e31c-bfee397eb4bb",
+        "encounter_id": "V01-CONSULTA",
+        "event_id": "V01-H1",
+        "revision": 1,
+        "speaker": "author",
+        "effective_at": "2026-09-05T12:00:00Z",
+        "available_at": "2026-09-05T12:00:00Z",
+        "origin": "authored_pt_scenario",
+        "kind": "prescription",
+        "ingredient": "ticagrelor",
+        "clinical_review": "pending",
+        "text": "Há uma receita de ticagrelor neste exemplo. A receita não confirma se o doente o toma hoje."
+      },
+      {
+        "patient_id": "3428c73d-cb8d-c081-e31c-bfee397eb4bb",
+        "encounter_id": "V01-CONSULTA",
+        "event_id": "V01-H2",
+        "revision": 1,
+        "speaker": "author",
+        "effective_at": "2026-10-15T12:00:00Z",
+        "available_at": "2026-10-15T12:00:00Z",
+        "origin": "authored_pt_scenario",
+        "kind": "exposure",
+        "ingredient": "ticagrelor",
+        "clinical_review": "pending",
+        "value": "current",
+        "text": "Em 15 de outubro, o doente disse que ainda tomava ticagrelor. É preciso confirmar se continua a tomá-lo hoje."
+      }
+    ],
+    "segments": [
+      {
+        "patient_id": "3428c73d-cb8d-c081-e31c-bfee397eb4bb",
+        "encounter_id": "V01-CONSULTA",
+        "event_id": "A1",
+        "revision": 1,
+        "speaker": "doente",
+        "text": "Sou alérgico à penicilina.",
+        "effective_at": "2026-10-31T10:00:10Z",
+        "available_at": "2026-10-31T10:00:10Z",
+        "origin": "authored_pt_dialogue"
+      },
+      {
+        "patient_id": "3428c73d-cb8d-c081-e31c-bfee397eb4bb",
+        "encounter_id": "V01-CONSULTA",
+        "event_id": "A1",
+        "revision": 2,
+        "speaker": "doente",
+        "text": "Correção: a penicilina não me provocou uma alergia.",
+        "effective_at": "2026-10-31T10:00:25Z",
+        "available_at": "2026-10-31T10:00:25Z",
+        "origin": "authored_pt_dialogue"
+      }
+    ]
+  },
   "complete-consultation": {
-    "title": "V01: da queixa ao plano final",
+    "title": "V01: da queixa ao registo revisto",
     "scenario_family": "V01",
     "split": "development_only",
     "clinical_review": "pending",
@@ -463,10 +527,10 @@
       {
         "patient_id": "3428c73d-cb8d-c081-e31c-bfee397eb4bb",
         "encounter_id": "V01-CONSULTA",
-        "event_id": "L2",
+        "event_id": "A1",
         "revision": 1,
-        "speaker": "médico",
-        "text": "Estou a pensar receitar claritromicina.",
+        "speaker": "doente",
+        "text": "Sou alérgico à penicilina.",
         "effective_at": "2026-10-31T10:00:25Z",
         "available_at": "2026-10-31T10:00:25Z",
         "origin": "authored_pt_dialogue"
@@ -474,10 +538,10 @@
       {
         "patient_id": "3428c73d-cb8d-c081-e31c-bfee397eb4bb",
         "encounter_id": "V01-CONSULTA",
-        "event_id": "L2",
+        "event_id": "L1",
         "revision": 2,
-        "speaker": "médico",
-        "text": "Afinal, não vou receitar claritromicina.",
+        "speaker": "doente",
+        "text": "Enganei-me: já não tomo ticagrelor.",
         "effective_at": "2026-10-31T10:00:40Z",
         "available_at": "2026-10-31T10:00:40Z",
         "origin": "authored_pt_dialogue"
@@ -532,7 +596,7 @@
         "event_id": "C6",
         "revision": 1,
         "speaker": "doente",
-        "text": "Percebi. Não vou começar a claritromicina e sei quando devo voltar ou procurar ajuda mais cedo.",
+        "text": "Percebi. Sei quando devo voltar ou procurar ajuda mais cedo.",
         "effective_at": "2026-10-31T10:01:55Z",
         "available_at": "2026-10-31T10:01:55Z",
         "origin": "authored_pt_dialogue"

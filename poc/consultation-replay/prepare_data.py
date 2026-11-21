@@ -14,7 +14,6 @@ PATIENT = '3428c73d-cb8d-c081-e31c-bfee397eb4bb'
 SOURCES = {
     'synthea.zip': ('https://synthetichealth.github.io/synthea-sample-data/downloads/latest/synthea_sample_data_csv_latest.zip', '990d52064037bbf83d10f13163da428964b56ae673b7f39bf549d78c1e7eda16'),
     'nhs-notes.csv': ('https://huggingface.co/datasets/NHSEDataScience/synthetic_clinical_notes/resolve/d7d81d80e9fbac31d0b12cf376c19107eeab4fa4/silver/synthetic_clinical_notes.csv', '2b33c63308c3dcdb6542d23b926acc570c235215eacc6975ac8b5879fca43299'),
-    'brilique.pdf': ('https://www.ema.europa.eu/pt/documents/product-information/brilique-epar-product-information_pt.pdf', '866e73f59dcb4a4f8fede6c24b7a22b00d9f1b1df52c7131740df71062d1ec33'),
 }
 
 def digest(b):
@@ -122,15 +121,6 @@ def main():
                                  'nhs_style': style})
     save('history.json', {'patient': {'id': PATIENT, 'birth_date': p['BIRTHDATE'], 'display': 'Doente sintético V01'}, 'events': history})
     save('notes-pt.json', notes)
-    # Store metadata and a short original paraphrase, not the source publication.
-    save('rules.json', [{'rule_id': 'R01', 'exposure': 'ticagrelor', 'proposed': 'claritromicina',
-                         'category': 'contraindication', 'review': 'pending',
-                         'source_id': 'PT07', 'title': 'Brilique — informação do medicamento em português',
-                         'url': 'https://www.ema.europa.eu/pt/documents/product-information/brilique-epar-product-information_pt.pdf',
-                         'sections': ['4.3', '4.5'], 'pages': [3, 6],
-                         'sha256': SOURCES['brilique.pdf'][1],
-                         'checked_date': '2026-10-31',
-                         'summary_pt': 'A associação de ticagrelor com claritromicina é contraindicada no RCM.'}])
     print(f'Prepared {len(history)} source events and {len(notes)} PT notes for one development patient.')
 
 if __name__ == '__main__':

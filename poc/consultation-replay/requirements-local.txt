@@ -1,3 +1,5 @@
+-r requirements-semantic.txt
+
 annotated-doc==0.0.5
 anyio==4.16.0
 certifi==2026.10.23
@@ -37,6 +39,7 @@ safetensors==0.8.0
 scipy==1.18.1
 sentencepiece==0.2.3
 setuptools==84.2.1
+sherpa-onnx==1.12.40
 shellingham==1.5.4
 sympy==1.14.0
 tiktoken==0.14.0

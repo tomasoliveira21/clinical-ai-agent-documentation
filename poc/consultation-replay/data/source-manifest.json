@@ -11,12 +11,6 @@
       "url": "https://huggingface.co/datasets/NHSEDataScience/synthetic_clinical_notes/resolve/d7d81d80e9fbac31d0b12cf376c19107eeab4fa4/silver/synthetic_clinical_notes.csv",
       "sha256": "2b33c63308c3dcdb6542d23b926acc570c235215eacc6975ac8b5879fca43299",
       "retrieved_date": "2026-10-31"
-    },
-    {
-      "file": "brilique.pdf",
-      "url": "https://www.ema.europa.eu/pt/documents/product-information/brilique-epar-product-information_pt.pdf",
-      "sha256": "866e73f59dcb4a4f8fede6c24b7a22b00d9f1b1df52c7131740df71062d1ec33",
-      "retrieved_date": "2026-10-31"
     }
   ],
   "counts": {

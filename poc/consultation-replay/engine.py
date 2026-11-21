@@ -1,23 +1,18 @@
-"""Bounded deterministic replay. No model, audio, diagnosis or treatment selection."""
+"""Deterministic consultation replay using the module 2 tracking pipeline."""
 import asyncio
 from copy import deepcopy
-from datetime import datetime, timezone
 import json
 from pathlib import Path
 from time import perf_counter
+
+from history_graph import build_graph, query_ids
+from tracking import evidence_ref, explicit_change, instant, track, tracking_changes
 
 ROOT = Path(__file__).resolve().parent
 
 
 def read(name):
     return json.loads((ROOT / 'data' / name).read_text())
-
-
-def instant(value):
-    t = datetime.fromisoformat(value.replace('Z', '+00:00'))
-    if t.tzinfo is None:
-        raise ValueError('Timezone required')
-    return t
 
 
 def eligible(event, patient_id, cutoff):
@@ -47,6 +42,12 @@ GRAMMAR.update({
 })
 
 
+GRAMMAR.update({
+    'Sou alérgico à penicilina.': ('allergy_report', 'reported', 'doente'),
+    'Não sei se tenho alergia à penicilina.': ('allergy_report', 'unknown', 'doente'),
+    'Correção: a penicilina não me provocou uma alergia.': ('allergy_report', 'refuted', 'doente'),
+})
+
 # Authored consultation context and the doctor's final plan are preserved as statements.
 CLINICAL_KINDS = {'consultation_reason', 'clinical_assessment', 'care_plan', 'follow_up', 'safety_net', 'patient_acknowledgement'}
 GRAMMAR.update({
@@ -55,7 +56,7 @@ GRAMMAR.update({
     'O plano é aliviar os sintomas: descansar e manter a ingestão habitual de líquidos, respeitando alguma restrição que já lhe tenha sido indicada. Hoje não vou receitar um antibiótico.': ('care_plan', 'documented', 'médico'),
     'Vamos voltar a avaliar a situação dentro de 48 horas. Se piorar entretanto, deve procurar avaliação antes dessa altura.': ('follow_up', 'documented', 'médico'),
     'Se tiver falta de ar, dor no peito, confusão ou ficar muito pior, procure ajuda médica urgente. Vou deixar estas indicações no resumo da consulta.': ('safety_net', 'documented', 'médico'),
-    'Percebi. Não vou começar a claritromicina e sei quando devo voltar ou procurar ajuda mais cedo.': ('patient_acknowledgement', 'documented', 'doente'),
+    'Percebi. Sei quando devo voltar ou procurar ajuda mais cedo.': ('patient_acknowledgement', 'documented', 'doente'),
 })
 
 
@@ -66,12 +67,14 @@ async def consultation_agent(segment):
         return {'assertions': [], 'unparsed': True}
     kind, value, _ = match
     return {'assertions': [deepcopy(segment) | {'kind': kind, 'value': value,
-                            **({'ingredient': 'ticagrelor' if kind == 'exposure' else 'claritromicina'} if kind in ('exposure', 'proposal') else {})}],
+                            'corrects_prior': explicit_change(segment['text']),
+                            **({'ingredient': 'ticagrelor'} if kind == 'exposure' else
+                               {'ingredient': 'claritromicina'} if kind == 'proposal' else
+                               {'allergen': 'penicilina'} if kind == 'allergy_report' else {})}],
             'unparsed': False}
 
 
-async def history_agent(history, notes, patient_id, cutoff):
-    await asyncio.sleep(0)
+def available_history(history, notes, patient_id, cutoff):
     events = [deepcopy(e) for e in history if eligible(e, patient_id, cutoff)]
     # A stop dated in the future is also hidden until the assumed stop availability.
     for e in events:
@@ -80,24 +83,18 @@ async def history_agent(history, notes, patient_id, cutoff):
     ids = {e['event_id'] for e in events}
     selected = [deepcopy(n) for n in notes if n['patient_id'] == patient_id
                 and instant(n['available_at']) <= instant(cutoff) and set(n['evidence_ids']) <= ids]
-    # Bounded structured/lexical retrieval for one ingredient. No vector/LLM RAG claim.
-    relevant = [e for e in events if e.get('ingredient') == 'ticagrelor']
-    relevant_ids = {e['event_id'] for e in relevant}
-    return {'events': relevant, 'notes': [n for n in selected if set(n['evidence_ids']) & relevant_ids],
-            'eligible_event_count': len(events)}
+    return events, selected
 
 
-def exposure_at(assertions, cutoff):
-    reports = [e for e in assertions if e.get('kind') == 'exposure'
-               and e.get('ingredient') == 'ticagrelor' and instant(e['effective_at']) <= instant(cutoff)]
-    if not reports:
-        return {'value': 'unknown', 'evidence_ids': [], 'reason': 'Há um registo de medicamento, mas não sabemos se o doente ainda o toma.'}
-    latest_time = max(instant(e['effective_at']) for e in reports)
-    latest = [e for e in reports if instant(e['effective_at']) == latest_time]
-    values = {e['value'] for e in latest}
-    value = next(iter(values)) if len(values) == 1 else 'conflict'
-    return {'value': value, 'evidence_ids': [e['event_id'] + '@' + str(e['revision']) for e in latest],
-            'reason': 'Esta informação vem do que está escrito ou do que o doente disse; falta revisão clínica.'}
+def retrieve_history(history, notes, patient_id, cutoff, graph=None):
+    """Return the JSON source records selected by SPARQL for this patient and time."""
+    if graph is None:
+        graph = build_graph(history, notes)
+    ids = query_ids(graph, patient_id, cutoff)
+    events, selected = available_history(history, notes, patient_id, cutoff)
+    records = [event for event in events if evidence_ref(event) in ids]
+    record_ids = {event['event_id'] for event in records}
+    return {'events': records, 'notes': [note for note in selected if set(note['evidence_ids']) <= record_ids]}
 
 
 class Replay:
@@ -114,18 +111,17 @@ class Replay:
             self.notes.append({'note_id': 'PT-' + e['event_id'], 'patient_id': e['patient_id'],
                                'available_at': e['available_at'], 'evidence_ids': [e['event_id']],
                                'text': e['text'], 'clinical_review': 'pending'})
-        self.rules = read('rules.json')
+        self.graph = build_graph(self.history, self.notes)
         self.index = 0
         self.assertions = {}
         self.revisions = {}
         self.dialogue = []
         self.audit = []
-        self.active_alert = None
         self.transitions = []
         self.state = {'scenario': self.name, 'title': self.case['title'], 'step': 0,
                       'total': len(self.case['segments']), 'status': 'ready', 'dialogue': [],
-                      'alerts': [], 'transitions': [], 'evidence': [], 'notes': [],
-                      'notice': 'PoC determinística • dados sintéticos • regras e casos por validar clinicamente'}
+                      'tracking': {'medication': [], 'allergies': []}, 'transitions': [], 'evidence': [], 'notes': [],
+                      'notice': 'Guião determinístico · dados sintéticos · acompanhamento com fontes'}
 
     async def step(self):
         if self.index >= len(self.case['segments']):
@@ -147,59 +143,29 @@ class Replay:
         self.state['status'] = 'updating'
         started = perf_counter()
         self.audit.append({'action': 'retrieval_pending', 'at': cutoff, 'event_id': key})
-        # Neither task receives future stream segments, labels or reference answers.
-        a, b = await asyncio.gather(consultation_agent(s), history_agent(self.history, self.notes, patient, cutoff))
+        # Both inputs are bounded by the information available at this point in the replay.
+        a = await consultation_agent(s)
+        b = retrieve_history(self.history, self.notes, patient, cutoff, self.graph)
         self.revisions[key] = s
         self.assertions[key] = a['assertions']  # Replaces even when the revision cannot be parsed.
         self.dialogue.append(s)
         stream_assertions = [x for group in self.assertions.values() for x in group]
         evidence = b['events'] + stream_assertions
-        exposure = exposure_at(evidence, cutoff)
-        plans = [x for x in stream_assertions if x['kind'] == 'proposal']
-        plan = max(plans, key=lambda e: instant(e['available_at']), default=None)
-        # Any currently unparsed revision makes this bounded assessment incomplete.
-        unsupported = any(GRAMMAR.get(r['text']) is None or GRAMMAR[r['text']][2] != r['speaker']
-                          for r in self.revisions.values())
-        rule = self.rules[0]
-        proposal = plan is not None and plan['value'] == 'proposed'
-        label = 'indeterminate'
-        if not unsupported and proposal:
-            label = 'trigger' if exposure['value'] == 'current' else ('non-trigger' if exposure['value'] == 'not_current' else 'indeterminate')
-        elif not unsupported and plan and plan['value'] == 'withdrawn':
-            label = 'non-trigger'
-        new_alert = None
-        if label == 'trigger':
-            source = next(e for e in evidence if f"{e['event_id']}@{e['revision']}" in exposure['evidence_ids'])
-            message = 'O doente diz que toma ticagrelor e o médico está a pensar receitar claritromicina. É preciso rever esta combinação.'
-            if source['origin'] == 'authored_pt_scenario':
-                date = instant(source['effective_at']).astimezone(timezone.utc).strftime('%d/%m/%Y')
-                message = f'Na nota de {date}, o doente disse que tomava ticagrelor. O médico pondera claritromicina. É preciso rever esta combinação e confirmar a toma de hoje.'
-            new_alert = {'alert_id': f'{patient}:{encounter}:R01', 'rule_id': 'R01',
-                         'category': rule['category'], 'clinical_review': 'pending',
-                         'message': message,
-                         'evidence_ids': exposure['evidence_ids'] + [plan['event_id'] + '@' + str(plan['revision'])],
-                         'source': rule}
-        transition = None
-        if new_alert and self.active_alert is None:
-            transition = 'activated'
-        elif new_alert and new_alert != self.active_alert:
-            transition = 'updated'
-        elif not new_alert and self.active_alert:
-            transition = 'withdrawn'
-        if transition:
-            self.transitions.append({'action': transition, 'at': cutoff,
-                                     'alert_id': (new_alert or self.active_alert)['alert_id'], 'label': label})
-        self.active_alert = new_alert
+        tracking = track(evidence, cutoff, self.case['start_at'])
+        before = self.state['tracking']
+        if not self.index:
+            initial = retrieve_history(self.history, self.notes, patient, self.case['start_at'], self.graph)
+            before = track(initial['events'], self.case['start_at'], self.case['start_at'])
+        self.transitions.extend(tracking_changes(before, tracking, cutoff))
+        unsupported = any(not self.assertions[event_id] for event_id in self.revisions)
         self.index += 1
         self.audit.append({'action': 'recomputed', 'at': cutoff, 'event_id': key, 'revision': s['revision'],
-                           'label': label, 'elapsed_ms': round((perf_counter()-started)*1000, 3),
-                           'eligible_event_count': b['eligible_event_count'], 'unparsed': a['unparsed']})
-        self.state = self.state | {'step': self.index, 'cutoff': cutoff, 'status': 'incomplete' if label == 'indeterminate' else 'updated',
-                                  'label': label, 'exposure': exposure, 'dialogue': deepcopy(self.dialogue),
-                                  'alerts': [new_alert] if new_alert else [], 'transitions': deepcopy(self.transitions),
-                                  'evidence': evidence, 'notes': b['notes'], 'audit': deepcopy(self.audit),
-                                  'unsupported_input': unsupported,
-                                  'assessment': 'Avaliação limitada à regra R01; não constitui uma declaração geral de segurança.'}
+                           'elapsed_ms': round((perf_counter()-started)*1000, 3),
+                           'eligible_event_count': len(b['events']), 'unparsed': a['unparsed']})
+        self.state |= {'step': self.index, 'cutoff': cutoff, 'status': 'incomplete' if unsupported else 'updated',
+                       'tracking': tracking, 'dialogue': deepcopy(self.dialogue),
+                       'transitions': deepcopy(self.transitions), 'evidence': evidence, 'notes': b['notes'],
+                       'audit': deepcopy(self.audit), 'unsupported_input': unsupported}
         return deepcopy(self.state)
 
     async def run(self):
@@ -217,7 +183,8 @@ if __name__ == '__main__':
     args = parser.parse_args()
     states = asyncio.run(Replay(args.scenario).run())
     for s in states:
-        print(f"{s['cutoff']} | {s['label']:13} | alertas={len(s['alerts'])} | toma={s['exposure']['value']}")
+        changes = [f"{row['name']}: {row['status']}" for row in s['transitions'] if row['at'] == s['cutoff']]
+        print(s['cutoff'], '·', '; '.join(changes) or 'Sem alterações ao estado documentado')
     if args.output:
         args.output.parent.mkdir(parents=True, exist_ok=True)
         args.output.write_text(json.dumps(states, ensure_ascii=False, indent=2) + '\n')
