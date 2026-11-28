@@ -6,7 +6,7 @@ from unittest.mock import patch
 from audio_live import AudioConsultation
 from fhir_export import check_document
 from local_models import validate_filter, validate_roles, ModelError, bounded_segments
-from speaker_diarization import SpeechTurn, align_speakers
+from speaker_diarization import SpeechTurn, VoiceTracker, align_speakers, split_at_pauses
 from audio_limits import MAX_SEGMENTS,MAX_CLINICAL_FACTS
 
 
@@ -145,6 +145,37 @@ class AudioChecks(unittest.TestCase):
         self.assertEqual(result['segments'][-1]['role_evidence']['segment_id'], 'A2')
         self.assertEqual([s['speaker'] for s in model.call_args.args[0]], ['médico', 'doente', 'doente'])
         self.assertEqual(result['segments'][-1]['previous_revisions'][0]['speaker'], 'por identificar')
+
+    def test_pause_boundaries_do_not_inherit_a_merged_speaker_label(self):
+        pieces = split_at_pauses([SpeechTurn(0, 10, 0)], [3, 7])
+        self.assertEqual([(p.start, p.end) for p in pieces], [(0, 3), (3, 7), (7, 10)])
+        self.assertEqual(len({p.speaker for p in pieces}), 3)
+
+    def test_voice_matching_leaves_borderline_and_simultaneous_turns_unresolved(self):
+        voices = VoiceTracker()
+        self.assertEqual(voices.match({0: (1, 0), 1: (0, 1)}), {0: 'V1', 1: 'V2'})
+        self.assertEqual(voices.match({2: (1, 1)}), {})
+        utterances = {3: (1, 0), 4: (1, 0), 5: (1, 0)}
+        times = {3: (0, 2), 4: (1, 3), 5: (4, 6)}
+        self.assertEqual(voices.match(utterances, times), {3: 'V1', 5: 'V1'})
+
+    def test_manual_role_conflict_prevents_automatic_reuse_of_mixed_voice(self):
+        audio = AudioConsultation()
+        quote = 'Vou observar o joelho.'
+        audio.append_segment(quote, 'por identificar', {}, voice_id='V1')
+        audio.append_segment('Também tenho uma nota.', 'por identificar', {}, voice_id='V1')
+        inferred = {'V1': {'role': 'médico', 'segment_id': 'A1', 'quote': quote}}
+        with patch('audio_live.speaker_roles', return_value=inferred):
+            audio.segments, audio.voice_roles = audio.identify_speakers()
+        self.assertEqual(audio.segments[1]['speaker'], 'médico')
+        edits = [{'id': row['id'], 'text': row['text'], 'speaker': 'médico' if n == 0 else 'doente'}
+                 for n, row in enumerate(audio.segments)]
+        audio.edit(edits)
+        with patch('audio_live.speaker_roles') as infer_again:
+            audio.segments, audio.voice_roles = audio.identify_speakers()
+        infer_again.assert_not_called()
+        self.assertEqual([row['speaker'] for row in audio.segments], ['por identificar', 'doente'])
+        self.assertEqual(audio.voice_roles, {})
 
     def test_unverifiable_role_evidence_is_ignored(self):
         samples = {'V1': [{'id': 'A1', 'text': 'Diga-me o que o trouxe à consulta.'}],

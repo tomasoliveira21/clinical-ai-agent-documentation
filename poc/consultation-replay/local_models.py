@@ -11,7 +11,7 @@ import time
 import wave
 import unicodedata
 from terminology import BY_ID
-from speaker_diarization import SEGMENTATION, EMBEDDING, align_speakers, diarize
+from speaker_diarization import SEGMENTATION, align_speakers, diarize, embedding_path
 from audio_limits import MAX_AUDIO_BYTES,MAX_AUDIO_SECONDS,MAX_CLINICAL_FACTS,TRANSCRIBE_TIMEOUT_SECONDS,FILTER_TIMEOUT_SECONDS
 
 ROOT=Path(__file__).resolve().parent
@@ -32,13 +32,14 @@ def status():
         return (folder/'config.json').exists() and any((folder/f).is_file() and (folder/f).stat().st_size==expected.get(f) for f in ('model.safetensors','weights.npz'))
     packages=all(importlib.util.find_spec(x) for x in ('mlx_lm','mlx_whisper','imageio_ffmpeg'))
     asr=bool(packages and installed('whisper-small'));llm=bool(packages and installed('clinical-filter-7b'))
-    voices = bool(importlib.util.find_spec('sherpa_onnx') and all(
-        (SPEAKER_MODEL_DIR / name).is_file() for name in (SEGMENTATION, EMBEDDING)
-    ))
+    voices = bool(importlib.util.find_spec('sherpa_onnx')
+                  and (SPEAKER_MODEL_DIR / SEGMENTATION).is_file()
+                  and embedding_path(SPEAKER_MODEL_DIR).is_file())
     ready = asr and llm and voices
     return {'ready':ready,'transcriber_ready':asr,'filter_ready':llm,'diarization_ready':voices,'local':True,
             'transcriber':'Whisper small (MLX)', 'filter':'Qwen2.5-7B-Instruct 4-bit (MLX)',
             'speaker_detection':'Sherpa-ONNX e identificação local dos papéis pela conversa',
+            'speaker_embedding_model':embedding_path(SPEAKER_MODEL_DIR).name if voices else None,
             'max_audio_bytes':MAX_AUDIO_BYTES,'max_audio_seconds':MAX_AUDIO_SECONDS,'recording_block_seconds':12,
             'detail':'Modelos locais disponíveis.' if ready else 'Execute setup-local.sh para instalar os modelos e iniciar com o ambiente local.'}
 
@@ -79,7 +80,8 @@ def _transcribe(blob):
         segments = bounded_segments(result.get('segments', []), duration)
         turns, embeddings = diarize(audio, SPEAKER_MODEL_DIR) if segments else ([], {})
     return {'text':result.get('text','').strip(),'segments':align_speakers(segments, turns),
-            'voices':embeddings,'duration_seconds':round(duration,2),
+            'voices':embeddings,'voice_intervals':{t.speaker: (t.start, t.end) for t in turns},
+            'duration_seconds':round(duration,2),
             'elapsed_ms':round(1000*(time.perf_counter()-started))}
 
 

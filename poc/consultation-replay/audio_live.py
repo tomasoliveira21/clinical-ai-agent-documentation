@@ -45,7 +45,7 @@ class AudioConsultation:
         if len(self.segments)>=MAX_SEGMENTS:raise ValueError('Limite de segmentos desta demonstração atingido.')
         result=transcribe(blob)
         if len(self.segments)+len(result['segments'])>MAX_SEGMENTS:raise ValueError('Demasiados segmentos; divida a gravação em consultas separadas.')
-        voices = self.voices.match(result.get('voices', {}))
+        voices = self.voices.match(result.get('voices', {}), result.get('voice_intervals'))
         for segment in result['segments']:
             voice = voices.get(segment.get('local_voice'))
             self.append_segment(segment['text'], 'por identificar', {
@@ -113,15 +113,34 @@ class AudioConsultation:
 
     def identify_speakers(self):
         by_id = {segment['id']: segment for segment in self.segments}
+        manual_roles = {}
+        blocked = set()
+        for segment in self.segments:
+            voice = segment.get('voice_id')
+            if not voice or segment['speaker_source'] != 'manual_review':
+                continue
+            role = segment['speaker']
+            manual_roles.setdefault(voice, set()).add(role)
+            if role == 'por identificar' or any(
+                item.get('speaker_source') == 'inferred' and item['speaker'] != role
+                for item in segment.get('previous_revisions', [])
+            ):
+                # A correction can indicate a mixed acoustic group. Do not spread a role to its other turns.
+                blocked.add(voice)
+        blocked.update(voice for voice, roles in manual_roles.items() if len(roles) > 1)
         known = {}
         for voice, evidence in self.voice_roles.items():
             source = by_id.get(evidence['segment_id'])
-            if (source and source.get('voice_id') == voice and evidence['quote'] in source['text']
-                    and (source['speaker_source'] != 'manual_review' or source['speaker'] == evidence['role'])):
+            if (voice not in blocked and source and source.get('voice_id') == voice
+                    and evidence['quote'] in source['text']
+                    and (voice not in manual_roles or evidence['role'] in manual_roles[voice])):
                 known[voice] = evidence
-        if any(segment.get('voice_id') and segment['voice_id'] not in known
-               for segment in self.segments):
-            known.update(speaker_roles(self.segments, {voice: e['role'] for voice, e in known.items()}))
+        eligible = [segment for segment in self.segments
+                    if segment.get('voice_id') and segment['voice_id'] not in blocked]
+        if any(segment['voice_id'] not in known for segment in eligible):
+            inferred = speaker_roles(eligible, {voice: evidence['role'] for voice, evidence in known.items()})
+            known.update((voice, evidence) for voice, evidence in inferred.items()
+                         if voice not in manual_roles or evidence['role'] in manual_roles[voice])
         segments = deepcopy(self.segments)
         for segment in segments:
             if segment['speaker_source'] in ('authored', 'manual_review'):

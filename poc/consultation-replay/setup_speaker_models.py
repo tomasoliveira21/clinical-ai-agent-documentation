@@ -5,6 +5,8 @@ from pathlib import Path
 import tarfile
 from urllib.request import urlopen
 
+from speaker_diarization import CAMPLUS
+
 ROOT = Path(__file__).resolve().parent
 RELEASES = 'https://github.com/k2-fsa/sherpa-onnx/releases/download/'
 ASSETS = {
@@ -13,10 +15,10 @@ ASSETS = {
         'sherpa-onnx-pyannote-segmentation-3-0/model.onnx',
         '220ad67ca923bef2fa91f2390c786097bf305bceb5e261d4af67b38e938e1079',
     ),
-    'speaker-embedding.onnx': (
-        'speaker-recongition-models/3dspeaker_speech_eres2net_base_sv_zh-cn_3dspeaker_16k.onnx',
+    CAMPLUS: (
+        'speaker-recongition-models/3dspeaker_speech_campplus_sv_zh_en_16k-common_advanced.onnx',
         None,
-        'f1ee61be04000b50392a63442e5dd9feaea7e81dddd494d3647cf1c3d88a1498',
+        '53cab20ba8f2eb2f6e2d89ecc18e88ef3222169b61b4419cbc13666744a4574b',
     ),
 }
 

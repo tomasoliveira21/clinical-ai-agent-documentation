@@ -8,7 +8,7 @@ A pergunta que orienta o spike é se conseguimos reconstruir o estado documentad
 
 ## Percurso da consulta
 
-1. O microfone capta a conversa em blocos de 12 segundos. O Whisper transcreve localmente e o modelo Qwen filtra a informação clínica. Sherpa-ONNX separa e associa vozes entre blocos. O Qwen distingue médico e utente pelo contexto de cada voz, com uma fala de suporte. Os segmentos ambíguos ficam por confirmar na interface e podem ser corrigidos.
+1. O microfone capta a conversa em blocos de 12 segundos. O Whisper transcreve localmente e o modelo Qwen filtra a informação clínica. Sherpa-ONNX deteta turnos de fala, separa-os também nas pausas e compara segmentos de voz isolados entre blocos. O Qwen distingue médico e utente pelo contexto de cada voz, com uma fala de suporte. Os segmentos ambíguos ficam por confirmar na interface e podem ser corrigidos.
 2. O SPARQL seleciona os registos de medicação e alergias do utente pela data do acontecimento e pela data em que ficaram disponíveis. O RAG combina pesquisa por palavras e por menções explícitas com similaridade vetorial entre a conversa recente e as notas elegíveis. Os vetores são obtidos localmente a partir do Qwen instalado. O modelo recebe até seis notas como contexto. Cada extração da conversa continua a exigir uma citação exata da transcrição.
 3. Os registos em JSON conservam o utente, a data clínica, a data de disponibilidade, a referência de origem e as revisões. Na extração de áudio, o estado é associado ao momento em que a declaração foi ouvida. A citação conserva expressões temporais como «já não tomo».
 4. O algoritmo acompanha a toma referida, as suspensões, as alergias e as dúvidas. Assinala relatos contraditórios e revê o estado quando recebe uma correção explícita. Uma nota antiga aparece como histórica. Uma receita documenta a prescrição. A toma tem de ser sustentada por um relato próprio. A ausência de uma nota deixa a informação sobre alergias em aberto.
@@ -48,6 +48,12 @@ python -m unittest discover -s poc/consultation-replay -p 'test_*.py'
 ```
 
 Para comparar a recuperação original com o RAG híbrido, corra `poc/consultation-replay/.venv/bin/python poc/consultation-replay/evaluate_retrieval.py` na raiz do repositório. Os [seis exemplos sintéticos de recuperação](data/retrieval-reference.json) definem a nota relevante e incluem fontes de outro utente e de uma data posterior ao corte. O ensaio mede a proporção de referências recuperadas entre as primeiras três e seis notas e o tempo de recuperação. Nesta amostra, a recuperação entre as seis primeiras notas passou de 2 para 4 respostas corretas. Entre as três primeiras, ambos os métodos recuperaram 2.
+
+### Atribuição de intervenientes
+
+A associação acústica deixa por confirmar segmentos curtos, casos de sobreposição e comparações de voz ambíguas. O Qwen identifica os papéis de médico ou utente com apoio numa fala da mesma voz. Uma correção manual que contradiz uma atribuição a um grupo suspende a atribuição automática das restantes falas desse grupo.
+
+Para repetir o ensaio local, correr `poc/consultation-replay/.venv/bin/python poc/consultation-replay/evaluate_speakers.py` na raiz do repositório. O ensaio usa a [gravação sintética de dez minutos](data/audio-tests/consulta-v01-10min/README.md) e duas conversas geradas no Mac, com alternância de vozes, falas curtas, sobreposição, ruído e acompanhante. A opção `--live --case alternancia --case interrupcoes` mede também os papéis disponíveis à chegada de cada bloco. A precisão é calculada entre os segmentos atribuídos. A cobertura indica a proporção do tempo de fala de referência com etiqueta. As referências são sintéticas e os resultados descrevem apenas os ensaios executados.
 
 ## Beta local
 
