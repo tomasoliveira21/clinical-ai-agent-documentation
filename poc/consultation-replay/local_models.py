@@ -134,17 +134,22 @@ def _filter_sentences(segments, history=()):
     return _filter(units, segments, ids, history)
 
 
-def generate_json(messages, max_tokens, invalid_message):
+def clinical_model():
     global LLM
     if not status()['filter_ready']:
         raise ModelError(status()['detail'])
-    from mlx_lm import load, generate
+    if LLM is None:
+        from mlx_lm import load
+        _offline()
+        LLM = load(str(MODEL_DIR / 'clinical-filter-7b'))
+    return LLM
+
+
+def generate_json(messages, max_tokens, invalid_message):
+    from mlx_lm import generate
     from mlx_lm.sample_utils import make_sampler
 
-    _offline()
-    if LLM is None:
-        LLM = load(str(MODEL_DIR / 'clinical-filter-7b'))
-    model, tokenizer = LLM
+    model, tokenizer = clinical_model()
     prompt = tokenizer.apply_chat_template(messages, tokenize=False, add_generation_prompt=True)
     raw = generate(model, tokenizer, prompt=prompt, max_tokens=max_tokens,
                    sampler=make_sampler(temp=0), verbose=False)

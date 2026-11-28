@@ -3,11 +3,13 @@ from copy import deepcopy
 from datetime import datetime,timezone
 from hashlib import sha256
 import json
+import re
 import threading
 from engine import Replay, retrieve_history
 from tracking import explicit_change, instant, track, tracking_changes
 from fhir_export import Review
-from local_models import clinical_filter, transcribe, validate_filter, provenance, cited_name, speaker_roles
+from local_models import clinical_filter, transcribe, validate_filter, provenance, speaker_roles
+from hybrid_retrieval import rank_notes
 from speaker_diarization import VoiceTracker
 from terminology import checked_finding,display_finding
 from audio_limits import MAX_SEGMENTS,MAX_TRANSCRIPT_CHARS
@@ -17,10 +19,10 @@ def now():return datetime.now(timezone.utc).isoformat(timespec='microseconds').r
 
 
 class AudioConsultation:
-    def __init__(self):
-        base=Replay('complete-consultation')
+    def __init__(self, patient=None):
+        base = patient if patient is not None else Replay('complete-consultation')
         self.case={**base.case,'segments':[],'start_at':now(),'encounter_id':'AUDIO-'+now()}
-        self.case['title']='Consulta por áudio — doente sintético V01'
+        self.case['title'] = 'Consulta — ' + self.case.get('patient_display', 'Utente sintético V01')
         self.history=base.history;self.notes=base.notes;self.graph=base.graph
         self.voices = VoiceTracker()
         self.voice_roles = {}
@@ -64,6 +66,27 @@ class AudioConsultation:
         for s in segments:
             if not isinstance(s,dict) or s.get('speaker') not in ('médico','doente','por identificar') or not isinstance(s.get('text'),str) or not 0<len(s['text'])<=3000:raise ValueError('Segmento inválido.')
         for s in segments:self.append_segment(s['text'],s['speaker'],{'kind':'authored_text_test'})
+        return self.view()
+
+    def add_written(self, text):
+        if self.segments:
+            raise ValueError('Inicie uma nova consulta para escrever outra conversa.')
+        if not isinstance(text, str) or not 0 < len(text.strip()) <= MAX_TRANSCRIPT_CHARS:
+            raise ValueError(f'Escreva até {MAX_TRANSCRIPT_CHARS} caracteres.')
+        segments = []
+        for line in (line.strip() for line in text.splitlines() if line.strip()):
+            turn = re.fullmatch(r'(médic[oa]|medic[oa]|utente|doente|paciente)\s*:\s*(.*)', line, re.IGNORECASE)
+            if turn:
+                role = 'médico' if turn[1].casefold().startswith(('médic', 'medic')) else 'doente'
+                segments.append({'speaker': role, 'text': turn[2]})
+            elif segments:
+                segments[-1]['text'] = (segments[-1]['text'] + ' ' + line).strip()
+            else:
+                raise ValueError('Comece cada fala com «Médico:» ou «Utente:».')
+        if not 1 <= len(segments) <= MAX_SEGMENTS or any(not 0 < len(s['text']) <= 3000 for s in segments):
+            raise ValueError('Verifique se todas as falas têm texto e até 3 000 caracteres.')
+        for segment in segments:
+            self.append_segment(segment['text'], segment['speaker'], {'kind': 'written_consultation'})
         return self.view()
 
     def edit(self,segments):
@@ -112,23 +135,21 @@ class AudioConsultation:
         return segments, known
 
     def analyze(self):
-        if not self.segments:raise ValueError('Grave, carregue áudio ou use o exemplo de teste primeiro.')
+        if not self.segments:raise ValueError('Grave, carregue áudio ou escreva uma consulta primeiro.')
         if sum(len(s['text']) for s in self.segments)>MAX_TRANSCRIPT_CHARS:raise ValueError('A transcrição é demasiado longa para este modelo da PoC; teste uma consulta mais curta.')
         segments, roles = self.identify_speakers()
         cutoff = now()
         history = self.history_at(cutoff)
         dialogue = ' '.join(s['text'] for s in segments)
-        # Mentioned entities rank first. Unmentioned records can still support the displayed history.
-        mentioned = {e['event_id'] for e in history['events']
-                     if cited_name(e.get('ingredient') or e.get('allergen') or e.get('description'), dialogue)}
-        notes = sorted(history['notes'], key=lambda n: (bool(mentioned.intersection(n['evidence_ids'])),
-                                                        instant(n['available_at'])), reverse=True)
+        recent = ' '.join(s['text'] for s in segments[-4:])
+        notes, retrieval = rank_notes(dialogue, recent, history)
         context = [{'note_id': n['note_id'], 'available_at': n['available_at'],
-                    'evidence_ids': n['evidence_ids'], 'text': n['text'][:500]} for n in notes[:6]]
+                    'evidence_ids': n['evidence_ids'], 'text': n['text'][:500]} for n in notes]
         result = clinical_filter([{'id': s['id'], 'text': s['text'], 'speaker': s['speaker']}
                                   for s in segments], context)
         self.segments, self.voice_roles = segments, roles
         result['retrieved_note_ids'] = [n['note_id'] for n in context]
+        result['retrieval'] = retrieval
         self.result = result
         self.analyzed_version = self.version
         self._build_state(history, cutoff)
@@ -163,7 +184,7 @@ class AudioConsultation:
         previous=deepcopy(self.result)
         self.result={**revised,'model':previous['model'],'elapsed_ms':previous['elapsed_ms'],'manual_review_simulated':True,
                      'previous_extraction':previous.get('clinical',[]),
-                     'retrieved_note_ids':previous.get('retrieved_note_ids',[])}
+                     'retrieved_note_ids':previous.get('retrieved_note_ids',[]), 'retrieval':previous.get('retrieval',{})}
         self.version+=1;self.analyzed_version=self.version;self._build_state();return self.view()
 
     def _build_state(self, history=None, cutoff=None):
@@ -173,7 +194,8 @@ class AudioConsultation:
             history = self.history_at(cutoff)
         transcript=[{'patient_id':self.case['patient_id'],'encounter_id':self.case['encounter_id'],'event_id':s['id'],
                      'revision':s['revision'],'speaker':s['speaker'],'effective_at':s['available_at'],'available_at':s['available_at'],
-                     'text':s['text'],'original_text':s['original_text'],'kind':'transcript','origin':'audio_transcript','source':s['source'],
+                     'text':s['text'],'original_text':s['original_text'], 'kind':'transcript','origin':('written_consultation' if s['source'].get('kind') == 'written_consultation'
+                                                   else 'audio_transcript'), 'source':s['source'],
                      'previous_revisions':s.get('previous_revisions',[]), 'voice_id':s.get('voice_id'),
                      'speaker_source':s['speaker_source'], 'role_evidence':s.get('role_evidence')}
                     for s in self.segments]

@@ -1,0 +1,31 @@
+[
+  {
+    "code": "V02",
+    "label": "Utente sintético V02",
+    "records": [
+      {
+        "event_id": "V02-H1",
+        "kind": "allergy_report",
+        "allergen": "amoxicilina",
+        "value": "reported",
+        "text": "Na nota da consulta de imunoalergologia ficou registada uma alergia à amoxicilina.",
+        "effective_at": "2026-02-12T10:00:00Z",
+        "available_at": "2026-02-12T10:00:00Z"
+      }
+    ]
+  },
+  {
+    "code": "V03",
+    "label": "Utente sintético V03",
+    "records": [
+      {
+        "event_id": "V03-H2",
+        "kind": "prescription",
+        "ingredient": "apixabano",
+        "text": "A lista de medicação na alta hospitalar inclui apixabano.",
+        "effective_at": "2026-10-19T10:00:00Z",
+        "available_at": "2026-10-19T10:00:00Z"
+      }
+    ]
+  }
+]

@@ -11,3 +11,4 @@ reg:Prescription a owl:Class ; rdfs:subClassOf reg:MedicationEvidence .
 reg:MedicationRecord a owl:Class ; rdfs:subClassOf reg:MedicationEvidence .
 reg:AllergyRecord a owl:Class ; rdfs:subClassOf reg:AllergyEvidence .
 reg:AllergyReport a owl:Class ; rdfs:subClassOf reg:AllergyEvidence .
+reg:ConsultationNote a owl:Class ; rdfs:subClassOf reg:TrackingEvidence .

@@ -6,3 +6,6 @@ supplementary-cache/
 __pycache__/
 # Local virtual environments for proof-of-concept experiments.
 poc/**/.venv/
+
+# Runtime records from the local clinical beta.
+/poc/consultation-replay/local-data/

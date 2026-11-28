@@ -19,7 +19,7 @@ def canonical(value):
 
 
 def now():
-    return datetime.now(timezone.utc).isoformat(timespec='seconds').replace('+00:00', 'Z')
+    return datetime.now(timezone.utc).isoformat(timespec='microseconds').replace('+00:00', 'Z')
 
 
 def narrative(text):
@@ -74,7 +74,8 @@ def review_content(replay):
                 sections.append({'title': clinical_titles[event['kind']], 'text': event['text']})
     default_note = '\n'.join(s['title'] + ': ' + s['text'] for s in sections if s['title'] != 'Contexto')
     snapshot = {'patient_id': replay.case['patient_id'], 'encounter_id': replay.case['encounter_id'],
-                'start_at': replay.case['start_at'], 'state': state}
+                'start_at': replay.case['start_at'], 'state': state,
+                **{key: replay.case[key] for key in ('patient_display', 'patient_id_system') if key in replay.case}}
     return snapshot, sections, default_note
 
 
@@ -97,9 +98,10 @@ def build_document(snapshot, note, approval_id, recorded, source_sha):
     # add() copies the object; keep the actual resource when wiring subsequent references.
     composition = entries[0]['resource']
     patient = add('patient', {'resourceType': 'Patient',
-                             'identifier': [{'system': 'urn:clinical-poc:synthea-patient', 'value': snapshot['patient_id']}],
-                             'name': [{'use': 'anonymous', 'text': 'Doente sintético V01'}],
-                             'text': narrative('Doente inteiramente sintético V01; identificador de origem Synthea.')})
+                             'identifier': [{'system': snapshot.get('patient_id_system', 'urn:clinical-poc:synthea-patient'),
+                                             'value': snapshot['patient_id']}],
+                             'name': [{'use': 'anonymous', 'text': snapshot.get('patient_display', 'Doente sintético V01')}],
+                             'text': narrative(snapshot.get('patient_display', 'Doente sintético V01'))})
     reviewer = add('reviewer', {'resourceType': 'Practitioner',
                                'name': [{'text': 'Revisor fictício da demonstração'}],
                                'text': narrative('Identidade fictícia para aprovação simulada, sem autenticação ou credenciais profissionais.')})

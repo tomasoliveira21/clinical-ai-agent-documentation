@@ -39,7 +39,7 @@
   banner.setAttribute('aria-labelledby', 'clinical-hero-title');
   banner.innerHTML = `
     <div class="clinical-hero-copy">
-      <p class="clinical-patient"><span aria-hidden="true"></span> Caso V01 <span class="clinical-middle-dot">·</span> Doente sintético</p>
+      <p class="clinical-patient"><span aria-hidden="true"></span> <strong id="clinical-active-patient"></strong></p>
       <h1 id="clinical-hero-title">Acompanhar<br>a consulta.</h1>
       <p>Medicação e alergias, com acesso às fontes em cada registo.</p>
     </div>
@@ -57,6 +57,48 @@
       </div>
     </div>`;
   content.prepend(banner);
+  const patientPicker = element('div', 'beta-patient-picker');
+  const patientLabel = element('label', '', 'Utente');
+  patientLabel.htmlFor = 'beta-patient-select';
+  const patientSelect = element('select', '');
+  patientSelect.id = patientLabel.htmlFor;
+  patientSelect.disabled = true;
+  patientPicker.hidden = true;
+  const patientSearch = element('input', '');
+  patientSearch.type = 'search';
+  patientSearch.placeholder = 'Pesquisar por código';
+  patientSearch.setAttribute('aria-label', 'Pesquisar utente');
+  const patientCount = element('output', 'beta-patient-count');
+  patientCount.setAttribute('aria-live', 'polite');
+  patientPicker.append(patientLabel, patientSearch, patientSelect, patientCount);
+  banner.after(patientPicker);
+
+  function showPatients(patients, active) {
+    const search = patientSearch.value.trim().toLocaleLowerCase('pt-PT');
+    const matches = patients.filter(patient => patient.label.toLocaleLowerCase('pt-PT').includes(search)
+      || patient.code.toLowerCase().includes(search));
+    patientSelect.replaceChildren();
+    if (!matches.some(patient => patient.code === active)) {
+      const placeholder = new Option(matches.length ? 'Selecionar utente' : 'Nenhum utente encontrado', '', true, true);
+      placeholder.disabled = true;
+      patientSelect.add(placeholder);
+    }
+    for (const patient of matches) {
+      patientSelect.add(new Option(patient.label, patient.code, false, patient.code === active));
+    }
+    patientCount.textContent = matches.length === 1 ? '1 ficha' : matches.length + ' fichas';
+  }
+  patientSelect.addEventListener('change', () => {
+    const chosen = patientSelect.value;
+    patientSelect.value = workspacePatient;
+    if (!chosen || chosen === workspacePatient || !window.dispatchEvent(new Event('clinical:patient-change', {cancelable: true}))) {
+      return;
+    }
+    const url = new URL(location.href);
+    url.searchParams.set('utente', chosen);
+    url.hash = 'conversa';
+    location.assign(url.href);
+  });
   const scene = banner.querySelector('.clinical-scene');
   const motion = matchMedia('(prefers-reduced-motion: reduce)');
   scene.addEventListener('pointermove', (event) => {
@@ -217,7 +259,7 @@
     card.hidden = false;
   }
   const audioGrid = layout(audio, {
-    conversa: [get('audio-new').parentElement, get('audio-status'), get('audio-models'), transcript, get('audio-revisions')],
+    conversa: [get('audio-new').parentElement, get('written-consultation'), get('audio-status'), get('audio-models'), transcript, get('audio-revisions')],
     registo: [audioContext, get('audio-filter'), get('audio-report-panel')],
     historico: [audioSources.wrapper, get('audio-sources'), get('audio-help')],
   });
@@ -231,7 +273,7 @@
     if (!Object.hasOwn(labels, name)) name = 'conversa';
     audioGrid.dataset.active = replayGrid.dataset.active = name;
     for (const button of buttons) button.setAttribute('aria-pressed', String(button.dataset.area === name));
-    if (updateAddress) history.replaceState(null, '', '/consulta#' + name);
+    if (updateAddress) history.replaceState(null, '', location.pathname + location.search + '#' + name);
   }
   for (const button of buttons) button.addEventListener('click', () => showArea(button.dataset.area, true));
   const hashAreas = { '#support': 'historico', '#assessment-card': 'registo', '#export-card': 'registo' };
@@ -245,6 +287,10 @@
     if (anchor?.hash === '#assessment-card') showArea('registo');
   }, true);
 
+  window.addEventListener('clinical:history-state', ({ detail }) => {
+    contexts.audio = detail;
+    displayHistory('audio');
+  });
   window.addEventListener('clinical:audio-state', ({ detail }) => {
     retrievedNotes.audio = detail.analysis?.notes ?? [];
     displayHistory('audio');
@@ -280,6 +326,13 @@
   }
   Promise.all([workspaceReady, scenariosReady]).then(([saved]) => {
     if (!saved) return;
+    get('clinical-active-patient').textContent = saved.patient?.label ?? 'Utente sintético V01';
+    if (saved.patient) {
+      showPatients(saved.patients, saved.patient.code);
+      patientSearch.addEventListener('input', () => showPatients(saved.patients, saved.patient.code));
+      patientPicker.hidden = false;
+      patientSelect.disabled = false;
+    }
     contexts.audio = saved.context.audio;
     contexts.replay ??= saved.context.replay;
     displayHistory('audio');
@@ -321,15 +374,15 @@
   });
   document.querySelector('.top-meta').append(logoutStatus, logout);
   get('mode-replay').textContent = 'Experimentar demonstração';
-  get('mode-audio').textContent = 'Consulta por áudio';
+  get('mode-replay').hidden = workspacePatient !== 'V01';
+  get('mode-audio').textContent = 'Consulta por áudio ou texto';
   get('audio-start').textContent = 'Iniciar captação';
   get('audio-stop').textContent = 'Terminar captação';
-  get('audio-title').textContent = 'Consulta por áudio';
-  get('audio-title').nextElementSibling.textContent = 'As falas são transcritas e analisadas à medida que o áudio é processado.';
+  get('audio-title').textContent = 'Consulta por áudio ou texto';
+  get('audio-title').nextElementSibling.textContent = 'Grava ou escreve a conversa para analisar as falas e preparar o registo.';
   get('audio-segments').closest('section').querySelector('h3').textContent = 'Transcrição';
   get('audio-filter').querySelector('h3').textContent = 'Extrações clínicas';
   get('audio-report-panel').querySelector('h3').textContent = 'Relatório final';
-  get('audio-speaker').options[0].textContent = 'Intervenientes por confirmar';
   addEventListener('pageshow', (event) => { if (event.persisted) location.reload(); });
   showArea(hashAreas[location.hash] ?? location.hash.slice(1));
 })();

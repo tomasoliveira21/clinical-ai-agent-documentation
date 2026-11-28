@@ -1,0 +1,28 @@
+{
+  "patient_id": "RAG-TEST",
+  "cutoff": "2026-11-20T12:00:00Z",
+  "notes": [
+    {"id":"RX-HOSP","date":"2026-01-04","ingredient":"apixabano","text":"Reconciliação à alta cirúrgica. A lista terapêutica entregue após o internamento incluía apixabano."},
+    {"id":"AL-BETA","date":"2026-01-18","allergen":"amoxicilina","text":"Imunoalergologia: exantema cutâneo associado à toma de amoxicilina, conforme relato da consulta."},
+    {"id":"RX-TENS","date":"2026-02-07","ingredient":"enalapril","text":"O utente referiu ter suspendido o enalapril que usava para controlar a pressão arterial."},
+    {"id":"RX-ASMA","date":"2026-03-15","ingredient":"salbutamol","text":"Nota de pneumologia: utilização habitual de salbutamol por via inalatória em episódios de dificuldade respiratória."},
+    {"id":"AL-LATEX","date":"2026-04-20","allergen":"látex","text":"Foi registada suspeita de alergia ao látex. O resultado da avaliação ficou por esclarecer."},
+    {"id":"RX-TICA","date":"2026-05-11","ingredient":"ticagrelor","text":"Na revisão da medicação, o utente afirmou que continuava a tomar ticagrelor."},
+    {"id":"RX-OFT","date":"2026-06-20","ingredient":"latanoprost","text":"Foi revisto o registo de medicação em gotas para os olhos. O nome registado é latanoprost."},
+    {"id":"RX-DOR","date":"2026-07-08","ingredient":"paracetamol","text":"Na nota desta consulta consta o relato de paracetamol para dor após esforço."},
+    {"id":"RX-GAST","date":"2026-08-09","ingredient":"omeprazol","text":"O utente trouxe um registo antigo de omeprazol que estava entre os documentos da consulta."},
+    {"id":"AL-PO","date":"2026-09-14","allergen":"pólen","text":"A história refere alergia sazonal ao pólen. O registo descreve espirros durante a primavera."},
+    {"id":"RX-PELE","date":"2026-10-03","ingredient":"hidrocortisona","text":"Foi documentada utilização de creme de hidrocortisona para prurido num episódio anterior."},
+    {"id":"RX-VIT","date":"2026-10-30","ingredient":"vitamina D","text":"A lista da última consulta continha um suplemento de vitamina D."},
+    {"id":"OTHER","patient_id":"OUTRO-UTENTE","date":"2026-11-01","ingredient":"apixabano","text":"A folha da saída do hospital incluía apixabano. Esta nota é de outra ficha."},
+    {"id":"FUTURE","date":"2026-11-25","allergen":"amoxicilina","text":"O utente disse que depois de tomar o antibiótico ficou com manchas na pele. Esta nota só ficou disponível mais tarde."}
+  ],
+  "queries": [
+    {"text":"Que medicação estava na folha da saída do hospital?","relevant":["RX-HOSP"]},
+    {"text":"Depois de tomar o antibiótico fiquei com manchas na pele.","relevant":["AL-BETA"]},
+    {"text":"O remédio da tensão ficou interrompido desde a última visita?","relevant":["RX-TENS"]},
+    {"text":"O spray para respirar já era de uso regular?","relevant":["RX-ASMA"]},
+    {"text":"Ainda tomo ticagrelor.","relevant":["RX-TICA"]},
+    {"text":"Não sei se tenho alergia ao látex.","relevant":["AL-LATEX"]}
+  ]
+}

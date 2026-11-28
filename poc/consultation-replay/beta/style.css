@@ -235,3 +235,16 @@
 .beta-workspace .beta-pane button.primary:hover:enabled { background: var(--cobalt-dark); }
 .beta-workspace #audio-speaker { width: 100%; }
 .beta-workspace #audio-new + label { flex: 1 0 min(220px, 100%); }
+
+
+.beta-patient-picker { display: flex; flex-wrap: wrap; gap: 10px; align-items: center; margin: 16px 0 0; color: #23395f; }
+.beta-patient-picker label { font-weight: 650; }
+.beta-patient-picker select, .beta-patient-picker input { min-height: 42px; max-width: 100%; padding: 8px 12px; border: 1px solid #c3cfe8; border-radius: 9px; background: #fff; color: inherit; }
+.beta-patient-count { color: #435884; font-size: .875rem; }
+
+
+#written-consultation summary { font-weight: 650; cursor: pointer; }
+#written-form { display: grid; gap: 9px; margin-top: 12px; }
+#written-help { margin: 0; }
+#written-dialogue { width: 100%; min-height: 135px; resize: vertical; }
+#written-submit { justify-self: start; }

@@ -20,11 +20,33 @@ def filtered(clinical,irrelevant=None):
 
 
 class AudioChecks(unittest.TestCase):
+    def setUp(self):
+        embeddings = patch('hybrid_retrieval.vectors_ready', return_value=False)
+        embeddings.start()
+        self.addCleanup(embeddings.stop)
+
     def session(self,speaker='doente',text='Não tenho falta de ar.'):
         r=AudioConsultation();r.add_text([{'speaker':speaker,'text':text}]);return r
 
     def analyze(self,r,facts):
         with patch('audio_live.clinical_filter',return_value=filtered(facts)):r.analyze()
+
+    def test_audio_export_uses_the_selected_synthetic_patient(self):
+        from beta_workspace import patient_catalog
+        from engine import Replay
+
+        patient = patient_catalog(Replay('complete-consultation'))['V02']
+        audio = AudioConsultation(patient)
+        transcript = 'Tenho tosse.'
+        audio.add_text([{'speaker': 'doente', 'text': transcript}])
+        self.analyze(audio, [fact('A1', transcript)])
+        preview = audio.finish()
+        approval = audio.review.approve(preview['review_token'], '', True)
+        bundle = json.loads(audio.review.export(approval['approval_id']))
+        subject = next(item['resource'] for item in bundle['entry'] if item['resource']['resourceType'] == 'Patient')
+        self.assertEqual(subject['name'][0]['text'], 'Utente sintético V02')
+        self.assertEqual(subject['identifier'], [{'system': 'urn:clinical-poc:demo-patient', 'value': 'demo-pt-V02'}])
+        self.assertEqual({note['note_id'] for note in audio.state['notes']}, {'PT-V02-H1'})
 
     def test_fabricated_quote_is_rejected(self):
         x=validate_filter({'clinical':[fact('A1','Tenho febre.')],'irrelevant':[]},[{'id':'A1','text':'Não tenho febre.','speaker':'doente'}])

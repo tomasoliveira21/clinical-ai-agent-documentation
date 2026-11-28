@@ -12,6 +12,7 @@ EVENT_TYPES = {
     'medication_record': RECORD.MedicationRecord,
     'allergy_record': RECORD.AllergyRecord,
     'allergy_report': RECORD.AllergyReport,
+    'consultation_note': RECORD.ConsultationNote,
 }
 QUERY = """
 PREFIX reg: <urn:clinical-spike:>

@@ -1,5 +1,6 @@
 """Build a traceable development fixture from downloaded synthetic sources (stdlib)."""
 import csv
+import gzip
 from datetime import datetime
 import hashlib
 import io
@@ -35,12 +36,84 @@ def readable_note(event):
     return f"Há um registo de atendimento de {date}. A descrição original está nos detalhes."
 
 
+def read_tables(archive):
+    with zipfile.ZipFile(archive) as source:
+        return {
+            table: list(csv.DictReader(io.StringIO(source.read(table + '.csv').decode('utf-8-sig'))))
+            for table in ('patients', 'encounters', 'medications', 'allergies')
+        }
+
+
+def source_event(table, line, row):
+    """Preserve the source row identity and use its start as simulated availability."""
+    start = row['START'] if 'T' in row['START'] else row['START'] + 'T00:00:00Z'
+    stop = row.get('STOP', '')
+    if stop and 'T' not in stop:
+        stop += 'T00:00:00Z'
+    provenance = {'dataset': 'Synthea', 'table': table + '.csv', 'csv_line': line,
+                  'row_sha256': digest(json.dumps(row, sort_keys=True).encode()),
+                  'snapshot_sha256': SOURCES['synthea.zip'][1], 'original_row': None}
+    event = dict(patient_id=row['PATIENT'], encounter_id=row.get('ENCOUNTER', row.get('Id')),
+                 event_id=f'SYN-{table}-{line}', revision=1, speaker='source',
+                 effective_at=start, available_at=start, origin='synthea',
+                 availability_basis='authored assumption: available at source start',
+                 source=provenance, code=row['CODE'], description=row['DESCRIPTION'], stop=stop)
+    if table == 'medications':
+        return event | {'kind': 'medication_record', 'ingredient': 'ticagrelor' if row['CODE'] == '1116635' else None}
+    if table == 'allergies':
+        return event | {'kind': 'allergy_record', 'verification': 'not_supplied'}
+    return event | {'kind': 'encounter'}
+
+
+def synthetic_note(event):
+    if event['kind'] == 'medication_record':
+        text = f"Registo de medicação: {event['description']}. Início registado: {event['effective_at']}. A toma efetiva não foi confirmada."
+    elif event['kind'] == 'allergy_record':
+        text = f"Registo de alergia: {event['description']}. Data: {event['effective_at']}. O export não fornece estado de verificação."
+    else:
+        text = f"Episódio: {event['description']}. Data: {event['effective_at']}."
+    return {'note_id': 'PT-' + event['event_id'], 'patient_id': event['patient_id'],
+            'available_at': event['available_at'], 'evidence_ids': [event['event_id']],
+            'text': text, 'plain_language': readable_note(event),
+            'authoring': 'deterministic PT template',
+            'clinical_review': 'pending', 'language_review': 'pending',
+            'structured_fields_preserved': ['description', 'effective_at']}
+
+
+def save_cohort():
+    archive = CACHE / 'synthea.zip'
+    if not archive.is_file():
+        raise SystemExit('Coloque a amostra Synthea indicada no manifesto em source-cache/synthea.zip.')
+    data = archive.read_bytes()
+    if digest(data) != SOURCES['synthea.zip'][1]:
+        raise ValueError('A amostra Synthea não corresponde ao manifesto.')
+    tables = read_tables(io.BytesIO(data))
+    patients = {patient['Id']: [] for patient in tables['patients']}
+    if len(patients) != len(tables['patients']) or PATIENT not in patients:
+        raise ValueError('A lista de utentes do Synthea é inválida.')
+    encounters = {encounter['Id']: encounter['PATIENT'] for encounter in tables['encounters']}
+    for table in ('medications', 'allergies'):
+        for line, row in enumerate(tables[table], 2):
+            patient_id = row['PATIENT']
+            if patient_id not in patients or encounters.get(row['ENCOUNTER']) != patient_id:
+                raise ValueError(f'Associação de utente inválida em {table}.csv, linha {line}.')
+            patients[patient_id].append(source_event(table, line, row))
+    payload = json.dumps(patients, ensure_ascii=False, sort_keys=True, separators=(',', ':')).encode()
+    (DATA / 'synthea-cohort.json.gz').write_bytes(gzip.compress(payload, mtime=0))
+    print(f'Exportados {len(patients)} utentes e {sum(map(len, patients.values()))} registos de medicação/alergias.')
+
+
+
 def main():
     import argparse
     import urllib.request
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument('--download', action='store_true', help='Fetch missing sources; require recorded hashes')
+    parser.add_argument('--cohort', action='store_true', help='Build the beta roster from the pinned Synthea sample')
     args = parser.parse_args()
+    if args.cohort:
+        save_cohort()
+        return
     CACHE.mkdir(exist_ok=True)
     DATA.mkdir(exist_ok=True)
     manifest = []
@@ -57,9 +130,7 @@ def main():
         if digest(path.read_bytes()) != sha:
             raise ValueError(f'Snapshot changed: {name}')
         manifest.append({'file': name, 'url': url, 'sha256': sha, 'retrieved_date': '2026-10-31'})
-    z = zipfile.ZipFile(CACHE / 'synthea.zip')
-    tables = {n: list(csv.DictReader(io.StringIO(z.read(n + '.csv').decode('utf-8-sig'))))
-              for n in ('patients', 'encounters', 'medications', 'allergies')}
+    tables = read_tables(CACHE / 'synthea.zip')
     p = next(p for p in tables['patients'] if p['Id'] == PATIENT)
     encounters = {e['Id'] for e in tables['encounters'] if e['PATIENT'] == PATIENT}
     history = []
@@ -70,43 +141,12 @@ def main():
                 continue
             if table != 'encounters' and row['ENCOUNTER'] not in encounters:
                 raise ValueError('Invalid source encounter join')
-            source_id = f'SYN-{table}-{line}'
-            provenance = {'dataset': 'Synthea', 'table': table + '.csv', 'csv_line': line,
-                          'row_sha256': digest(json.dumps(row, sort_keys=True).encode()),
-                          'snapshot_sha256': SOURCES['synthea.zip'][1], 'original_row': row}
-            (CACHE / (source_id + '.json')).write_text(json.dumps(provenance, indent=2))
-            start = row['START'] if 'T' in row['START'] else row['START'] + 'T00:00:00Z'
-            stop = row.get('STOP', '')
-            if stop and 'T' not in stop:
-                stop += 'T00:00:00Z'
-            common = dict(patient_id=PATIENT, encounter_id=row.get('ENCOUNTER', row.get('Id')),
-                          event_id=source_id, revision=1, speaker='source',
-                          effective_at=start, available_at=start, origin='synthea',
-                          availability_basis='authored assumption: available at source start',
-                          source=provenance | {'original_row': None}, code=row['CODE'],
-                          description=row['DESCRIPTION'], stop=stop)
-            if table == 'medications':
-                ingredient = 'ticagrelor' if row['CODE'] == '1116635' else None
-                history.append(common | {'kind': 'medication_record', 'ingredient': ingredient})
-            elif table == 'allergies':
-                history.append(common | {'kind': 'allergy_record', 'verification': 'not_supplied'})
-            else:
-                history.append(common | {'kind': 'encounter'})
+            event = source_event(table, line, row)
+            provenance = event['source'] | {'original_row': row}
+            (CACHE / (event['event_id'] + '.json')).write_text(json.dumps(provenance, indent=2))
+            history.append(event)
     # One newly authored PT note per selected source fact. No NHS patient facts are imported.
-    notes = []
-    for e in history:
-        if e['kind'] == 'medication_record':
-            text = f"Registo de medicação: {e['description']}. Início registado: {e['effective_at']}. A toma efetiva não foi confirmada."
-        elif e['kind'] == 'allergy_record':
-            text = f"Registo de alergia: {e['description']}. Data: {e['effective_at']}. O export não fornece estado de verificação."
-        else:
-            text = f"Episódio: {e['description']}. Data: {e['effective_at']}."
-        notes.append({'note_id': 'PT-' + e['event_id'], 'patient_id': PATIENT,
-                      'available_at': e['available_at'], 'evidence_ids': [e['event_id']],
-                      'text': text, 'plain_language': readable_note(e),
-                      'authoring': 'deterministic PT template',
-                      'clinical_review': 'pending', 'language_review': 'pending',
-                      'structured_fields_preserved': ['description', 'effective_at']})
+    notes = [synthetic_note(event) for event in history]
     nhs = list(csv.DictReader((CACHE / 'nhs-notes.csv').open(encoding='utf-8-sig')))
     style_ids = ['17bf845b-88f8-4604-8983-6e74453aada5', 'e5d9c0a4-299a-425e-abbc-27fabe9cb742']
     style = {'snapshot_sha256': SOURCES['nhs-notes.csv'][1], 'revision': 'd7d81d80e9fbac31d0b12cf376c19107eeab4fa4',

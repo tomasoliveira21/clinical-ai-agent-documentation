@@ -26,11 +26,13 @@ class BetaAccessTest(unittest.TestCase):
         cls.thread.join()
         cls.server.server_close()
 
-    def request(self, method, path, payload=None, cookie=None, origin=None):
+    def request(self, method, path, payload=None, cookie=None, origin=None, patient=None):
         port = self.server.server_port
         headers = {"Origin": origin or f"http://127.0.0.1:{port}"}
         if cookie:
             headers["Cookie"] = cookie
+        if patient:
+            headers["X-Patient-Id"] = patient
         if payload is not None:
             headers["Content-Type"] = "application/json"
         with_connection = HTTPConnection("127.0.0.1", port)
@@ -121,3 +123,88 @@ class BetaAccessTest(unittest.TestCase):
         separate = json.loads(self.request("GET", "/api/beta/workspace", cookie=self.login())[2])
         self.assertIsNone(separate["audio"])
         self.assertIsNone(separate["replay"])
+
+
+    def test_switching_patients_keeps_histories_and_drafts_separate(self):
+        cookie = self.login()
+
+        def workspace(patient):
+            status, _, body = self.request("GET", "/api/beta/workspace", cookie=cookie, patient=patient)
+            self.assertEqual(status, 200)
+            return json.loads(body)
+
+        self.assertEqual(self.request("GET", "/consulta?utente=V02", cookie=cookie)[0], 200)
+        v02 = workspace("V02")
+        self.assertEqual(v02["patient"]["code"], "V02")
+        self.assertIn("PT-V02-H1", {n["note_id"] for n in v02["context"]["audio"]["notes"]})
+        self.assertIsNone(v02["context"]["replay"])
+        v03 = workspace("V03")
+        self.assertEqual({n["note_id"] for n in v03["context"]["audio"]["notes"]}, {"PT-V03-H2"})
+        self.assertIsNone(v03["audio"])
+
+        for code, text in (("V02", "Fala do V02."), ("V03", "Fala do V03.")):
+            self.assertEqual(self.request("POST", "/api/audio/reset", {}, cookie, patient=code)[0], 200)
+            segment = {"speaker": "doente", "text": text}
+            self.assertEqual(self.request("POST", "/api/audio/text", {"segments": [segment]}, cookie, patient=code)[0], 200)
+        self.assertEqual(workspace("V02")["audio"]["segments"][0]["text"], "Fala do V02.")
+        self.assertEqual(workspace("V03")["audio"]["segments"][0]["text"], "Fala do V03.")
+        self.assertIsNone(workspace("V01")["audio"])
+        self.assertEqual(self.request("POST", "/api/audio/reset", {}, cookie, patient="outro")[0], 404)
+        self.assertEqual(self.request("GET", "/api/beta/workspace", patient="V02")[0], 401)
+
+
+    def test_synthea_cohort_covers_the_pinned_sample_and_keeps_sources_per_patient(self):
+        from collections import Counter
+        from engine import read
+
+        manifest = read("source-manifest.json")["counts"]
+        cookie = self.login()
+
+        def workspace(patient):
+            status, _, body = self.request("GET", "/api/beta/workspace", cookie=cookie, patient=patient)
+            self.assertEqual(status, 200)
+            return json.loads(body)
+
+        initial = workspace("V01")
+        synthea = [patient for code, patient in self.server.patients.items() if code not in {"V02", "V03"}]
+        self.assertEqual(len(initial["patients"]), manifest["patients"] + 2)
+        self.assertEqual(len({patient.case["patient_id"] for patient in synthea}), manifest["patients"])
+        totals = Counter()
+        for patient in synthea:
+            patient_id = patient.case["patient_id"]
+            self.assertTrue(all(event["patient_id"] == patient_id for event in patient.history))
+            self.assertTrue(all(note["patient_id"] == patient_id for note in patient.notes))
+            totals.update(event["kind"] for event in patient.history if event["origin"] == "synthea")
+        self.assertEqual(totals["medication_record"], manifest["medications"])
+        self.assertEqual(totals["allergy_record"], manifest["allergies"])
+
+        empty = next(patient for patient in synthea if not patient.history)
+        self.assertEqual(workspace(empty.code)["context"]["audio"]["notes"], [])
+        populated = next(patient for patient in synthea if patient.code != "V01" and patient.history)
+        selected = workspace(populated.code)
+        notes = selected["context"]["audio"]["notes"]
+        self.assertTrue(notes)
+        self.assertTrue(all(note["patient_id"] == populated.case["patient_id"] for note in notes))
+        self.assertIsNone(selected["replay"])
+
+        for code in ("V01", populated.code):
+            status, _, _ = self.request("POST", "/api/audio/reset", {}, cookie, patient=code)
+            self.assertEqual(status, 200)
+            segment = {"speaker": "doente", "text": f"Consulta de {code}."}
+            status, _, _ = self.request("POST", "/api/audio/text", {"segments": [segment]}, cookie, patient=code)
+            self.assertEqual(status, 200)
+        self.assertEqual(workspace("V01")["audio"]["segments"][0]["text"], "Consulta de V01.")
+        self.assertEqual(workspace(populated.code)["audio"]["segments"][0]["text"], f"Consulta de {populated.code}.")
+
+
+    def test_written_consultation_uses_the_active_patient(self):
+        cookie = self.login()
+        self.assertEqual(self.request("POST", "/api/audio/reset", {}, cookie, patient="V03")[0], 200)
+        data = {"text": "Médico: Como está?\nUtente: Continuo a tomar a medicação."}
+        status, _, body = self.request("POST", "/api/audio/written", data, cookie, patient="V03")
+        self.assertEqual(status, 200)
+        segments = json.loads(body)["segments"]
+        self.assertEqual([item["speaker"] for item in segments], ["médico", "doente"])
+        status, _, body = self.request("GET", "/api/beta/workspace", cookie=cookie, patient="V02")
+        self.assertEqual(status, 200)
+        self.assertIsNone(json.loads(body)["audio"])
