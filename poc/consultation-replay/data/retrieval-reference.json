@@ -23,6 +23,12 @@
     {"text":"O remédio da tensão ficou interrompido desde a última visita?","relevant":["RX-TENS"]},
     {"text":"O spray para respirar já era de uso regular?","relevant":["RX-ASMA"]},
     {"text":"Ainda tomo ticagrelor.","relevant":["RX-TICA"]},
-    {"text":"Não sei se tenho alergia ao látex.","relevant":["AL-LATEX"]}
+    {"text":"Não sei se tenho alergia ao látex.","relevant":["AL-LATEX"]},
+    {"text":"Na consulta anterior levei uma lista com gotas oftálmicas.","relevant":["RX-OFT"]},
+    {"text":"Já há informação sobre espirros na primavera?","relevant":["AL-PO"]},
+    {"text":"A última lista incluía um suplemento. Está anotado qual era?","relevant":["RX-VIT"]},
+    {"text":"Reveja os relatos sobre Brilique e omeprazol.","relevant":["RX-TICA","RX-GAST"]},
+    {"text":"Há notas sobre suspeita de reação ao látex e reação à amoxicilina?","relevant":["AL-LATEX","AL-BETA"]},
+    {"text":"O que consta sobre creme usado para comichão?","relevant":["RX-PELE"]}
   ]
 }

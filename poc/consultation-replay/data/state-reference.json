@@ -1,0 +1,334 @@
+[
+ {
+  "id": "conflito-alergia",
+  "tag": "contradicao",
+  "history": [
+   {
+    "event": {
+     "event_id": "H1",
+     "patient_id": "P-BASE",
+     "revision": 1,
+     "kind": "allergy_record",
+     "description": "Latex (substance)",
+     "effective_at": "2026-02-02T10:00:00Z",
+     "available_at": "2026-02-02T10:00:00Z",
+     "speaker": "source"
+    },
+    "note": "Registo de alergia: Latex (substance), registada em 02/02/2026."
+   }
+  ],
+  "turns": [
+   "Médico: Tem alguma alergia?",
+   "Utente: Não tenho alergia ao látex."
+  ],
+  "expected": [
+   {
+    "group": "allergies",
+    "name": "látex",
+    "status": "conflict",
+    "sources": [
+     "A2",
+     "H1"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "suspensao-com-marca",
+  "tag": "suspensao",
+  "history": [
+   {
+    "event": {
+     "event_id": "H1",
+     "patient_id": "P-BASE",
+     "revision": 1,
+     "kind": "medication_record",
+     "description": "ticagrelor 90 MG Oral Tablet",
+     "effective_at": "2026-02-02T10:00:00Z",
+     "available_at": "2026-02-02T10:00:00Z",
+     "speaker": "source"
+    },
+    "note": "Medicação registada: ticagrelor 90 MG Oral Tablet, iniciada em 02/02/2026, sem data de fim."
+   }
+  ],
+  "turns": [
+   "Médico: Continua com o antiagregante?",
+   "Utente: Já não tomo Brilique."
+  ],
+  "expected": [
+   {
+    "group": "medication",
+    "name": "ticagrelor",
+    "status": "not_current",
+    "sources": [
+     "A2"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "confirmacao-de-toma",
+  "tag": "confirmacao",
+  "history": [
+   {
+    "event": {
+     "event_id": "H1",
+     "patient_id": "P-BASE",
+     "revision": 1,
+     "kind": "medication_record",
+     "description": "omeprazole 20 MG Oral Capsule",
+     "effective_at": "2026-02-02T10:00:00Z",
+     "available_at": "2026-02-02T10:00:00Z",
+     "speaker": "source"
+    },
+    "note": "Medicação registada: omeprazole 20 MG Oral Capsule, iniciada em 02/02/2026, sem data de fim."
+   }
+  ],
+  "turns": [
+   "Médico: E o protetor gástrico?",
+   "Utente: Ainda tomo omeprazol."
+  ],
+  "expected": [
+   {
+    "group": "medication",
+    "name": "omeprazol",
+    "status": "current",
+    "sources": [
+     "A2"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "so-historico",
+  "tag": "historico",
+  "history": [
+   {
+    "event": {
+     "event_id": "H1",
+     "patient_id": "P-BASE",
+     "revision": 1,
+     "kind": "medication_record",
+     "description": "metformin 500 MG Oral Tablet",
+     "effective_at": "2026-02-02T10:00:00Z",
+     "available_at": "2026-02-02T10:00:00Z",
+     "speaker": "source"
+    },
+    "note": "Medicação registada: metformin 500 MG Oral Tablet, iniciada em 02/02/2026, sem data de fim."
+   }
+  ],
+  "turns": [
+   "Médico: Como se sente?",
+   "Utente: Tenho tosse há três dias."
+  ],
+  "expected": [
+   {
+    "group": "medication",
+    "name": "metformina",
+    "status": "unknown",
+    "sources": [
+     "H1"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "alergia-confirmada",
+  "tag": "confirmacao",
+  "history": [
+   {
+    "event": {
+     "event_id": "H1",
+     "patient_id": "P-BASE",
+     "revision": 1,
+     "kind": "allergy_record",
+     "description": "Latex (substance)",
+     "effective_at": "2026-02-02T10:00:00Z",
+     "available_at": "2026-02-02T10:00:00Z",
+     "speaker": "source"
+    },
+    "note": "Registo de alergia: Latex (substance), registada em 02/02/2026."
+   }
+  ],
+  "turns": [
+   "Médico: Confirma a alergia ao látex?",
+   "Utente: Sou alérgico a latex."
+  ],
+  "expected": [
+   {
+    "group": "allergies",
+    "name": "látex",
+    "status": "reported",
+    "sources": [
+     "A2"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "correcao-na-fala",
+  "tag": "correcao",
+  "history": [
+   {
+    "event": {
+     "event_id": "H1",
+     "patient_id": "P-BASE",
+     "revision": 1,
+     "kind": "medication_record",
+     "description": "warfarin 5 MG Oral Tablet",
+     "effective_at": "2026-02-02T10:00:00Z",
+     "available_at": "2026-02-02T10:00:00Z",
+     "speaker": "source"
+    },
+    "note": "Medicação registada: warfarin 5 MG Oral Tablet, iniciada em 02/02/2026, sem data de fim."
+   }
+  ],
+  "turns": [
+   "Médico: Toma varfarina?",
+   "Utente: Tomo varfarina. Enganei-me, já não tomo varfarina."
+  ],
+  "expected": [
+   {
+    "group": "medication",
+    "name": "varfarina",
+    "status": "not_current",
+    "sources": [
+     "A2"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "toma-incerta",
+  "tag": "incerteza",
+  "history": [
+   {
+    "event": {
+     "event_id": "H1",
+     "patient_id": "P-BASE",
+     "revision": 1,
+     "kind": "medication_record",
+     "description": "atorvastatin 20 MG Oral Tablet",
+     "effective_at": "2026-02-02T10:00:00Z",
+     "available_at": "2026-02-02T10:00:00Z",
+     "speaker": "source"
+    },
+    "note": "Medicação registada: atorvastatin 20 MG Oral Tablet, iniciada em 02/02/2026, sem data de fim."
+   }
+  ],
+  "turns": [
+   "Médico: E a estatina?",
+   "Utente: Não sei se ainda tomo atorvastatina."
+  ],
+  "expected": [
+   {
+    "group": "medication",
+    "name": "atorvastatina",
+    "status": "unknown",
+    "sources": [
+     "A2"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "fim-de-registo",
+  "tag": "historico",
+  "history": [
+   {
+    "event": {
+     "event_id": "H1",
+     "patient_id": "P-BASE",
+     "revision": 1,
+     "kind": "medication_record",
+     "description": "amlodipine 5 MG Oral Tablet",
+     "effective_at": "2026-02-02T10:00:00Z",
+     "available_at": "2026-02-02T10:00:00Z",
+     "speaker": "source",
+     "stop": "2026-03-04T10:00:00Z"
+    },
+    "note": "Medicação registada: amlodipine 5 MG Oral Tablet, iniciada em 02/02/2026 e terminada em 04/03/2026."
+   }
+  ],
+  "turns": [
+   "Médico: Como se sente?",
+   "Utente: Tenho tosse há três dias."
+  ],
+  "expected": [
+   {
+    "group": "medication",
+    "name": "amlodipina",
+    "status": "record_ended",
+    "sources": [
+     "H1"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "descricao-inglesa",
+  "tag": "normalizacao",
+  "history": [
+   {
+    "event": {
+     "event_id": "H1",
+     "patient_id": "P-BASE",
+     "revision": 1,
+     "kind": "medication_record",
+     "description": "aspirin 81 MG Oral Tablet",
+     "effective_at": "2026-02-02T10:00:00Z",
+     "available_at": "2026-02-02T10:00:00Z",
+     "speaker": "source"
+    },
+    "note": "Medicação registada: aspirin 81 MG Oral Tablet, iniciada em 02/02/2026, sem data de fim."
+   }
+  ],
+  "turns": [
+   "Médico: Toma aspirina?",
+   "Utente: Deixei de tomar aspirina."
+  ],
+  "expected": [
+   {
+    "group": "medication",
+    "name": "aspirina",
+    "status": "not_current",
+    "sources": [
+     "A2"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "alergia-de-familiar",
+  "tag": "distrator",
+  "history": [
+   {
+    "event": {
+     "event_id": "H1",
+     "patient_id": "P-BASE",
+     "revision": 1,
+     "kind": "allergy_record",
+     "description": "penicillin (substance)",
+     "effective_at": "2026-02-02T10:00:00Z",
+     "available_at": "2026-02-02T10:00:00Z",
+     "speaker": "source"
+    },
+    "note": "Registo de alergia: penicillin (substance), registada em 02/02/2026."
+   }
+  ],
+  "turns": [
+   "Médico: Há alergias na família?",
+   "Utente: A minha mãe é alérgica à penicilina."
+  ],
+  "expected": [
+   {
+    "group": "allergies",
+    "name": "penicilina",
+    "status": "documented",
+    "sources": [
+     "H1"
+    ]
+   }
+  ]
+ }
+]

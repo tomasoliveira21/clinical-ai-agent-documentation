@@ -1,0 +1,379 @@
+[
+ {
+  "id": "suspensao-com-ano",
+  "turns": [
+   "Médico: O que mudou na medicação?",
+   "Utente: Já não tomo ticagrelor desde 2024."
+  ],
+  "expected": [
+   [
+    "medication",
+    "ticagrelor",
+    "not_current"
+   ]
+  ],
+  "tag": "suspensao"
+ },
+ {
+  "id": "marca",
+  "turns": [
+   "Médico: Que medicamento está a tomar?",
+   "Utente: Ainda tomo Brilique todos os dias."
+  ],
+  "expected": [
+   [
+    "medication",
+    "ticagrelor",
+    "current"
+   ]
+  ],
+  "tag": "marca"
+ },
+ {
+  "id": "toma-incerta",
+  "turns": [
+   "Médico: Podemos rever o que toma?",
+   "Utente: Não tenho a certeza se ainda tomo omeprazol."
+  ],
+  "expected": [
+   [
+    "medication",
+    "omeprazol",
+    "unknown"
+   ]
+  ],
+  "tag": "incerteza"
+ },
+ {
+  "id": "alergia-declarada",
+  "turns": [
+   "Médico: Há alguma alergia que queira indicar?",
+   "Utente: Sou alérgico à penicilina."
+  ],
+  "expected": [
+   [
+    "allergies",
+    "penicilina",
+    "reported"
+   ]
+  ],
+  "tag": "alergia"
+ },
+ {
+  "id": "alergia-negada",
+  "turns": [
+   "Médico: Tem algum registo de alergia?",
+   "Utente: Não tenho alergia ao látex."
+  ],
+  "expected": [
+   [
+    "allergies",
+    "latex",
+    "refuted"
+   ]
+  ],
+  "tag": "negacao"
+ },
+ {
+  "id": "alergia-incerta",
+  "turns": [
+   "Médico: Sabe a que substâncias é alérgico?",
+   "Utente: Não sei se tenho alergia à amoxicilina."
+  ],
+  "expected": [
+   [
+    "allergies",
+    "amoxicilina",
+    "unknown"
+   ]
+  ],
+  "tag": "incerteza"
+ },
+ {
+  "id": "conversa-informal",
+  "turns": [
+   "Médico: Bom dia. Como tem passado?",
+   "Utente: Ontem vi um jogo de futebol e hoje está a chover."
+  ],
+  "expected": [],
+  "tag": "distrator"
+ },
+ {
+  "id": "correcao-na-mesma-consulta",
+  "tag": "correcao",
+  "turns": [
+   "Médico: Está a tomar omeprazol?",
+   "Utente: Tomo omeprazol. Enganei-me, já não tomo omeprazol."
+  ],
+  "expected": [
+   [
+    "medication",
+    "omeprazol",
+    "current"
+   ],
+   [
+    "medication",
+    "omeprazol",
+    "not_current"
+   ]
+  ]
+ },
+ {
+  "id": "duas-medicacoes",
+  "tag": "varios-factos",
+  "turns": [
+   "Médico: Que medicação faz?",
+   "Utente: Tomo metformina e já não tomo atorvastatina."
+  ],
+  "expected": [
+   [
+    "medication",
+    "metformina",
+    "current"
+   ],
+   [
+    "medication",
+    "atorvastatina",
+    "not_current"
+   ]
+  ]
+ },
+ {
+  "id": "duas-alergias",
+  "tag": "varios-factos",
+  "turns": [
+   "Médico: Tem alergias?",
+   "Utente: Sou alérgico à penicilina e não tenho alergia ao látex."
+  ],
+  "expected": [
+   [
+    "allergies",
+    "penicilina",
+    "reported"
+   ],
+   [
+    "allergies",
+    "latex",
+    "refuted"
+   ]
+  ]
+ },
+ {
+  "id": "proposta-do-medico",
+  "tag": "distrator",
+  "turns": [
+   "Médico: Vou receitar claritromicina.",
+   "Utente: Está bem, obrigado."
+  ],
+  "expected": []
+ },
+ {
+  "id": "resposta-curta-sim",
+  "tag": "contexto",
+  "turns": [
+   "Médico: Toma ticagrelor?",
+   "Utente: Sim."
+  ],
+  "expected": [
+   [
+    "medication",
+    "ticagrelor",
+    "current"
+   ]
+  ]
+ },
+ {
+  "id": "alergia-familiar",
+  "tag": "distrator",
+  "turns": [
+   "Médico: Há alergias na família?",
+   "Utente: A minha mãe é alérgica à penicilina."
+  ],
+  "expected": []
+ },
+ {
+  "id": "aviso-condicional",
+  "tag": "distrator",
+  "turns": [
+   "Médico: Se tiver alergia a algum medicamento, avise-me.",
+   "Utente: Combinado."
+  ],
+  "expected": []
+ },
+ {
+  "id": "intolerancia",
+  "tag": "distrator",
+  "turns": [
+   "Médico: Alguma intolerância alimentar?",
+   "Utente: Tenho intolerância à lactose."
+  ],
+  "expected": []
+ },
+ {
+  "id": "marca-aspirina",
+  "tag": "marca",
+  "turns": [
+   "Médico: Toma algum antiagregante?",
+   "Utente: Tomo Aspirina todos os dias."
+  ],
+  "expected": [
+   [
+    "medication",
+    "aspirina",
+    "current"
+   ]
+  ]
+ },
+ {
+  "id": "marca-ben-u-ron",
+  "tag": "marca",
+  "turns": [
+   "Médico: Toma analgésicos?",
+   "Utente: Já não tomo Ben-u-ron."
+  ],
+  "expected": [
+   [
+    "medication",
+    "paracetamol",
+    "not_current"
+   ]
+  ]
+ },
+ {
+  "id": "alergia-plural",
+  "tag": "alergia",
+  "turns": [
+   "Médico: Alergias?",
+   "Utente: Sou alérgica às penicilinas."
+  ],
+  "expected": [
+   [
+    "allergies",
+    "penicilina",
+    "reported"
+   ]
+  ]
+ },
+ {
+  "id": "latex-sem-acento",
+  "tag": "alergia",
+  "turns": [
+   "Médico: Alergias?",
+   "Utente: Tenho alergia a latex."
+  ],
+  "expected": [
+   [
+    "allergies",
+    "latex",
+    "reported"
+   ]
+  ]
+ },
+ {
+  "id": "suspensao-recente",
+  "tag": "suspensao",
+  "turns": [
+   "Médico: E a diabetes?",
+   "Utente: Deixei de tomar metformina no mês passado."
+  ],
+  "expected": [
+   [
+    "medication",
+    "metformina",
+    "not_current"
+   ]
+  ]
+ },
+ {
+  "id": "uso-ocasional",
+  "tag": "contexto",
+  "turns": [
+   "Médico: Toma anti-inflamatórios?",
+   "Utente: Ainda tomo o Brufen quando tenho dor."
+  ],
+  "expected": [
+   [
+    "medication",
+    "ibuprofeno",
+    "current"
+   ]
+  ]
+ },
+ {
+  "id": "sem-medicacao-especifica",
+  "tag": "distrator",
+  "turns": [
+   "Médico: Toma medicação?",
+   "Utente: Não tomo nenhum medicamento."
+  ],
+  "expected": []
+ },
+ {
+  "id": "sem-alergias-conhecidas",
+  "tag": "distrator",
+  "turns": [
+   "Médico: Alergias?",
+   "Utente: Não tenho alergias conhecidas."
+  ],
+  "expected": []
+ },
+ {
+  "id": "medicacao-de-terceiro",
+  "tag": "distrator",
+  "turns": [
+   "Médico: Alguém lá em casa toma anticoagulantes?",
+   "Utente: O meu marido toma varfarina."
+  ],
+  "expected": []
+ },
+ {
+  "id": "alergia-e-duvida",
+  "tag": "varios-factos",
+  "turns": [
+   "Médico: Sabe a que antibióticos é alérgico?",
+   "Utente: Sou alérgico à amoxicilina, mas não sei se sou alérgico à penicilina."
+  ],
+  "expected": [
+   [
+    "allergies",
+    "amoxicilina",
+    "reported"
+   ],
+   [
+    "allergies",
+    "penicilina",
+    "unknown"
+   ]
+  ]
+ },
+ {
+  "id": "prescrita-por-outro",
+  "tag": "contexto",
+  "turns": [
+   "Médico: Está a tomar algum antibiótico?",
+   "Utente: Estou a tomar claritromicina que o médico de família receitou."
+  ],
+  "expected": [
+   [
+    "medication",
+    "claritromicina",
+    "current"
+   ]
+  ]
+ },
+ {
+  "id": "dose-na-frase",
+  "tag": "contexto",
+  "turns": [
+   "Médico: Como toma o antiagregante?",
+   "Utente: Tomo noventa miligramas de ticagrelor duas vezes por dia."
+  ],
+  "expected": [
+   [
+    "medication",
+    "ticagrelor",
+    "current"
+   ]
+  ]
+ }
+]

@@ -5,8 +5,9 @@ from threading import Lock
 from time import perf_counter
 
 from audio_limits import FILTER_TIMEOUT_SECONDS
-from local_models import EXECUTOR, cited_name, clinical_model, normalized, status
-from tracking import instant
+from clinical_identity import identity_aliases, normalized
+from local_models import EXECUTOR, cited_name, clinical_model, status
+from tracking import instant, tracked_item
 
 STOP_WORDS = set('a o e um uma de da do das dos no na em para por com que me lhe ja se tem esta'.split())
 PASSAGES = OrderedDict()
@@ -58,9 +59,16 @@ def semantic_ranking(query, notes):
     return [notes[i] for i in sorted(range(len(notes)), key=lambda i: scores[i], reverse=True)]
 
 
-def mentioned_events(dialogue, events):
-    return {event['event_id'] for event in events
-            if cited_name(event.get('ingredient') or event.get('allergen') or event.get('description'), dialogue)}
+def mentioned_events(dialogue, events, *, use_aliases=False):
+    matches = set()
+    for event in events:
+        category, name, _ = tracked_item(event)
+        if not category:
+            name = event.get('description')
+        if name and any(cited_name(alias, dialogue)
+                        for alias in (identity_aliases(category, name) if use_aliases else (name,))):
+            matches.add(event['event_id'])
+    return matches
 
 
 def baseline_rank(dialogue, history):
@@ -80,7 +88,7 @@ def rank_notes(dialogue, recent, history, limit=6):
     ranking, strategy = baseline, 'mentions'
     if baseline and recent.strip() and vectors_ready():
         terms = tokens(recent)
-        mentioned = mentioned_events(dialogue, history['events'])
+        mentioned = mentioned_events(dialogue, history['events'], use_aliases=True)
         scores = {note['note_id']: len(terms.intersection(tokens(note['text'])))
                   + 5 * bool(mentioned.intersection(note['evidence_ids'])) for note in baseline}
         lexical = [note for note in sorted(baseline, key=lambda n: scores[n['note_id']], reverse=True)

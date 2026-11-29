@@ -67,7 +67,7 @@ class ExportChecks(unittest.TestCase):
 
     def test_uncertainty_is_not_exported_as_active_use(self):
         _,_,_,doc=self.approved('uncertain')
-        med=next(e['resource'] for e in doc['entry'] if e['resource'].get('medicationCodeableConcept') == {'text': 'ticagrelor'})
+        med=next(e['resource'] for e in doc['entry'] if e['resource'].get('medicationCodeableConcept', {}).get('text') == 'ticagrelor')
         self.assertEqual(med['status'],'unknown');self.assertNotIn('dosage',med)
 
     def test_revision_keeps_only_latest_plan_in_the_review(self):
@@ -79,7 +79,7 @@ class ExportChecks(unittest.TestCase):
 
     def test_medication_status_must_match_approved_snapshot(self):
         _,_,_,doc=self.approved('positive')
-        med=next(e['resource'] for e in doc['entry'] if e['resource'].get('medicationCodeableConcept') == {'text': 'ticagrelor'})
+        med=next(e['resource'] for e in doc['entry'] if e['resource'].get('medicationCodeableConcept', {}).get('text') == 'ticagrelor')
         self.assertEqual(med['status'],'active')
         med['status']='not-taken'
         with self.assertRaisesRegex(ValueError,'MedicationStatement does not match'):
@@ -87,7 +87,7 @@ class ExportChecks(unittest.TestCase):
 
     def test_correction_exports_current_state_and_keeps_revision_history(self):
         _,_,_,doc=self.approved('medication-correction')
-        med=next(e['resource'] for e in doc['entry'] if e['resource'].get('medicationCodeableConcept') == {'text': 'ticagrelor'})
+        med=next(e['resource'] for e in doc['entry'] if e['resource'].get('medicationCodeableConcept', {}).get('text') == 'ticagrelor')
         self.assertEqual(med['status'],'not-taken')
         source=next(e['resource'] for e in doc['entry'] if e['resource']['resourceType']=='Binary')
         snapshot=json.loads(b64decode(source['data']))
@@ -99,7 +99,7 @@ class ExportChecks(unittest.TestCase):
         _,_,a,doc=self.approved('positive','<script>alert(1)</script> & comentário')
         div=doc['entry'][0]['resource']['section'][0]['text']['div']
         self.assertIn('&lt;script&gt;',div);self.assertNotIn('<script>',div)
-        med=next(e['resource'] for e in doc['entry'] if e['resource'].get('medicationCodeableConcept') == {'text': 'ticagrelor'})
+        med=next(e['resource'] for e in doc['entry'] if e['resource'].get('medicationCodeableConcept', {}).get('text') == 'ticagrelor')
         self.assertEqual(med['status'],'active');self.assertTrue(check_document(doc))
 
     def test_invalid_comment_rejected(self):
@@ -129,7 +129,7 @@ class SourceDateChecks(unittest.TestCase):
         preview, _ = review.preview()
         approved = review.approve(preview['review_token'], '', True)
         bundle = json.loads(review.export(approved['approval_id']))
-        medication = next(e['resource'] for e in bundle['entry'] if e['resource'].get('medicationCodeableConcept') == {'text': 'ticagrelor'})
+        medication = next(e['resource'] for e in bundle['entry'] if e['resource'].get('medicationCodeableConcept', {}).get('text') == 'ticagrelor')
         self.assertEqual(medication['effectiveDateTime'], '2026-10-15T12:00:00Z')
         self.assertEqual(medication['dateAsserted'], '2026-10-15T12:00:00Z')
         self.assertNotEqual(medication['effectiveDateTime'], replay.state['cutoff'])

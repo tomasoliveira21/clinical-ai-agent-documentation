@@ -77,6 +77,8 @@ function controls(){
  $('audio-apply-facts').disabled||=!factsDirty&&!view?.analysis?.clinical_filter?.rejected?.length;
  $('audio-analyze').disabled||= !view?.segments?.length;
  $('audio-finish').disabled||= !view?.analysis||dirty||factsDirty;
+ $('audio-graph').hidden=!config?.tracking_rdf;
+ $('audio-graph').disabled=processing||!view?.analysis||dirty||factsDirty;
  $('audio-approve').disabled=working||recording||pending>0||!preview||!$('audio-confirm').checked;
  $('audio-download').disabled=working||recording||pending>0||!approval||!$('audio-confirm').checked;
  document.querySelectorAll('#audio-segments textarea,#audio-segments select,#audio-segments button,#audio-facts input,#audio-facts select,#audio-facts button').forEach(e=>e.disabled=recording||working||pending>0);
@@ -100,7 +102,8 @@ function render(v){view=v;dirty=false;factsDirty=false;
   $('audio-inference').textContent=`Análise local: ${(a.model_metadata.inference_ms/1000).toFixed(1)}s · ${a.clinical_filter.clinical.length} elementos clínicos · ${a.clinical_filter.irrelevant.length} trechos informais identificados.`;
   $('audio-facts').innerHTML=a.clinical_filter.clinical.map(factHTML).join('')||'<p>O modelo não extraiu informação clínica. Reveja a transcrição e acrescente o que falta antes de concluir.</p>';
   $('audio-ignored').innerHTML=a.clinical_filter.irrelevant.map(x=>`<p><strong>${esc(x.segment_id)}</strong>: ${esc(x.quote)}</p>`).join('')||'<p>Nenhum trecho foi marcado como informal.</p>';
-  $('audio-warnings').textContent=[...(a.clinical_filter.rejected||[]),...(a.pending_roles.length?['Reveja os intervenientes por confirmar nos segmentos clínicos: '+a.pending_roles.join(', ')]:[])].join(' · ');
+  const unrecognized=[...a.tracking.medication,...a.tracking.allergies].filter(r=>r.name_unrecognized).map(r=>r.name);
+  $('audio-warnings').textContent=[...(a.clinical_filter.rejected||[]),...(unrecognized.length?['Nome não reconhecido, possível erro de transcrição: '+unrecognized.join(', ')]:[]),...(a.pending_roles.length?['Reveja os intervenientes por confirmar nos segmentos clínicos: '+a.pending_roles.join(', ')]:[])].join(' · ');
   $('audio-tracking').innerHTML=renderTracking(a)+`<details><summary>Alterações nesta consulta</summary>${renderChanges(a.transitions)}</details>`;
  }
  if(betaWorkspace)window.dispatchEvent(new CustomEvent('clinical:audio-state',{detail:v}));
@@ -184,6 +187,16 @@ $('audio-add-fact').onclick=()=>{if(!view?.analysis)return;const s=view.segments
 $('audio-apply-facts').onclick=()=>run(async()=>{
  const clinical=[...document.querySelectorAll('#audio-facts .audio-fact')].map(e=>{const f={...view.analysis.clinical_filter.clinical[Number(e.dataset.index)]};e.querySelectorAll('[data-field]').forEach(x=>f[x.dataset.field]=x.value||null);return f});
  render(await post('revise',{clinical}));invalidate();say('Correções guardadas. Pode preparar o relatório desta versão.');
+});
+$('audio-graph').onclick=()=>run(async()=>{
+ const response=await fetch('/api/audio/graph',{method:'POST',headers:{...patientHeaders,'Content-Type':'application/json'},body:'{}'});
+ if(!checkSession(response).ok)throw Error((await response.json()).error);
+ const url=URL.createObjectURL(await response.blob());
+ const link=document.createElement('a');
+ link.href=url;
+ link.download='estado-consulta.ttl';
+ link.click();
+ setTimeout(()=>URL.revokeObjectURL(url),1000);
 });
 $('audio-finish').onclick=()=>run(async()=>{
  await save();preview=await post('finish',{});approval=null;$('audio-confirm').checked=false;

@@ -36,9 +36,18 @@ def tracking_summary(rows, empty):
     return '\n'.join(
         f"{row['name']} · {STATUS_LABELS[row['status']]} · {display_time(row['effective_at'])}"
         + (' · Histórico' if row['historical'] else '')
+        + (' · Nome não reconhecido, confirmar' if row.get('name_unrecognized') else '')
         + ' · Fontes ' + ', '.join(row['evidence_ids'])
+        + (' · Registo anterior ' + ', '.join(row['context_evidence_ids']) if row.get('context_evidence_ids') else '')
         for row in rows
     )
+
+
+def medication_concept(row):
+    concept = {'text': row['name']}
+    if row.get('code'):
+        concept['coding'] = [row['code']]
+    return concept
 
 
 def medication_status(row):
@@ -117,7 +126,7 @@ def build_document(snapshot, note, approval_id, recorded, source_sha):
         summary = tracking_summary([row], '')
         medication = {
             'resourceType': 'MedicationStatement', 'status': medication_status(row),
-            'medicationCodeableConcept': {'text': row['name']}, 'subject': patient, 'context': encounter,
+            'medicationCodeableConcept': medication_concept(row), 'subject': patient, 'context': encounter,
             'effectiveDateTime': row['effective_at'],
             'dateAsserted': max(reports, key=lambda event: instant(event['available_at']))['available_at'],
             'note': [{'text': summary}], 'text': narrative(summary),
@@ -215,7 +224,7 @@ def check_document(bundle):
     for resource, row in zip(medications, tracked):
         if (resource.get('status') != medication_status(row)
                 or resource.get('effectiveDateTime') != row['effective_at']
-                or resource.get('medicationCodeableConcept') != {'text': row['name']}):
+                or resource.get('medicationCodeableConcept') != medication_concept(row)):
             raise ValueError('MedicationStatement does not match approved snapshot')
     from terminology import BY_ID, SYSTEM
     findings=[f for f in snapshot['state'].get('clinical_findings',[]) if f['assertion'] in ('present','absent','uncertain')]

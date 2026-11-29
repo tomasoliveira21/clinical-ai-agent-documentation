@@ -208,3 +208,28 @@ class BetaAccessTest(unittest.TestCase):
         status, _, body = self.request("GET", "/api/beta/workspace", cookie=cookie, patient="V02")
         self.assertEqual(status, 200)
         self.assertIsNone(json.loads(body)["audio"])
+
+    def test_rdf_export_exposes_allergy_conflict_and_both_sources(self):
+        from unittest.mock import patch
+        from rdflib import Graph
+        from history_graph import query_tracking
+        from test_audio_live import fact, filtered
+
+        cookie = self.login()
+        self.assertEqual(self.request("POST", "/api/audio/reset", {}, cookie, patient="V02")[0], 200)
+        self.assertEqual(self.request("POST", "/api/audio/graph", {}, cookie, patient="V02")[0], 400)
+        quote = "Não tenho alergia à amoxicilina."
+        self.assertEqual(self.request("POST", "/api/audio/written", {"text": "Utente: " + quote},
+                                      cookie, patient="V02")[0], 200)
+        denial = dict(fact('A1', quote), section='alergias', allergen='amoxicilina',
+                      allergy_state='refuted', assertion='absent')
+        with patch('audio_live.clinical_filter', return_value=filtered([denial])), \
+                patch('hybrid_retrieval.vectors_ready', return_value=False):
+            self.assertEqual(self.request("POST", "/api/audio/analyze", {}, cookie, patient="V02")[0], 200)
+        status, headers, body = self.request("POST", "/api/audio/graph", {}, cookie, patient="V02")
+        self.assertEqual(status, 200)
+        self.assertIn("text/turtle", headers["Content-Type"])
+        results = query_tracking(Graph().parse(data=body.decode(), format='turtle'), 'demo-pt-V02')
+        self.assertEqual({str(row.status) for row in results}, {'conflict'})
+        self.assertEqual(len({str(row.sourceId) for row in results}), 2)
+        self.assertIn('V02-H1@1', {str(row.sourceId) for row in results})

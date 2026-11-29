@@ -6,6 +6,7 @@ import json
 from pathlib import Path
 
 MODELS = {'whisper-small': 'mlx-community/whisper-small-mlx',
+          'whisper-large-v3-turbo': 'mlx-community/whisper-large-v3-turbo',
           'clinical-filter-7b': 'mlx-community/Qwen2.5-7B-Instruct-4bit'}
 
 if __name__ == '__main__':
@@ -24,7 +25,7 @@ if __name__ == '__main__':
         snapshot_download(repo_id=repo,revision=revision,local_dir=target,ignore_patterns=['*.md','.gitattributes'])
         files={str(p.relative_to(target)):p.stat().st_size for p in target.rglob('*') if p.is_file() and '.cache' not in p.parts}
         manifest['models'][key]={'repo_id':repo,'revision':revision,'folder':key,'files':files}
-        weights=target/('weights.npz' if key=='whisper-small' else 'model.safetensors')
+        weights=next((target/n for n in ('weights.safetensors','weights.npz','model.safetensors') if (target/n).exists()))
         digest=sha256()
         with weights.open('rb') as stream:
             for block in iter(lambda:stream.read(8*1024*1024),b''):digest.update(block)

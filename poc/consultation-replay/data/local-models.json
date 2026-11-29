@@ -1,6 +1,6 @@
 {
   "runtime": "MLX on Apple Silicon",
-  "downloaded_on": "2026-11-07",
+  "downloaded_on": "2026-11-28",
   "models": {
     "whisper-small": {
       "repo_id": "mlx-community/whisper-small-mlx",
@@ -11,6 +11,16 @@
         "config.json": 266
       },
       "weights_sha256": "55b6674c9b339702d486e2b1573839a66f8ec8f821ed2886993ef717a86b09f5"
+    },
+    "whisper-large-v3-turbo": {
+      "repo_id": "mlx-community/whisper-large-v3-turbo",
+      "revision": "a4aaeec0636e6fef84abdcbe3544cb2bf7e9f6fb",
+      "folder": "whisper-large-v3-turbo",
+      "files": {
+        "weights.safetensors": 1613977612,
+        "config.json": 268
+      },
+      "weights_sha256": "951ed3fc1203e6a62467abb2144a96ce7eafca8fa77e3704fdb8635ff3e7f8a6"
     },
     "clinical-filter-7b": {
       "repo_id": "mlx-community/Qwen2.5-7B-Instruct-4bit",

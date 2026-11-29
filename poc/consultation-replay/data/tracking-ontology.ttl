@@ -12,3 +12,9 @@ reg:MedicationRecord a owl:Class ; rdfs:subClassOf reg:MedicationEvidence .
 reg:AllergyRecord a owl:Class ; rdfs:subClassOf reg:AllergyEvidence .
 reg:AllergyReport a owl:Class ; rdfs:subClassOf reg:AllergyEvidence .
 reg:ConsultationNote a owl:Class ; rdfs:subClassOf reg:TrackingEvidence .
+
+# OWL links a state with contradictory evidence to the notes attached to that evidence.
+reg:disputedEvidence a owl:ObjectProperty .
+reg:sourceNote a owl:ObjectProperty .
+reg:disputeSourceNote a owl:ObjectProperty ;
+    owl:propertyChainAxiom ( reg:disputedEvidence reg:sourceNote ) .

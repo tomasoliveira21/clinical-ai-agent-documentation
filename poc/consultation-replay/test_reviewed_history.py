@@ -57,6 +57,73 @@ class StoredConsultationTests(unittest.TestCase):
             finally:
                 store.close()
 
+    def test_corrected_allergy_stays_corrected_in_the_next_visit(self):
+        patient = patient_catalog(Replay('complete-consultation'))['V02']
+        visit = AudioConsultation(patient)
+        first, second = 'Sou alérgico à penicilina.', 'Enganei-me, não sou alérgico à penicilina.'
+        visit.add_written('Médico: Alergias?\nUtente: ' + first + ' ' + second)
+        facts = [dict(fact('A2', text), section='alergias', allergen='penicilina', allergy_state=state)
+                 for text, state in ((first, 'reported'), (second, 'refuted'))]
+        with patch('audio_live.clinical_filter', return_value=filtered(facts)), \
+                patch('hybrid_retrieval.vectors_ready', return_value=False):
+            visit.analyze()
+        penicillin = next(row for row in visit.state['tracking']['allergies'] if row['name'] == 'penicilina')
+        self.assertEqual(penicillin['status'], 'refuted')
+        with tempfile.TemporaryDirectory() as folder:
+            store = ConsultationStore(Path(folder) / 'consultas.sqlite3')
+            try:
+                approval = visit.review.approve(visit.finish()['review_token'], '', True)
+                store.save(visit, approval)
+                reloaded = with_reviewed_history(patient, store, approval['approved_at'])
+            finally:
+                store.close()
+        later = AudioConsultation(reloaded)
+        later.add_written('Médico: Confirma?\nUtente: Sim.')
+        with patch('audio_live.clinical_filter', return_value=filtered([])), \
+                patch('hybrid_retrieval.vectors_ready', return_value=False):
+            later.analyze()
+        row = next(row for row in later.state['tracking']['allergies'] if row['name'] == 'penicilina')
+        self.assertEqual(row['status'], 'refuted')
+
+    def test_physician_evidence_survives_the_patient_correcting_themself(self):
+        patient = patient_catalog(Replay('complete-consultation'))['V02']
+        visit = AudioConsultation(patient)
+        record = 'Consta na ficha que é alérgico à penicilina.'
+        first, second = 'Sou alérgico à penicilina.', 'Enganei-me, não sou alérgico à penicilina.'
+        visit.add_written('Médico: ' + record + '\nUtente: ' + first + ' ' + second)
+        facts = [dict(fact(segment, text), section='alergias', allergen='penicilina', allergy_state=state)
+                 for segment, text, state in (('A1', record, 'reported'), ('A2', first, 'reported'),
+                                              ('A2', second, 'refuted'))]
+        with patch('audio_live.clinical_filter', return_value=filtered(facts)), \
+                patch('hybrid_retrieval.vectors_ready', return_value=False):
+            visit.analyze()
+
+        def penicillin(state):
+            return next(row for row in state['tracking']['allergies'] if row['name'] == 'penicilina')
+
+        def sources(row):
+            return {ref.split('-')[0].split('@')[0] for ref in row['evidence_ids']}
+
+        live = penicillin(visit.state)
+        self.assertEqual((live['status'], sources(live)), ('conflict', {'A1', 'A2'}))
+        self.assertEqual(len(live['evidence_ids']), 2)  # the correction and the physician, not the replaced claim
+        with tempfile.TemporaryDirectory() as folder:
+            store = ConsultationStore(Path(folder) / 'consultas.sqlite3')
+            try:
+                approval = visit.review.approve(visit.finish()['review_token'], '', True)
+                store.save(visit, approval)
+                reloaded = with_reviewed_history(patient, store, approval['approved_at'])
+            finally:
+                store.close()
+        later = AudioConsultation(reloaded)
+        later.add_written('Médico: Confirma?\nUtente: Sim.')
+        with patch('audio_live.clinical_filter', return_value=filtered([])), \
+                patch('hybrid_retrieval.vectors_ready', return_value=False):
+            later.analyze()
+        row = penicillin(later.state)
+        self.assertEqual(row['status'], 'conflict')
+        self.assertEqual(len(row['evidence_ids']), 2)
+
     def test_unstructured_text_does_not_partially_add_segments(self):
         visit = AudioConsultation()
         with self.assertRaisesRegex(ValueError, 'Comece cada fala'):

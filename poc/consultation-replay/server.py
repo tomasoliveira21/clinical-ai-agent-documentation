@@ -21,6 +21,7 @@ from beta_access import BETA_COOKIE, SESSION_LIFETIME, local_account
 from beta_workspace import DEFAULT_PATIENT, context_at, patient_catalog, with_reviewed_history
 from consultation_store import ConsultationStore
 from hybrid_retrieval import vectors_ready
+from history_graph import tracking_graph
 
 ROOT = Path(__file__).resolve().parent
 BETA_ASSETS = {
@@ -209,7 +210,7 @@ class Handler(BaseHTTPRequestHandler):
             return self.serve_asset('audio.js', 'text/javascript')
         elif self.path == '/api/audio/config':
             self.json_response({**model_status(), 'terminology': CATALOG, 'rag_hybrid_ready': vectors_ready(),
-                                'written_consultation': True})
+                                'written_consultation': True, 'tracking_rdf': True})
         elif self.path == '/api/audio/example':
             self.json_response(read('audio-example.json'))
         elif self.path == '/api/scenarios':
@@ -343,6 +344,19 @@ class Handler(BaseHTTPRequestHandler):
                             return self.json_response({'error': 'A consulta revista não pôde ser guardada. Tente novamente.'}, 503)
                         cutoff = now()
                         value = {**value, 'historical_context': context_at(self.server.patient_history(code, cutoff), cutoff)}
+                elif self.path == '/api/audio/graph':
+                    if audio.analyzed_version != audio.version or not audio.state.get('cutoff'):
+                        raise ValueError('Analise primeiro a consulta atual.')
+                    graph = tracking_graph(audio.case['patient_id'], audio.case['encounter_id'], audio.state)
+                    content = graph.serialize(format='turtle', encoding='utf-8')
+                    self.send_response(200)
+                    self.send_header('Content-Type', 'text/turtle; charset=utf-8')
+                    self.send_header('Content-Disposition', 'attachment; filename="estado-consulta.ttl"')
+                    self.send_header('Content-Length', str(len(content)))
+                    self.send_header('Cache-Control', 'no-store')
+                    self.end_headers()
+                    self.wfile.write(content)
+                    return
                 elif self.path=='/api/audio/export':
                     content=audio.review.export(payload.get('approval_id'));self.send_response(200)
                     self.send_header('Content-Type','application/fhir+json; charset=utf-8');self.send_header('Content-Length',str(len(content)))
