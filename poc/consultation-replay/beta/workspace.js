@@ -1,6 +1,14 @@
 (() => {
   const get = (id) => document.getElementById(id);
-  const labels = { conversa: 'Conversa', registo: 'Registo', historico: 'Histórico' };
+  const consultationAreas = { conversa: 'Conversa', registo: 'Registo', historico: 'Histórico' };
+  const referenceAreas = {
+    arquitetura: { label: 'Arquitetura', pane: get('beta-architecture') },
+    'por-validar': { label: 'Por Validar', pane: get('beta-validation') },
+  };
+  const labels = { ...consultationAreas };
+  for (const [name, { label, pane }] of Object.entries(referenceAreas)) {
+    if (pane) labels[name] = label;
+  }
   const date = new Intl.DateTimeFormat('pt-PT', { dateStyle: 'medium', timeStyle: 'short', timeZone: 'UTC' });
 
   function element(tag, className, text) {
@@ -12,7 +20,7 @@
 
   const tabs = element('nav', 'beta-areas');
   tabs.setAttribute('aria-label', 'Áreas da consulta');
-  const symbols = { conversa: '◉', registo: '≡', historico: '▱' };
+  const symbols = { conversa: '◉', registo: '≡', historico: '▱', arquitetura: '◇', 'por-validar': '✓' };
   const buttons = Object.keys(labels).map((name) => {
     const button = element('button', '');
     const glyph = element('span', 'area-icon', symbols[name]);
@@ -20,6 +28,8 @@
     button.append(glyph, element('span', '', labels[name]));
     button.type = 'button';
     button.dataset.area = name;
+    const pane = referenceAreas[name]?.pane;
+    if (pane) button.setAttribute('aria-controls', pane.id);
     tabs.append(button);
     return button;
   });
@@ -33,7 +43,8 @@
 
   const content = document.querySelector('.content');
   const masthead = element('div', 'clinical-masthead');
-  masthead.append(element('span', '', 'Espaço de trabalho'), element('span', 'clinical-mast-divider', '/'), element('strong', '', 'Consulta'));
+  const mastheadArea = element('strong', '', 'Consulta');
+  masthead.append(element('span', '', 'Espaço de trabalho'), element('span', 'clinical-mast-divider', '/'), mastheadArea);
   document.querySelector('.topbar').prepend(masthead);
   const banner = element('section', 'clinical-banner');
   banner.setAttribute('aria-labelledby', 'clinical-hero-title');
@@ -114,7 +125,7 @@
 
   function layout(container, parts) {
     const grid = element('div', 'beta-workspace-grid');
-    for (const name of Object.keys(labels)) {
+    for (const name of Object.keys(consultationAreas)) {
       const pane = element('section', 'beta-pane');
       pane.dataset.area = name;
       pane.setAttribute('aria-label', labels[name]);
@@ -269,11 +280,56 @@
     registo: [replayContext, get('assessment-card'), get('export-card'), get('audit-card')],
     historico: [replaySources.wrapper, get('support')],
   });
+
+  const validationForm = referenceAreas['por-validar'].pane?.querySelector('form');
+  if (validationForm) {
+    const answers = [...validationForm.querySelectorAll('input[type="radio"]')];
+    const total = validationForm.querySelectorAll('fieldset').length;
+    const progress = get('beta-validation-progress');
+    const clear = get('beta-validation-clear');
+    const answerKey = (name) => 'clinical-beta-validation:' + name;
+
+    for (const answer of answers) {
+      answer.checked = sessionStorage.getItem(answerKey(answer.name)) === answer.value;
+    }
+
+    function updateValidationProgress() {
+      const count = [...new FormData(validationForm).keys()].length;
+      progress.value = count + ' de ' + total + ' respondidas';
+      clear.hidden = count === 0;
+    }
+
+    validationForm.addEventListener('change', ({ target }) => {
+      sessionStorage.setItem(answerKey(target.name), target.value);
+      updateValidationProgress();
+    });
+    clear.addEventListener('click', () => {
+      for (const answer of answers) {
+        if (answer.checked) sessionStorage.removeItem(answerKey(answer.name));
+      }
+      validationForm.reset();
+      updateValidationProgress();
+      answers[0]?.focus({ preventScroll: true });
+    });
+    updateValidationProgress();
+  }
+
   function showArea(name, updateAddress = false) {
     if (!Object.hasOwn(labels, name)) name = 'conversa';
+    const pane = referenceAreas[name]?.pane;
+    const previous = content.dataset.area;
+    const layoutChanged = name !== previous && (pane || referenceAreas[previous]?.pane);
+    content.dataset.area = name;
+    for (const { pane: referencePane } of Object.values(referenceAreas)) {
+      if (referencePane) referencePane.hidden = referencePane !== pane;
+    }
+    mastheadArea.textContent = pane ? labels[name] : 'Consulta';
     audioGrid.dataset.active = replayGrid.dataset.active = name;
     for (const button of buttons) button.setAttribute('aria-pressed', String(button.dataset.area === name));
-    if (updateAddress) history.replaceState(null, '', location.pathname + location.search + '#' + name);
+    if (updateAddress) {
+      history.replaceState(null, '', location.pathname + location.search + '#' + name);
+      if (layoutChanged) window.scrollTo(0, 0);
+    }
   }
   for (const button of buttons) button.addEventListener('click', () => showArea(button.dataset.area, true));
   const hashAreas = { '#support': 'historico', '#assessment-card': 'registo', '#export-card': 'registo' };

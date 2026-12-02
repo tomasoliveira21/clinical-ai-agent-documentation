@@ -2,16 +2,6 @@
   "runtime": "MLX on Apple Silicon",
   "downloaded_on": "2026-11-28",
   "models": {
-    "whisper-small": {
-      "repo_id": "mlx-community/whisper-small-mlx",
-      "revision": "45f3915923c7a79a5a5b5a7d909d39aeb0e5630e",
-      "folder": "whisper-small",
-      "files": {
-        "weights.npz": 481307592,
-        "config.json": 266
-      },
-      "weights_sha256": "55b6674c9b339702d486e2b1573839a66f8ec8f821ed2886993ef717a86b09f5"
-    },
     "whisper-large-v3-turbo": {
       "repo_id": "mlx-community/whisper-large-v3-turbo",
       "revision": "a4aaeec0636e6fef84abdcbe3544cb2bf7e9f6fb",

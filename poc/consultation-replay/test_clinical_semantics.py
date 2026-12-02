@@ -1,4 +1,5 @@
 import unittest
+from unittest.mock import patch
 
 from clinical_identity import atc_levels, cited_start, clinical_identity, identity_aliases
 from hybrid_retrieval import mentioned_events
@@ -102,6 +103,17 @@ class ClinicalSemantics(unittest.TestCase):
 
 
 class ExtractionGuards(unittest.TestCase):
+    def test_removed_transcriber_explains_how_to_restore_the_default(self):
+        from local_models import status
+
+        with patch('local_models.WHISPER_MODEL', 'whisper-small'):
+            model_status = status()
+
+        self.assertFalse(model_status['transcriber_ready'])
+        self.assertFalse(model_status['ready'])
+        self.assertIn('unset POC_WHISPER_MODEL', model_status['detail'])
+        self.assertIn('whisper-large-v3-turbo', model_status['detail'])
+
     def test_clauses_with_their_own_statement_are_split(self):
         from local_models import split_clauses
 

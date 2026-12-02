@@ -1,0 +1,33 @@
+<section id="beta-validation" class="beta-validation" aria-labelledby="beta-validation-title" hidden>
+  <h1 id="beta-validation-title">Por Validar</h1>
+  <p>Depois de testar um caso sintético, responda às perguntas.</p>
+
+  <form class="beta-validation-form">
+    <fieldset>
+      <legend>Se o utente disser «Já não tomo este medicamento», consegue ver essa informação no registo?</legend>
+      <div class="beta-validation-choices">
+        <label><input type="radio" name="medicacao" value="sim">Sim</label>
+        <label><input type="radio" name="medicacao" value="rever">A rever</label>
+      </div>
+    </fieldset>
+    <div class="beta-validation-example-row">
+      <fieldset>
+        <legend>Se o utente negar uma alergia registada, o conflito fica claro?</legend>
+        <div class="beta-validation-choices">
+          <label><input type="radio" name="alergias" value="sim">Sim</label>
+          <label><input type="radio" name="alergias" value="rever">A rever</label>
+        </div>
+      </fieldset>
+      <figure class="beta-example-capture">
+        <a href="/api/beta/exemplo-conflito-alergia.png" target="_blank" rel="noopener" aria-label="Ampliar exemplo do registo num novo separador">
+          <img src="/api/beta/exemplo-conflito-alergia.png" width="772" height="752" alt="No registo de alergias, a amoxicilina aparece como «Informações contraditórias», com a negação do utente e o registo histórico.">
+        </a>
+        <figcaption>Caso sintético · Clique para ampliar</figcaption>
+      </figure>
+    </div>
+    <div class="beta-validation-summary">
+      <output id="beta-validation-progress" aria-live="polite"></output>
+      <button id="beta-validation-clear" type="button" hidden>Limpar respostas</button>
+    </div>
+  </form>
+</section>

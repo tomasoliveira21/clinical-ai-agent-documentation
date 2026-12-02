@@ -1,6 +1,6 @@
-# Diagramas de sequência para a reunião
+# Diagramas de sequência de outubro de 2026
 
-Código PlantUML preparado em 31 de outubro de 2026. Diagramas em inglês, seguindo a convenção do projeto. Os ficheiros 01–02 representam desenho planeado; 03–04 representam a implementação existente no checkout `clinical-ai-agent`, commit `7f9bba4d2bd1a812b4a884037e15a97b3f6b8ed9`.
+Código PlantUML preparado em 31 de outubro de 2026. Os ficheiros 01–02 representam o desenho proposto na altura. Os ficheiros 03–04 documentam a implementação no commit `7f9bba4d2bd1a812b4a884037e15a97b3f6b8ed9`. O [diagrama em uso na dissertação](../../../docs/architecture/README.md) acompanha a implementação posterior.
 
 ## Ficheiros
 
@@ -8,10 +8,10 @@ Código PlantUML preparado em 31 de outubro de 2026. Diagramas em inglês, segui
 | --- | --- | --- |
 | `01-pre-consultation-planned.puml` | Módulo 1: resumo e perguntas antes da consulta, acesso a evidência, tempo e verificações | Planeado |
 | `02-live-consultation-planned.puml` | Módulo 2: papéis A/B concorrentes, recuperação do histórico, reconciliação, regras e correções | Arquitetura planeada mais ampla que a PoC |
-| `03-poc-replay-implemented.puml` | PoC atual: seleção do guião, frases exatas, tarefas concorrentes, filtro temporal e alerta R01 | Implementado |
+| `03-poc-replay-implemented.puml` | Replay de outubro, com guião, frases exatas, tarefas concorrentes, filtro temporal e alerta R01 | Implementado |
 | `04-poc-fhir-export-implemented.puml` | Revisão, aprovação simulada ligada à versão e download de bytes FHIR imutáveis | Implementado |
 
-Cada código tem uma pré-visualização `.svg` e `.png` com o mesmo nome. O SVG permite ampliar sem perder legibilidade. Na reunião, os diagramas 03 e 04 explicam a demonstração existente; 01 e 02 ajudam a discutir o que falta desenvolver.
+Cada código tem uma pré-visualização `.svg` e `.png` com o mesmo nome. O SVG permite ampliar sem perder legibilidade. Os diagramas 03 e 04 documentam a demonstração de outubro. Os diagramas 01 e 02 preservam as propostas discutidas nessa reunião.
 
 ## Visual Paradigm Desktop
 

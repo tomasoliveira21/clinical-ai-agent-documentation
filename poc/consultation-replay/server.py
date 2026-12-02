@@ -24,6 +24,11 @@ from hybrid_retrieval import vectors_ready
 from history_graph import tracking_graph
 
 ROOT = Path(__file__).resolve().parent
+ARCHITECTURE_DIR = ROOT.parent.parent / 'docs' / 'architecture' / 'module-2-live-consultation'
+BETA_DIAGRAMS = {
+    '/api/beta/architecture.svg': ARCHITECTURE_DIR / 'implemented-architecture.svg',
+    '/api/beta/exemplo-omeprazol.svg': ARCHITECTURE_DIR / 'exemplo-omeprazol.svg',
+}
 BETA_ASSETS = {
     '/beta/style.css': ('beta/style.css', 'text/css'),
     '/beta/login.js': ('beta/login.js', 'text/javascript'),
@@ -134,9 +139,13 @@ class Handler(BaseHTTPRequestHandler):
         if workspace:
             body = body.replace(b'</head>', b'<link rel="stylesheet" href="/beta/style.css"></head>', 1)
             body = body.replace(b'<body>', b'<body class="beta-workspace">', 1)
+            architecture = (ROOT / 'beta/architecture.html').read_bytes()
+            validation = (ROOT / 'beta/validation.html').read_bytes()
+            footer = b'<footer class="footer">'
+            body = body.replace(footer, architecture + validation + footer, 1)
             body = body.replace(b'</body>', b'<script src="/beta/workspace.js"></script></body>', 1)
         self.send_response(200)
-        self.send_header('Content-Type', f'{mime}; charset=utf-8')
+        self.send_header('Content-Type', f'{mime}; charset=utf-8' if mime.startswith('text/') else mime)
         self.send_header('Content-Length', str(len(body)))
         self.send_header('Cache-Control', 'no-store')
         self.send_header('X-Content-Type-Options', 'nosniff')
@@ -204,6 +213,11 @@ class Handler(BaseHTTPRequestHandler):
                     return self.json_response({'error': 'Inicie sessão para continuar.'}, 401)
                 if self.path == '/api/beta/workspace':
                     return self.beta_workspace(sid)
+                diagram = BETA_DIAGRAMS.get(self.path)
+                if diagram and diagram.is_file():
+                    return self.serve_asset(diagram, 'image/svg+xml')
+                if self.path == '/api/beta/exemplo-conflito-alergia.png':
+                    return self.serve_asset('beta/exemplo-conflito-alergia.png', 'image/png')
         if self.path == '/':
             return self.serve_asset('index.html', 'text/html')
         elif self.path == '/audio.js':

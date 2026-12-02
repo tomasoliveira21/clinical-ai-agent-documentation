@@ -24,8 +24,9 @@ from audio_limits import (
 ROOT = Path(__file__).resolve().parent
 MODEL_DIR = Path(os.environ.get('POC_MODELS_DIR', ROOT / 'source-cache/models'))
 SPEAKER_MODEL_DIR = Path(os.environ.get('POC_SPEAKER_MODELS_DIR', MODEL_DIR))
-# whisper-small is the default. POC_WHISPER_MODEL=whisper-large-v3-turbo selects the larger local model.
-WHISPER_MODEL = os.environ.get('POC_WHISPER_MODEL', 'whisper-small')
+DEFAULT_WHISPER_MODEL = 'whisper-large-v3-turbo'
+# The override selects a Whisper model registered in the local manifest.
+WHISPER_MODEL = os.environ.get('POC_WHISPER_MODEL', DEFAULT_WHISPER_MODEL)
 MODEL_MANIFEST = json.loads((ROOT / 'data/local-models.json').read_text())
 EXECUTOR = ThreadPoolExecutor(max_workers=1, thread_name_prefix='local-inference')
 LLM = None
@@ -45,7 +46,8 @@ def status():
         )
 
     packages = all(importlib.util.find_spec(x) for x in ('mlx_lm', 'mlx_whisper', 'imageio_ffmpeg'))
-    asr = bool(packages and installed(WHISPER_MODEL))
+    supported_transcriber = WHISPER_MODEL.startswith('whisper-') and WHISPER_MODEL in MODEL_MANIFEST['models']
+    asr = bool(packages and supported_transcriber and installed(WHISPER_MODEL))
     llm = bool(packages and installed('clinical-filter-7b'))
     voices = bool(
         importlib.util.find_spec('sherpa_onnx')
@@ -53,6 +55,16 @@ def status():
         and embedding_path(SPEAKER_MODEL_DIR).is_file()
     )
     ready = asr and llm and voices
+    detail = (
+        'Modelos locais disponíveis.'
+        if ready
+        else 'Execute setup-local.sh para instalar os modelos e iniciar com o ambiente local.'
+    )
+    if not supported_transcriber:
+        detail = (
+            f'O transcritor {WHISPER_MODEL!r} indicado em POC_WHISPER_MODEL não é suportado. '
+            f'Execute unset POC_WHISPER_MODEL para usar {DEFAULT_WHISPER_MODEL}.'
+        )
     return {
         'ready': ready,
         'transcriber_ready': asr,
@@ -66,9 +78,7 @@ def status():
         'max_audio_bytes': MAX_AUDIO_BYTES,
         'max_audio_seconds': MAX_AUDIO_SECONDS,
         'recording_block_seconds': 12,
-        'detail': 'Modelos locais disponíveis.'
-        if ready
-        else 'Execute setup-local.sh para instalar os modelos e iniciar com o ambiente local.',
+        'detail': detail,
     }
 
 

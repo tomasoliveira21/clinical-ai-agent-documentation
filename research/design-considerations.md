@@ -1,18 +1,30 @@
 # Modelo de informação e comparação semântica
 
-Atualização de **30 de outubro de 2026**, no âmbito da [formalização aceite](../docs/proposal/accepted-formalization.md). Especificação de investigação com um pequeno piloto RDF/SPARQL executado; a arquitetura clínica ainda não está implementada ou validada clinicamente.
+## Modelo da aplicação
 
-A [arquitetura dos dois módulos](architecture.md) acrescenta utilização pré-consulta opcional e processamento paralelo da consulta/histórico. Os [três cenários clínicos](clinical-scenarios/README.md) aguardam revisão independente. Os resultados do piloto RDF apresentados abaixo mantêm-se.
+Na [arquitetura adotada](architecture.md), o histórico e as observações da consulta são representados em JSON. Cada evento liga o utente, o episódio, os tempos, o interveniente quando disponível e o identificador da fonte ou revisão. O estado calculado também pode ser representado em RDF para consulta e exportação. [Código do grafo](../poc/consultation-replay/history_graph.py)
 
-## Decisão de modelação
+- **Tempo.** `effective_at` indica o momento atribuído ao evento. `available_at` indica quando ficou consultável. O recorte por data usa ambos. Uma data mencionada na fala, como «desde 2024», pode ficar guardada em `reported_since` com a precisão indicada, enquanto a ordem dos relatos usa o momento da consulta.
+- **Medicação.** Uma receita, uma toma referida e o fim de um registo têm significados distintos. Um registo encerrado pode produzir `record_ended` e deixar a toma por confirmar.
+- **Alergias.** Um relato de alergia e um registo histórico conservam a sua origem. Se o utente negar uma alergia documentada, a aplicação pode apresentar `conflict` com as fontes em desacordo. Uma correção do próprio interveniente substitui o seu relato anterior e preserva as fontes independentes.
+- **Terminologia.** Uma tabela delimitada normaliza equivalências de nomes de medicação e alergénios e inclui códigos ATC quando definidos. Um subconjunto de conceitos SNOMED CT apoia o registo de achados clínicos. O texto original é preservado nas fontes.
+- **Registo revisto.** A versão aprovada gera FHIR R4 em JSON. A nota e os novos eventos de medicação e alergias ficam no SQLite e passam a estar disponíveis para o mesmo utente. A exportação RDF apresenta o estado e as fontes sob a forma de grafo consultável.
+
+O [plano de avaliação](evaluation.md) separa a reconstrução temporal, a recuperação de notas e a avaliação de OWL. O [guia técnico](../poc/consultation-replay/README.md#rdf-sparql-e-owl) explica em que perguntas a inferência altera a consulta.
+
+## Especificação exploratória de outubro de 2026
+
+O material seguinte preserva a modelação inicial baseada na [formalização submetida](../docs/proposal/accepted-formalization.md) e a experiência de viabilidade RDF/SPARQL. As regras farmacológicas e os alertas descritos nos exemplos são trabalho futuro.
+
+### Decisão de modelação
 
 Separar afirmações sobre o doente, conhecimento externo e respostas de referência. Guardar os mesmos factos canónicos nas representações estruturada simples e RDF candidata. Investigar se a representação/query semântica melhora mapping, provenance, inspeção ou manutenção, sem dar factos adicionais ou reference labels a essa condição.
 
-## Terminologia indicada — seguimento de 07/11/2026
+### Terminologia indicada — seguimento de 07/11/2026
 
 Segundo comunicação do Tomás, Christophe indicou **SNOMED CT** através do portal CTC/SPMS para a normalização clínica. A [nota de integração](terminology/snomed-ct.md) distingue conceitos e descrições, contexto de afirmação, texto final e exportação FHIR. O modelo deverá preservar expressão original, conceito verificado, edição/versão, negação/certeza, tempo e evidência, com revisão do mapping. A definição do subconjunto e das descrições PT está pendente; a indicação não significa que códigos tenham sido integrados no piloto.
 
-## Modelo mínimo de informação
+### Modelo mínimo de informação
 
 | Entity | Campos/relações necessários | Justificação |
 | --- | --- | --- |
@@ -30,7 +42,7 @@ Segundo comunicação do Tomás, Christophe indicou **SNOMED CT** através do po
 
 Usar IDs locais até verificar os mappings terminológicos exatos. Não inventar códigos SNOMED, RxNorm ou CNP para preencher o modelo. Preservar o nome original e o estado do mapping.
 
-## Semântica temporal e incerteza
+### Semântica temporal e incerteza
 
 `effective_from/effective_to` descrevem a validade clínica/da afirmação; `recorded_at`, a documentação; `available_at`, a evidência consultável no workflow simulado. Para a consulta T, aplicar primeiro `available_at <= T` e depois interpretar effective time. Todas as condições experimentais, incluindo temporal ablations, respeitam o mesmo visibility cutoff.
 
@@ -40,7 +52,7 @@ Preservar afirmações contraditórias com a sua evidência. Distinguir `unknown
 
 A exposição relevante para uma regra pode depender da última administração e de efeitos residuais. Uma stop date na base de dados não estabelece, por si, um washout farmacológico. Esse predicado exige revisão clínica ou permanece indeterminado; o controlo negativo ilustrativo estipula explicitamente uma última exposição remota.
 
-## Comparação conceptual das representações
+### Comparação conceptual das representações
 
 Usar um ledger partilhado: doente SYN-E; E1 documenta exposição a ticagrelor desde 1 de janeiro e fica disponível nesse dia; E2 é claritromicina proposta na consulta de julho; R01 liga os predicados à fonte PT da Investigação 002. Um registo hipotético de suspensão E3 é excluído se ainda não estiver disponível na consulta. São factos criados para o benchmark, não um processo real.
 
@@ -59,7 +71,7 @@ O teste de queries abaixo complementa este desenho conceptual, sem demonstrar va
 
 <a id="executed-rdf-and-sparql-feasibility-pilot-on-13-october"></a>
 
-## Piloto de viabilidade RDF/SPARQL executado em 13 de outubro
+### Piloto de viabilidade RDF/SPARQL executado em 13 de outubro
 
 Foram executadas as mesmas nove afirmações sintéticas criadas para o piloto como registos Python simples e como 87 triplos RDF, com RDFLib 7.2.1 e pyparsing 3.3.3 numa pasta temporária isolada de packages. Na execução original não foram acrescentados ao repositório dependências, scripts, ficheiros RDF ou corpus de doentes. O grafo inclui declarações de classes OWL, mas **não foi testado um OWL reasoner ou execução de regras clínicas**.
 
@@ -108,11 +120,11 @@ Os seis outputs coincidiram após canonização, incluindo provenance. E5 nunca 
 
 **Interpretação:** RDF/SPARQL representa as queries temporais tipadas e com fonte testadas sem alterar os factos devolvidos por um structured lookup simples. É um resultado técnico limitado de viabilidade. Não estabelece maior correção clínica, benefício de OWL reasoning, vantagem de velocidade ou melhores respostas de um LLM. Essas conclusões exigem comparações controladas e casos verificados no protocolo de avaliação.
 
-## Revisões durante a consulta e limite da exportação
+### Revisões durante a consulta e limite da exportação
 
 Usar uma sequência de revisions por doente/episódio ao combinar os eventos de consulta e histórico. Um retrieval incompleto mantém-se visivelmente pendente. Uma correção ASR ou médica substitui a afirmação anterior, recalcula preocupações dependentes e preserva o rasto, evitando alertas desatualizados acumulados. Feedback é material para revisão, não uma training label automática. A exportação FHIR proposta representa a informação revista; não substitui o ledger canónico ou a comparação RDF.
 
-## Componentes e responsabilidade experimental
+### Componentes e responsabilidade experimental
 
 O protótipo planeado separa ingestão de evidência sintética, narrative retrieval, acesso estruturado, estado temporal, consulta de terminologia/conhecimento, verificações explícitas e geração de respostas fundamentadas. Um workflow fixo é uma baseline; a seleção de tools por um agent pode ser uma comparação isolada. Manter comparáveis modelo, casos, evidência, tools e limites computacionais ao atribuir ganhos à orquestração.
 

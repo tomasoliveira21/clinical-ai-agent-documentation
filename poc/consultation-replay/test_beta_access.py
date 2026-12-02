@@ -100,6 +100,53 @@ class BetaAccessTest(unittest.TestCase):
         self.assertIn(b'id="audio-start"', body)
         self.assertNotIn(b'id="audio-speaker"', body)
 
+    def test_architecture_tab_and_diagram_require_beta_login(self):
+        image_path = '/api/beta/architecture.svg'
+        example_path = '/api/beta/exemplo-omeprazol.svg'
+        self.assertNotIn(b'id="beta-architecture"', self.request('GET', '/')[2])
+        self.assertEqual(self.request('GET', image_path)[0], 401)
+        self.assertEqual(self.request('GET', example_path)[0], 401)
+
+        cookie = self.login()
+        status, _, page = self.request('GET', '/consulta', cookie=cookie)
+        self.assertEqual(status, 200)
+        self.assertIn(b'id="beta-architecture"', page)
+        self.assertIn('Notas clínicas'.encode(), page)
+        self.assertIn(b'<ul class="beta-architecture-concepts">', page)
+        self.assertIn(image_path.encode(), page)
+        self.assertIn(f'<a href="{example_path}" target="_blank" rel="noopener">Exemplo prático'.encode(), page)
+        self.assertNotIn(f'src="{example_path}"'.encode(), page)
+
+        status, headers, image = self.request('GET', image_path, cookie=cookie)
+        self.assertEqual(status, 200)
+        self.assertEqual(headers['Content-Type'], 'image/svg+xml')
+        self.assertTrue(image.startswith(b'<svg '))
+        self.assertIn('SNOMED CT · 5 conceitos'.encode(), image)
+
+        status, headers, example = self.request('GET', example_path, cookie=cookie)
+        self.assertEqual(status, 200)
+        self.assertEqual(headers['Content-Type'], 'image/svg+xml')
+        self.assertTrue(example.startswith(b'<svg '))
+        self.assertIn('Já não tomo omeprazol'.encode(), example)
+
+    def test_validation_checklist_is_available_after_beta_login(self):
+        image_path = '/api/beta/exemplo-conflito-alergia.png'
+        self.assertNotIn(b'id="beta-validation"', self.request('GET', '/')[2])
+        self.assertEqual(self.request('GET', image_path)[0], 401)
+
+        cookie = self.login()
+        status, _, page = self.request('GET', '/consulta', cookie=cookie)
+        self.assertEqual(status, 200)
+        self.assertIn(b'id="beta-validation"', page)
+        self.assertIn(b'Por Validar', page)
+        self.assertEqual(page.count(b'class="beta-validation-choices"'), 2)
+        self.assertIn(f'src="{image_path}"'.encode(), page)
+
+        status, headers, image = self.request('GET', image_path, cookie=cookie)
+        self.assertEqual(status, 200)
+        self.assertEqual(headers['Content-Type'], 'image/png')
+        self.assertTrue(image.startswith(b'\x89PNG\r\n\x1a\n'))
+
     def test_workspace_shows_history_and_restores_each_consultation_in_memory(self):
         cookie = self.login()
         status, _, body = self.request("GET", "/api/beta/workspace", cookie=cookie)

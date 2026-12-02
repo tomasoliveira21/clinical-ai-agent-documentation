@@ -1,81 +1,31 @@
-# Arquitetura proposta — dois módulos de apoio ao médico
+# Arquitetura durante a consulta
 
-Atualização: **30 de outubro de 2026**. Especificação de investigação após a reunião. Em **31/10/2026**, foi acrescentada uma [PoC textual delimitada do módulo 2](../poc/consultation-replay/README.md): eventos Synthea, acréscimos PT separados, tarefas A/B determinísticas concorrentes, regra R01 provisória e correções. Em **07/11/2026**, o mesmo módulo ganhou captação/upload de áudio, Whisper/Qwen locais, confirmação manual de intervenientes, filtro clínico, subconjunto SNOMED e revisão antes de FHIR. A implementação completa dos módulos continua planeada. Ver [decisões e respetiva origem](../docs/meetings/2026-10-30-status.md). Mantém-se a [formalização aceite](../docs/proposal/accepted-formalization.md).
+**Atualização de 2 de dezembro de 2026.** A dissertação segue o fluxo do módulo 2 implementado em `f59bd42`. A aplicação cruza o que é dito durante a consulta com o histórico do utente para apresentar o estado documentado da medicação e das alergias com as respetivas fontes. O [âmbito de investigação](problem-statement.md) e o [plano de avaliação](evaluation.md) concretizam as orientações registadas em [18 de novembro](../docs/meetings/2026-11-18-status.md).
 
-![Arquitetura dos dois módulos](diagrams/two-module-agent.png)
+![Fluxo da aplicação durante a consulta](../docs/architecture/module-2-live-consultation/implemented-architecture.png)
 
-[SVG](diagrams/two-module-agent.svg) · [Mermaid para draw.io](diagrams/two-module-agent.mmd). O diagrama apresenta o fluxo funcional; as caixas não obrigam a usar modelos diferentes nem serviços independentes.
+[SVG editável](../docs/architecture/module-2-live-consultation/implemented-architecture.svg) · [Execução, configuração e resultados](../poc/consultation-replay/README.md)
 
-## Módulo 1 — conhecer o doente antes da consulta
+## Percurso implementado
 
-Uma janela opcional permite ao médico pedir um resumo do histórico e fazer perguntas. Mostra problemas documentados, episódios relevantes, medicação, alergias e alterações, com datas, fontes e dúvidas. Não precisa de iniciar a escuta da consulta nem é uma etapa obrigatória do módulo 2.
+1. **Entrada da consulta.** Após o login, o médico seleciona a ficha do utente e inicia a captação pelo microfone, carrega áudio ou introduz texto livre com os turnos identificados como «Médico» e «Utente». O microfone envia blocos de 12 segundos enquanto a captação continua. Ao parar, envia o bloco restante. O atraso até à atualização depende da transcrição e da análise.
+2. **Transcrição e intervenientes.** O FFmpeg prepara áudio mono a 16 kHz. O **Whisper large-v3-turbo**, em MLX, transcreve em português com marcas temporais por palavra. O **Sherpa-ONNX** executa o modelo **pyannote segmentation 3.0** para detetar turnos de fala e o **CAM++** para representar as vozes. A aplicação alinha os turnos com a transcrição e compara as vozes entre blocos. O **Qwen 2.5 7B Instruct**, quantizado a 4 bits em MLX, infere os papéis pelo conteúdo da fala. A interface deixa identificações ambíguas por confirmar e aceita correções do médico.
+3. **Seleção do histórico.** A aplicação reúne eventos e notas em português da amostra sintética **Synthea** e consultas já revistas em **SQLite**. O histórico é representado em RDF. Uma consulta SPARQL seleciona os eventos do utente cuja data clínica e data de disponibilidade são anteriores ou iguais ao instante em análise. As notas devem estar disponíveis nesse instante. Todos os eventos a que uma nota remete têm de ser elegíveis.
+4. **RAG híbrido.** A pesquisa lexical usa palavras e menções a nomes de medicamentos ou alergénios, incluindo equivalências documentadas. A pesquisa vetorial usa representações da conversa recente e das notas geradas pelo mesmo Qwen. A aplicação combina os dois rankings por posição, dando prioridade às notas bem classificadas, e envia **até seis** ao modelo como contexto.
+5. **Extração clínica.** O Qwen separa a informação clínica da conversa informal, interpreta negações e incerteza e extrai factos sobre medicação, alergias e outros elementos do registo. O código verifica se as citações constam da conversa e associa cada facto ao segmento, ao interveniente, à data e à revisão. Os eventos são representados em JSON. Expressões como «desde 2024» conservam a precisão referida na fala. O [catálogo SNOMED CT](../poc/consultation-replay/terminology.py) permite codificar cinco sintomas citados na conversa (tosse, corrimento nasal, febre, dispneia e dor torácica). O Qwen identifica a menção e o contexto. A aplicação valida a citação e aplica o código do catálogo, preservando a indicação de presença, negação ou dúvida. Os outros conceitos ficam em texto para revisão. A data a partir da qual o relato fica disponível permanece ligada ao momento da consulta.
+6. **Reconstrução do estado.** O algoritmo em Python cruza os factos extraídos com os eventos históricos elegíveis. Acompanha uma toma ou suspensão referida, separa prescrição de toma confirmada e assinala dúvida ou conflito com as respetivas fontes. Uma correção explícita substitui as afirmações anteriores do mesmo interveniente naquela consulta. O estado é recalculado quando o médico corrige a informação.
+7. **Revisão, armazenamento e exportação.** O médico consulta as notas e as falas de origem, corrige intervenientes, transcrição ou factos e confirma o registo. Os conceitos SNOMED CT verificados aparecem no relatório. A presença, a negação e a dúvida podem ser exportadas como observações FHIR, com ligação às fontes. A aprovação na aplicação cria um documento **FHIR R4 em JSON** ligado à versão revista e guarda a nota e os eventos relevantes em **SQLite**. As consultas posteriores do mesmo utente podem recuperar esse histórico. O estado analisado também pode ser exportado a pedido em **RDF/Turtle**.
 
-Usa os mesmos serviços de recuperação, interpretação temporal e regras do módulo principal. O resumo é um retrato do que estava disponível naquele momento; não transforma prescrições em prova de toma nem ausência de registo em ausência de alergia.
+Ver [modelos e versões](../poc/consultation-replay/data/local-models.json), [modelos de voz](../poc/consultation-replay/setup_speaker_models.py), [recuperação híbrida](../poc/consultation-replay/hybrid_retrieval.py), [algoritmo de estado](../poc/consultation-replay/tracking.py) e [formato do registo revisto](../poc/consultation-replay/fhir_export.py).
 
-## Módulo 2 — acompanhar a consulta
+## Papel de RDF, SPARQL e OWL
 
-| Etapa | Responsabilidade | Saída para a etapa seguinte |
-| --- | --- | --- |
-| **A · Agente da consulta** | Receber segmentos do diálogo/áudio sintético; transcrever quando necessário; distinguir médico/doente; extrair queixas relevantes, medicamentos, alergias, negações, datas e plano em discussão | Afirmações ligadas ao segmento e ao interveniente; distinguir relato, hipótese e decisão |
-| **B · Agente do histórico, em paralelo** | Preparar o contexto do doente e recuperar evidência à medida que surgem tópicos/perguntas; consultar notas e registos estruturados | Passagens e factos com identificadores, datas, origem e lacunas |
-| **Combinar e interpretar no tempo** | Juntar A e B por doente, episódio e revisão; reconstruir estados; preservar contradições e informação ainda não confirmada | Estado documentado + informação nova, com o que falta confirmar |
-| **Verificar regras** | Aplicar apenas regras delimitadas e revistas; recuperar as secções regulamentares correspondentes; voltar ao histórico se faltar um predicado | Preocupação fundamentada, precaução ou avaliação incompleta |
-| **Apresentar ao médico** | Atualizar um painel com resumo em elaboração, perguntas respondidas e alertas relevantes | Informação progressiva com fontes e incertezas, sem exigir o fim da consulta |
-| **Revisão do médico** | Corrigir factos, rever alertas e decidir o plano; qualquer novo medicamento/plano desencadeia nova verificação | Versão revista do episódio e decisões registadas |
-| **Exportar HL7** | Exportar apenas a versão final selecionada e validada pelo médico | Ficheiro de demonstração, rastreável à versão aprovada |
+O **SPARQL** faz parte do percurso da aplicação. Serve para recuperar registos históricos e consultar o estado exportado com as respetivas datas e fontes. O Python calcula o estado a partir dos registos e da conversa.
 
-A e B são **papéis lógicos**. Podem partilhar o mesmo modelo com contextos/ferramentas separados. A primeira implementação pode usar uma orquestração fixa e tarefas concorrentes; a seleção dinâmica de ferramentas é uma comparação secundária, não uma condição para demonstrar a ideia.
+O **OWL RL** é avaliado separadamente sobre questões delimitadas. As experiências comparam a recuperação de tipos de evidência por uma classe comum, as fontes ligadas a um conflito e consultas por classe ATC. A comparação inclui a mesma pergunta com e sem inferência e, onde existe, a consulta SPARQL explícita equivalente. A avaliação é descrita no [guia técnico](../poc/consultation-replay/README.md#rdf-sparql-e-owl).
 
-## Terminologia e registo final — seguimento de 07/11/2026
+## Execução e limites do âmbito
 
-Christophe indicou [SNOMED CT, segundo comunicação do Tomás](terminology/snomed-ct.md), para apoiar a normalização dos conceitos extraídos. O fluxo a concretizar é: conversa/notas → afirmações com contexto → conceitos verificados → registo clínico conciso → revisão médica → exportação FHIR. A terminologia não define por si o formato da nota e não substitui o tratamento temporal ou as fontes farmacológicas. A PoC por áudio implementa um subconjunto documental de cinco conceitos com descrições inglesas verificadas e rótulos PT de autoria. Edição RF2 completa, descrições oficiais PT, cobertura geral e validação clínica continuam pendentes.
+A configuração de referência corre no Mac com os modelos locais. O navegador pode aceder diretamente à instância local ou através de uma instância de demonstração separada, com ligação HTTPS via Cloudflare Tunnel. O túnel encaminha tráfego. A inferência, o histórico sintético e o SQLite ficam no Mac. Os comandos locais e a condição para aceitar o endereço do túnel estão no [guia de execução](../poc/consultation-replay/README.md#beta-local).
 
-## Onde entra o RAG híbrido
-
-- **Notas clínicas:** recuperação de passagens para perguntas e resumo, no módulo 1 e no agente B.
-- **Eventos estruturados:** consultas sobre medicação, alergias, episódios e datas. SQL/Python e RDF/SPARQL são alternativas a comparar sobre os mesmos factos.
-- **Conhecimento externo:** recuperar secções de RCM e documentos PT versionados para fundamentar as regras; não pesquisar livremente a Web durante a demonstração para decidir um alerta.
-- **Resposta:** combinar a evidência recuperada com o estado temporal e as verificações; cada afirmação clínica deve ser rastreável à fonte.
-
-Esta combinação mantém o RAG da formalização. Uma combinação lexical/vetorial pode ser testada na recuperação textual, mas ainda não há motores, embeddings ou modelos escolhidos. RDF não substitui a recuperação narrativa; OWL não fornece automaticamente cronologia ou conhecimento farmacológico. O [piloto RDF/SPARQL](../poc/rdf-sparql/README.md) continua a ser apenas um teste de equivalência de consultas.
-
-## Coordenação durante a consulta
-
-O agente B pode preparar o histórico antes da primeira afirmação, e reagir depois aos tópicos extraídos por A. Não se assume que ambos terminam ao mesmo tempo: cada atualização reavalia o contexto disponível. Se a consulta do histórico ainda estiver pendente, o painel indica isso e não apresenta uma avaliação como completa.
-
-Cada atualização deve transportar `patient_id`, `encounter_id`, `event_id`, `revision`, interveniente, trecho de origem, instante de captura/disponibilidade e tempo clínico referido. Primeiro restringir ao doente e à evidência disponível no instante simulado; depois interpretar o tempo clínico. Em replay, um segmento futuro não está disponível só por o ficheiro completo já existir.
-
-Correções de transcrição ou do médico substituem a revisão anterior, mantendo o rasto. Recalcular os alertas afetados, retirar os que perderam suporte e evitar mostrar o mesmo alerta repetidamente. O painel distingue «em atualização», «evidência incompleta» e «revisto». Um alerta não deve sobreviver silenciosamente à correção do medicamento que o originou.
-
-Se o médico rejeitar uma sugestão e escolher outro plano, esse plano passa pelas mesmas verificações. Uma decisão diferente do médico não constitui automaticamente um erro do sistema nem uma nova verdade para treino: guardar a justificação para análise posterior, sem aprendizagem automática em produção.
-
-## Exportação HL7 — proposta delimitada
-
-**PoC implementada em 31/10/2026:** [revisão e exportação local](../poc/consultation-replay/results/fhir-export.md), com aprovação simulada de um retrato fixo e download HL7 FHIR R4 JSON. Inclui incerteza, evidência e proveniência; não emite prescrições, inventa alergias ou representa assinatura clínica. O formato/perfil de um destinatário real continua por acordar. Os parágrafos seguintes conservam a proposta de interoperabilidade mais ampla.
-
-
-O requisito comunicado é **HL7**. Propõe-se começar por um **documento HL7 FHIR R4 (4.0.1), em JSON**, para inspeção local. A escolha precisa de confirmação do destinatário; HL7 v2, CDA e FHIR têm estruturas e finalidades diferentes. R4 é uma versão de trabalho proposta, não uma exigência do SNS nem a versão mais recente de FHIR.
-
-Um documento FHIR usa um `Bundle` de tipo `document`, com `Composition` como primeiro recurso e os recursos referenciados incluídos conforme as regras da especificação. [HL7 FHIR R4 — Documents](https://www.hl7.org/fhir/R4/documents.html).
-
-| Conteúdo aprovado | Mapeamento inicial a estudar |
-| --- | --- |
-| Doente sintético, episódio e médico revisor | `Patient`, `Encounter`, `Practitioner` |
-| Nota/resumo final e secções | `Composition`, com estado e autoria apropriados |
-| Toma relatada/documentada | `MedicationStatement`, sem a converter em ordem de prescrição |
-| Alergia documentada | `AllergyIntolerance`, preservando estado de verificação e fonte |
-| Revisão e origem dos dados | `Provenance` e ligação à versão aprovada |
-
-A distinção entre toma e ordem segue [MedicationStatement](https://www.hl7.org/fhir/R4/medicationstatement.html) e [MedicationRequest](https://www.hl7.org/fhir/R4/medicationrequest.html); `MedicationRequest` só entra se houver uma ordem explicitamente emitida/revista pelo médico e dados suficientes. A estrutura de alergia segue [AllergyIntolerance](https://www.hl7.org/fhir/R4/allergyintolerance.html). Autoria, atestação e proveniência devem seguir [Composition](https://www.hl7.org/fhir/R4/composition.html) e [Provenance](https://www.hl7.org/fhir/R4/provenance.html).
-
-Verificar estrutura, cardinalidades, códigos/perfil escolhido, integridade das referências e correspondência com a versão revista. A [validação FHIR](https://www.hl7.org/fhir/R4/validation.html) não comprova correção clínica nem compatibilidade com qualquer sistema hospitalar. A demonstração inicial não pressupõe ligação a produção ou conformidade com um perfil nacional ainda não identificado.
-
-## Ordem de implementação e avaliação
-
-1. Rever os [três cenários](clinical-scenarios/README.md) com os médicos; instanciar eventos e verificar as notas PT.
-2. Implementar recuperação e estado temporal partilhados; expor resumo/perguntas no módulo 1.
-3. Alimentar o módulo 2 com diálogo textual sintético por segmentos, testar as duas tarefas em paralelo e as atualizações de alertas.
-4. Acrescentar áudio sintético, transcrição e atribuição de intervenientes; medir os erros adicionais e o atraso. Não gravar consultas reais para este protótipo.
-5. Acrescentar revisão/finalização e exportação do documento acordado; executar as comparações do [protocolo](evaluation.md).
-
-Medir primeiro correção, estado temporal, suporte e alertas; acrescentar extração de entidades/negações, atraso até ao primeiro alerta correto e correção de alertas desatualizados. Um replay textual verifica a lógica mas não demonstra desempenho com áudio. «Tempo real» é um objetivo de interação a medir, ainda sem limite de latência acordado. Diagnóstico autónomo, probabilidades de doença e reinforcement learning ficam fora do primeiro protótipo.
+As decisões do médico podem ser registadas como parte da conversa revista. As regras farmacológicas, as sugestões de prescrição, os alertas de interação e a verificação de medicamentos no SNS ficam para trabalho futuro. O módulo de pré-consulta permanece como desenho exploratório de outubro. A exportação FHIR é um documento para revisão e demonstração com dados sintéticos. A integração num sistema clínico real é um trabalho separado.

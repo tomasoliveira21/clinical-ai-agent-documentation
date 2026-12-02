@@ -7,7 +7,7 @@ Esta pasta reúne os pilotos, testes experimentais e provas de conceito da tese.
 | PoC | Objetivo | Estado |
 | --- | --- | --- |
 | [RDF/SPARQL](rdf-sparql/README.md) | Comparar consultas temporais aos mesmos factos em registos Python e RDF/SPARQL, incluindo provenance | 9 factos sintéticos, 4 doentes fictícios, 87 triplos e 6 verificações; reconstrução reproduzível do piloto documentado |
-| [Consulta por áudio e guiões](consultation-replay/README.md) | Combinar histórico Synthea/notas PT com áudio ou guiões, filtrar informação clínica e rever relatório/FHIR | Áudio com Whisper/Qwen locais; SNOMED delimitado; 1 guião completo e 7 testes curtos V01; revisão clínica e linguística independente pendente |
+| [Acompanhamento durante a consulta](consultation-replay/README.md) | Combinar voz ou texto livre com o histórico para acompanhar medicação e alergias, com datas e fontes | Módulo 2 implementado com modelos locais, RAG híbrido, RDF/SPARQL, revisão, SQLite e FHIR. OWL avaliado em separado. Revisão clínica independente pendente |
 
 ## Organização de cada PoC
 
@@ -16,7 +16,7 @@ Cada pasta deve conter:
 - Um `README.md` com objetivo, hipótese ou pergunta, requisitos, comandos de execução, resultados e limitações.
 - Os scripts e testes da PoC, com dependências identificadas e versões fixadas quando necessárias para reprodução.
 - Inputs sintéticos ou instruções de aquisição, reference outputs e resultados identificados de forma clara.
-- Diagramas e gráficos, sempre em inglês, quando fizerem parte da demonstração.
+- Diagramas e gráficos de acordo com a [convenção do repositório](../README.md#convenção-de-língua).
 
 Manter a documentação em português de Portugal e os termos técnicos em inglês, conforme a [convenção do repositório](../README.md). Identificadores, dados e formatos técnicos mantêm a forma necessária à execução.
 

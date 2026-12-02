@@ -1,61 +1,32 @@
-# Definição do problema no âmbito da tese aceite
+# Problema e âmbito da dissertação
 
-Atualização de **30 de outubro de 2026**, tendo por base a [formalização aceite](../docs/proposal/accepted-formalization.md). O estudante exige a preservação do tema aceite. A proposta inicial mantém-se como referência histórica em [docs/proposal](../docs/proposal/README.md).
+**Título de trabalho:** An Evidence-Grounded Clinical Agent for Real-Time Medication and Allergy Tracking
 
-## Tema aceite e contributo a investigar
+A informação sobre medicação e alergias está distribuída por notas, prescrições e relatos de diferentes consultas. Durante uma nova consulta, o utente pode referir uma suspensão, corrigir uma afirmação anterior ou discordar do que consta do histórico. O médico precisa de ver o que estava documentado naquela data, as fontes que sustentam cada estado e o que ainda precisa de confirmar.
 
-**An Evidence-Grounded Clinical Agent for Longitudinal Record Review and Medication Safety Using Synthetic Data** investiga o apoio ao médico através de evidência clínica complementar. Uma pergunta sobre medicação pode exigir notas narrativas, prescrições estruturadas ou relatos de toma, datas, verificação de alergias e conhecimento externo sobre medicamentos. O sistema deve mostrar a evidência que suporta as respostas e preocupações delimitadas, identificando informação em falta ou contraditória.
+**Pergunta de investigação.** Até que ponto combinar conversa, histórico e informação temporal permite reconstruir o estado documentado da medicação e das alergias e identificar as fontes que o sustentam?
 
-O desenvolvimento e a avaliação usam históricos de doentes inteiramente sintéticos, incluindo notas narrativas em português. Estudos com registos reais continuam elegíveis para a literatura; os seus dados de doentes não passam a inputs do protótipo. A interpretação e a decisão clínica pertencem ao médico. O desempenho experimental refere-se ao contexto sintético testado.
+A dissertação incide no **módulo 2**, que acompanha uma consulta enquanto decorre. A [reunião de 3 de novembro](../docs/meetings/2026-11-03-status.md) deu prioridade a esse módulo. A [reunião de 18 de novembro](../docs/meetings/2026-11-18-status.md) circunscreveu a exploração de RDF/SPARQL e OWL a perguntas concretas e colocou as regras farmacológicas em trabalho futuro. A [formalização submetida](../docs/proposal/accepted-formalization.md) conserva o título e os objetivos originais. A redação final do título e dos objetivos cabe ao trabalho de dissertação com os orientadores.
 
-## Workflow após a reunião
+## Perguntas clínicas de referência
 
-O estudante comunica o acordo dos orientadores em dois módulos: **resumo/Q&A pré-consulta opcional** e **apoio durante a consulta ao vivo como módulo principal**. Neste último, a extração da consulta e o retrieval do histórico decorrem em paralelo, seguidos de interpretação temporal, verificações delimitadas de medicação/alergias, apresentação progressiva, revisão médica e exportação HL7. A [arquitetura](architecture.md) especifica a proposta; o [registo da reunião](../docs/meetings/2026-10-30-status.md) distingue decisões comunicadas de escolhas técnicas propostas.
+| Pergunta | Resposta útil para revisão |
+| --- | --- |
+| **CQ01.** Que medicação estava documentada nesta data e que alterações foram referidas? | Identificar o medicamento, o estado, a data e as fontes. Distinguir uma prescrição, uma toma referida e o fim de um registo. |
+| **CQ02.** O que estava documentado sobre as alergias nesta data? | Identificar a substância, o estado e as fontes. Manter visíveis as dúvidas e contradições entre relatos e registos. |
 
-A direção Synthea/NHS/PT foi aceite, ficando a preparação de casos para revisão médica como condição seguinte. [V01–V03](clinical-scenarios/README.md) são três histórias novas para revisão, ainda sem corpus validado. O input ao vivo acrescenta avaliação de streaming, extraction e latency, mantendo a pergunta de investigação sobre medicação/alergias. Diagnóstico autónomo, probabilidades de doença e online reinforcement learning ficam fora do primeiro protótipo.
+Em ambas as perguntas interessa saber que informação estava disponível até ao instante em análise, que falas ou notas sustentam a resposta e o que mudou após correção. A pergunta **CQ03** dos materiais de outubro referia-se a alertas para medicamentos propostos e faz parte do trabalho exploratório sobre regras farmacológicas.
 
-## Pergunta operacional de investigação
+## Objetivos do trabalho
 
-Em históricos longitudinais inteiramente sintéticos com notas em português, combinar narrative retrieval, evidência estruturada de medicação/alergias e tratamento explícito do estado temporal melhora a correção, a consistência temporal e o suporte das respostas e alertas delimitados apresentados ao médico, face a baselines narrativas e estruturadas/regras adequadas à tarefa?
+1. Sistematizar a literatura sobre extração durante a consulta, recuperação de histórico, estado temporal e fundamentação em fontes.
+2. Definir as perguntas clínicas e o modelo de informação, incluindo datas, estado de medicação e alergias, incerteza, contradições e referências de origem.
+3. Explorar RDF/SPARQL e avaliar separadamente que consultas sobre registos e fontes beneficiam da inferência OWL.
+4. Desenvolver a solução descrita na [arquitetura implementada](architecture.md), com voz ou texto, recuperação híbrida, reconstrução de estado, revisão médica e registo exportável.
+5. Avaliar o percurso através de [casos sintéticos com referências verificadas](evaluation.md), comparações com baselines e análise dos erros, das fontes e da latência.
 
-Esta pergunta concretiza o problema aceite. A segurança da medicação mantém-se como tarefa avaliada. Um pequeno conjunto de regras clínicas, com fontes explícitas, delimita a primeira experiência. A [síntese comparativa](investigations/004-approved-scope-and-comparative-synthesis.md) documenta a evidência e as hipóteses, incluindo resultados contrários e sistemas próximos.
+## Limites e trabalho futuro
 
-## Perguntas clínicas e respostas úteis
+A avaliação usa apenas utentes e consultas fictícios, com notas e diálogo em português de Portugal. Os resultados dizem respeito às condições sintéticas testadas. A aplicação apresenta o estado documentado, as fontes e as dúvidas para revisão pelo médico. As decisões clínicas permanecem com o médico.
 
-| ID | Pergunta do médico | Evidência necessária | Resposta esperada |
-| --- | --- | --- | --- |
-| CQ01 | Que medicação estava documentada na data T e o que tinha sido suspenso ou reiniciado? | Prescrições datadas, relatos de toma e eventos de alteração de estado conhecidos até T | Ingrediente/produto, estado documentado, datas relevantes, IDs de evidência e incerteza; distinguir prescrição de toma relatada |
-| CQ02 | Onde foi registada uma alergia a medicamento e estava confirmada, refutada ou incerta até T? | Afirmações de alergia, verificações/retrações e notas disponíveis até T | Substância, reação quando documentada, cronologia de verificação e fontes; ausência de documentação mantém-se desconhecida |
-| CQ03 | Que preocupações documentadas de alergia ou interação exigem revisão para este medicamento proposto? | Medicamento proposto, estado datado do doente, mappings de produtos/ingredientes e regra com fonte versionada | Preocupação delimitada ou avaliação incompleta, com evidência do doente e secção da fonte; distinguir contraindicação, precaução e cobertura desconhecida |
-
-Os principais outcomes são correção, consistência temporal e rastreabilidade nestas perguntas. Poupança de tempo médico, usabilidade e outcomes clínicos exigem avaliação própria; não são inferidos da precisão das respostas sintéticas.
-
-## Contexto português e cobertura delimitada
-
-Consultar a [investigação de fontes PT](investigations/002-semantic-medication-sources.md) para requisitos de reconciliação, registo de alergias, terminologia e evidência específica de produto. Começar com revisão de medicação simulada em adultos e um pequeno conjunto de situações documentadas de interação/alergia. Usar DCI e evidência verificada de produtos PT/UE; marcas e códigos dos EUA exigem mapping explícito.
-
-Português de Portugal é o objetivo de localização, conforme o contexto pedido pelo estudante. A terminologia e as notas devem ser verificadas antes do freeze experimental. A formalização exige português, sem estipular uma variante específica.
-
-## Perguntas de investigação e hipóteses
-
-1. Que perguntas exigem notas e factos estruturados complementares e quando basta um structured lookup?
-2. O tratamento explícito de start/stop/restart e do estado de verificação de alergia melhora respostas e reduz alertas desatualizados?
-3. RDF/OWL/SPARQL ou apoio de terminologia/tools melhoram mapping, provenance, inspeção ou manutenção face a uma representação mais simples dos mesmos factos e regras?
-4. A seleção de tools por um agent melhora as tarefas face a um workflow fixo equivalente com as mesmas tools e orçamento?
-5. Que fontes PT e limitações dos dados sintéticos condicionam a cobertura e a verificação das respostas de referência?
-
-As duas primeiras perguntas definem as comparações principais. A investigação semântica continua a ser um objetivo aceite. A orquestração de agents é avaliada quando viável; não se pressupõe que uma arquitetura ou modelo seja ótimo.
-
-## Semântica da informação a fixar antes da implementação
-
-Distinguir event/effective time do momento em que a evidência fica disponível. Para uma consulta simulada em T, excluir os registos disponibilizados depois de T em todas as condições comparadas. Uma pergunta retrospetiva que use intencionalmente evidência posterior é outra tarefa e deve ser identificada como tal.
-
-Prescrição, dispensa, administração e toma relatada são afirmações diferentes. Não resolver conflitos preferindo sempre tabelas ou a nota mais recente. Uma afirmação de alergia, intolerância, registo ausente e alergia explicitamente refutada têm significados diferentes. O [modelo de informação](design-considerations.md) e o [protocolo de casos](evaluation.md) definem as convenções propostas.
-
-“Hybrid” pode significar lexical/vector retrieval, acesso narrativo/estruturado ou regras farmacológicas. A hipótese principal é a complementaridade narrativa/estruturada com estado temporal; lexical/vector retrieval é uma escolha de implementação separada.
-
-## Entregáveis e validação pendente
-
-O trabalho aceite inclui protótipo de investigação, interface de demonstração, casos sintéticos verificados, configuração das fontes, scripts de avaliação, error analysis e artigo científico. Documentação concluída antes da implementação não demonstra resultados medidos.
-
-Continuam por decidir a cobertura clínica final, a revisão independente de notas/regras, as fontes/versões e a comparação semântica concreta. Estas decisões concretizam os objetivos aceites sem reabrir o título da tese. Um número-alvo de papers, uma marca de modelo ou uma arquitetura preferida não demonstram, por si, um contributo científico.
+As regras farmacológicas para alertas de interação, a sugestão de medicamentos e a verificação de disponibilidade no SNS ficam para trabalho futuro. Os estudos e cenários iniciais sobre esses temas continuam disponíveis como referências exploratórias.

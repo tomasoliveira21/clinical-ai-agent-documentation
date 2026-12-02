@@ -5,8 +5,7 @@ from hashlib import sha256
 import json
 from pathlib import Path
 
-MODELS = {'whisper-small': 'mlx-community/whisper-small-mlx',
-          'whisper-large-v3-turbo': 'mlx-community/whisper-large-v3-turbo',
+MODELS = {'whisper-large-v3-turbo': 'mlx-community/whisper-large-v3-turbo',
           'clinical-filter-7b': 'mlx-community/Qwen2.5-7B-Instruct-4bit'}
 
 if __name__ == '__main__':

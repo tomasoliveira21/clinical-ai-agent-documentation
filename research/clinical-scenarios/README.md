@@ -1,4 +1,4 @@
-# Três cenários para validação clínica
+# Três cenários clínicos exploratórios de outubro
 
 Versão **0.2 · linguagem revista em 3 de novembro de 2026 · histórias de 30 de outubro de 2026, por validar**. Histórias inteiramente fictícias, preparadas para os orientadores discutirem com médicos. As respostas são referências **propostas**, não resultados de um agente executado nestes três casos. Não representam aconselhamento para um doente real.
 
@@ -8,9 +8,9 @@ Versão **0.2 · linguagem revista em 3 de novembro de 2026 · histórias de 30 
 2. **V02 — Duas notas dão informações diferentes sobre uma alergia.** Uma consulta de alergias confirma alergia à amoxicilina. Uma nota posterior diz que não há alergias conhecidas. A demonstração deve mostrar as duas informações e pedir que a diferença seja esclarecida, sem apagar a confirmação anterior.
 3. **V03 — Um medicamento para as dores só aparece na conversa.** A lista entregue à saída do hospital inclui apixabano. Durante a consulta, o doente diz que também tomou naproxeno. A demonstração deve juntar as duas fontes e mostrar a precaução aplicável.
 
-**O que já funciona na PoC:** a [consulta por segmentos](../../poc/consultation-replay/README.md) executa uma adaptação técnica de V01, com a regra R01 e sete variações da mesma história. **V02 e V03 continuam a ser exemplos documentais, por implementar e validar.** Os três casos abaixo não são três percursos já executados de ponta a ponta.
+Este dossier preserva os cenários do âmbito inicial. As interações e precauções aqui discutidas ficam para trabalho futuro. A aplicação atual usa fichas sintéticas, incluindo V01 e duas fichas de demonstração com os identificadores V02 e V03. Para avaliar o percurso adotado na dissertação, usar os conjuntos de estado, extração e recuperação ligados no [plano de avaliação atual](../evaluation.md).
 
-A adaptação V01 da PoC usa uma consulta em **31/10/2026** e, num controlo separado, uma última toma em **2024**. Este dossier conserva as datas da história proposta: consulta V01 em **20/10/2026** e controlo com última toma em **2025**. O doente Synthea e os acréscimos dessa adaptação estão identificados na PoC; não são uma reprodução de todos os dados desta história.
+A adaptação histórica do guião V01 usa uma consulta em **31/10/2026** e, num controlo separado, uma última toma em **2024**. Este dossier conserva as datas da história proposta: consulta V01 em **20/10/2026** e controlo com última toma em **2025**. O doente Synthea e os acréscimos dessa adaptação estão identificados na PoC; não são uma reprodução de todos os dados desta história.
 
 ## Objetivo e origem dos dados
 

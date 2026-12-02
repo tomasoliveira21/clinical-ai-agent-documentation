@@ -1,0 +1,31 @@
+<section id="beta-architecture" class="beta-architecture" aria-labelledby="beta-architecture-title" hidden>
+  <h1 id="beta-architecture-title">Arquitetura</h1>
+  <figure class="beta-architecture-figure">
+    <img src="/api/beta/architecture.svg" width="1620" height="1150" loading="lazy"
+      alt="Diagrama que liga a conversa e o histórico à extração clínica, à revisão médica e à exportação do registo.">
+    <figcaption>
+      <a href="/api/beta/architecture.svg" target="_blank" rel="noopener">Abrir diagrama em tamanho real <span aria-hidden="true">↗</span></a>
+      <a href="/api/beta/exemplo-omeprazol.svg" target="_blank" rel="noopener">Exemplo prático <span aria-hidden="true">↗</span></a>
+    </figcaption>
+  </figure>
+
+  <h2>Conceitos</h2>
+  <ul class="beta-architecture-concepts">
+    <li><strong>Notas clínicas</strong> registam o que foi referido, observado ou decidido numa consulta.</li>
+    <li><strong>Synthea</strong> fornece históricos de utentes fictícios.</li>
+    <li>O <strong>Whisper large-v3-turbo</strong> transcreve o áudio e assinala o momento de cada palavra.</li>
+    <li>O <strong>pyannote</strong> deteta quando cada voz fala e o <strong>CAM++</strong> ajuda a seguir a mesma voz entre blocos.</li>
+    <li>O <strong>Sherpa-ONNX</strong> executa os modelos que analisam as vozes.</li>
+    <li>O <strong>Qwen</strong> infere os papéis de médico e utente e extrai informação clínica da conversa.</li>
+    <li>O <strong>RDF</strong> liga cada registo ao utente, à data e à nota de origem.</li>
+    <li>O <strong>SPARQL</strong> encontra, no grafo, os registos do utente disponíveis na data em análise.</li>
+    <li>O <strong>RAG híbrido</strong> procura notas relevantes pelas palavras e pelo significado da conversa.</li>
+    <li>Os <strong>dois rankings</strong> são combinados para escolher até seis notas de contexto para o Qwen.</li>
+    <li>O <strong>estado temporal</strong> cruza falas e histórico para mostrar tomas, suspensões, dúvidas e conflitos numa dada data.</li>
+    <li>O catálogo <strong>SNOMED CT</strong> dá códigos padronizados a cinco sintomas citados, como a tosse.</li>
+    <li>Na avaliação, o <strong>OWL</strong> ajuda a testar se as relações no grafo permitem encontrar mais fontes.</li>
+    <li>O <strong>SQLite</strong> guarda as consultas revistas no histórico do utente.</li>
+    <li>O <strong>FHIR R4</strong> é o formato para exportar o registo revisto e as fontes.</li>
+    <li>O <strong>Cloudflare Tunnel</strong> encaminha o acesso HTTPS para a aplicação no Mac.</li>
+  </ul>
+</section>
